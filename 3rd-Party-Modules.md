@@ -108,6 +108,7 @@ The following modules are created by their respective authors.
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
 |[MMM-AC-aseag](https://github.com/neandertaler19/MMM-AC-aseag) |neandertaler19 |Displays departures for ASEAG busses in Aachen, Germany.|
 |[MMM-Luxembourg-Public-Transport](https://github.com/MarinescuEvghenii/MMM-Luxembourg-Public-Transport) | MarinescuEvghenii | Luxembourg public transport departures in real time. |
+|[MMM-RMV](https://github.com/Com-Lum/MMM-RMV) | Com-Lum | Rhein-Main local transport system (RMV) - Departure Monitor |
 
 ### Voice Control
 
