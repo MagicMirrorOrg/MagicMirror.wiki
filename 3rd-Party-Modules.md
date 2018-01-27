@@ -216,6 +216,7 @@ The following modules are created by their respective authors.
 |[MMM-Ping](https://github.com/CFenner/MagicMirror-Ping-Module) |CFenner |Display the mirrors connection status.|
 |[MMM-ping](https://github.com/fewieden/MMM-ping) |fewieden |Display status from website/ip's.|
 |[MMM-PIR-Sensor](https://github.com/paviro/MMM-PIR-Sensor) |PaViRo |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it.|
+|[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of 
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions.|
 |[MMM-Rest](https://github.com/Tuxdiver/MMM-Rest) |Tuxdiver |Fetching REST data and display them on the mirror.|
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed|
