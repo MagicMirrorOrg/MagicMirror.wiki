@@ -303,6 +303,7 @@ The following modules are created by their respective authors.
 |[MMM-MyTraktSeries](https://github.com/TheVieiraAkA/MMM-MyTraktSeries) |TheVieiraAkA| A module to display your show's watch progress in a private list in your [trakt.tv](https://trakt.tv) account.|
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot!|
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions.|
+|[MMM-moon-phases](https://github.com/spectroman/mmm-moon-phases) |Spectroman |Show an image of the current moon phase|
 |[MMM-MovieInfo](https://github.com/fewieden/MMM-MovieInfo) |fewieden |Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters.|
 |[MMM-MovieListings](https://github.com/Tueti/MMM-MovieListings) |Tueti|Displays the currently airing top movies in theaters around you.|
 |[MMM-MPD](https://github.com/timjong93/MMM-MPD) |timjong93 |Uses MPD to show the state and playlist of your music player. |
@@ -318,6 +319,8 @@ The following modules are created by their respective authors.
 |[MMM-Podcast](https://github.com/ptrbld/MMM-Podcast) |PtrBld |This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module).|
 |[MMM-RandomPhoto](https://github.com/diego-vieira/MMM-RandomPhoto) |diego-vieira |A module that will load a random photo from an URL.|
 |[MMM-Recipe](https://github.com/cowboysdude/MMM-Recipe) |Cowboysdude |Displays a new recipe everyday on your MM2.|
+|[MMM-food2fork-recipes](|[MMM-Recipe](https://github.com/cowboysdude/MMM-Recipe) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu.|
+) |Cowboysdude |Displays a new recipe everyday on your MM2.|
 |[MMM-RottenTomatoes](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes) |AdamMoses-GitHub |Displays the Rotten Tomatoes meter score for the current box office and movies coming soon.|
 |[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings.|
 |[MMM-Screencast](https://github.com/kevinatown/MMM-Screencast) |kevinatown |Cast a video from your phone to the magic mirror (currently can only cast YouTube) |
