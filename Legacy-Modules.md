@@ -1,4 +1,4 @@
-This is a list of 3rd party modules pertaining to the first version of MagicMirror.
+This is a list of 3rd party modules pertaining to the first version of MagicMirror. But **do not worry**, it doesn't mean they don't work, it just means that they are not ordered by their function or use, like on the other page. This list merely ordering them all in alphabetical order with some additional comments. 
 
 ## 3rd party modules
 The following modules are created by their respective authors:
