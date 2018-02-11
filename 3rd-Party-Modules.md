@@ -91,7 +91,7 @@ The following modules are created by their respective authors.
 |[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network.|
 |[MMM-nstreinen](https://github.com/qistoph/MMM-nstreinen) |qistoph |Shows informantion on trains departuring a configurable Dutch trainstation.|
 |[MMM-OsloCityBike](https://github.com/TobbenTM/MMM-OsloCityBike) |TobbenTM |Shows nearby CityBike stations in Oslo, and the number of bikes available at each.|
-|[MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG) |da4throux |time to the next buses, metros, rers & tramways leaving a list stations for Paris (RATP), along with the traffic status for selected lines, along with the risk of rain in the next hour.|
+|[MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG) |da4throux |time to the next buses, metros, rers & tramways leaving a list stations for Paris (RATP), along with the traffic status for selected lines, along with the risk of rain in the next hour, along with autolib stations status.|
 |[MMM-Nantes-TAN](https://github.com/normyx/MMM-Nantes-TAN) | normyx | time to the next buses, tramways or navibus from a list of stations / lines for Nantes (TAN). |
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań.|
 |[MMM-PublicTransportBerlin](https://github.com/deg0nz/MMM-PublicTransportBerlin) |deg0nz |Display departures for public transport in Berlin and Brandenburg (Covers VBB Area).|
