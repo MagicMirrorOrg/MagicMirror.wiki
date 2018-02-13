@@ -50,6 +50,7 @@ The following modules are created by their respective authors.
 |[MMM-Stock](https://github.com/hakanmhmd/MMM-Stock) |hakanmhmd |Displays current stock prices of companies using YAHHO FINANCE API...|
 |[stocks](https://github.com/alexyak/stocks) |alexyak |Display a scrolling stocks ticker.|
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time.|
+|[MMM-crypto-portfolio](https://github.com/spoturdeal/MMM-crypto-portfolio) |Carl |Extended Display cryptocurrencies based on Matteo Danelli's module shows the total of your assets over time.|
 
 ### News / Religion / Information
 
