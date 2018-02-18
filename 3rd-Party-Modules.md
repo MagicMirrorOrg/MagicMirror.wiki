@@ -159,6 +159,7 @@ The following modules are created by their respective authors.
 |[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's|
 |[MMM-RainFc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar|
 |[MMM-rain-forecast](https://github.com/spoturdeal/MMM-rain-forecast) |Carl |Graphical rain forecast for the Netherlands, no dependies or outside scripts needed. Superfast with scalable vector graphics in desired color|
+|[MMM-RainForecastFR](https://github.com/tttooommm56/MMM-RainForecast-FR) |tttooommm56 |Graphical and textual rain forecast for France.|
 |[MMM-SmokedMirror](https://github.com/Santanachia/MMM-SmokedMirror) |Santanachia |Air pollution in Polish cities.|
 |[MMM-Vindsiden](https://github.com/erikmohn/MMM-Vindsiden) |erikmohn |Display weather data from weather stations available at vindsiden.no(Norway)...|
 |[MMM-weatherchart](https://github.com/paphko/mmm-weatherchart) |paphko |Display a weather diagram provided by yr.no.|
