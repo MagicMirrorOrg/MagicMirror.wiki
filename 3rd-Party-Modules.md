@@ -134,6 +134,7 @@ The following modules are created by their respective authors.
 |[MMM-voice](https://github.com/fewieden/MMM-voice) |fewieden |Offline Voice Recognition Module for MagicMirror2, with ability to control other modules, based on pocketsphinx.|
 |[magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice) |whyjustin |Voice control based on based on Sphinx and Alexa.|
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Voice control based on snowboy.|
+|[MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope) | sispheor | Control MM from Kalliope assistant |
 
 ### Weather
 
