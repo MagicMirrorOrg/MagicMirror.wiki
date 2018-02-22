@@ -110,6 +110,7 @@ The following modules are created by their respective authors.
 |[MMM-SwissStationboard](https://github.com/vanhoekd/MMM-SwissStationboard) |vanhoekd |Display the next departures in every direction for your favorite trainstation in Switzerland with delay information|
 |[MMM-SwissCommute](https://github.com/nixnuex/MMM-SwissCommute) |nixnuex |Display the next departures for your favorite (train) connection in Switzerland (SBB)|
 |[MMM-swisstransport](https://github.com/Bangee44/MMM-swisstransport) |Bangee44 |Display train departures from your favourit trainstation.|
+|[MMM-Tesla](https://github.com/janhenrik/MMM-Tesla) |janhenrik |Displays some of your Tesla's data on your Mirror (early prototype)|
 |[MMM-Traffic](https://github.com/SamLewis0602/MMM-Traffic) |SamLewis0602 |Display commute travel time with current traffic conditions factored in. Can be used for driving, biking, walking, and public transit.|
 |[MMM-TrainConnections](https://github.com/Bangee44/MMM-TrainConnections) |Bangee44 |Display trains from your favourit departure station to any destination in Europe.|
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it.|
