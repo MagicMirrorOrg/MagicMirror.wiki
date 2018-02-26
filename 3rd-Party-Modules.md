@@ -361,4 +361,5 @@ The following modules are created by their respective authors.
 |[worldclock](https://github.com/eouia/worldclock) |eouia |Display local time of several locations.|
 |[Swiss, Bern dialect Word Clock ](https://github.com/splattner/MMM-bernwordclock) |splattner | Displays a Word Clock written in the Swiss German dialect of Bern.|
 |[German Word Clock ](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth | Displays a Word Clock written in German.|
+|[The Quote Catalog](https://github.com/salpar/MagicMirror-QuoteCatalog/) | salpar | Displays a random quote from various movies, books, and people.|
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY | Enables easy integration of YouTube videos.|
