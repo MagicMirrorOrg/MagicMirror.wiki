@@ -53,6 +53,8 @@ The following modules are created by their respective authors:
 
 - **[MMM-Flickr by kapsolas](http://bit.ly/MMM-Flickr)** <br> A module to load last 20 images posted to user's Flickr photostream to mirror and animate them; with the need of an API_KEY
 
+- **[MMM-FlightsAbove by E:V:A](https://github.com/E3V3A/MMM-FlightsAbove)** <br> A flight radar that display airplane and flight details of what is currently flying in the airspace above some location.
+
 - **[MMM-forecast-io by dmcinnes](https://github.com/dmcinnes/MMM-forecast-io)** <br> Display weather based on forecast API.
 
 - **[MMM-Formula1 by ian](https://github.com/ianperrin/MMM-Formula1)** <br> A module that displays the driver standings from the current Formula 1 season.
