@@ -1,0 +1,37 @@
+## Two-way Mirror Vendors
+
+This is a world-wide list of “Two-way Mirror Vendors”. It should be sorted by region, and then country.
+It is provided to help people find a vendor in their respective countries or nearby regions. 
+
+#### Disclaimer
+
+```diff
+- The vendors shown below are in no way endorsed nor affiliated to the developers of MagicMirror.
+- There are no guarantees to their legibility, and if you have any complaint about them, use the 
+- forum and we may remove it from this list.
+```
+
+---
+
+### Region: `Australia`
+
+| Vendor Name | Custom Size? | Country | other |
+|:----------- |:------------ |:------- |:----- |
+
+TBA
+
+### Region: `Asia`
+
+| Vendor Name | Custom Size? | Country | other |
+|:----------- |:------------ |:------- |:----- |
+
+TBA
+
+### Region: `Europe`
+
+| Vendor Name | Custom Size? | Country | other |
+|:----------- |:------------ |:------- |:----- |
+| [HungryBear](https://oh.itscold.is/) | yes | Spitsbergen | PolarBeer Express delivery |
+
+### Region: `USA`
+
