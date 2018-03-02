@@ -32,7 +32,8 @@ TBA
 | Vendor Name | Custom Size? | Country | other |
 |:----------- |:------------ |:------- |:----- |
 | [HungryBear](https://oh.itscold.is/) | yes | Spitsbergen, Norway | PolarBeer Express delivery |
-| [Glas Star](https://www.glas-star.de/spionspiegelnachmass/chrome-spy-spiegel/) | yes | Bochum, Germany | |
+| [Glas Star](https://www.glas-star.de/spionspiegelnachmass/chrome-spy-spiegel/) | yes | Bochum, Germany | 
+| [Brigla Glas] (http://brigla-shop.de/spiegel-spionspiegel-smart-mirror.html/) | yes | Rinteln, Germany | |
 
 ### Region: `USA`
 
