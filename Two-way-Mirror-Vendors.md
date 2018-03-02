@@ -17,6 +17,7 @@ It is provided to help people find a vendor in their respective countries or nea
 
 | Vendor Name | Custom Size? | Country | other |
 |:----------- |:------------ |:------- |:----- |
+| [MS Glass / GlassKote](http://www.glasskote.com/) | yes | Australia (Victoria only) | 2 week turnaround, pickup only |
 
 TBA
 
