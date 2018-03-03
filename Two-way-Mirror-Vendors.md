@@ -5,13 +5,8 @@ It is provided to help people find a vendor in their respective countries or nea
 
 #### Disclaimer
 
-```diff
-- The vendors shown below are in no way endorsed nor affiliated to the developers of MagicMirror.
-- There are no guarantees to their legibility, and if you have any complaint about them, use the 
-- forum and we may remove it from this list.
-```
-
----
+The vendors shown below are in no way endorsed nor affiliated to the developers of MagicMirror.
+There are no guarantees to their legibility, and if you have any complaint about them, use the [forum](https://forum.magicmirror.builders) and we may remove it from this list.
 
 ### Region: `Australia`
 
@@ -19,22 +14,20 @@ It is provided to help people find a vendor in their respective countries or nea
 |:----------- |:------------ |:------- |:----- |
 | [MS Glass / GlassKote](http://www.glasskote.com/) | yes | Australia (Victoria only) | 2 week turnaround, pickup only |
 
-TBA
-
 ### Region: `Asia`
 
 | Vendor Name | Custom Size? | Country | other |
 |:----------- |:------------ |:------- |:----- |
 
-TBA
-
 ### Region: `Europe`
 
 | Vendor Name | Custom Size? | Country | other |
 |:----------- |:------------ |:------- |:----- |
-| [HungryBear](https://oh.itscold.is/) | yes | Spitsbergen, Norway | PolarBeer Express delivery |
 | [Glas Star](https://www.glas-star.de/spionspiegelnachmass/chrome-spy-spiegel/) | yes | Bochum, Germany | 
 | [Brigla Glas](http://brigla-shop.de/spiegel-spionspiegel-smart-mirror.html/) | yes | Rinteln, Germany | |
 
 ### Region: `USA`
+
+| Vendor Name | Custom Size? | Country | other |
+|:----------- |:------------ |:------- |:----- |
 
