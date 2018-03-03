@@ -10,24 +10,24 @@ There are no guarantees to their legibility, and if you have any complaint about
 
 ### Region: `Australia`
 
-| Vendor Name | Custom Size? | Country | other |
-|:----------- |:------------ |:------- |:----- |
+| Vendor Name | Custom Size? | Country | Comments |
+|:----------- |:------------ |:------- |:-------- |
 | [MS Glass / GlassKote](http://www.glasskote.com/) | yes | Australia (Victoria only) | 2 week turnaround, pickup only |
 
 ### Region: `Asia`
 
-| Vendor Name | Custom Size? | Country | other |
-|:----------- |:------------ |:------- |:----- |
+| Vendor Name | Custom Size? | Country | Comments |
+|:----------- |:------------ |:------- |:-------- |
 
 ### Region: `Europe`
 
-| Vendor Name | Custom Size? | Country | other |
-|:----------- |:------------ |:------- |:----- |
+| Vendor Name | Custom Size? | Country | Comments |
+|:----------- |:------------ |:------- |:-------- |
 | [Glas Star](https://www.glas-star.de/spionspiegelnachmass/chrome-spy-spiegel/) | yes | Bochum, Germany | 
 | [Brigla Glas](http://brigla-shop.de/spiegel-spionspiegel-smart-mirror.html/) | yes | Rinteln, Germany | |
 
 ### Region: `USA`
 
-| Vendor Name | Custom Size? | Country | other |
-|:----------- |:------------ |:------- |:----- |
+| Vendor Name | Custom Size? | Country | Comments |
+|:----------- |:------------ |:------- |:-------- |
 
