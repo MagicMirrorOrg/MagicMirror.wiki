@@ -233,6 +233,7 @@ The following modules are created by their respective authors.
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server.|
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway.|
 |[MMM-pages](https://github.com/edward-shen/MMM-pages) |edward-shen |A module that allows you to rotate out pages of modules!|
+|[MMM-Parcel](https://github.com/martinkooij/MMM-Parcel) |martinkooij |A module for glancing over your parcel deliveries from >400 couriers|
 |[MMM-PC-Stats](https://github.com/mykle1/MMM-PC-Stats) |mykle1 |A MagicMirror module to get system stats from a PC board. Supports multiple core CPU's.
 |[MMM-pihole-stats](https://github.com/sheyabernstein/MMM-pihole-stats) |SheyaBernstein |Display stats from Pi-Hole DNS ad blocking.|
 |[MMM-Ping](https://github.com/CFenner/MagicMirror-Ping-Module) |CFenner |Display the mirrors connection status.|
