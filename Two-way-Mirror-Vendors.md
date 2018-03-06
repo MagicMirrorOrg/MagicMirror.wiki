@@ -33,4 +33,4 @@ There are no guarantees to their legibility, and if you have any complaint about
 
 | Vendor Name | Custom Size? | Country | Comments |
 |:----------- |:------------ |:------- |:-------- |
-
+|[Two Way Mirrors](https://www.twowaymirrors.com/) | yes (Max Size: 96″ x 126″) | Toledo, Oh USA||
