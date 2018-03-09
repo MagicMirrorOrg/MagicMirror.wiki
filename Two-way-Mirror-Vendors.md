@@ -1,6 +1,6 @@
 ## Two-way Mirror Vendors
 
-This is a world-wide list of “Two-way Mirror Vendors”. It should be sorted by region, and then country.
+This is a world-wide list of “Two-way Mirror Vendors”. It should be sorted by region, and then country, city/province.
 It is provided to help people find a vendor in their respective countries or nearby regions. 
 
 #### Disclaimer
@@ -23,11 +23,11 @@ There are no guarantees to their legibility, and if you have any complaint about
 
 | Vendor Name | Custom Size? | Country | Comments |
 |:----------- |:------------ |:------- |:-------- |
-| [Glas Star](https://www.glas-star.de/spionspiegelnachmass/chrome-spy-spiegel/) | yes | Bochum, Germany | |
-| [Präzisions Glas & Optik](https://www.pgo-online.com/intl/spy-mirror.html) | yes | Iserlohn, Germany | |
-| [Spiegel-Shop](https://www.myspiegel.de/spionspiegel-pg-2102.html) | yes | Kassel, Germany | |
-| [Brigla Glas](http://brigla-shop.de/spiegel-spionspiegel-smart-mirror.html/) | yes | Rinteln, Germany | |
-| [Mirrorworld](https://www.pgo-online.com/intl/spy-mirror.html)| yes | Manchester, United Kingdom | |
+| [Glas Star](https://www.glas-star.de/spionspiegelnachmass/chrome-spy-spiegel/) | yes | Germany, Bochum | |
+| [Präzisions Glas & Optik](https://www.pgo-online.com/intl/spy-mirror.html) | yes | Germany, Iserlohn | |
+| [Spiegel-Shop](https://www.myspiegel.de/spionspiegel-pg-2102.html) | yes | Germany , Kassel | |
+| [Brigla Glas](http://brigla-shop.de/spiegel-spionspiegel-smart-mirror.html/) | yes | Germany, Rinteln | |
+| [Mirrorworld](https://www.pgo-online.com/intl/spy-mirror.html)| yes | United Kingdom, Manchester | |
 
 ### Region: `USA`
 
