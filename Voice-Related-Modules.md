@@ -24,12 +24,13 @@ Description     = --                : The most important points what the module 
 |:---- |:------ |:------ |:---- |:--- |:-------- |:---------- |:---------- |:----------- |
 | [MMM-alexa](https://github.com/sakirtemel/MMM-alexa/)                             |  | 2016-11-08 |  |  |  |  |  | npm: https://www.npmjs.com/package/MMM-alexa |
 | [MMM-AlexaPi](https://github.com/dgonano/MMM-AlexaPi)                             |  | 2017-03-31 |  |  |  |  |  |  |
-| [MMM-Assistant](https://github.com/eouia/MMM-Assistant)                           |  | xxxx-xx-xx |  |  |  |  |  |  |
-| [MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa/)               |  | xxxx-xx-xx |  |  |  |  |  |  |
+| [MMM-Assistant](https://github.com/eouia/MMM-Assistant)                           |  | 2017-12-06 |  |  |  |  |  |  Voice Commander & Google Assistant with Snowboy? |
+| [MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa/)               |  | 2018-03-03 | Yes | Yes | No | medium |  |  A hands free Alexa module|
 | [MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant)          |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror)             |  | 2017-03-02 |  |  |  |  |  |  |
 | [MMM-Jarvis-Voice-Control](https://github.com/merceaemil/MMM-Jarvis-Voice-Control)|  | xxxx-xx-xx |  |  |  |  |  | https://www.openjarvis.com/ |
-| [MMM-MirrorMirrorOnTheWall](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall)  |  | xxxx-xx-xx |  |  |  |  |  |  |
+| [MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope)| ok | 2017.01.13 | yes | no | yes | medium | | Kalliope is a modular always-on voice controlled personal assistant designed for home automation.[More info here](https://forum.magicmirror.builders/topic/6615/kalliope-assistant-mm)|
+| [MMM-MirrorMirrorOnTheWall](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall)  |  | 2017-02-21 |  |  |  |  |  |  uses AWS IoT Device Gateway to receive commands from Alexa. Also need [Skill](https://github.com/joanaz/MirrorMirrorOnTheWallSkill) plugin.|
 | [MMM-SUSI-AI](https://github.com/fossasia/MMM-SUSI-AI)                            |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [MMM-Voice-Control](https://github.com/dr4ke616/MMM-Voice-Control)                |  | 2017-03-26 |  |  |  |  |  |  |
 | [MMM-voice](https://github.com/fewieden/MMM-voice)                                |  | xxxx-xx-xx |  |  |  |  |  |  |
@@ -40,4 +41,3 @@ Description     = --                : The most important points what the module 
 | [magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice)             |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [snowboy](https://github.com/Kitt-AI/snowboy)                                     |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [voicecontrol](https://github.com/alexyak/voicecontrol)                           |  | xxxx-xx-xx |  |  |  |  |  |  |
-| [MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope)| ok | 2017.01.13 | yes | no | yes | medium | | Kalliope is a modular always-on voice controlled personal assistant designed for home automation.[More info here](https://forum.magicmirror.builders/topic/6615/kalliope-assistant-mm)|
