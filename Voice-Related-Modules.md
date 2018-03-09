@@ -40,4 +40,4 @@ Description     = --                : The most important points what the module 
 | [magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice)             |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [snowboy](https://github.com/Kitt-AI/snowboy)                                     |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [voicecontrol](https://github.com/alexyak/voicecontrol)                           |  | xxxx-xx-xx |  |  |  |  |  |  |
-| [MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope)| ok | 2017.01.13 | yes | no | yes | medium | | Kalliope is a modular always-on voice controlled personal assistant designed for home automation.|
+| [MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope)| ok | 2017.01.13 | yes | no | yes | medium | | Kalliope is a modular always-on voice controlled personal assistant designed for home automation.[More info here](https://forum.magicmirror.builders/topic/6615/kalliope-assistant-mm)|
