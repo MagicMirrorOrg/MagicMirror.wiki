@@ -123,6 +123,7 @@ The following modules are created by their respective authors.
 |[MMM-TFL](https://github.com/SilverBirchh/MMM-TFL) | SilverBirchh | Transport For London tube status board |
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) | kyle-kelly | Estimated arrival times for UBER |
 |[MMM-lyft](https://github.com/kyle-kelly/MMM-lyft) | kyle-kelly | Estimated arrival times for lyft |
+|[JIR-EMT](https://github.com/jirsis/emt) | [jirsis](https://github.com/jirsis/) | Estimated arrival time and distance Madrid Buses |
 
 ### Voice Control
 
