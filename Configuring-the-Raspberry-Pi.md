@@ -95,7 +95,7 @@ sudo reboot
 
 We no longer have any default entries in */etc/network/interfaces*, 
 instead we make a plugin to the (service) startup script. 
-Copy paste the following into you terminal:
+Copy paste the following into your terminal:
 
 ```bash
 cat << EOF | sudo tee /etc/network/if-up.d/off-power-manager
