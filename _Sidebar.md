@@ -10,4 +10,5 @@
 * [**Apple-Google-MicroSoft-Calendar-Support**](Apple-Google-MicroSoft-Calendar-Support)
 * [**Two-way-Mirror-Vendors**](https://github.com/MichMich/MagicMirror/wiki/Two-way-Mirror-Vendors) (world-wide list)
 * [**Voice Related Modules**](https://github.com/MichMich/MagicMirror/wiki/Voice-Related-Modules)
+* [**Documentation HowTo**](https://github.com/MichMich/MagicMirror/wiki/Documentation-HowTo)
 * [**FAQ**](faq)
