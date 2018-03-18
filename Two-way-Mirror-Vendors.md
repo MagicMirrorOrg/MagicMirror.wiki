@@ -23,6 +23,7 @@ There are no guarantees to their legibility, and if you have any complaint about
 
 | Vendor Name | Custom Size? | Country | Comments |
 |:----------- |:------------ |:------- |:-------- |
+| [SKLOMAT](http://www.sklomat.cz/produkty/zrcadlospec/spionazni-polopropustne-zrcadlo)| yes (Max Size: 315 cm x 220 cm) | Czech Republic, Krnov | |
 | [Glas Star](https://www.glas-star.de/spionspiegelnachmass/chrome-spy-spiegel/) | yes | Germany, Bochum | |
 | [Präzisions Glas & Optik](https://www.pgo-online.com/intl/spy-mirror.html) | yes | Germany, Iserlohn | |
 | [Spiegel-Shop](https://www.myspiegel.de/spionspiegel-pg-2102.html) | yes | Germany , Kassel | |
