@@ -342,6 +342,7 @@ The following modules are created by their respective authors.
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) | raywo | Display the song you are currently listening to on Spotify. |
 |[MMM-Olympia](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |A module that displays the medals for the current summer olympics.|
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic winter games in Pyeongchang 2018.|
+|[MMM-PandorasMirror](https://github.com/spelinski/MMM-PandorasMirror) |spelinski |A Magic Mirror module for streaming Pandora music.|
 |[MMM-PetFinder](https://github.com/mykle1/MMM-PetFinder) |Mykle1 |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard.|
 |[MMM-PlexDeck](https://github.com/RobertShippey/MMM-PlexDeck) |RobertShippey |Show "On Deck" titles from your local Plex Media Server|
 |[MMM-Podcast](https://github.com/ptrbld/MMM-Podcast) |PtrBld |This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module).|
