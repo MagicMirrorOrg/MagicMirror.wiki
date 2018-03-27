@@ -70,7 +70,8 @@ The following modules are created by their respective authors.
 |:-|:-|:-|
 |[MMM-DublinRTPI](https://github.com/galaktor/MMM-DublinRTPI)|[galaktor](https://github.com/galaktor)|Customisable real-time stop data for Dublin Bus, Luas and IrishRail stops|
 |[DWD-RealtimeIrishRail](https://github.com/archerydwd/DWD-RealtimeIrishRail) |archerydwd |Display Realtime Irish Rail data for a targeted station.|
-|[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes)|cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops.| 
+|[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes)|cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops.|
+|[MMM-CTA](https://github.com/NateDee/MMM-CTA)|[NateDee](https://github.com/NateDee)|Displays arrival times for the Chicago Transit Authority 'L' system buses and trains.| 
 |[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.|
 |[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.|
 |[MMM-EFA-departures](https://github.com/Dom1n1c/MMM-EFA-departures) |Dom1n1c |Station monitor for local transport companies using the EFA system.|
