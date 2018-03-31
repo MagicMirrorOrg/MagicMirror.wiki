@@ -290,6 +290,7 @@ The following modules are created by their respective authors.
 |[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep.git) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
 |[MMM-Smappee](https://github.com/CFenner/MMM-Smappee) | CFenner | Module to integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor. |
 |[MMM-API](https://github.com/juzim/MMM-Api) | JuZim | A somewhat RESTful(ish) API. |
+|[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) | Parnic | Module to read data from a Pentair ScreenLogic pool system. |
 
 ### Entertainment / Misc
 
