@@ -106,6 +106,7 @@ The following modules are created by their respective authors.
 |[MMM-RNV](https://github.com/yawnsde/MMM-RNV) |yawns |Monitor a given station in the RNV traffic network|
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway|
 |[MMM-Skyss](https://github.com/PabloDons/MMM-Skyss) |PabloDons |Based on MMM-Ruter, but for the municipality of Hordaland in Norway|
+|[MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) |Arve |Display public transport information/departure boards for any public transport in Norway|
 |[MMM-SL-PublicTransport](https://github.com/boghammar/MMM-SL-PublicTransport) |boghammar |Display public transport in Stockholm/**Sweden**.|
 |[MMM-socialbicycles](https://github.com/0lek/MMM-socialbicycles) |0lek |Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland.|
 |[MMM-stib](https://github.com/danito/MMM-stib) |danito |Display the next transports for any given STIB (Brussel/Belgium) station.|
