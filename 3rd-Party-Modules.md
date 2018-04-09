@@ -324,6 +324,7 @@ The following modules are created by their respective authors.
 |[MMM-FMI](https://github.com/mykle1/MMM-FMI) |Mykle1 |Find My iPhone tells you the location of your iPhone and sends loud, beeping tones, even when muted.|
 |[MMM-Fortune](https://github.com/mykle1/MMM-Fortune) |Mykle1 |A fortune cookie for your MagicMirror.|
 |[MMM-Globe](https://github.com/LukeSkywalker92/MMM-Globe) |LukeSkywalker92 |Displays live image of our planet.|
+|[MMM-HappyHours](https://github.com/aleckeller/MMM-HappyHours) |aleckeller |A module that finds and displays local happy hours|
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |MMM-voice enhancement. Using voice commands, hide or show individual modules, all modules, or pages of modules|
 |[MMM-History](https://github.com/cowboysdude/MMM-History) |Cowboysdude |Displays History that happened on today's date.|
 |[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope) |MMM-horoscope |Displays Daily Horoscope.|
