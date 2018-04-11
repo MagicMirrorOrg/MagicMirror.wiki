@@ -264,7 +264,7 @@ The following modules are created by their respective authors.
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system.|
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system.|
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app.|
-|[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ian |A module that displays your activity data from [Strava.com](https://www.strava.com).|
+|[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |A module that displays your activity data from [Strava.com](https://www.strava.com).|
 |[MMM-Swipe](https://github.com/mochman/MMM-Swipe) |mochman |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press".|
 |[MMM-synology-ds](https://github.com/Thlb/MMM-synology-ds) |Thlb |Display Synology Download Station tasks on your MagicMirror.|
 |[MMM-syslog](https://github.com/paviro/MMM-syslog) |paviro |API for sending notifications to your mirror.|
