@@ -394,3 +394,4 @@ The following modules are created by their respective authors.
 |[German Word Clock ](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth | Displays a Word Clock written in German.|
 |[The Quote Catalog](https://github.com/salpar/MagicMirror-QuoteCatalog/) | salpar | Displays a random quote from various movies, books, and people.|
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY | Enables easy integration of YouTube videos.|
+|[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash)|Parnic|Display a random image from Unsplash categories.|
