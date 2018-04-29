@@ -68,7 +68,6 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[MMM-GeoTracking](https://github.com/asimhsidd/MMM-GeoTracking)|[asimhsidd](https://github.com/asimhsidd/)|Geo-track a moving object on the map by continuously listening to a pubnub channel where the publisher (example file attached) has to publish the new location (lat, lon) as and when moves|
 |[MMM-DublinRTPI](https://github.com/galaktor/MMM-DublinRTPI)|[galaktor](https://github.com/galaktor)|Customisable real-time stop data for Dublin Bus, Luas and IrishRail stops|
 |[DWD-RealtimeIrishRail](https://github.com/archerydwd/DWD-RealtimeIrishRail) |archerydwd |Display Realtime Irish Rail data for a targeted station.|
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes)|cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops.|
@@ -78,6 +77,7 @@ The following modules are created by their respective authors.
 |[MMM-EFA-departures](https://github.com/Dom1n1c/MMM-EFA-departures) |Dom1n1c |Station monitor for local transport companies using the EFA system.|
 |[MMM-FlightsAbove](https://github.com/E3V3A/MMM-FlightsAbove) | [E:V:A](https://github.com/E3V3A/) | A flight radar that display airplane/flight details of what is currently flying in the airspace above some location. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display Gas Station prices.|
+|[MMM-GeoTracking](https://github.com/asimhsidd/MMM-GeoTracking)|[asimhsidd](https://github.com/asimhsidd/)|Geo-track a moving object on the map by continuously listening to a pubnub channel where the publisher (example file attached) has to publish the new location (lat, lon) as and when moves|
 |[MMM-GoogleMapsTraffic](https://github.com/vicmora/MMM-GoogleMapsTraffic)|vicmora |Displays a Google map, centered at provided coordinates, with traffic information.|
 |[MMM-HH-LocalTransport](https://github.com/georg90/MMM-HH-LocalTransport) |georg90 |Display local transport in Hamburg/Germany.|
 |[MMM-Hive](https://github.com/flick116/MMM-Hive) |MMM-Hive |Displays Hive (British Gas) inside / outside temperature.|
