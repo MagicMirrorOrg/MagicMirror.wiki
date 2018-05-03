@@ -1,6 +1,6 @@
 ### Syncing your MicroSoft, Google and Apple calendars
 
-To be able to use your calendar with MicroSoft Outlook, Google Calendar and Apple iCal calendars, 
+To be able to use your calendar with Microsoft Outlook, Google Calendar and Apple iCal calendars, 
 you need to either add each, individually or find a way to sync them into one. There are several 
 free and non-free software that can help you do this. \ 
 For example, in [this forum thread](https://forum.magicmirror.builders/topic/5327/sync-private-icloud-calendar-with-magicmirror/50?page=1) are instructions how to sync with `iCal`. 
