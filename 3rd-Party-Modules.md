@@ -283,6 +283,7 @@ The following modules are created by their respective authors.
 |[MMM-Todoist](https://github.com/cbrooker/MMM-Todoist) |CBrooker |Displays your todos from Todoist on your MagicMirror.|
 |[MMM-Tools](https://github.com/eouia/MMM-Tools) |eouia |Display system stats and control. With `MMM-TelegramBot` you can command screen on/off, capture screen. Asus Tinker Board also supported. |
 |[MMM-Toon](https://github.com/MichMich/MMM-Toon) |MichMich |A Magic Mirror Module for the Toon Thermostat.|
+|[MMM-TPLink](https://github.com/slametps/MMM-TPLink) |Slamet PS |Display the status of TPLink lights/plugs in your local network.|
 |[MMM-Trello](https://github.com/Jopyth/MMM-Trello) |Jopyth |This module can show [Trello](https://trello.com/) cards on your mirror.|
 |[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).|
 |[MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) |mrVragec |Display monitor data (online/offline detection) from https://uptimerobot.com/.|
