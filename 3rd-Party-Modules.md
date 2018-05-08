@@ -311,6 +311,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-MP3Player](https://github.com/asimhsidd/MMM-MP3Player) |Asimsidd |A module for playing music from USB pen drive as soon as it is inserted.|
 |[DailyXKCD](https://github.com/Blastitt/DailyXKCD) |Blastitt |Displays the daily XKCD web comic.|
 |[MMM-DailyDilbert](https://github.com/andrecarlucci/MMM-DailyDilbert) |andrecarlucci |Displays the daily Dilbert strip.|
 |[mm-music-player](https://github.com/masters1222/mm-music-player) |masters1222 |Simple player to play your music.|
