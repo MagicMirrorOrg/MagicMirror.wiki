@@ -21,9 +21,10 @@ And add the following line:
 
 After the desktop has finished booting, the display will rotate.
 
+## Rotating the screen and hide Rainbow colored cube
+
 _⚠️ Please make sure to read the [information above](https://github.com/MichMich/MagicMirror/wiki/Configuring-the-Raspberry-Pi#enable-the-open-gl-driver-to-decrease-electrons-cpu-usage) about the GL driver since this affects the capability to rotate the display!_
 
-## Rotating the screen and hide Rainbow colored cube
 edit _/boot/config.txt_:
 ````
 sudo nano /boot/config.txt
