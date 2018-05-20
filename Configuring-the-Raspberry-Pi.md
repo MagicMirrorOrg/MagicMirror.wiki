@@ -19,6 +19,8 @@ And add the following line:
 @xrandr --output HDMI-1 --rotate right
 ````
 
+ℹ️ _If you want to rotate the display the other direction, please use: `@xrandr --output HDMI-1 --rotate left`_
+
 After the desktop has finished booting, the display will rotate.
 
 ## Rotating the screen and hide Rainbow colored cube
