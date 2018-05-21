@@ -312,6 +312,8 @@ The following modules are created by their respective authors.
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) | Parnic | Module to read data from a Pentair ScreenLogic pool system. |
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) | mboskamp | Module to pull changes from module/MagicMirror repositories and restart your MagicMirror via Telegram commands. |
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) | idoodler| MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². | 
+|[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) | idoodler| Control the build in LEDs of your Raspberry Pi. | 
+
 
 ### Entertainment / Misc
 
