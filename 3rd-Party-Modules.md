@@ -330,6 +330,7 @@ The following modules are created by their respective authors.
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror.|
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100.|
 |[MMM-Clash-Royale](https://github.com/ianperrin/MMM-Clash-Royale) |ian |A module that displays random Clash Royale decks.|
+|[MMM-Clockinese](https://github.com/mykle1/MMM-Clockinese) |Mykle1 |A simple analog clock module using Chinese numbers. For MagicMirror²|
 |[MMM-Cocktails](https://github.com/mykle1/MMM-Cocktails) |Mykle1 |How to make all kinds of mixed drinks - Instructions, ingredients and images. For MagicMirror²|
 |[MMM-Dribbble](https://github.com/marcobiedermann/MMM-dribbble) |marcobiedermann | MagicMirror² module which shows the latest popular [dribbble](https://dribbble.com/) shots |
 |[MMM-DropboxWallpaper](https://github.com/eouia/MMM-DropboxWallpaper)|eouia | Show photos from `Dropbox` as wallpaper|
