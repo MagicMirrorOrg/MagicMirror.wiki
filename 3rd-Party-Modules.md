@@ -81,6 +81,7 @@ The following modules are created by their respective authors.
 |[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.|
 |[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.|
 |[MMM-EFA-departures](https://github.com/Dom1n1c/MMM-EFA-departures) |Dom1n1c |Station monitor for local transport companies using the EFA system.|
+|[MMM-FAA-Delay](https://github.com/nigel-daniels/MMM-FAA-Delay) |nigel-daniels |Display information published by the FAA on delays and weather conditions at some US airports.|
 |[MMM-FlightsAbove](https://github.com/E3V3A/MMM-FlightsAbove) | [E:V:A](https://github.com/E3V3A/) | A flight radar that display airplane/flight details of what is currently flying in the airspace above some location. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display Gas Station prices.|
 |[MMM-GoogleMapsTraffic](https://github.com/vicmora/MMM-GoogleMapsTraffic)|vicmora |Displays a Google map, centered at provided coordinates, with traffic information.|
@@ -125,6 +126,7 @@ The following modules are created by their respective authors.
 |[MMM-Traffic](https://github.com/SamLewis0602/MMM-Traffic) |SamLewis0602 |Display commute travel time with current traffic conditions factored in. Can be used for driving, biking, walking, and public transit.|
 |[MMM-TrainConnections](https://github.com/Bangee44/MMM-TrainConnections) |Bangee44 |Display trains from your favourit departure station to any destination in Europe.|
 |[MMM-Trains-Trafikverket](https://github.com/per-garden/MMM-Trains-Trafikverket) |per-garden |Additional Module for MagicMirror², to display train departure times for railway stations within Sweden, as supplied by the Swedish Transport Administration (Trafikverket).|
+|[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status) |nigel-daniels |Simple at-a-glance display of the London Underground system status. |
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it.|
 |[MMM-UKNationalRail](https://github.com/nwootton/MMM-UKNationalRail) |nwootton |This module displays LIVE UK National Rail train arrivals & departures from a specified station.|
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |[Klizzy](https://github.com/Klizzy/) |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR only).|
@@ -157,6 +159,8 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |nigel-daniels |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. |
+|[MMM-AirNow](https://github.com/nigel-daniels/MMM-AirNow) |nigel-daniels |Simple display of air quality based on the US AirNow API.| 
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location.|
 |[MMM-aviationwx](https://github.com/stuloh/MMM-aviationwx) |stuloh |Display aviation weather (METAR) and FAA delay data for continental U.S. airports.|
 |[MMM-bergfex.at](https://github.com/nebulx29/MMM-bergfex) |nebulx |Displays snow reports from bergfex.at|
@@ -168,7 +172,6 @@ The following modules are created by their respective authors.
 |[MMM-dht22](https://github.com/nebulx29/MMM-dht22) |nebulx29 |displays temperature/humidity readings from DHT22 sensor connected via GPIOs|
 |[MMM-DHT](https://github.com/bernardpletikosa/MMM-DHT-Sensor) |bernardpletikosa |displays temperature/humidity readings from DHT11 sensor|
 |[MMM-DWD-WarnWeather](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather) |LukeSkywalker92 |Displays weather warnings for Germany.|
-|[MMM-FAA-Delay](https://github.com/nigel-daniels/MMM-FAA-Delay) |nigel-daniels |Display information published by the FAA on delays and weather conditions at some US airports.|
 |[MMM-FHEM](https://github.com/BenRoe/MMM-FHEM) |BenRoe |Display Readings/Values from your FHEM device like temperature or humidity.|
 |[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API.|
 |[MMM-forecast-io](https://github.com/idoodler/MMM-forecast-io) |idoodler|Fork of [MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) Display weather based on forecast API. Uses the `INDOOR_TEMPERATURE` notification to display the indoor temperature emmited by some modules|
@@ -186,6 +189,7 @@ The following modules are created by their respective authors.
 |[MMM-SmokedMirror](https://github.com/Santanachia/MMM-SmokedMirror) |Santanachia |Air pollution in Polish cities.|
 |[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from airly (https://airly.eu/)|
 |[MMM-Vindsiden](https://github.com/erikmohn/MMM-Vindsiden) |erikmohn |Display weather data from weather stations available at vindsiden.no(Norway)...|
+|[MMM-Weather-Now](https://github.com/nigel-daniels/MMM-Weather-Now) |nigel-daniels |Simple clean display of the weather now, designed to go with MMM-3Day-Forecast. |
 |[MMM-weatherchart](https://github.com/paphko/mmm-weatherchart) |paphko |Display a weather diagram provided by yr.no.|
 |[MMM-WorldTides](https://github.com/yawnsde/MMM-WorldTides) |yawns |Displays low and high water time predictions for a given tide station, derived from worldtides.info|
 |[MMM-WunderGround](https://github.com/RedNax67/MMM-WunderGround) |RedNax67 |Display weather based on wunderground API.|
@@ -349,6 +353,7 @@ The following modules are created by their respective authors.
 |[MMM-EyeCandy](https://github.com/mykle1/MMM-EyeCandy) |Mykle1 |Add some EyeCandy to your mirror. You can even choose your own local images or internet images.|
 |[MMM-Facial-Recognition](https://github.com/paviro/MMM-Facial-Recognition) |PaViRo |Facial recognition and module swapping based on the current user ...|
 |[MMM-Facial-Recognition-OCV3](https://github.com/normyx/MMM-Facial-Recognition-OCV3) |normyx | Modified version of the above PaViRo one that works with OpenCV 3.3+, where training tools is merge in one project and code simplifications. |
+|[MMM-Fish](https://github.com/nigel-daniels/MMM-Fish) |nigel-daniels | Shows a fish every day, fish is good for you :) |
 |[MMM-Flickr](http://bit.ly/MMM-Flickr) |kapsolas |A module to load last 20 images posted to user's Flickr photostream to mirror and animate them; with the need of an API_KEY|
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |A module that displays the driver standings from the current Formula 1 season.|
 |[MMM-FMI](https://github.com/mykle1/MMM-FMI) |Mykle1 |Find My iPhone tells you the location of your iPhone and sends loud, beeping tones, even when muted.|
