@@ -141,6 +141,7 @@ The following modules are created by their respective authors.
 |[JIR-EMT](https://github.com/jirsis/emt) | [jirsis](https://github.com/jirsis/) | Estimated arrival time and distance Madrid Buses |
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
 |[MMM-SNCF](https://github.com/jvanoost/MMM-SNCF) | jvanoost |Display upcoming trains between 2 SNCF stations (France)|
+|[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display  the availability of the city bikes around in Norway from A to B.
 
 ### Voice Control
 
