@@ -34,6 +34,7 @@ The following modules are created by their respective authors.
 |[mm-hide-all](https://github.com/masters1222/mm-hide-all) |masters1222 |Hide all modules on your screen.|
 |[MMM-Glance](https://github.com/eouia/MMM-Glance) |eouia |Show specific module(s) and hide others for a some time by notification or command. |
 |[MMM-ModuleScheduler](https://github.com/ianperrin/MMM-ModuleScheduler) |ianperrin |Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules.|
+|[MMM-Page-Selector](https://github.com/Veldrovive/MMM-Page-Selector) |Veldrovive |Configure location and visibity of modules on defined pages.|
 |[MMM-Navigate](https://github.com/Ax-LED/MMM-Navigate)|AxLED|A module to connect a rotary encoder to MagicMirror and use it for Navigation inside of MagicMirror.|
 |[MMM-NetworkConnection](https://github.com/slametps/MMM-NetworkConnection) |Slamet PS | Display network connection status (ping, download speed, upload speed).|
 |[MMM-OnScreenMenu](https://github.com/shbatm/MMM-OnScreenMenu) |shbatm |Simple On-Screen Menu for controlling the MagicMirror²|
@@ -152,6 +153,7 @@ The following modules are created by their respective authors.
 |[MMM-MirrorMirrorOnTheWall](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall) |joanaz |Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror.|
 |[MMM-TTS](https://github.com/fewieden/MMM-TTS) |fewieden |Offline Text-To-Speech based on festival.|
 |[MMM-Voice-Control](https://github.com/dr4ke616/MMM-Voice-Control) |dr4ke616 |Voice control based on annyang.|
+|[MMM-Voice-Commands](https://github.com/Veldrovive/MMM-Voice-Commands) |Veldrovive |Highly configurable voice control based on annyang.|
 |[MMM-voice](https://github.com/fewieden/MMM-voice) |fewieden |Offline Voice Recognition Module for MagicMirror2, with ability to control other modules, based on pocketsphinx.|
 |[magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice) |whyjustin |Voice control based on based on Sphinx and Alexa.|
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Voice control based on snowboy.|
