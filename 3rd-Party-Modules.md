@@ -144,6 +144,7 @@ The following modules are created by their respective authors.
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
 |[MMM-SNCF](https://github.com/jvanoost/MMM-SNCF) | jvanoost |Display upcoming trains between 2 SNCF stations (France)|
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display  the availability of the city bikes around in Norway from A to B.
+|[MMM-Futar](https://github.com/balassy/MMM-Futar)| [balassy](https://github.com/balassy) | Displays Budapest public transport information directly from the Futár webservice.
 
 ### Voice Control
 
