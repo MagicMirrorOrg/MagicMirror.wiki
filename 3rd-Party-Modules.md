@@ -333,6 +333,7 @@ The following modules are created by their respective authors.
 |[octoprint-module](https://github.com/shbatm/octomirror-module/) |DongerZonnie & shbatm|View & Control an OctoPrint 3d Printer Server Instance.|
 |[phone-notification-mirror](https://github.com/ronny3050/phone-notification-mirror) |ronny3050 |Displays and alerts mirror users on new phone notifications.|
 |[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep.git) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
+|[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol | Display notifications from phone and PC and control your mirror using Pushbullet (API)|
 
 ### Entertainment / Misc
 
