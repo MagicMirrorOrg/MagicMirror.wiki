@@ -167,7 +167,6 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |nigel-daniels |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. |
 |[MMM-AirNow](https://github.com/nigel-daniels/MMM-AirNow) |nigel-daniels |Simple display of air quality based on the US AirNow API.| 
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location.|
