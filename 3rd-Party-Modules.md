@@ -40,6 +40,7 @@ The following modules are created by their respective authors.
 |[MMM-NotificationTrigger](https://github.com/eouia/MMM-NotificationTrigger) |eouia |MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION|
 |[MMM-OnScreenMenu](https://github.com/shbatm/MMM-OnScreenMenu) |shbatm |Simple On-Screen Menu for controlling the MagicMirror²|
 |[MMM-page-indicator](https://github.com/edward-shen/MMM-page-indicator) |edward-shen |A helper module to display what page you're on. Intended to be used with other modules that rotate out modules.|
+|[MMM-pages](https://github.com/edward-shen/MMM-pages) |edward-shen |A module that allows you to rotate out pages of modules!|
 |[MMM-Page-Selector](https://github.com/Veldrovive/MMM-Page-Selector) |Veldrovive |Configure location and visibity of modules on defined pages.|
 |[MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control) |Jopyth |Cleanly shutdown (or reboot) your mirror, edit which modules are shown on your mirror and turn your monitor off and on from a simple website, i.e. from your smartphone.|
 |[MMM-Remote-Control-Repository](https://github.com/eouia/MMM-Remote-Control-Repository) |eouia |Plugin for `MMM-Remote-Control` to update installable modules automatically.|
@@ -285,7 +286,6 @@ The following modules are created by their respective authors.
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server.|
 |[MMM-PimaticFloorplan](https://github.com/marcelwinh/MMM-PimaticFloorplan) |marcelwinh|Show lights and window states on a floorplan given from a pimatic server.|
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway.|
-|[MMM-pages](https://github.com/edward-shen/MMM-pages) |edward-shen |A module that allows you to rotate out pages of modules!|
 |[MMM-Parcel](https://github.com/martinkooij/MMM-Parcel) |martinkooij |Glance over your parcel deliveries on your Mirror, track your shipments. >400 couriers supported (AfterShip integration). Various layout options depending on your need. With auto translate feature to your language. |
 |[MMM-PC-Stats](https://github.com/mykle1/MMM-PC-Stats) |mykle1 |A MagicMirror module to get system stats from a PC board. Supports multiple core CPU's.
 |[MMM-pihole-stats](https://github.com/sheyabernstein/MMM-pihole-stats) |SheyaBernstein |Display stats from Pi-Hole DNS ad blocking.|
