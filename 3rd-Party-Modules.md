@@ -201,6 +201,7 @@ The following modules are created by their respective authors.
 |[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's|
 |[MMM-pollen](https://github.com/devduisburg/MMM-pollen) |devduisburg |Display 2 day pollen forecast based on DWD geoserver data|
 |[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode|
+|[MMM-RBB-Weather](https://github.com/nkl-kst/MMM-RBB-Weather) |[nkl-kst](https://github.com/nkl-kst)|Display RBB weather data|
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state|
 |[MMM-RainFc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar|
 |[MMM-rain-forecast](https://github.com/spoturdeal/MMM-rain-forecast) |Carl |Graphical rain forecast for the Netherlands, no dependies or outside scripts needed. Superfast with scalable vector graphics in desired color|
