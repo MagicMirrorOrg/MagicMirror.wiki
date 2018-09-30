@@ -240,7 +240,6 @@ The following modules are created by their respective authors.
 |[email-mirror](https://github.com/ronny3050/email-mirror) |ronny3050 |Display incoming emails.|
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content to your MagicMirror. Seem to be abandoned.|
 |[internet-monitor](https://github.com/ronny3050/internet-monitor) |ronny3050 |Display internet statistics such as strength and speed information.|
-|[PushBulletNotes](https://github.com/maliciousbanjo/PushBulletNotes)|MaliciousBanjo |Display phone notifications via the PushBullet API.|
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle).|
 |[MMM-AfterShip](https://github.com/mykle1/MMM-AfterShip) |Mykle1 |Track all your deliveries in one module. Supports 428 couriers worldwide!|
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock ) |fewieden |Alarm Clock Module for MagicMirror2. (touch and non-touch)|
