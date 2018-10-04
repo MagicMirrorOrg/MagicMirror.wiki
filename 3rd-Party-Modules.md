@@ -154,6 +154,7 @@ The following modules are created by their respective authors.
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display  the availability of the city bikes around in Norway from A to B.
 |[MMM-Futar](https://github.com/balassy/MMM-Futar)| [balassy](https://github.com/balassy) | Displays Budapest public transport information directly from the Futár webservice.
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi)| [balassy](https://github.com/balassy) | Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi).
+|[MMM-DisneyWaitTimes](https://github.com/gberg927/MMM-DisneyWaitTimes)| [gberg927](https://github.com/gberg927) | Displays ride wait times at the Disney World Parks.
 
 ### Voice Control
 
