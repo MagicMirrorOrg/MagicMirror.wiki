@@ -409,6 +409,7 @@ The following modules are created by their respective authors.
 |[MMM-HappyHours](https://github.com/aleckeller/MMM-HappyHours) |aleckeller |A module that finds and displays local happy hours|
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |MMM-voice enhancement. Using voice commands, hide or show individual modules, all modules, or pages of modules|
 |[MMM-History](https://github.com/cowboysdude/MMM-History) |Cowboysdude |Displays History that happened on today's date.|
+|[MMM-HolidayLights](https://github.com/justjim1220/MMM-HolidayLights) |justjim1220 |Modified from cowboydude's MMM-Xmas for different holidays, events, et.al.
 |[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope) |MMM-horoscope |Displays Daily Horoscope.|
 |[MMM-ImageFileWatcher](https://github.com/basknol/MMM-ImageFileWatcher) |basknol |Displays an image for a period of time when added/uploaded to a directory.|
 |[MMM-ImageSlideshow](https://github.com/AdamMoses-GitHub/MMM-ImageSlideshow) |AdamMoses-GitHub |Displays images one-at-a-time from local folders.|
