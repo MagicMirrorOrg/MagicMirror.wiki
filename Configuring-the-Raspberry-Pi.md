@@ -97,6 +97,7 @@ Edit _/etc/lightdm/lightdm.conf_:
 sudo nano /etc/lightdm/lightdm.conf
 ````
 Add the following line below [SeatDefaults]
+_(Please note, you may need to add the [SeatDefaults] section.)_
 ````
 xserver-command=X -s 0 -dpms
 ````
