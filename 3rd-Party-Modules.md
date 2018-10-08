@@ -317,7 +317,7 @@ The following modules are created by their respective authors.
 |[MMM-RTSPStream](https://github.com/shbatm/MMM-RTSPStream) |shbatm |Show RTSP video stream(s) from one or more security cameras.|
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) | Parnic | Module to read data from a Pentair ScreenLogic pool system. |
 |[MMM-Selfie](https://github.com/Txukie/MMM-Selfie) |Txukie |Takes a Selfie with an official Raspberry Pi Cam and can publish it to Facebook or Twitter. Needs API keys. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
-|MMM-Seneye(https://github.com/Si-Hill/MMM-Seneye)|Connects to the Seneye Aquarium Monitor API and displays water parameters from the most recent test data|
+|[MMM-Seneye](https://github.com/Si-Hill/MMM-Seneye)|Si-Hill|Connects to the Seneye Aquarium Monitor API and displays water parameters from the most recent test data|
 |[MMM-ShairportMetadata](https://github.com/surekap/MMM-ShairportMetadata) | surekap | A module to integrate Apple AirTunes/Airplay metadata coming via shairport-sync into the MagicMirror. Does not work with video or mirroring.
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status.|
 |[MMM-SimpleLogo](https://github.com/frdteknikelektro/MMM-SimpleLogo) |frdteknikelektro |Simply displays logo with local image file path or url.|
