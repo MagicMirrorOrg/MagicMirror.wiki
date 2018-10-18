@@ -325,6 +325,7 @@ The following modules are created by their respective authors.
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status.|
 |[MMM-SimpleLogo](https://github.com/frdteknikelektro/MMM-SimpleLogo) |frdteknikelektro |Simply displays logo with local image file path or url.|
 |[MMM-Skolmaten](https://github.com/retroflex/MMM-Skolmaten) |retroflex |Show school lunch menus in Sweden from skolmaten.se.|
+|[MMM-SlackAnnouncements](https://github.com/Monkeyanator/MMM-SlackAnnouncements) | Hacker Home MTV | Post announcements to your mirror from a designated Slack channel! |
 |[MMM-Smappee](https://github.com/CFenner/MMM-Smappee) | CFenner | Module to integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor. |
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system.|
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system.|
