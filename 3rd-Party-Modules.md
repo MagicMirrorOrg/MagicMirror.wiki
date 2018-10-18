@@ -366,6 +366,7 @@ The following modules are created by their respective authors.
 |[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep.git) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol | Display notifications from phone and PC and control your mirror using Pushbullet (API)|
 |[MMM-RescueTime](https://github.com/Duske/MMM-RescueTime) | Duske | Show your daily time spent using your digital devices with [RescueTime](https://www.rescuetime.com/)|
+|[MMM-RemoteCompliments](https://github.com/mitchelltmarino/MMM-RemoteCompliments)|mitchelltmarino |Seamless integration with Google Drive™ to display compliments and images from a Drive folder on the MagicMirror² interface.|
 
 
 
