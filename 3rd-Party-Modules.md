@@ -69,6 +69,7 @@ The following modules are created by their respective authors.
 |:-|:-|:-|
 |[MMM-CrisisInformationSweden](https://github.com/boghammar/MMM-CrisisInformationSweden) |boghammar |News feed from the **Swedish** Government Crisis Information (Krisinformation.se).|
 |[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse.git) |Arthur Garza |A module that displays the verse of the day from www.biblegateway.com.|
+|[MMM-News](https://github.com/eouia/MMM-News)|eouia | Displaying NEWS with picture, touchable and customizable. |
 |[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |Slamet PS |Display ayah/verse of Qur'an randomly.|
 |[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |Slamet PS |Displays moslem praying time with Adhan recital.|
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules.|
