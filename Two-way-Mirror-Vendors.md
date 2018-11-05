@@ -31,7 +31,7 @@ There are no guarantees to their legibility, and if you have any complaint about
 | [Brigla Glas](http://brigla-shop.de/spiegel-spionspiegel-smart-mirror.html/) | yes | Germany, Rinteln | |
 | [Mirrorworld](https://www.pgo-online.com/intl/spy-mirror.html)| yes | United Kingdom, Manchester | |
 | [Glas Mueller](http://www.glas-mueller.com/)| yes | Austria, Frastanz | pickup only |
-
+| [Szkło na wymiar](https://www.szklonawymiar.pl/konfigurator/lustra-na-wymiar/lustro-weneckie)| yes | Poland | Max size for transportation: 160x210 cm |
 
 ### Region: `USA`
 
