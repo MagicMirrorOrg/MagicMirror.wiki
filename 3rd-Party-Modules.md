@@ -117,6 +117,7 @@ The following modules are created by their respective authors.
 |[MMM-OsloCityBike](https://github.com/TobbenTM/MMM-OsloCityBike) |TobbenTM |Shows nearby CityBike stations in Oslo, and the number of bikes available at each.|
 |[MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG) |da4throux |Time to the next buses, metros, rers & tramways for Paris Network (RATP), along with: the traffic status for selected lines, the risk of rain in the next hour, autolib and velib stations status.|
 |[MMM-Nantes-TAN](https://github.com/normyx/MMM-Nantes-TAN) | normyx | time to the next buses, tramways or navibus from a list of stations / lines for Nantes (TAN). |
+|[MMM-Toulouse-Transports](https://lonewanderer-gh.github.io/MMM-Toulouse-Transports/) | [LoneWanderer-GH](https://github.com/LoneWanderer-GH) | time to the next buses lines for Toulouse (Tisseo). |
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań.|
 |[MMM-PublicTransportBerlin](https://github.com/deg0nz/MMM-PublicTransportBerlin) |deg0nz |Display departures for public transport in Berlin and Brandenburg (Covers VBB Area).|
 |[MMM-PublicTransportLeipzig](https://github.com/raywo/MMM-PublicTransportLeipzig)|raywo|Display departures for public transport in Leipzig. The used data are quite unreliable. Please use [MMM-PublicTransportHafas](https://github.com/raywo/MMM-PublicTransportHafas) instead. It comes preconfigured for Leipzig.|
