@@ -97,7 +97,7 @@ The following modules are created by their respective authors:
 
 - **[MMM-jokes by pvyParts](https://github.com/pvyParts/MMM-jokes)** <br> A module to load random jokes from the web.
 
-- **[MMM-JVN by michgue] (https://github.com/michgue/MMM-JNV)** <br> Station monitor for the Jena/Germany local transport (JNV) bus and tram system.
+- **[MMM-JVN by michgue](https://github.com/michgue/MMM-JNV)** <br> Station monitor for the Jena/Germany local transport (JNV) bus and tram system.
 
 - **[MMM-KVV by yo-less](https://github.com/yo-less/MMM-KVV)** <br> Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system.
 
