@@ -159,7 +159,7 @@ The following modules are created by their respective authors.
 |[JIR-EMT](https://github.com/jirsis/emt) | [jirsis](https://github.com/jirsis/) | Estimated arrival time and distance Madrid Buses |
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
 |[MMM-SNCF](https://github.com/jvanoost/MMM-SNCF) | jvanoost |Display upcoming trains between 2 SNCF stations (France)|
-|[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display  the availability of the city bikes around in Norway from A to B.
+|[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display the availability of the city bikes around in Norway from A to B. |
 |[MMM-Futar](https://github.com/balassy/MMM-Futar)| [balassy](https://github.com/balassy) | Displays Budapest public transport information directly from the Futár webservice.
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi)| [balassy](https://github.com/balassy) | Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi).
 |[MMM-DisneyWaitTimes](https://github.com/gberg927/MMM-DisneyWaitTimes)| [gberg927](https://github.com/gberg927) | Displays ride wait times at the Disney World Parks.
@@ -383,6 +383,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-AoC](https://github.com/JonasTriki/MMM-AoC)| [JonasTriki](https://github.com/JonasTriki) | Displays a private leaderboard in Advent of Code |
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |A module for playing video on your magic mirror from any device on the same network.|
 |[MMM-MP3Player](https://github.com/asimhsidd/MMM-MP3Player) |Asimsidd |A module for playing music from USB pen drive as soon as it is inserted.|
 |[DailyXKCD](https://github.com/Blastitt/DailyXKCD) |Blastitt |Displays the daily XKCD web comic.|
