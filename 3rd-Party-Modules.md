@@ -312,7 +312,7 @@ The following modules are created by their respective authors.
 |[MMM-Nest-Status](https://github.com/michael5r/mmm-nest-status) |[michael5r](https://github.com/michael5r) |Displays both your [Nest](https://www.nest.com) thermostats and protect smoke detectors on your Magic Mirror. Supports multiple designs & sizes.|
 |[MMM-Netatmo-Presence](https://github.com/AgP42/MMM-Netatmo-Presence) |[AgP42](https://github.com/AgP42)|Display live snapshot of Netatmo Presence and Welcome cameras and an events timeline of all your Netatmo Presence cameras.|
 |[MMM-NetworkScanner](https://github.com/ianperrin/MMM-NetworkScanner) |ianperrin |Display the status of devices on the network based on their MAC address|
-|[MMM-NewsFeedTicker](https://github.com/MichMich/MagicMirror/wiki/3rd-Party-Modules) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels.|
+|[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels.|
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).|
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server.|
 |[MMM-PimaticFloorplan](https://github.com/marcelwinh/MMM-PimaticFloorplan) |marcelwinh|Show lights and window states on a floorplan given from a pimatic server.|
