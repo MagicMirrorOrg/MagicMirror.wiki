@@ -39,6 +39,7 @@ The following modules are created by their respective authors.
 |[MMM-ModuleScheduler](https://github.com/ianperrin/MMM-ModuleScheduler) |ianperrin |Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules.|
 |[MMM-Navigate](https://github.com/Ax-LED/MMM-Navigate)|AxLED|A module to connect a rotary encoder to MagicMirror and use it for Navigation inside of MagicMirror.|
 |[MMM-NetworkConnection](https://github.com/slametps/MMM-NetworkConnection) |Slamet PS | Display network connection status (ping, download speed, upload speed).|
+|[MMM-network-signal](https://github.com/PoOwAa/MMM-network-signal) |PoOwAa | Display a solid wifi logo as network signal based on ping speed.|
 |[MMM-NotificationTrigger](https://github.com/eouia/MMM-NotificationTrigger) |eouia |MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION|
 |[MMM-OnScreenMenu](https://github.com/shbatm/MMM-OnScreenMenu) |shbatm |Simple On-Screen Menu for controlling the MagicMirror²|
 |[MMM-pages](https://github.com/edward-shen/MMM-pages) |edward-shen |An maintained module that allows you to rotate out pages of modules!|
