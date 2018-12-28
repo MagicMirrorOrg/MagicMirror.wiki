@@ -410,6 +410,7 @@ The following modules are created by their respective authors.
 |[MMM-CountEvents](https://githb.com/eouia/MMM-CountEvents) |eouia | Countdown or countup for events. |
 |[MMM-Dad-Jokes](https://github.com/echang15/MMM-Dad-Jokes) | Echang15 | Simple display of dad jokes from icanhazdadjoke.com |
 |[MMM-DigClock](https://github.com/justjim1220/MMM-DigClock) |justjim1220 |modified defult clock showing only the digital |
+|[MMM-Dreambox](https://github.com/Ax-LED/MMM-Dreambox) |AxLED|A module to connect a Dreambox or a Enigma2 Receiver (like VU or VU+) to MagicMirror and stream stations via omxplayer.|
 |[MMM-Dribbble](https://github.com/marcobiedermann/MMM-dribbble) |marcobiedermann | MagicMirror² module which shows the latest popular [dribbble](https://dribbble.com/) shots |
 |[MMM-DropboxWallpaper](https://github.com/eouia/MMM-DropboxWallpaper)|eouia | Show photos from `Dropbox` as wallpaper|
 |[MMM-EARTH](https://github.com/mykle1/MMM-EARTH) |Mykle1 |Watch the sunlit side of Earth as it rotates.|
