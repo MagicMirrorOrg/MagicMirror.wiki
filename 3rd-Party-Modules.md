@@ -240,6 +240,7 @@ The following modules are created by their respective authors.
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature)| [balassy](https://github.com/balassy) | Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON.
 |[MMM-Buienradar](https://github.com/StefanNienhuis/MMM-Buienradar)|[StefanNienhuis](https://github.com/StefanNienhuis)|This module will show a map with the weather forecast provided by Buienradar.
 |[MMM-Windy](https://github.com/santi4488/MMM-windy)|santi4488 | Adds the windy weather map which covers the whole screen
+|[MMM-Weather-SMHI-Hourly](https://github.com/Menturan/MMM-Weather-SMHI-Hourly)|[Menturan](https://github.com/Menturan) | Displays weather from Swedish SMHI hourly
 
 ### Utility / IOT / 3rd Party / Integration
 
@@ -510,3 +511,4 @@ The following modules are created by their respective authors.
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash)|Parnic|Display a random image from Unsplash categories.|
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris)|[Todd Santoro](https://toddsantoro.com)|Displays a random Chuck Norris fact using a free public API|
 |[WallberryTheme](https://github.com/delightedCrow/WallberryTheme)|delightedCrow|Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from Unsplash.com|
+|[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag)|[Menturan](https://github.com/Menturan)|Displays Swedish name of the day.|
