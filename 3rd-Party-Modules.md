@@ -247,6 +247,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-UDR](https://github.com/crimsonclyde/MMM-UDR) | CrimsonClyde | Display own events in default compliments module style
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) | heskja | Display a weekly (n days) calendar view |
 |[MMM-API](https://github.com/juzim/MMM-Api) | JuZim | A somewhat RESTful(ish) API. |
 | [MMM-AfterShip](https://github.com/vanhoekd/MMM-AfterShip) | vanhoekd | Displays all your tracked parcels from AfterShip. |
