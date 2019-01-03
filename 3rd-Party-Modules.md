@@ -328,6 +328,7 @@ The following modules are created by their respective authors.
 |[MMM-ping](https://github.com/fewieden/MMM-ping) |fewieden |Display status from website/ip's.|
 |[MMM-PIR-Sensor](https://github.com/paviro/MMM-PIR-Sensor) |PaViRo |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it.|
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands.|
+|[MMM-NearCompliments](https://github.com/semox/MMM-NearCompliments) |semox |Uses HC-SR04 sensors to measure distance and display compliments if USER_PRESENCE is detected by MMM-PIR-Sensor|
 |[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of your services with opened/closed ports
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions.|
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) | mboskamp | Module to pull changes from module/MagicMirror repositories and restart your MagicMirror via Telegram commands. |
