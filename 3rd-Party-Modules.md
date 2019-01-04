@@ -284,6 +284,7 @@ The following modules are created by their respective authors.
 |[MMM-GoogleBirthdaysProvider](https://github.com/PalatinCoder/MMM-GoogleBirthdaysProvider) | PalatinCoder | Integrate your Google Contact's birthdays in the MagicMirror calendar
 |[MMM-googlemaps](https://github.com/sp4ceman/MMM-googlemaps) |sp4ceman |Displays a google map of an origin and destination|
 |[MMM-GoogleShoppingList](https://github.com/eouia/MMM-GoogleShoppingList) | eouia | Display a google shoppinglist items|
+|[MMM-BringList](https://github.com/rseidt/MMM-bringList) | rseidt | Display a Bring! shopping list in a tabular view |
 |[MMM-GoogleTasks](https://github.com/jgauth/MMM-GoogleTasks) | jGauth | Display Google Tasks |
 |[MMM-Hover](https://github.com/dancj/MMM-Hover) |dancj |Connects to HoverLabs hover gesture detector and can raise notifications on swipes and taps|
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response.|
