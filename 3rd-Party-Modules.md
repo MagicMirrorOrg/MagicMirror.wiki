@@ -478,6 +478,7 @@ The following modules are created by their respective authors.
 |[MMM-PetFinder](https://github.com/mykle1/MMM-PetFinder) |Mykle1 |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard.|
 |[MMM-PlexDeck](https://github.com/RobertShippey/MMM-PlexDeck) |RobertShippey |Show "On Deck" titles from your local Plex Media Server|
 |[MMM-Podcast](https://github.com/ptrbld/MMM-Podcast) |PtrBld |This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module).|
+|[MMM-Podcast2](https://github.com/Ax-LED/MMM-Podcast2) |Ax-LED |This module can stream the video of 100 Sekunden Tagesschau by using omxplayer. It can be controlled by MM notification system.|
 |[MMM-quote-of-the-day](https://github.com/Sispheor/MMM-quote-of-the-day)| Sispheor|Show a random quote from an online collection of quotations by authors, celebrities, and newsmakers. Multi language supported |
 |[MMM-RandomPhoto](https://github.com/diego-vieira/MMM-RandomPhoto) |diego-vieira |A module that will load a random photo from an URL.|
 |[MMM-RandomYouTubePlayer](https://github.com/justjim1220/MMM-RandomYouTubePlayer) | justjim1220 |A module that will load a playlist into a YouTube player, AND shuffle the videos in the playlist. |
