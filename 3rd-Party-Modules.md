@@ -248,6 +248,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) | Dentrax | This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module.
 |[MMM-UDR](https://github.com/crimsonclyde/MMM-UDR) | CrimsonClyde | Display own events in default compliments module style
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) | heskja | Display a weekly (n days) calendar view |
 |[MMM-API](https://github.com/juzim/MMM-Api) | JuZim | A somewhat RESTful(ish) API. |
