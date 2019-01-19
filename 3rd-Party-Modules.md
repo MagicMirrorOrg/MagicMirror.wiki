@@ -523,3 +523,4 @@ The following modules are created by their respective authors.
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris)|[Todd Santoro](https://toddsantoro.com)|Displays a random Chuck Norris fact using a free public API|
 |[WallberryTheme](https://github.com/delightedCrow/WallberryTheme)|delightedCrow|Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from Unsplash.com|
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag)|[Menturan](https://github.com/Menturan)|Displays Swedish name of the day.|
+|[MMM-Profile](https://github.com/kurtern84/MMM-profile)|[Kurtern84](https://github.com/kurtern84)|A simple module to show a profilpicture with your name and wheater report for your MagicMirrorDisplays Swedish name of the day.|
