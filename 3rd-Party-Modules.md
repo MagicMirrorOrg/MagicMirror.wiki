@@ -277,7 +277,7 @@ The following modules are created by their respective authors.
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) | eouia | MagicMirror module for daily recurrent event alarms |
 |[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs)|mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com/) music collection.|
 |[MMM-Domoticz](https://github.com/spoturdeal/MMM-Domoticz)|Carl|A module to display data from your [domoticz.com](https://www.domoticz.com/) home automation system.|
-|[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video.|
+|[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video and playlist.|
 |[MMM-fbPageCounter](https://github.com/eouia/MMM-fbPageCounter) |eouia | `Likes` counter of FACEBOOK page. |
 |[MMM-Fibaro](https://github.com/SpoturDeal/MMM-Fibaro)|Carl|Retrieves temperature and energy use data from your Fibaro Home Center. |
 |[MMM-fitbit](https://github.com/SVendittelli/MMM-fitbit) |SVendittelli |Display your Fitbit statistics.|
