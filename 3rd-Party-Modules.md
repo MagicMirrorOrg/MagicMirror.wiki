@@ -21,6 +21,16 @@ If you want to build your own modules, check out the [MagicMirror² Module Devel
 ## 3rd party modules
 The following modules are created by their respective authors. 
 
+## Categories
+- [Development / Core MagicMirror](#development--core-magicmirror)
+- [Finance](#finance)
+- [News / Religion / Information](#news--religion--information)
+- [Transport / Travel](#transport--travel)
+- [Voice Control](#voice-control)
+- [Weather](#weather)
+- [Utility / IOT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
+- [Entertainment / Misc](#entertainment--misc)
+
 ### Development / Core MagicMirror
 
 |Title|Author|Description|
