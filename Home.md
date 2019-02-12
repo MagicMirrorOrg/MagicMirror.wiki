@@ -16,7 +16,7 @@ The following modules are installed by default.
 
 ### Installing
 To install 3rd party or your own custom modules just follow these steps:
-- Navigate to the modules folder via the follow command: `cd ~/MagicMirror/modules`.
+- Navigate to the modules folder via the following command: `cd ~/MagicMirror/modules`.
 - Clone the module from github: `git clone https://github.com/author/module-name` (remembering to replace the URL with that of the module on github).
 - Follow any additional instruction on from the modules readme.
 - Add your brand new module to your config! This is the file `config/config.js` that you duplicated earlier. Edit this in your favourite editor and add:
