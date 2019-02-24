@@ -546,3 +546,4 @@ The following modules are created by their respective authors.
 |[MMM-Profile](https://github.com/kurtern84/MMM-profile)|[Kurtern84](https://github.com/kurtern84)|A simple module to show a profilpicture with your name and wheater report for your MagicMirrorDisplays Swedish name of the day.|
 |[MMM-PaprikaMenu](https://github.com/kaelspencer/MMM-PaprikaMenu)|[kaelspencer](https://github.com/kaelspencer)|Displays a weekly meal menu from the Paprika Recipe Manager app.|
 |[MMM-ITCH-IO](https://github.com/Xanthus1/MMM-ITCH-IO)|[Xanthus1](https://github.com/Xanthus1)|Displays recently featured and highly rated free games from https://itch.io .|
+|[MMM-Volume](https://github.com/eouia/MMM-Volume) |eouia | Control volume of MagicMirror |
