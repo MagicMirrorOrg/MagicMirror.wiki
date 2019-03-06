@@ -514,6 +514,7 @@ The following modules are created by their respective authors.
 |[MMM-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu.|
 |[MMM-RottenTomatoes](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes) |AdamMoses-GitHub |Displays the Rotten Tomatoes meter score for the current box office and movies coming soon.|
 |[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings.|
+|[MMM-Fantasy-Premier-League](https://github.com/Wuz0ink/MMM-Fantasy-Premier-League) |Wuz0ink |Display current standings and latest points of your Fantasy Premier League.|
 |[MMM-Screencast](https://github.com/kevinatown/MMM-Screencast) |kevinatown |Cast a video from your phone to the magic mirror (currently can only cast YouTube) |
 |[MMM-ScriptScheduler](https://github.com/ralberth/MMM-ScriptScheduler) |ralberth |Run a set of command-line scripts on a cron schedule and display an icon to differentiate|
 |[MMM-Scrobbler](https://github.com/PtrBld/MMM-Scrobbler) |PtrBld |Display the current playing song from Spotify, ITunes and Co.|
