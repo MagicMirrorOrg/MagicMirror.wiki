@@ -30,6 +30,7 @@ The following modules are created by their respective authors.
 - [Weather](#weather)
 - [Utility / IOT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
 - [Entertainment / Misc](#entertainment--misc)
+- [Health](#health)
 
 ### Development / Core MagicMirror
 
@@ -550,3 +551,9 @@ The following modules are created by their respective authors.
 |[MMM-PaprikaMenu](https://github.com/kaelspencer/MMM-PaprikaMenu)|[kaelspencer](https://github.com/kaelspencer)|Displays a weekly meal menu from the Paprika Recipe Manager app.|
 |[MMM-ITCH-IO](https://github.com/Xanthus1/MMM-ITCH-IO)|[Xanthus1](https://github.com/Xanthus1)|Displays recently featured and highly rated free games from https://itch.io .|
 |[MMM-Volume](https://github.com/eouia/MMM-Volume) |eouia | Control volume of MagicMirror |
+
+### Health
+
+|Title|Author|Description|
+|:-|:-|:-|
+|[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus| Keep track of blood glucose levels with ease thru your magic mirror |
