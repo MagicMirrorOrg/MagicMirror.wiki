@@ -230,7 +230,7 @@ The following modules are created by their respective authors.
 |[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location.|
 |[MMM-IndoorTemp](https://github.com/sebastianhodapp/MMM-IndoorTemp) |sebastianhodapp |The module emits the notification "INDOOR_TEMPERATURE" to display the indoor temperature received via a subscribed MQTT topic in the default [Current Weather module](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/currentweather).|
 |[MMM-meteoblueCurrent](https://github.com/Bangee44/MMM-meteoblueCurrent) |Bangee44 |Display current weather based on the Meteoblue.com API.|
-|[MMM-MyWeather](https://github.com/martinkooij/MMM-MyWeather) |Jeff Clarke / Martin Kooij |Fork of MMM-WunderGround, with a few more display options and slightly different formatting. Updated under the hood to use weatherbits API, Wunderground free API is discontinued.|
+|[MMM-MyWeather](https://github.com/martinkooij/MMM-MyWeather) |Jeff Clarke / Martin Kooij |Fork of MMM-WunderGround, with a few more display options and slightly different formatting. Updated under the hood to use weatherbit API, Wunderground free API is discontinued.|
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data on your MagicMirror.|
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |Cowboysdude |Different providers for users to choose from.  Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.|
 |[MMM-OpenmapWeather](https://github.com/sathyarajv/MMM-OpenmapWeather) |SathyarajV | Display current weather as image based on the Openmap Weather API data with different formatting.| 
