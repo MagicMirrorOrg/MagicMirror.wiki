@@ -190,7 +190,7 @@ The following modules are created by their respective authors.
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff)|shbatm| Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io)
 |[MMM-AssistantMk2](https://github.com/eouia/MMM-AssistantMk2) | eouia | New Google Assistant embeding with screen output. |
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa".|
-|[MMM-GoogleTTS](https://github.como/eouia/MMM-GoogleTTS) |eouia | Text-to-Speech module for MagicMirror with Google Cloud TTS API. Give a voice to your Mirror. |
+|[MMM-GoogleTTS](https://github.com/eouia/MMM-GoogleTTS) |eouia | Text-to-Speech module for MagicMirror with Google Cloud TTS API. Give a voice to your Mirror. |
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control for the MagicMirror based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection.|
 |[MMM-Hotword](https://github.com/eouia/MMM-Hotword) |eouia |Hotword detector with snowboy.|
 |[MMM-MirrorMirrorOnTheWall](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall) |joanaz |Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror.|
