@@ -94,6 +94,8 @@ The following modules are created by their respective authors.
 |[MMM-GoogleFit](https://github.com/amcolash/MMM-GoogleFit) |amcolash |Display google fit daily step count and weights.|
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules.|
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets.|
+|[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |htilburgs |MyPrayerTimes is a simple Module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API |
+
 
 ### Transport / Travel
 
