@@ -269,7 +269,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV |[mcintyrehh](https://github.com/mcintyrehh/) | Display HLS live feeds with Arduino powered channel changing!
+|[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh/) | Display HLS live feeds with Arduino powered channel changing!
 |[MMM-MusicOnDemand](https://github.com/ptrk95/MMM-MusicOnDemand) | Ptrk95 | Play music with deezer on a browser in the background.
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) | Dentrax | This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module.
 |[MMM-UDR](https://github.com/crimsonclyde/MMM-UDR) | CrimsonClyde | Display own events in default compliments module style
