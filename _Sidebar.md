@@ -3,6 +3,7 @@
 * [**Legacy Modules**](legacy-modules) (ordered alphabetically)
 * [**Module-Debugging**](Module-Debugging)
 * [**Module Development Documentation**](https://github.com/MichMich/MagicMirror/blob/master/modules/README.md)
+    * [**Notifications**](notifications)
 * Configuration
     * [**Configuring the Raspberry Pi**](configuring-the-raspberry-pi)
     * [**Auto Starting MagicMirror**](auto-starting-magicmirror)
