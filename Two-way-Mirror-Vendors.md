@@ -29,6 +29,7 @@ There are no guarantees to their legibility, and if you have any complaint about
 | [Präzisions Glas & Optik](https://www.pgo-online.com/intl/spy-mirror.html) | yes | Germany, Iserlohn | |
 | [Spiegel-Shop](https://www.myspiegel.de/spionspiegel-pg-2102.html) | yes | Germany , Kassel | |
 | [Brigla Glas](http://brigla-shop.de/spiegel-spionspiegel-smart-mirror.html/) | yes | Germany, Rinteln | |
+| [Glas per Klick](http://glas-per-klick.de) | no | Germany (ships for reasonable price) | I got "Oberflächenspiegel - Spionspiegel "Silber" - ca 4mm" 40x60cm for ~70€ which works well |
 | [Mirrorworld](https://www.mirrorworld.co.uk/)| yes | United Kingdom, Manchester | |
 | [Glas Mueller](http://www.glas-mueller.com/)| yes | Austria, Frastanz | pickup only |
 | [Szkło na wymiar](https://www.szklonawymiar.pl/konfigurator/lustra-na-wymiar/lustro-weneckie)| yes | Poland | Max size for transportation: 160x210 cm |
