@@ -171,7 +171,7 @@ The following modules are created by their respective authors.
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |[Klizzy](https://github.com/Klizzy/) |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA).|
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live)|[nigel-daniels](https://github.com/nigel-daniels)|Lets you see when VTA light rail trains are about to arrive at your selected stop.|
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
-|[MMM-AC-aseag](https://github.com/neandertaler19/MMM-AC-aseag) |neandertaler19 |Displays departures for ASEAG busses in Aachen, Germany.|
+|[MMM-AC-aseag](https://github.com/j-hiller/MMM-AC-aseag) | [j-hiller](https://github.com/j-hiller) |Displays departures for ASEAG busses in Aachen, Germany.|
 |[MMM-Luxembourg-Public-Transport](https://github.com/MarinescuEvghenii/MMM-Luxembourg-Public-Transport) | MarinescuEvghenii | Luxembourg public transport departures in real time. |
 |[MMM-RMV](https://github.com/Com-Lum/MMM-RMV) | Com-Lum | Rhein-Main local transport system (RMV) - Departure Monitor |
 |[MMM-TFL](https://github.com/SilverBirchh/MMM-TFL) | SilverBirchh | Transport For London tube status board |
