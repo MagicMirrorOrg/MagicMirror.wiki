@@ -266,6 +266,7 @@ The following modules are created by their respective authors.
 |[MMM-Buienradar](https://github.com/StefanNienhuis/MMM-Buienradar)|[StefanNienhuis](https://github.com/StefanNienhuis)|This module will show a map with the weather forecast provided by Buienradar.
 |[MMM-Windy](https://github.com/santi4488/MMM-windy)|santi4488 | Adds the windy weather map which covers the whole screen
 |[MMM-Weather-SMHI-Hourly](https://github.com/Menturan/MMM-Weather-SMHI-Hourly)|[Menturan](https://github.com/Menturan) | Displays weather from Swedish SMHI hourly
+|[MMM-MyDutchWeather](https://github.com/htilburgs/MMM-MyDutchWeather) |HTilburgs | Displays local Dutch weather from the KNMI 10-minutes netwerk
 
 ### Sports
 
