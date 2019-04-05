@@ -454,6 +454,7 @@ The following modules are created by their respective authors.
 |[MMM-Dribbble](https://github.com/marcobiedermann/MMM-dribbble) |marcobiedermann | MagicMirror² module which shows the latest popular [dribbble](https://dribbble.com/) shots |
 |[MMM-DropboxWallpaper](https://github.com/eouia/MMM-DropboxWallpaper)|eouia | Show photos from `Dropbox` as wallpaper|
 |[MMM-EARTH](https://github.com/mykle1/MMM-EARTH) |Mykle1 |Watch the sunlit side of Earth as it rotates.|
+|[MMM-EARTH-Live](https://github.com/mykle1/MMM-EARTH-Live) |Mykle1 |Live video of the Earth from the International Space Station.|
 |[MMM-Earthquake](https://github.com/mykle1/MMM-Earthquake) |Mykle1 |The probability of an earthquake in your city. You'll be surprised!|
 |[MMM-EasyPix](https://github.com/mykle1/MMM-EasyPix) |Mykle1 |The easiest way to show pictures on your mirror.|
 |[MMM-EOL](https://github.com/mykle1/MMM-EOL) |Mykle1 |The Encyclopedia of Life.|
@@ -480,6 +481,7 @@ The following modules are created by their respective authors.
 |[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.com.|
 |[MMM-Instagram](http://bit.ly/MMM-Instagram) |kapsolas |A module load the images from a users Instagram feed. The images are displayed on the mirror and animated; it requires an API_KEY|
 |[MMM-ISS](https://github.com/mykle1/MMM-ISS) |Mykle1 |Know when the International Space Station is visible from your location. Can be seen with the naked eye.|
+|[MMM-ISS-Live](https://github.com/mykle1/MMM-ISS-Live) |Mykle1 |Displays live video from the International Space Station on your MagicMirror.|
 |[MMM-JEOPARDY](https://github.com/mykle1/MMM-JEOPARDY) |Mykle1 |Spanning more than 40 years, the widely popular game show comes to your Magic Mirror. With more than 156,800 clues and answers from the show.|
 |[MMM-jokes](https://github.com/pvyParts/MMM-jokes) |pvyParts |A module to load random jokes from the web.|
 |[MMM-kudos](https://github.com/thomo/MMM-kudos) |thomo |Compliment clone - allows to define when (at which hour) the used kudo(compliment) subset will change and you can define further subsets - up to one for each hour.|
