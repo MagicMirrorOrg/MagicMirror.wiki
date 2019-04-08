@@ -308,6 +308,7 @@ The following modules are created by their respective authors.
 |[MMM-AfterShip](https://github.com/mykle1/MMM-AfterShip) |Mykle1 |Track all your deliveries in one module. Supports 428 couriers worldwide!|
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock ) |fewieden |Alarm Clock Module for MagicMirror2. (touch and non-touch)|
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) | vincep5 | Display Ecobee runtime data from beestat.io API
+|[MMM-BornBeforeDate](https://github.com/justjim1220/MMM-BornBeforeDate) | justjim1220 | module request to show the date you must be born before to enter premises. |
 |[MMM-Bose-Soundtouch](https://github.com/spoturdeal/MMM-Bose-Soundtouch) |Carl |Shows the music that plays on your Soundtouch |
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) | da4throux | Dynamic compliments leveraging Google Tasks |
 |[MMM-CalendarExt](https://github.com/eouia/MMM-CalendarExt) |eouia |Extended calendar and event view. |
