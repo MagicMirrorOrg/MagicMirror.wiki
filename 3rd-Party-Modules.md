@@ -275,6 +275,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings)|retroflex|Shows the current standings of Allsvenskan (the top Swedish football league).|
 |[MMM-CollegeFootballTop25](https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25) |AdamMoses-GitHub |Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling.|
 |[MMM-Fantasy-Premier-League](https://github.com/Wuz0ink/MMM-Fantasy-Premier-League) |Wuz0ink |Display current standings and latest points of your Fantasy Premier League.|
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |A module that displays the driver standings from the current Formula 1 season.|
