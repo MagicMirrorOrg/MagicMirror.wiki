@@ -472,7 +472,7 @@ The following modules are created by their respective authors.
 |[MMM-Clash-Royale](https://github.com/ianperrin/MMM-Clash-Royale) |ian |A module that displays random Clash Royale decks.|
 |[MMM-Clockinese](https://github.com/mykle1/MMM-Clockinese) |Mykle1 |A simple analog clock module using Chinese numbers. For MagicMirror²|
 |[MMM-Cocktails](https://github.com/mykle1/MMM-Cocktails) |Mykle1 |How to make all kinds of mixed drinks - Instructions, ingredients and images. For MagicMirror²|
-|[MMM-CountEvents](https://githb.com/eouia/MMM-CountEvents) |eouia | Countdown or countup for events. |
+|[MMM-CountEvents](https://github.com/eouia/MMM-CountEvents) |eouia | Countdown or countup for events. |
 |[MMM-Dad-Jokes](https://github.com/echang15/MMM-Dad-Jokes) | Echang15 | Simple display of dad jokes from icanhazdadjoke.com |
 |[MMM-DailyDilbert](https://github.com/andrecarlucci/MMM-DailyDilbert) |andrecarlucci |Displays the daily Dilbert strip.|
 |[MMM-DigClock](https://github.com/justjim1220/MMM-DigClock) |justjim1220 |modified defult clock showing only the digital part|
