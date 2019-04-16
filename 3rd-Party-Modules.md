@@ -187,6 +187,7 @@ The following modules are created by their respective authors.
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) | kyle-kelly | Estimated arrival times for UBER |
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) | ZakarFin | Display departures for public transport in Helsinki region - Finland.|
+|[MMM-MyTraffic](https://github.com/htilburgs/MMM-MyTraffic) | htilburgs | Real Time Dutch traffic information from the ANWB|
 
 ### Voice Control
 
