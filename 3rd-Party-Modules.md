@@ -389,6 +389,7 @@ The following modules are created by their respective authors.
 |[MMM-Smappee](https://github.com/CFenner/MMM-Smappee) | CFenner | Module to integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor. |
 |[MMM-SmartWebDisplay](https://github.com/AgP42/MMM-SmartWebDisplay) |[AgP42](https://github.com/AgP42) |An iFrame module to display web content to your MagicMirror (including YouTube, IP Cameras, ...). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm)|
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system.|
+|[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep | Uses SNMP to display bandwidth usage from a network device interface. |
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system.|
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app.|
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |A module that displays your activity data from [Strava.com](https://www.strava.com).|
