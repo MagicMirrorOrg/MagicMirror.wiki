@@ -33,6 +33,8 @@ Notification | Payload | Description
 Notification | Payload | Module | Description
 ------------ | ------- | ------ | -----------
 MMM-google-route/refresh  | _none_ | [MMM-google-route](https://github.com/mrdis/MMM-google-route) | Triggers routes refresh. [More details](https://github.com/mrdis/MMM-google-route#using-mmm-modulescheduler-to-configure-the-route-refresh-interval)
+MOTION_DETECTED | score | [MMM-MotionDetector](https://github.com/rejas/MMM-MotionDetector) | motion detected, score > 0
+DEACTIVATE_MONITOR | percentageOff | [MMM-MotionDetector](https://github.com/rejas/MMM-MotionDetector) |  percentage of time the monitor was deactivated since the module started |
 
 
 _TBC_
