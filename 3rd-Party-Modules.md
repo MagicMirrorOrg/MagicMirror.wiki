@@ -317,6 +317,7 @@ The following modules are created by their respective authors.
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing|
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event.|
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
+|[MMM-CzechPost](https://github.com/RichieCZ/MMM-CzechPost) | RichieCZ | Display tracking information for parcels handled by Czech Post|
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) | eouia | MagicMirror module for daily recurrent event alarms |
 |[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs)|mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com/) music collection.|
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer)|aaron64|See your docker swarm running in real time through docker-swarm-visualizer|
@@ -528,6 +529,7 @@ The following modules are created by their respective authors.
 |[MMM-MyVideoPlayer](https://github.com/justjim1220/MMM-MyVideoPlayer) |justjim1220|A video player with buttons to select a video to play.|
 |[MMM-NASA](https://github.com/mykle1/MMM-NASA) |Mykle1 |Stunning imagery and information about your universe. Choose from a host of categories. Looks amazing on your mirror!|
 |[MMM-NEO](https://github.com/mykle1/MMM-NEO) |Mykle1 |Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid!|
+|[MMM-NameDay](https://github.com/RichieCZ/MMM-NameDay) | RichieCZ | Nameday module for MagicMirror2 (multiple countries)|
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag)|[Menturan](https://github.com/Menturan)|Displays Swedish name of the day.|
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) | raywo | Display the song you are currently listening to on Spotify. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock)| eouia | O-clock inspired by PolarClock Screensaver.|
