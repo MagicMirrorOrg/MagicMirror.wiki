@@ -589,3 +589,4 @@ The following modules are created by their respective authors.
 |Title|Author|Description|
 |:-|:-|:-|
 |[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus| Keep track of blood glucose levels with ease thru your magic mirror |
+|[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip| Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter |
