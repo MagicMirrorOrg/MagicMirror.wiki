@@ -472,6 +472,7 @@ The following modules are created by their respective authors.
 |[MMM-BMI](https://github.com/mykle1/MMM-BMI) |Mykle1 |Body Mass Index Calculator. For those seeking separation or divorce.|
 |[MMM-BMW](https://github.com/mykle1/MMM-BMW) |Mykle1 |Minimalist Weather for the bottom_bar or thirds position of your MagicMirror.|
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame.|
+|[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex|Shows stats (level, trophies and victories) for players of mobile game Brawl Stars.|
 |[MMM-Bob-Ross](https://github.com/Veldrovive/MMM-Bob-Ross) |Veldrovive | Spice up your life with a happy little painting and video of the man himself. |
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror.|
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100.|
