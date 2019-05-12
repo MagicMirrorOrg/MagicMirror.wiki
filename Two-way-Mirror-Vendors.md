@@ -33,6 +33,7 @@ There are no guarantees to their legibility, and if you have any complaint about
 | [Mirrorworld](https://www.mirrorworld.co.uk/)| yes | United Kingdom, Manchester | |
 | [Glas Mueller](http://www.glas-mueller.com/)| yes | Austria, Frastanz | pickup only |
 | [Szkło na wymiar](https://www.szklonawymiar.pl/konfigurator/lustra-na-wymiar/lustro-weneckie)| yes | Poland | Max size for transportation: 160x210 cm |
+| [AcrylaatOpMaat.nl](http://www.acrylaatopmaat.nl/)| yes | Netherlands, Delft | |
 
 ### Region: `USA`
 
