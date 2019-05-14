@@ -537,6 +537,7 @@ The following modules are created by their respective authors.
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag)|[Menturan](https://github.com/Menturan)|Displays Swedish name of the day.|
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) | raywo | Display the song you are currently listening to on Spotify. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock)| eouia | O-clock inspired by PolarClock Screensaver.|
+|[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex|Shows stats for Overwatch players.|
 |[MMM-PandorasMirror](https://github.com/spelinski/MMM-PandorasMirror) |spelinski |A Magic Mirror module for streaming Pandora music.|
 |[MMM-PaprikaMenu](https://github.com/kaelspencer/MMM-PaprikaMenu)|[kaelspencer](https://github.com/kaelspencer)|Displays a weekly meal menu from the Paprika Recipe Manager app.|
 |[MMM-PetFinder](https://github.com/mykle1/MMM-PetFinder) |Mykle1 |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard.|
