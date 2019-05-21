@@ -507,6 +507,7 @@ The following modules are created by their respective authors.
 |[MMM-Fortune](https://github.com/mykle1/MMM-Fortune) |Mykle1 |A fortune cookie for your MagicMirror.|
 |[MMM-Globe](https://github.com/LukeSkywalker92/MMM-Globe) |LukeSkywalker92 |Displays live image of our planet.|
 |[MMM-GooglePhotos](https://github.com/eouia/MMM-GooglePhotos) |eouia | image gallery or wallpaper with your Google Photos account |
+|[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga | See what's playing in your Google Cast device in your MagicMirror |
 |[MMM-HappyHours](https://github.com/aleckeller/MMM-HappyHours) |aleckeller |A module that finds and displays local happy hours|
 |[MMM-History](https://github.com/cowboysdude/MMM-History) |Cowboysdude |Displays History that happened on today's date.|
 |[MMM-HolidayLights](https://github.com/justjim1220/MMM-HolidayLights) |justjim1220 |Modified from cowboydude's MMM-Xmas for different holidays, events, et.al.
