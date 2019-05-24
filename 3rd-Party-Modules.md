@@ -192,7 +192,7 @@ The following modules are created by their respective authors.
 |[MMM-MyTraffic](https://github.com/htilburgs/MMM-MyTraffic) | HTilburgs | Real Time Dutch traffic information from the ANWB|
 |[MMM-CoupEscooters](https://github.com/bogomips/MMM-CoupEscooters)| Bogomips | Display COUP e-scooters around you and sort them by distance. It works for Berlin and other cities|
 
-## Voice Control
+### Voice Control
 
 |Title|Author|Description|
 |:-|:-|:-|
