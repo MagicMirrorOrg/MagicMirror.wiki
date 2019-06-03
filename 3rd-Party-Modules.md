@@ -461,7 +461,7 @@ The following modules are created by their respective authors.
 |[motiondetector](https://github.com/alexyak/motiondetector) |alexyak |Camera based motion detector.|
 |[octoprint-module](https://github.com/shbatm/octomirror-module/) |DongerZonnie & shbatm|View & Control an OctoPrint 3d Printer Server Instance.|
 |[phone-notification-mirror](https://github.com/ronny3050/phone-notification-mirror) |ronny3050 |Displays and alerts mirror users on new phone notifications.|
-
+|[MMM-Zabbix-Alerts](https://github.com/spectroman/mmm-zabbix-alerts) | Spectroman | Show the status of triggers from Zabbix via API calls. |
 
 ### Entertainment / Misc
 
