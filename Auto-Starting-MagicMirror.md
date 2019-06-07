@@ -28,7 +28,7 @@ cd ~/MagicMirror
 DISPLAY=:0 npm start
 ````
 Save and close, using the commands `CTRL-O` and `CTRL-X`.
-Now make sure the shell script is executable bij performing the following command:
+Now make sure the shell script is executable by performing the following command:
 ````shell
 chmod +x mm.sh
 ````
