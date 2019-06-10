@@ -95,6 +95,7 @@ The following modules are created by their respective authors.
 |[MMM-News](https://github.com/eouia/MMM-News)|eouia | Displaying NEWS with picture, touchable and customizable. |
 |[MMM-OpeningHours](https://github.com/Menturan/MMM-OpeningHours)|[Menturan](https://github.com/Menturan)|Module that displays places opening hours.|
 |[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |Slamet PS |Displays moslem praying time with Adhan recital.|
+|[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code of the showing Newsfeed to the Newspage|
 |[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |Slamet PS |Display ayah/verse of Qur'an randomly.|
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules.|
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules.|
