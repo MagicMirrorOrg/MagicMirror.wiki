@@ -257,6 +257,7 @@ The following modules are created by their respective authors.
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature)| [balassy](https://github.com/balassy) | Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON.
 |[MMM-SmokedMirror](https://github.com/Santanachia/MMM-SmokedMirror) |Santanachia |Air pollution in Polish cities.|
 |[MMM-TAF](https://github.com/imperian/MMM-TAF)|imperian |Display METAR and TAF data for airports world-wide.|
+|[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings)|maloakes |Display weather warnings for the UK issued by UK Met Office.|
 |[MMM-Vindsiden](https://github.com/erikmohn/MMM-Vindsiden) |erikmohn |Display weather data from weather stations available at vindsiden.no(Norway)...|
 |[MMM-WWI](https://github.com/mykle1/MMM-WWI) |Mykle1 |Nope! Not World War I. It's **Weather Without Icons**. Up to the minute weather. Full weather information, yet a small footprint.|
 |[MMM-Weather-Now](https://github.com/nigel-daniels/MMM-Weather-Now) |[nigel-daniels](https://github.com/nigel-daniels) |Simple clean display of the weather now, designed to go with MMM-3Day-Forecast. Now uses WeatherBit API as Wunderground are cancelling the free service :( Please update and update config!|
