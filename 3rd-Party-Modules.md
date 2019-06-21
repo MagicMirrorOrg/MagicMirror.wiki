@@ -526,7 +526,7 @@ The following modules are created by their respective authors.
 |[MMM-ITCH-IO](https://github.com/Xanthus1/MMM-ITCH-IO)|[Xanthus1](https://github.com/Xanthus1)|Displays recently featured and highly rated free games from https://itch.io .|
 |[MMM-ImageFileWatcher](https://github.com/basknol/MMM-ImageFileWatcher) |basknol |Displays an image for a period of time when added/uploaded to a directory.|
 |[MMM-ImageSlideshow](https://github.com/AdamMoses-GitHub/MMM-ImageSlideshow) |AdamMoses-GitHub |Displays images one-at-a-time from local folders.|
-|[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.com.|
+|[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.me.|
 |[MMM-Instagram](http://bit.ly/MMM-Instagram) |kapsolas |A module load the images from a users Instagram feed. The images are displayed on the mirror and animated; it requires an API_KEY|
 |[MMM-JEOPARDY](https://github.com/mykle1/MMM-JEOPARDY) |Mykle1 |Spanning more than 40 years, the widely popular game show comes to your Magic Mirror. With more than 156,800 clues and answers from the show.|
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn | MagicMirror Module - This module displays the current Jewish date. |
