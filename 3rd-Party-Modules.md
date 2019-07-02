@@ -470,6 +470,7 @@ The following modules are created by their respective authors.
 |[octoprint-module](https://github.com/shbatm/octomirror-module/) |DongerZonnie & shbatm|View & Control an OctoPrint 3d Printer Server Instance.|
 |[phone-notification-mirror](https://github.com/ronny3050/phone-notification-mirror) |ronny3050 |Displays and alerts mirror users on new phone notifications.|
 |[MMM-Zabbix-Alerts](https://github.com/spectroman/mmm-zabbix-alerts) | Spectroman | Show the status of triggers from Zabbix via API calls. |
+|[MMM-Pins](https://github.com/ptrbld/mmm-pins) | PtrBld | Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled. |
 
 ### Entertainment / Misc
 
