@@ -427,6 +427,7 @@ The following modules are created by their respective authors.
 |[MMM-UDR](https://github.com/crimsonclyde/mmm-udr) | CrimsonClyde | Display own events in default compliments module style
 |[MMM-WatchDog](https://github.com/MichMich/MMM-WatchDog) |MichMich |Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure.|
 |[MMM-Wattvision](https://github.com/vincep5/MMM-Wattvision) |vincep5 |Displays energy consumption from Wattvision|
+|[MMM-WestBerksBinDay](https://github.com/hdurdle/MMM-WestBerksBinDay) |hdurdle|Displays next refuse and recycling collections for West Berkshire (UK) houses based on Unique Property Reference Number.|
 |[MMM-Widget](https://github.com/eouia/MMM-Widget) |eouia | Inserting, evaluating, excuting external web widgets on MM. |
 |[MMM-Wunderlist-Enhanced](https://github.com/funsocietyirc/MMM-Wunderlist-Enhanced) |DaveRicher |A modified MMM-Wunderlist that allows you to create sub groupings using multiple lists...|
 |[MMM-Wunderlist](https://github.com/paviro/MMM-Wunderlist) |PaViRo |Displays your Wunderlist todos on your mirror ...|
