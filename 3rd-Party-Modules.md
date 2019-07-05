@@ -493,6 +493,7 @@ The following modules are created by their respective authors.
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex|Shows stats (level, trophies and victories) for players of mobile game Brawl Stars.|
 |[MMM-Bob-Ross](https://github.com/Veldrovive/MMM-Bob-Ross) |Veldrovive | Spice up your life with a happy little painting and video of the man himself. |
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror.|
+|[MMM-CECControl](https://github.com/nischi/MMM-CECControl) | Nischi | Send Notification to this module to turn TV over HDMI on or off |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100.|
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris)|[Todd Santoro](https://toddsantoro.com)|Displays a random Chuck Norris fact using a free public API|
 |[MMM-Clash-Royale](https://github.com/ianperrin/MMM-Clash-Royale) |ian |A module that displays random Clash Royale decks.|
@@ -546,6 +547,7 @@ The following modules are created by their respective authors.
 |[MMM-MPD](https://github.com/timjong93/MMM-MPD) |timjong93 |Uses MPD to show the state and playlist of your music player. |
 |[MMM-Meniny](https://github.com/eouia/MMM-Meniny) |eouia |Display Slovak name of day. |
 |[MMM-MinecraftStatus](https://github.com/ralberth/MMM-MinecraftStatus) | ralberth | Player status of Minecraft server |
+|[MMM-MotionControl](https://github.com/nischi/MMM-MotionControl) | Nischi | Control HDMI TV if some movement are detected from 3rd Party modules |
 |[MMM-MovieInfo](https://github.com/fewieden/MMM-MovieInfo) |fewieden |Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters.|
 |[MMM-MovieListings](https://github.com/Tueti/MMM-MovieListings) |Tueti|Displays the currently airing top movies in theaters around you.|
 |[MMM-MyTraktSeries](https://github.com/TheVieiraAkA/MMM-MyTraktSeries) |TheVieiraAkA| A module to display your show's watch progress in a private list in your [trakt.tv](https://trakt.tv) account.|
