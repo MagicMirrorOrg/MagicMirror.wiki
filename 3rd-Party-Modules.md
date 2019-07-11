@@ -320,6 +320,7 @@ The following modules are created by their respective authors.
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) | vincep5 | Display Ecobee runtime data from beestat.io API
 |[MMM-BornBeforeDate](https://github.com/justjim1220/MMM-BornBeforeDate) | justjim1220 | module request to show the date you must be born before to enter premises. |
 |[MMM-Bose-Soundtouch](https://github.com/spoturdeal/MMM-Bose-Soundtouch) |Carl |Shows the music that plays on your Soundtouch |
+|[MMM-Bring](https://github.com/werthdavid/MMM-Bring) | werthdavid| Display a Bring! shopping list in a flexible view |
 |[MMM-BringList](https://github.com/rseidt/MMM-bringList) | rseidt | Display a Bring! shopping list in a tabular view |
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) | da4throux | Dynamic compliments leveraging Google Tasks |
 |[MMM-CalendarExtTimeline](https://github.com/eouia/MMM-CalendarExtTimeline) |eouia |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt`. |
