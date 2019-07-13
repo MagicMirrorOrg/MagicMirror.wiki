@@ -24,7 +24,7 @@ Description     = --                : The most important points what the module 
 |:---- |:------ |:------ |:---- |:--- |:-------- |:---------- |:---------- |:----------- |
 | [MMM-alexa](https://github.com/sakirtemel/MMM-alexa/)                             |  | 2016-11-08 |  |  |  |  |  | npm: https://www.npmjs.com/package/MMM-alexa |
 | [MMM-AlexaPi](https://github.com/dgonano/MMM-AlexaPi)                             |  | 2017-03-31 |  |  |  |  |  |  |
-| [MMM-AssistantMk2](https://github.com/eouia/MMM-AssistantMk2)                           | ok | 2018-07-18 |  |  |  |  |  | embedded Google Assistant |
+| [MMM-AssistantMk2](https://github.com/eouia/MMM-AssistantMk2)                           | ok | 2019-03-26 |  |  |  |  |  | embedded Google Assistant |
 | [MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa/)               |  | 2018-03-03 | yes | yes | no | medium |  |  A hands free Alexa module|
 | [MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant)          | ok | 2018-02-07 | no | yes | no | hard |  | "Ok Google" thing... |
 | [MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror)             | stale | 2017-03-02 |  |  |  |  |  |  Voice-Control for the MagicMirror based on Google Speech Recognizer (annyang) |
