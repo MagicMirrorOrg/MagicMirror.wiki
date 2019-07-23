@@ -81,7 +81,7 @@ The following modules are created by their respective authors.
 |[MMM-crypto-portfolio](https://github.com/spoturdeal/MMM-crypto-portfolio) |Carl |Extended Display cryptocurrencies based on Matteo Danelli's module shows the total of your assets over time.|
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time.|
 |[MMM-ethereum](https://github.com/Deathrid3r747/MMM-ethereum) |Deathrid3r747 |Display ticker with ethereum USD price|
-|[stocks](https://github.com/alexyak/stocks) |alexyak |Display a scrolling stocks ticker.|
+|[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker.|
 
 ### News / Religion / Information
 
