@@ -267,6 +267,7 @@ The following modules are created by their respective authors.
 |[MMM-Weather-Now](https://github.com/nigel-daniels/MMM-Weather-Now) |[nigel-daniels](https://github.com/nigel-daniels) |Simple clean display of the weather now, designed to go with MMM-3Day-Forecast. Now uses WeatherBit API as Wunderground are cancelling the free service :( Please update and update config!|
 |[MMM-Weather-SMHI-Hourly](https://github.com/Menturan/MMM-Weather-SMHI-Hourly)|[Menturan](https://github.com/Menturan) | Displays weather from Swedish SMHI hourly
 |[MMM-WeatherBackground](https://github.com/eouia/MMM-WeatherBackground)| eouia | MagicMirror Module - for Weather image background from Unsplash. This is a plugin of other weather modules. |
+|[MMM-WeatherDependentClothes](https://github.com/fruestueck/MMM-WeatherDependentClothes)| [fruestueck](https://github.com/fruestueck) | Display clothing depending on the weather forecast and your personal preferences. |
 |[MMM-Windy](https://github.com/santi4488/MMM-windy)|santi4488 | Adds the windy weather map which covers the whole screen
 |[MMM-WorldTides](https://github.com/yawnsde/MMM-WorldTides) |yawns |Displays low and high water time predictions for a given tide station, derived from worldtides.info|
 |[MMM-WunderGround](https://github.com/RedNax67/MMM-WunderGround) |RedNax67 |Display weather based on wunderground API.|
