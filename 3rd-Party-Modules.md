@@ -112,6 +112,7 @@ The following modules are created by their respective authors.
 |[JIR-EMT](https://github.com/jirsis/emt) | [jirsis](https://github.com/jirsis/) | Estimated arrival time and distance Madrid Buses |
 |[MMM-AC-aseag](https://github.com/j-hiller/MMM-AC-aseag) | [j-hiller](https://github.com/j-hiller) |Displays departures for ASEAG busses in Aachen, Germany.|
 |[MMM-Avinor](https://github.com/kagjerde/MMM-Avinor)| KAG |Avinor flight schedule for airports in Norway|
+|[MMM-BdxBus](https://github.com/kuitin/MMM-BdxBus)| [kuitin](https://github.com/kuitin) |Hour bus station of Bordeaux|
 |[MMM-BMWConnected](https://github.com/hdurdle/MMM-BMWConnected)| [hdurdle](https://github.com/hdurdle) | Displays information about your BMW from the BMW Connected Drive API.
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi)| [balassy](https://github.com/balassy) | Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi).
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display the availability of the city bikes around in Norway from A to B. |
