@@ -147,6 +147,7 @@ The following modules are created by their respective authors.
 |[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB) |ottopaulsen |A Magic Mirror Module that shows how many minutes until the next bus(es) goes from given bus stops.|
 |[MMM-nyc-transit](https://github.com/elaniobro/MMM-nyc-transit)|Elaniobro| Real-time MTA subway countdown clock|
 |[MMM-OakBus](https://github.com/IbrahimIrfan/MMM-OakBus) |IbrahimIrfan |Real-time bus tracking for Oakville, ON Bus transit.|
+|[MMM-oebb-station-board](https://github.com/mscharl/MMM-oebb-station-board)| Michael Scharl |Shows trains and other public transports for a configured ÖBB-Station.|
 |[MMM-OneBusAway](https://github.com/jugler/MMM-OneBusAway) |Jesus Silva |Shows ETA for buses for a given stop using OneBusAway API|
 |[MMM-OpelStatuses](https://github.com/santanachia/MMM-OpelStatuses) |Santanachia |Shows current production satatus of your Opel/Vauxhall|
 |[MMM-OsloCityBike](https://github.com/TobbenTM/MMM-OsloCityBike) |TobbenTM |Shows nearby CityBike stations in Oslo, and the number of bikes available at each.|
@@ -340,7 +341,7 @@ The following modules are created by their respective authors.
 |[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs)|mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com/) music collection.|
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer)|aaron64|See your docker swarm running in real time through docker-swarm-visualizer|
 |[MMM-Domoticz](https://github.com/spoturdeal/MMM-Domoticz)|Carl|A module to display data from your [domoticz.com](https://www.domoticz.com/) home automation system.|
-|[MMM-edgerouter-throughput](https://github.com/mscharl/MMM-edgerouter-throughput) |mscharl |Show the interface throughput of an Ubiquity EdgeRouter|
+|[MMM-edgerouter-throughput](https://github.com/mscharl/MMM-edgerouter-throughput) | Michael Scharl |Show the interface throughput of an Ubiquity EdgeRouter|
 |[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video and playlist.|
 |[MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) |PaViRo |FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)|
 |[MMM-Fibaro](https://github.com/SpoturDeal/MMM-Fibaro)|Carl|Retrieves temperature and energy use data from your Fibaro Home Center. |
