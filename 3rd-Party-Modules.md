@@ -621,6 +621,7 @@ The following modules are created by their respective authors.
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed.|
 |[worldclock](https://github.com/eouia/worldclock) |eouia |Display local time of several locations.|
 |[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules.|
+|[MMM-DateOnly](https://github.com/grabenhenrich/MMM-DateOnly) |grabenhenrich |Shows the date without a clock (if you have one in another place).|
 
 ### Health
 
