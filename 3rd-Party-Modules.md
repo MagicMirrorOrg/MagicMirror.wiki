@@ -250,6 +250,7 @@ The following modules are created by their respective authors.
 |[MMM-IndoorTemp](https://github.com/sebastianhodapp/MMM-IndoorTemp) |sebastianhodapp |The module emits the notification "INDOOR_TEMPERATURE" to display the indoor temperature received via a subscribed MQTT topic in the default [Current Weather module](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/currentweather).|
 |[MMM-LocalTemperature](https://github.com/glitch452/MMM-LocalTemperature) |glitch452 |Show the temperature and/or humidity from a DHT11, DHT22, or AM2302 sensor|
 |[MMM-Looko2-aq](https://github.com/marska/MMM-Looko2-aq) |marska |Display the air quality index from [looko2](http://looko2.com/index.php) sensor.|
+|[MMM-MarineWeather](https://github.com/grenagit/MMM-MarineWeather) |Grena |A Magic Mirror Module displaying the current marine weather (water and air temperatures, wind and wave conditions).|
 |[MMM-MyDutchWeather](https://github.com/htilburgs/MMM-MyDutchWeather) |HTilburgs | Displays local Dutch weather from the KNMI 10-minutes netwerk|
 |[MMM-MyWeather](https://github.com/martinkooij/MMM-MyWeather) |Jeff Clarke / Martin Kooij |Fork of MMM-WunderGround, with a few more display options and slightly different formatting. Updated under the hood to use weatherbit API, Wunderground free API is discontinued.|
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |Cowboysdude |Different providers for users to choose from.  Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.|
