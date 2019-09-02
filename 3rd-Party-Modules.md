@@ -403,6 +403,7 @@ The following modules are created by their respective authors.
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) | mboskamp | Module to pull changes from module/MagicMirror repositories and restart your MagicMirror via Telegram commands. |
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol | Display notifications from phone and PC and control your mirror using Pushbullet (API)|
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text.|
+|[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) | Dustin Bryant | Displays a video stream of your Ring doorbell when someone rings your doorbell. |
 |[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) | idoodler| Control the build in LEDs of your Raspberry Pi. | 
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed|
 |[MMM-RTSPStream](https://github.com/shbatm/MMM-RTSPStream) |shbatm |Show RTSP video stream(s) from one or more security cameras.|
