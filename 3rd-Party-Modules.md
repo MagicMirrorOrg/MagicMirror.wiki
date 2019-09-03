@@ -170,6 +170,7 @@ The following modules are created by their respective authors.
 |[MMM-SwissStationboard](https://github.com/vanhoekd/MMM-SwissStationboard) |vanhoekd |Display the next departures in every direction for your favorite trainstation in Switzerland with delay information|
 |[MMM-TFL](https://github.com/SilverBirchh/MMM-TFL) | SilverBirchh | Transport For London tube status board |
 |[MMM-Tesla](https://github.com/janhenrik/MMM-Tesla) |janhenrik |Displays some of your Tesla's data on your Mirror (early prototype)|
+|[MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate) |denverquane |Display live Tesla status using the Teslamate self-hosted monitoring system and MQTT Broker|
 |[MMM-TeslaStatus](https://github.com/aduyng/MMM-TeslaStatus) |aduyng |Display my tesla status using data from firebase realtime database|
 |[MMM-TomTomTraffic](https://github.com/bendardenne/MMM-TomTomTraffic) | bendardenne | Show a map of a given area with TomTom traffic information |
 |[MMM-Toulouse-Transports](https://lonewanderer-gh.github.io/MMM-Toulouse-Transports/) | [LoneWanderer-GH](https://github.com/LoneWanderer-GH) | time to the next buses lines for Toulouse (Tisseo). |
