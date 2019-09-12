@@ -407,7 +407,7 @@ The following modules are created by their respective authors.
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol | Display notifications from phone and PC and control your mirror using Pushbullet (API)|
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text.|
 |[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) | Dustin Bryant | Displays a video stream of your Ring doorbell when someone rings your doorbell. |
-|[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) | idoodler| Control the build in LEDs of your Raspberry Pi. | 
+|[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) | idoodler| Control the built in LEDs of your Raspberry Pi. | 
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed|
 |[MMM-RTSPStream](https://github.com/shbatm/MMM-RTSPStream) |shbatm |Show RTSP video stream(s) from one or more security cameras.|
 |[MMM-RemoteCompliments](https://github.com/mitchelltmarino/MMM-RemoteCompliments)|mitchelltmarino |Provides seamless integration with Google Drive™ to display compliments and images from Drive on the MagicMirror² interface.|
