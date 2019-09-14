@@ -107,6 +107,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-EMTValencia](https://github.com/TheRaulXP/MMM-EMTValencia) | TheRaulXP | Get estimations for bus stops in the city of Valencia (Spain) |
 |[MMM-TMB](https://github.com/jaumebosch/MMM-TMB) | jaumebosch | Display Barcelona's TMB bus times |
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App|
 |[DWD-RealtimeIrishRail](https://github.com/archerydwd/DWD-RealtimeIrishRail) |archerydwd |Display Realtime Irish Rail data for a targeted station.|
