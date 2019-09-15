@@ -205,7 +205,8 @@ The following modules are created by their respective authors.
 |[MMM-MyTraffic](https://github.com/htilburgs/MMM-MyTraffic) | HTilburgs | Real Time Dutch traffic information from the ANWB|
 |[MMM-CoupEscooters](https://github.com/bogomips/MMM-CoupEscooters)| Bogomips | Display COUP e-scooters around you and sort them by distance. It works for Berlin and other cities|
 |[MMM-PGHBus](https://github.com/yuhanx0728/MMM-PGHBus) | yuhanx0728 | Real Time Pittsburgh bus information from Port Authority|
-|[MMM-Trenitalia](https://github.com/SuperCaliMan/MMM-Trenitalia) | Alberto Caliman | Train information for single line
+|[MMM-Trenitalia](https://github.com/SuperCaliMan/MMM-Trenitalia) | Alberto Caliman | Train information for single line|
+|[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) | ottopaulsen | Show status for your Volkswagen electric car, based on VW We Connect software formerly Car-Net)|
 
 ### Voice Control
 
