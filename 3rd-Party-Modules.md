@@ -637,6 +637,8 @@ The following modules are created by their respective authors.
 |[worldclock](https://github.com/eouia/worldclock) |eouia |Display local time of several locations.|
 |[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules.|
 |[MMM-DateOnly](https://github.com/grabenhenrich/MMM-DateOnly) |grabenhenrich |Shows the date without a clock (if you have one in another place).|
+|[MMM-Reddito](https://github.com/bittiez/MMM-Reddito) |bittiez |Shows specified subreddits(Text only), can have multiple instances. |
+|[MMM-WordOfTheDay](https://github.com/bittiez/MMM-MWWordOfTheDay) |bittiez |Shows the word of the day from the Merriam Webster's dictionary. |
 
 ### Health
 
