@@ -107,7 +107,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[MMM-nyc-transit](https://github.com/elaniobro/MMM-nyc-transit)|Elaniobro| Real-time MTA subway countdown clock for stations you choose. Configurable for marquee and or list view|
+|[MMM-nyc-transit](https://github.com/elaniobro/MMM-nyc-transit)|[Elaniobro](https://github.com/elaniobro)| Real-time MTA subway countdown clock for stations you choose. Configurable for marquee and or list view|
 |[MMM-EMTValencia](https://github.com/TheRaulXP/MMM-EMTValencia) | TheRaulXP | Get estimations for bus stops in the city of Valencia (Spain) |
 |[MMM-TMB](https://github.com/jaumebosch/MMM-TMB) | jaumebosch | Display Barcelona's TMB bus times |
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App|
