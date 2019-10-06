@@ -208,6 +208,7 @@ The following modules are created by their respective authors.
 |[MMM-PGHBus](https://github.com/yuhanx0728/MMM-PGHBus) | yuhanx0728 | Real Time Pittsburgh bus information from Port Authority|
 |[MMM-Trenitalia](https://github.com/SuperCaliMan/MMM-Trenitalia) | Alberto Caliman | Train information for single line|
 |[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) | ottopaulsen | Show status for your Volkswagen electric car, based on VW We Connect software formerly Car-Net)|
+|[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) | [Adman](https://github.com/Adman) | Display real-time estimations for public transport stops in Bratislava, Slovakia |
 
 ### Voice Control
 
