@@ -352,7 +352,6 @@ The following modules are created by their respective authors.
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) | eouia | MagicMirror module for daily recurrent event alarms |
 |[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs)|mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com/) music collection.|
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer)|aaron64|See your docker swarm running in real time through docker-swarm-visualizer|
-|[MMM-Domoticz](https://github.com/spoturdeal/MMM-Domoticz)|Carl|A module to display data from your [domoticz.com](https://www.domoticz.com/) home automation system.|
 |[MMM-edgerouter-throughput](https://github.com/mscharl/MMM-edgerouter-throughput) | Michael Scharl |Show the interface throughput of an Ubiquity EdgeRouter|
 |[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video and playlist.|
 |[MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) |PaViRo |FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)|
