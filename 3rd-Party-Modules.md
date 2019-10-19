@@ -500,6 +500,7 @@ The following modules are created by their respective authors.
 |[phone-notification-mirror](https://github.com/ronny3050/phone-notification-mirror) |ronny3050 |Displays and alerts mirror users on new phone notifications.|
 |[MMM-Zabbix-Alerts](https://github.com/spectroman/mmm-zabbix-alerts) | Spectroman | Show the status of triggers from Zabbix via API calls. |
 |[MMM-Pins](https://github.com/ptrbld/mmm-pins) | PtrBld | Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled. |
+|[MMM-SensorGateway](https://github.com/mattileh/MMM-SensorGateway) | Mattileh | This module enables having live sensor data without touching the Pi hardware by utilizing the BLE advertisment beacons from sensors and routing that live info into MagicMirror² platform |
 
 ### Entertainment / Misc
 
@@ -645,6 +646,7 @@ The following modules are created by their respective authors.
 |[MMM-DateOnly](https://github.com/grabenhenrich/MMM-DateOnly) |grabenhenrich |Shows the date without a clock (if you have one in another place).|
 |[MMM-Reddito](https://github.com/bittiez/MMM-Reddito) |bittiez |Shows specified subreddits(Text only), can have multiple instances. |
 |[MMM-WordOfTheDay](https://github.com/bittiez/MMM-MWWordOfTheDay) |bittiez |Shows the word of the day from the Merriam Webster's dictionary. |
+|[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny"holidays around world (datasource www.webcal.fi). |
 
 ### Health
 
