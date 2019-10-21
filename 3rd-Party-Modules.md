@@ -568,6 +568,7 @@ The following modules are created by their respective authors.
 |[MMM-Instagram](http://bit.ly/MMM-Instagram) |kapsolas |A module load the images from a users Instagram feed. The images are displayed on the mirror and animated; it requires an API_KEY|
 |[MMM-JEOPARDY](https://github.com/mykle1/MMM-JEOPARDY) |Mykle1 |Spanning more than 40 years, the widely popular game show comes to your Magic Mirror. With more than 156,800 clues and answers from the show.|
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn | MagicMirror Module - This module displays the current Jewish date. |
+|[MMM-KudaGo](https://github.com/polarbearjngl/MMM-KudaGo) |polarbearjngl | Can show upcoming events (concerts, theater plays, exhibitions and etc.), that collected from [KudaGo](https://kudago.com/). |
 |[MMM-Launch](https://github.com/mykle1/MMM-Launch) |Mykle1 |Ever wonder just how often mankind is launching things into space? Once a year? Twice? WRONG! On a daily basis. Often, several times a day! Don’t believe it? Neither did I.|
 |[MMM-Lottery](https://github.com/mykle1/MMM-Lottery) |Mykle1 |A MagicMirror module that gives you truly random lottery numbers, coinciding with many International lotteries.|
 |[MMM-LunarDate](https://github.com/eouia/MMM-LunarDate) |eouia | MagicMirror Module - Lunar date of today (Chinese Zodiac) |
