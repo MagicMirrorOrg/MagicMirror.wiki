@@ -51,7 +51,7 @@ The following modules are created by their respective authors.
 |[MMM-ModuleScheduler](https://github.com/ianperrin/MMM-ModuleScheduler) |ianperrin |Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules.|
 |[MMM-ModuleToggleButton](https://github.com/balassy/MMM-ModuleToggleButton) |[balassy](https://github.com/balassy)|Shows or hides other modules when a momentary push button is pressed. Useful for development and maintenance after the module is deployed.|
 |[MMM-Navigate](https://github.com/Ax-LED/MMM-Navigate)|AxLED|A module to connect a rotary encoder to MagicMirror and use it for Navigation inside of MagicMirror.|
-|[MMM-NetworkConnection](https://github.com/slametps/MMM-NetworkConnection) |Slamet PS | Display network connection status (ping, download speed, upload speed).|
+|[MMM-NetworkConnection](https://github.com/slametps/MMM-NetworkConnection) |[Slamet PS](https://github.com/slametps) | Display network connection status (ping, download speed, upload speed).|
 |[MMM-network-signal](https://github.com/PoOwAa/MMM-network-signal) |PoOwAa | Display a solid wifi logo as network signal based on ping speed.|
 |[MMM-NotificationTrigger](https://github.com/eouia/MMM-NotificationTrigger) |eouia |MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION|
 |[MMM-OnScreenMenu](https://github.com/shbatm/MMM-OnScreenMenu) |shbatm |Simple On-Screen Menu for controlling the MagicMirror²|
@@ -96,8 +96,8 @@ The following modules are created by their respective authors.
 |[MMM-News](https://github.com/eouia/MMM-News)|eouia | Displaying NEWS with picture, touchable and customizable. |
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module)|
 |[MMM-OpeningHours](https://github.com/Menturan/MMM-OpeningHours)|[Menturan](https://github.com/Menturan)|Module that displays places opening hours.|
-|[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |Slamet PS |Displays moslem praying time with Adhan recital.|
-|[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |Slamet PS |Display ayah/verse of Qur'an randomly.|
+|[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |[Slamet PS](https://github.com/slametps) |Displays moslem praying time with Adhan recital.|
+|[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |[Slamet PS](https://github.com/slametps) |Display ayah/verse of Qur'an randomly.|
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules.|
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules.|
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets.|
@@ -446,7 +446,7 @@ The following modules are created by their respective authors.
 |[MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats) |BenRoe |Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime.|
 |[MMM-SystemTemperature](https://github.com/MichMich/mmm-systemtemperature) |MichMich |Display your Raspberry Pi's processor temperature on your MagicMirror.|
 |[MMM-TFL-Arrivals](https://github.com/ryck/MMM-TFL-Arrivals) |MMM-TFL-Arrivals |This module gets real time arrival predictions for specifc stops using the TfL API.|
-|[MMM-TPLink](https://github.com/slametps/MMM-TPLink) |Slamet PS |Display the status of TPLink lights/plugs in your local network.|
+|[MMM-TPLink](https://github.com/slametps/MMM-TPLink) |[Slamet PS](https://github.com/slametps) |Display the status of TPLink lights/plugs in your local network.|
 |[MMM-TelegramBot](https://github.com/eouia/MMM-TelegramBot) |eouia | Remote controlling your MagicMirror on Telegram. |
 |[MMM-Timetable](https://github.com/eouia/MMM-Timetable) |eouia |Display static structured timetable for school or work. |
 |[MMM-ToDoLive](https://github.com/mykle1/MMM-ToDoLive) |mykle1 |Edit ToDo's, lists, reminders, messages etc without quitting or restarting your MagicMirror.|
@@ -461,7 +461,7 @@ The following modules are created by their respective authors.
 |[MMM-Widget](https://github.com/eouia/MMM-Widget) |eouia | Inserting, evaluating, excuting external web widgets on MM. |
 |[MMM-Wunderlist-Enhanced](https://github.com/funsocietyirc/MMM-Wunderlist-Enhanced) |DaveRicher |A modified MMM-Wunderlist that allows you to create sub groupings using multiple lists...|
 |[MMM-Wunderlist](https://github.com/paviro/MMM-Wunderlist) |PaViRo |Displays your Wunderlist todos on your mirror ...|
-|[MMM-Yeelight](https://github.com/slametps/MMM-Yeelight) |Slamet PS |Display the status of Yeelight bulbs in your local network.|
+|[MMM-Yeelight](https://github.com/slametps/MMM-Yeelight) |[Slamet PS](https://github.com/slametps) |Display the status of Yeelight bulbs in your local network.|
 |[MMM-YouLess2](https://github.com/eckonator/MMM-YouLess2) |eckonator |This module reads from a YouLess energy meter in your network to display a gauge of realtime energy usage information. It´s a optimized fork from QNimbus first module.|
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information.|
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |A module to directly cast from the MagicMirror server to a chromecast.|
