@@ -639,7 +639,7 @@ The following modules are created by their respective authors.
 |[Snow](https://github.com/nhubbard/MagicPlugins/tree/master/snow) |nhubbard |Get your festive on. Put snow in the background for winter or anti burn-in purposes... your family won't know the difference.|
 |[Swiss, Bern dialect Word Clock ](https://github.com/splattner/MMM-bernwordclock) |splattner | Displays a Word Clock written in the Swiss German dialect of Bern.|
 |[The Quote Catalog](https://github.com/salpar/MagicMirror-QuoteCatalog/) | salpar | Displays a random quote from various movies, books, and people.|
-|[WallberryTheme](httpss://github.com/delightedCrow/WallberryTheme)|delightedCrow|Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from Unsplash.com|
+|[WallberryTheme](https://github.com/delightedCrow/WallberryTheme)|delightedCrow|Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from Unsplash.com|
 |[mm-music-player](https://github.com/masters1222/mm-music-player) |masters1222 |Simple player to play your music.|
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets.|
 |[random_quotes](https://github.com/KirAsh4/random_quotes/) |KirAsh4 |Display random quotes from brainyquote.|
