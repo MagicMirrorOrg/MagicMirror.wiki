@@ -367,6 +367,7 @@ The following modules are created by their respective authors.
 |[MMM-GoogleShoppingList](https://github.com/eouia/MMM-GoogleShoppingList) | eouia | Display a google shoppinglist items|
 |[MMM-GoogleTasks](https://github.com/jayked/MMM-GoogleTasks) | jayked | Display Google Tasks |
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response.|
+|[MMM-HabiticaStats](https://github.com/delightedCrow/MMM-HabiticaStats) | delightedCrow, ArrayOfFrost | Display your an overview of your [Habitica](https://habitica.com) player stats.|
 |[MMM-Homematic](https://github.com/Sickboy78/MMM-Homematic)|[Sickboy78](https://github.com/Sickboy78/)|Shows values and warnings from HomeMatic smart home components and system variables as text, icons or both.|
 |[MMM-Homematic-Rooms](https://github.com/JFWenisch/MMM-Homematic-Rooms)|[JFWenisch](https://github.com/JFWenisch/)|Requests device information from the HomeMatic CCU and displays them grouped by the assigned room.|
 |[MMM-Homematic-Thermostats](https://github.com/spitzlbergerj/MMM-Homematic-Thermostats)|[spitzlbergerj](https://github.com/spitzlbergerj)|Shows values from HomeMatic smart home radiator and wall thermostats.|
