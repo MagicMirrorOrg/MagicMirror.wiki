@@ -333,6 +333,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) | TeraTech | Displays WiFi Password and QRCode |
 |[MMM-FortniteStats](https://github.com/yourdawi/MMM-FortniteStats) | Dawi | Module to display Fortnite Stats. |
 |[MMM-AirbarHelper](https://github.com/ryanzor/MMM-AirbarHelper) | Ryan Cooke | Module to add touch input to your mirror using a ~$50 usb plug and play sensor. |
 |[MMM-Airtable](https://github.com/yashatgit/MMM-Airtable) | Yash | Module to display tables from Airtable. |
