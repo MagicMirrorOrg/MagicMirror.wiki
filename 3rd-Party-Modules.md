@@ -215,7 +215,7 @@ The following modules are created by their respective authors.
 |[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) | ottopaulsen | Show status for your Volkswagen electric car, based on VW We Connect software formerly Car-Net)|
 |[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) | [Adman](https://github.com/Adman) | Display real-time estimations for public transport stops in Bratislava, Slovakia |
 | [MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) | efritz09 | Caltrain (San Francisco Bay Area) status monitoring |
-| [MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) | wkra| Real-time public transport in Cracow (Poland) |
+| [MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) | wkra | Real time tram departure from selected stop in Cracow (Poland). |
 
 ### Voice Control
 
