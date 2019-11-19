@@ -123,6 +123,7 @@ The following modules are created by their respective authors.
 |[MMM-BMWConnected](https://github.com/hdurdle/MMM-BMWConnected)| [hdurdle](https://github.com/hdurdle) | Displays information about your BMW from the BMW Connected Drive API.
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi)| [balassy](https://github.com/balassy) | Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi).
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display the availability of the city bikes around in Norway from A to B. |
+|[MMM-Caltrain](https://github.com/zzhenney/MMM-Caltrain) | [Zac Henney](https://github.com/zzhenney) | Display departure times or estimated time to departure for the selected Caltrain station. | 
 |[MMM-CTA](https://github.com/NateDee/MMM-CTA)|[NateDee](https://github.com/NateDee)|Displays arrival times for the Chicago Transit Authority 'L' system buses and trains.| 
 |[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.|
 |[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.|
