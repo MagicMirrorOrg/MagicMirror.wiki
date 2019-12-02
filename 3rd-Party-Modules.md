@@ -533,6 +533,7 @@ The following modules are created by their respective authors.
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex|Shows stats (level, trophies and victories) for players of mobile game Brawl Stars.|
 |[MMM-Brewdog](https://github.com/jsteel715/MMM-Brewdog) |jsteel715 | Displays information about beers available from Brewdog.|
 |[MMM-Bob-Ross](https://github.com/Veldrovive/MMM-Bob-Ross) |Veldrovive | Spice up your life with a happy little painting and video of the man himself. |
+|[MMM-CANTEEN](https://github.com/k-0/MMM-Canteen) | k-0 | Show meals from canteens (Germany and Switzerland)|
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror.|
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) | Nischi | Send Notification to this module to turn TV over HDMI on or off |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100.|
