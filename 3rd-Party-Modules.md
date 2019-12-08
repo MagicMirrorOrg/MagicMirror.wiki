@@ -519,6 +519,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-PoemOfTheDay](https://github.com/Steven-Gassert/MMM-PoemOfTheDay)|Steven Gassert|Display a poem of the day, in the language(s) of your choice|
 |[Daily Pokemon](https://github.com/NolanKingdon/MMM-DailyPokemon)|Nolan Kingdon|Displays a random Pokemon, it's type, and stats daily.|
 |[DailyXKCD](https://github.com/Blastitt/DailyXKCD) |Blastitt |Displays the daily XKCD web comic.|
 |[German Word Clock ](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth | Displays a Word Clock written in German.|
