@@ -517,6 +517,7 @@ The following modules are created by their respective authors.
 |[MMM-Zabbix-Alerts](https://github.com/spectroman/mmm-zabbix-alerts) | Spectroman | Show the status of triggers from Zabbix via API calls. |
 |[MMM-Pins](https://github.com/ptrbld/mmm-pins) | PtrBld | Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled. |
 |[MMM-SensorGateway](https://github.com/mattileh/MMM-SensorGateway) | Mattileh | This module enables having live sensor data without touching the Pi hardware by utilizing the BLE advertisment beacons from sensors and routing that live info into MagicMirror² platform |
+|[MMM-Postnord](https://github.com/bureus/MMM-Postnord) | bureus | Automatically track and trace PostNords letters, parcels and pallets with your phone number or email |
 
 ### Entertainment / Misc
 
