@@ -92,6 +92,7 @@ The following modules are created by their respective authors.
 |:-|:-|:-|
 |[MMM-CrisisInformationSweden](https://github.com/boghammar/MMM-CrisisInformationSweden) |boghammar |News feed from the **Swedish** Government Crisis Information (Krisinformation.se).|
 |[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse.git) |Arthur Garza |A module that displays the verse of the day from www.biblegateway.com.|
+|[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |A module that displays the verse of the day from [DailyPower](https://dailypower.oemel09.de)|
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London.|
 |[MMM-GoogleFit](https://github.com/amcolash/MMM-GoogleFit) |amcolash |Display google fit daily step count and weights.|
 |[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |HTilburgs |MyPrayerTimes is a simple Module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API |
