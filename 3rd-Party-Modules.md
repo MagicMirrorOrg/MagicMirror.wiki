@@ -626,6 +626,7 @@ The following modules are created by their respective authors.
 |[MMM-Reddit](https://github.com/kjb085/MMM-Reddit) |kjb085 |Displays top level content from Reddit in either headlines or image based display types.|
 |[MMM-Rijks](https://github.com/eouia/MMM-Rijks) | eouia | MagicMirror module for Rijks Museum. This was developed using the Rijksmuseum API.|
 |[MMM-RottenTomatoes](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes) |AdamMoses-GitHub |Displays the Rotten Tomatoes meter score for the current box office and movies coming soon.|
+|[MMM-SearchLight](https://github.com/mykle1/MMM-SearchLight) |Mykle1 |Screensaver for your MagicMirror|
 |[MMM-SORT](https://github.com/mykle1/MMM-SORT) |Mykle1 |Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides.|
 |[MMM-Screencast](https://github.com/kevinatown/MMM-Screencast) |kevinatown |Cast a video from your phone to the magic mirror (currently can only cast YouTube) |
 |[MMM-ScriptScheduler](https://github.com/ralberth/MMM-ScriptScheduler) |ralberth |Run a set of command-line scripts on a cron schedule and display an icon to differentiate|
