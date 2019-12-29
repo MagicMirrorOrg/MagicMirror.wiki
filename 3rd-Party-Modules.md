@@ -231,6 +231,7 @@ The following modules are created by their respective authors.
 |[MMM-AlexaControl](https://github.com/JoChef2/MMM-AlexaControl) | JoChef2 | The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules. |
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'|
 |[MMM-GoogleTTS](https://github.com/eouia/MMM-GoogleTTS) |eouia | Text-to-Speech module for MagicMirror with Google Cloud TTS API. Give a voice to your Mirror. |
+|[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create.|
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control for the MagicMirror based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection.|
 |[MMM-Hotword](https://github.com/eouia/MMM-Hotword) |eouia |Hotword detector with snowboy.|
 |[MMM-MirrorMirrorOnTheWall](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall) |joanaz |Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror.|
