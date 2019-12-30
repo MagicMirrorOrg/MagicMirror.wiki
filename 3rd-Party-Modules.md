@@ -379,6 +379,7 @@ The following modules are created by their respective authors.
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux|Track your GCP (Google Cloud Platform) activity.|
 |[MMM-GmailFeed](https://github.com/shaneapowell/MMM-GmailFeed) |shaneapowell|Show a list of unread gmails.|
 |[MMM-GoogleBirthdaysProvider](https://github.com/PalatinCoder/MMM-GoogleBirthdaysProvider) | PalatinCoder | Integrate your Google Contact's birthdays in the MagicMirror calendar
+|[MMM-GoogleDocs-Notes](https://github.com/No3x/MMM-GoogleDocs-Notes) | [No3x](https://github.com/No3x) | Display notes from a Google Doc |
 |[MMM-GoogleShoppingList](https://github.com/eouia/MMM-GoogleShoppingList) | eouia | Display a google shoppinglist items|
 |[MMM-GoogleTasks](https://github.com/jayked/MMM-GoogleTasks) | jayked | Display Google Tasks |
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response.|
