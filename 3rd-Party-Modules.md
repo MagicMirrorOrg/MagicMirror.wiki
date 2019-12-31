@@ -329,6 +329,7 @@ The following modules are created by their respective authors.
 |[MMM-CollegeFootballTop25](https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25) |AdamMoses-GitHub |Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling.|
 |[MMM-Fantasy-Premier-League](https://github.com/Wuz0ink/MMM-Fantasy-Premier-League) |Wuz0ink |Display current standings and latest points of your Fantasy Premier League.|
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |A module that displays the driver standings from the current Formula 1 season.|
+|[MMM-Liquipedia-Dota2](https://github.com/buxxi/MMM-Liquipedia-Dota2) |buxxi |Displays current and upcoming pro matches in Dota2.|
 |[MMM-MyScoreboard](https://github.com/jclarke0000/MMM-MyScoreboard) |jclarke000 |Module for MagicMirror to display today's scores for your favourite teams across multiple sports.
 |[MMM-MyStandings](https://github.com/vincep5/MMM-MyStandings) |vincep5 |Display ESPN standings for the big 4 US sports
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control).|
