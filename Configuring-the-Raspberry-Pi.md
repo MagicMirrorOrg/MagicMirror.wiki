@@ -24,6 +24,7 @@ And add the following line:
 ````
 
 ℹ️ _As was mentioned in the [forums](https://forum.magicmirror.builders/topic/4684/electron-cpu-usage/238) you can also use the fake kms driver instead._
+
 EDIT 03JAN20: fkms + screen rotation using display_rotate no longer seems to work, but kms method still does
 
 And add the following line to /boot/config.txt:
