@@ -556,6 +556,7 @@ The following modules are created by their respective authors.
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris)|[Todd Santoro](https://toddsantoro.com)|Displays a random Chuck Norris fact using a free public API|
 |[MMM-Clash-Royale](https://github.com/ianperrin/MMM-Clash-Royale) |ian |A module that displays random Clash Royale decks.|
 |[MMM-Clockinese](https://github.com/mykle1/MMM-Clockinese) |Mykle1 |A simple analog clock module using Chinese numbers. For MagicMirror²|
+|[MMM-CloneWarsQuotes](https://github.com/macd2point0/MMM-CloneWarsQuotes) |macd2point0 |Module displays a random intro quote from _The Clone Wars_ television series, seasons 1-6. For MagicMirror²|
 |[MMM-Cocktails](https://github.com/mykle1/MMM-Cocktails) |Mykle1 |How to make all kinds of mixed drinks - Instructions, ingredients and images. For MagicMirror²|
 |[MMM-CountEvents](https://github.com/eouia/MMM-CountEvents) |eouia | Countdown or countup for events. |
 |[MMM-CyanideHappiness](https://github.com/werthdavid/MMM-CyanideHappiness) |werthdavid| Displays the daily Cyanide&Happiness Comic |
