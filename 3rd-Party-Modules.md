@@ -16,7 +16,7 @@ Therefore, **we highly recommend you to include the following information in you
 Surely this also help you get better recognition and feedback for your work. 
 
 ## Create your own module
-If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://github.com/MichMich/MagicMirror/tree/develop/modules).   When you're done, just edit this page and add your module to the list!
+If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://docs.magicmirror.builders/development/introduction.html).   When you're done, just edit this page and add your module to the list!
 
 ## 3rd party modules
 The following modules are created by their respective authors. 
