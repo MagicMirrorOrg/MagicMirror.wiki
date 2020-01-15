@@ -365,8 +365,11 @@ The following modules are created by their respective authors.
 |[MMM-Bring](https://github.com/werthdavid/MMM-Bring) | werthdavid| Display a Bring! shopping list in a flexible view and touch support |
 |[MMM-BringList](https://github.com/rseidt/MMM-bringList) | rseidt | Display a Bring! shopping list in a tabular view |
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) | da4throux | Dynamic compliments leveraging Google Tasks |
-|[MMM-CalendarExtTimeline](https://github.com/eouia/MMM-CalendarExtTimeline) |eouia |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt`. |
 |[MMM-CalendarExt](https://github.com/eouia/MMM-CalendarExt) |eouia |Extended calendar and event view. |
+|[MMM-CalendarExt2](https://github.com/eouia/MMM-CalendarExt2) |eouia |Extended calendar and event view. Improved than `MMM-CalendarExt`|
+|[MMM-CalendarExtTimeline](https://github.com/eouia/MMM-CalendarExtTimeline) |eouia |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
+|[MMM-CalendarExtMinimonth](https://github.com/eouia/MMM-CalendarExtMinimonth) |eouia |Display mini month calendar. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
+|[MMM-CalendarExtPlan](https://github.com/eouia/MMM-CalendarExtPlan) |eouia |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) | heskja | Display a weekly (n days) calendar view |
 |[MMM-Callmonitor-Current-Call](https://github.com/paviro/MMM-Callmonitor-Current-Call) |PaViRo |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) (Displays the currently active call)|
 |[MMM-Chart](https://github.com/MarinescuEvghenii/MMM-Chart) |MarinescuEvghenii |Chart module. This is a simple wrapper for [Chart.js](http://www.chartjs.org/)|
