@@ -485,6 +485,7 @@ The following modules are created by their respective authors.
 |[MMM-TPLink](https://github.com/slametps/MMM-TPLink) |[Slamet PS](https://github.com/slametps) |Display the status of TPLink lights/plugs in your local network.|
 |[MMM-Trello](https://github.com/Jopyth/MMM-Trello) |Jopyth |This module can show [Trello](https://trello.com/) cards on your mirror.|
 |[MMM-UDR](https://github.com/crimsonclyde/mmm-udr) | CrimsonClyde | Display own events in default compliments module style
+|[MMM-UserPresenceToMQTT](https://github.com/olexs/MMM-UserPresenceToMQTT) | olexs | Publish USER_PRESENCE from PIR or motion detector modules to MQTT, allowing to use the mirror as a smart home presence sensor.|
 |[MMM-WatchDog](https://github.com/MichMich/MMM-WatchDog) |MichMich |Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure.|
 |[MMM-Wattvision](https://github.com/vincep5/MMM-Wattvision) |vincep5 |Displays energy consumption from Wattvision|
 |[MMM-WestBerksBinDay](https://github.com/hdurdle/MMM-WestBerksBinDay) |hdurdle|Displays next refuse and recycling collections for West Berkshire (UK) houses based on Unique Property Reference Number.|
