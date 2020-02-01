@@ -262,6 +262,9 @@ The following modules are created by their respective authors.
 |[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from airly (https://airly.eu/)|
 |[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |MagigMirror module to get the Air Quality Index (AQI) using the World Air Quality Index project API.|
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position, now using the DarkSky API|
+|[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's|
+|[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API.
+|[MMM-WeatherOrNot](https://github.com/mykle1/MMM-WeatherOrNot) |Mykle1 |Squeeze or stretch it. Watch it respond by reformatting itself. Fully customizable. Also driven by Darksky API
 |[MMM-Buienradar](https://github.com/StefanNienhuis/MMM-Buienradar)|[StefanNienhuis](https://github.com/StefanNienhuis)|This module will show a map with the weather forecast provided by Buienradar.
 |[MMM-DHT22](https://github.com/Bangee44/MMM-DHT22) |Bangee44 |Monitor the temperature and the humidity from a DHT22-Sensor on your Magic Mirror|
 |[MMM-DHT](https://github.com/bernardpletikosa/MMM-DHT-Sensor) |bernardpletikosa |displays temperature/humidity readings from DHT11 sensor|
@@ -286,7 +289,6 @@ The following modules are created by their respective authors.
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Display of weather with a variety of config options and providers.  Shows current plus 3 day forecast|
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data on your MagicMirror.|
 |[MMM-OpenmapWeather](https://github.com/sathyarajv/MMM-OpenmapWeather) |SathyarajV | Display current weather as image based on the Openmap Weather API data with different formatting.| 
-|[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's|
 |[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode|
 |[MMM-RBB-Weather](https://github.com/nkl-kst/MMM-RBB-Weather) |[nkl-kst](https://github.com/nkl-kst)|Display RBB weather data|
 |[MMM-RainFc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar|
