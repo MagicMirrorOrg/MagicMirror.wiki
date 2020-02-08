@@ -707,6 +707,7 @@ The following modules are created by their respective authors.
 |[MMM-Reddito](https://github.com/bittiez/MMM-Reddito) |bittiez |Shows specified subreddits(Text only), can have multiple instances. |
 |[MMM-WordOfTheDay](https://github.com/bittiez/MMM-MWWordOfTheDay) |bittiez |Shows the word of the day from the Merriam Webster's dictionary. |
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny"holidays around world (datasource www.webcal.fi). |
+|[MMM-TimeTreeEvent](https://github.com/sabo10o29/MMM-TimeTreeEvent) |sabo10o29|Shows your TimeTree event on your magic mirror. |
 
 ### Health
 
