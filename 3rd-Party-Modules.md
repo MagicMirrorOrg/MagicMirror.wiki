@@ -671,6 +671,7 @@ The following modules are created by their respective authors.
 |[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime)| buxxi | Displays time spent on games on steam for a specific user.|
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun.|
 |[MMM-TautulliActivity](https://github.com/derekn/MMM-TautulliActivity) |derekn |Displays the currently playing Plex stream activity from [Tautulli](https://tautulli.com).|
+|[MMM-TextPerWeek](https://github.com/retroflex/MMM-TextPerWeek) |retroflex|Shows a different text each week.|
 |[MMM-tns](https://github.com/JulienPeloton/MMM-tns) |[JulienPeloton](https://github.com/JulienPeloton) | Module to display latest new astronomical transients from [TNS](https://wis-tns.weizmann.ac.il/) such as [supernova](https://en.wikipedia.org/wiki/Supernova) candidates.|
 |[MMM-Trakt](https://github.com/Kiina/MMM-trakt) |Kiina | A module to display your upcoming Shows from your [trakt.tv](https://trakt.tv) account.|
 |[MMM-TweetsByTimelineOrList](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList) |AdamMoses-GitHub |Displays tweets a few at a time from a user's home timeline or list.|
