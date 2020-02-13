@@ -546,6 +546,7 @@ The following modules are created by their respective authors.
 |[MMM-SensorGateway](https://github.com/mattileh/MMM-SensorGateway) | Mattileh | This module enables having live sensor data without touching the Pi hardware by utilizing the BLE advertisment beacons from sensors and routing that live info into MagicMirror² platform |
 |[MMM-Postnord](https://github.com/bureus/MMM-Postnord) | bureus | Automatically track and trace PostNords letters, parcels and pallets with your phone number or email |
 |[MMM-toggle-by-mqtt](https://github.com/moejetz/mmm-toggle-by-mqtt) | moejetz | Shows/hides modules and turns on/off hdmi display based on mqtt command. |
+|[MMM-ncdeck](https://github.com/motey/MMM_ncdeck) | motey | Viewer for Nextcloud Deck app decks |
 
 ### Entertainment / Misc
 
