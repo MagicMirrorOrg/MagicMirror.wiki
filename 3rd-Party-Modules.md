@@ -478,6 +478,7 @@ The following modules are created by their respective authors.
 |[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep | Uses SNMP to display bandwidth usage from a network device interface. |
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system.|
 |[MMM-Sonos](https://github.com/tbouron/MMM-Sonos) |[tbouron](https://github.com/tbouron) |MagicMirror module that displays playing tracks on your Sonos network.|
+|[MMM-Sonos](https://github.com/Snille/MMM-Sonos) | Snille |A fork of CFenners module with new features. It's used to display informations about the currently playing songs on your Sonos system.|
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app.|
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |A module that displays your activity data from [Strava.com](https://www.strava.com).|
 |[MMM-SunnyPortal](https://github.com/linuxtuxie/MMM-SunnyPortal) |linuxtuxie |A module for displaying the current, monthly and yearly power output of your SunnyPortal Solar Panels.(https://www.sunnyportal.com).|
