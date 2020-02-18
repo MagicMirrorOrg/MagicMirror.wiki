@@ -218,6 +218,7 @@ The following modules are created by their respective authors.
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) | kyle-kelly | Estimated arrival times for UBER |
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) | ZakarFin | Display departures for public transport in Helsinki region - Finland.|
+|[mm-tkl-timetable](https://github.com/JurnetFIN/mm-tkl-timetable) | JurnetFIN | Display departures for public transport in Tampere region - Finland.|
 |[MMM-MyTraffic](https://github.com/htilburgs/MMM-MyTraffic) | HTilburgs | Real Time Dutch traffic information from the ANWB|
 |[MMM-CoupEscooters](https://github.com/bogomips/MMM-CoupEscooters)| Bogomips | Display COUP e-scooters around you and sort them by distance. It works for Berlin and other cities|
 |[MMM-PGHBus](https://github.com/yuhanx0728/MMM-PGHBus) | yuhanx0728 | Real Time Pittsburgh bus information from Port Authority|
