@@ -173,6 +173,7 @@ The following modules are created by their respective authors.
 |[MMM-PublicTransportVVO](https://github.com/ChristianGeie/MMM-PublicTransportVVO) |ChristianGeie |Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO).|
 |[MMM-RMV](https://github.com/Com-Lum/MMM-RMV) | Com-Lum | Rhein-Main local transport system (RMV) - Departure Monitor |
 |[MMM-RNV](https://github.com/yawnsde/MMM-RNV) |yawns |Monitor a given station in the RNV traffic network|
+|[MMM-RVV](https://github.com/sebikolon/MMM-RVV) |[sebikolon](https://github.com/sebikolon/MMM-RVV "github.com/sebikolon") |Departure monitor for the RVV (Regensburger Verkehrsverbund) public transport (bus) system (Bavaria/Germany)|
 |[MMM-ResRobot](https://github.com/Alvinger/MMM-ResRobot) |Alvinger |Public transport information for Sweden.|
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway|
 |[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes)|[vikramraja1995](https://github.com/vikramraja1995/)| Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. |
