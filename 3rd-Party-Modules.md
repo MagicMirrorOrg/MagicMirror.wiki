@@ -187,6 +187,7 @@ The following modules are created by their respective authors.
 |[MMM-TeslaLogger](https://github.com/spitzlbergerj/MMM-TeslaLogger) |[spitzlbergerj](https://github.com/spitzlbergerj) |Displays data from [TeslaLogger](https://github.com/bassmaster187/TeslaLogger) via MQTT|
 |[MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate) |denverquane |Display live Tesla status using the Teslamate self-hosted monitoring system and MQTT Broker|
 |[MMM-TeslaFi](https://github.com/f00d4tehg0dz/MMM-TeslaFi) |f00d4tehg0dz |Displays your Tesla data, live on your Mirror, using the Teslafi.com API. Subscription required|
+|[MMM-TeslaFi](https://github.com/mattdy/MMM-TeslaFi) |mattdy |Enhanced version of MMM-TeslaFi by f00d4tehg0dz. Adds additional fields, plus configuration of which fields to display |
 |[MMM-TeslaStatus](https://github.com/aduyng/MMM-TeslaStatus) |aduyng |Display my tesla status using data from firebase realtime database|
 |[MMM-TMB](https://github.com/jaumebosch/MMM-TMB) | jaumebosch | Display Barcelona's TMB bus times |
 |[MMM-TomTomTraffic](https://github.com/bendardenne/MMM-TomTomTraffic) | bendardenne | Show a map of a given area with TomTom traffic information |
