@@ -237,7 +237,9 @@ The following modules are created by their respective authors.
 |:-|:-|:-|
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff)|shbatm| Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io)
 |[MMM-Alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using Javascript only.|
-|[MMM-AssistantMk2](https://github.com/eouia/MMM-AssistantMk2) | eouia | New Google Assistant embeding with screen output. |
+|[MMM-AssistantMk2](https://github.com/eouia/MMM-AssistantMk2) | eouia / bugsounet | New Google Assistant embeding with screen output. |
+|[MMM-Assistant2Display](https://github.com/bugsounet/MMM-Assistant2Display) | eouia / bugsounet | Addon to display links / photos of MMM-AssistantMk2 search result |
+|[addons](https://github.com/bugsounet/addons) | bugsounet | Addons collection for MMM-AssistantMk2 |
 |[MMM-AlexaControl](https://github.com/JoChef2/MMM-AlexaControl) | JoChef2 | The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules. |
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'|
 |[MMM-GoogleTTS](https://github.com/eouia/MMM-GoogleTTS) |eouia | Text-to-Speech module for MagicMirror with Google Cloud TTS API. Give a voice to your Mirror. |
