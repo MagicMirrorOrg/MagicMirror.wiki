@@ -451,6 +451,7 @@ The following modules are created by their respective authors.
 |[MMM-NewPIR](https://github.com/bugsounet/MMM-NewPIR) |bugsounet | Display Control with or without PIR sensor.|
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels.|
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).|
+|[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) | [Legion2](https://github.com/Legion2) | Displays the network connection availability of the browser. |
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway.|
 |[MMM-OctoMon](https://github.com/christopherpthomas/MMM-OctoMon) |ChrisThomas |Displays energy usage history for your Octopus Energy account.|
 |[MMM-PageReader](https://github.com/dgburr/MMM-PageReader) |dgburr |Loads a website and highlights each sentence in turn (timer or event-driven).|
