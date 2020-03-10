@@ -479,6 +479,7 @@ The following modules are created by their respective authors.
 |[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) |relm |Display status of local Roomba.|
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) | Parnic | Module to read data from a Pentair ScreenLogic pool system. |
 |[MMM-Selfie](https://github.com/Txukie/MMM-Selfie) |Txukie |Takes a Selfie with an official Raspberry Pi Cam and can publish it to Facebook or Twitter. Needs API keys. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
+|[MMM-Selfieshot](https://github.com/eouia/MMM-Selfieshot) | eouia | Taking a Selfie with USB cam on MagicMirror.|
 |[MMM-Seneye](https://github.com/Si-Hill/MMM-Seneye)|Si-Hill|Connects to the Seneye Aquarium Monitor API and displays water parameters from the most recent test data|
 |[MMM-ShairportMetadata](https://github.com/surekap/MMM-ShairportMetadata) | surekap | A module to integrate Apple AirTunes/Airplay metadata coming via shairport-sync into the MagicMirror. Does not work with video or mirroring.
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status.|
