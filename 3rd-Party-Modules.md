@@ -213,7 +213,6 @@ The following modules are created by their respective authors.
 |[MMM-lyft](https://github.com/kyle-kelly/MMM-lyft) | kyle-kelly | Estimated arrival times for lyft |
 |[MMM-mvgmunich](https://github.com/mrVragec/MMM-mvgmunich) |mrVragec |Displays the public transport information for Munich - Germany.|
 |[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network.|
-|[MMM-nstreinen](https://github.com/qistoph/MMM-nstreinen) |qistoph |Shows informantion on trains departuring a configurable Dutch trainstation.|
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań.|
 |[MMM-socialbicycles](https://github.com/0lek/MMM-socialbicycles) |0lek |Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland.|
 |[MMM-stib](https://github.com/danito/MMM-stib) |danito |Display the next transports for any given STIB (Brussel/Belgium) station.|
