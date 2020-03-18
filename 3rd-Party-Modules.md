@@ -230,6 +230,7 @@ The following modules are created by their respective authors.
 |[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) | [Adman](https://github.com/Adman) | Display real-time estimations for public transport stops in Bratislava, Slovakia |
 | [MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) | efritz09 | Caltrain (San Francisco Bay Area) status monitoring |
 | [MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) | wkra | Real time tram departure from selected stop in Cracow (Poland). |
+|[MMM-Ilevia-Lille](https://github.com/Jilano5/MMM-Ilevia-Lille) | Jilano5| time to the next buses, tramways from a list of stations / lines for Lille (Ilevia). |
 
 ### Voice Control
 
