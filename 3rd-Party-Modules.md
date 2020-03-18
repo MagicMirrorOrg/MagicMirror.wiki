@@ -70,6 +70,7 @@ The following modules are created by their respective authors.
 |[MMM-Tabulator](https://github.com/E3V3A/MMM-Tabulator) | [E:V:A](https://github.com/E3V3A/) | A Demo module for using [Tabulator](http://tabulator.info/) to directly parse JSON/XML into MM DHTML tables. |
 |[MMM-ViewNotifications](https://github.com/glitch452/MMM-ViewNotifications)|glitch452|Display a list of notifications that have been broadcast to all the modules.|
 |[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template) |MichMich |Module to help developers to start building their own modules for the MagicMirror.|
+|[MMM-HTMLSnippet](https://github.com/ulrichwisser/MMM-HTMLSnippet)|ulrichwisser|Module to include arbitrary HTML snippets in an iframe (script tags work).|
 
 
 ### Finance
