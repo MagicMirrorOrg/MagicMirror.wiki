@@ -747,3 +747,4 @@ The following modules are created by their respective authors.
 |[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus| Keep track of blood glucose levels with ease thru your magic mirror |
 |[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip| Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie| Displays last reading from your Dexcom G6 via the share API |
+|[MMM-COVID19](https://github.com/bibaldo/MMM-COVID19) |bibaldo| Keep track of Corona Virus (COVID-19) cases via rapidapi API |
