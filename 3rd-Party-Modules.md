@@ -569,6 +569,7 @@ The following modules are created by their respective authors.
 |[MMM-toggle-by-mqtt](https://github.com/moejetz/mmm-toggle-by-mqtt) | moejetz | Shows/hides modules and turns on/off hdmi display based on mqtt command. |
 |[MMM-ncdeck](https://github.com/motey/MMM_ncdeck) | motey | Viewer for Nextcloud Deck app decks |
 |[MMM-swatch](https://github.com/hangorazvan/swatch.beat) | hangorazvan | Simple Swatch .beat Internet Time MM2 module |
+|[MMM-BluetoothDevices](https://github.com/timodejong95/MMM-BluetoothDevices) | [timodejong95](https://github.com/timodejong95) | Connecting Bluetooth devices, currently only Oral-B toothbrushes |
 
 ### Entertainment / Misc
 
