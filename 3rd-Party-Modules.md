@@ -380,6 +380,7 @@ The following modules are created by their respective authors.
 |[MMM-AfterShip](https://github.com/mykle1/MMM-AfterShip) |Mykle1 |Track all your deliveries in one module. Supports 428 couriers worldwide!|
 |[MMM-AfterShip](https://github.com/vanhoekd/MMM-AfterShip) | vanhoekd | Displays all your tracked parcels from AfterShip. |
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock ) |fewieden |Alarm Clock Module for MagicMirror2. (touch and non-touch)|
+|[MMM-AquareaSmartCloud](https://github.com/martinburheimtingstad/MMM-AquareaSmartCloud) | martinburheimtingstad | This module integrates with Panasonic Aquarea Smart Cloud to display data from your heat pump.
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) | Dentrax | This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module.
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) | vincep5 | Display Ecobee runtime data from beestat.io API
 |[MMM-BornBeforeDate](https://github.com/justjim1220/MMM-BornBeforeDate) | justjim1220 | module request to show the date you must be born before to enter premises. |
