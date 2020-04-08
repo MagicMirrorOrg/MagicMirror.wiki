@@ -409,6 +409,7 @@ The following modules are created by their respective authors.
 |[MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) |PaViRo |FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)|
 |[MMM-Fibaro](https://github.com/SpoturDeal/MMM-Fibaro)|Carl|Retrieves temperature and energy use data from your Fibaro Home Center. |
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free.|
+|[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux|Track your GCP (Google Cloud Platform) activity.|
 |[MMM-GmailFeed](https://github.com/shaneapowell/MMM-GmailFeed) |shaneapowell|Show a list of unread gmails.|
 |[MMM-GoogleBirthdaysProvider](https://github.com/PalatinCoder/MMM-GoogleBirthdaysProvider) | PalatinCoder | Integrate your Google Contact's birthdays in the MagicMirror calendar
@@ -701,6 +702,7 @@ The following modules are created by their respective authors.
 |[MMM-Snow](https://github.com/MichMich/MMM-Snow) |MichMich |More realistic snow plugin to improve your winter experience|
 |[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information.|
 |[MMM-Spotify](https://github.com/eouia/MMM-Spotify)| eouia | Spotify Controller |
+|[MMM-SpotifyHelper](https://github.com/victor-paumier/MMM-SpotifyHelper)|victor-paumier |Add events to MMM-Spotify to manage volume and playlists|
 |[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime)| buxxi | Displays time spent on games on steam for a specific user.|
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun.|
 |[MMM-TautulliActivity](https://github.com/derekn/MMM-TautulliActivity) |derekn |Displays the currently playing Plex stream activity from [Tautulli](https://tautulli.com).|
