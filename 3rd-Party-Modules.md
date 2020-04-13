@@ -157,6 +157,7 @@ The following modules are created by their respective authors.
 |[MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute) |Jeff Clarke |Displays your commute times to several destinations. Highly configurable.|
 |[MMM-MyTTC](https://github.com/jclarke0000/MMM-MyTTC) |Jeff Clarke |Displays Toronto Transit schedule for your selected routes and stops.|
 |[MMM-NJTransit](https://github.com/dimitrystd/MMM-NJTransit) |Dmitry Studynskyi |Real-time bus tracking for NJ Transit.|
+|[MMM-NLDepartureTimes](https://github.com/Travelbacon/MMM-NLDepartureTimes)| travelbacon](https://github.com/Travelbacon) | Shows a departure times of public transport. Where you can sort on destination and group stops in one stop. Good for hubs where multiple lines and authorities merge, so yo have one stop inestead of multiple.|
 |[MMM-NMBS-Connection](https://github.com/Jan-Bart/MMM-NMBS-Connection) |Jan-Bart |Display upcoming trains between 2 NMBS/SNCB stations. (Belgium)|
 |[MMM-Nantes-TAN](https://github.com/normyx/MMM-Nantes-TAN) | normyx | time to the next buses, tramways or navibus from a list of stations / lines for Nantes (TAN). |
 |[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB) |ottopaulsen |A Magic Mirror Module that shows how many minutes until the next bus(es) goes from given bus stops.|
