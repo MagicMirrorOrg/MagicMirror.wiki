@@ -234,6 +234,7 @@ The following modules are created by their respective authors.
 | [MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) | wkra | Real time tram departure from selected stop in Cracow (Poland). |
 |[MMM-Ilevia-Lille](https://github.com/Jilano5/MMM-Ilevia-Lille) | Jilano5| time to the next buses, tramways from a list of stations / lines for Lille (Ilevia). |
 |[MMM-CuandoLlega](https://github.com/bibaldo/MMM-CuandoLlega) | bibaldo | Real time bus information from Rosario, Santa Fe, Argentina |
+|[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) | bibaldo | Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI) |
 
 ### Voice Control
 
