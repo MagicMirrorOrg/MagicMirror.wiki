@@ -41,3 +41,5 @@ There are no guarantees to their legibility, and if you have any complaint about
 |:----------- |:------------ |:------- |:-------- |
 |[Two Way Mirrors](https://www.twowaymirrors.com/) | yes (Max Size: 96″ x 126″) | Toledo, Oh USA||
 |[Smart Mirror Kits](https://www.amazon.com/Two-Way-Glass-Mirror-Surveillance/dp/B01MSAZ3PN) | no | USA | Fulfilled by Amazon (Prime shipping available). MirroPane and MirroView. |
+|[TAP Plastics](https://www.tapplastics.com/product/plastics/cut_to_size_plastic/two_way_mirrored_acrylic/558) | yes (Max Size: ~48″ and ~40" for UPS shipping) | US West Coast (CA, OR, WA)||
+https://www.tapplastics.com/product/plastics/cut_to_size_plastic/two_way_mirrored_acrylic/558
