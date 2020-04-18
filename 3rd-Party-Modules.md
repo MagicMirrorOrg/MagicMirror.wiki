@@ -371,6 +371,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[Shelly-HT](https://github.com/Medve01/Shelly-HT)|[Medve](https://github.com/Medve01)| Module for displaying data from 1 Shelly HT sensor.|
 |[MMM-Tado](https://github.com/WouterEekhout/MMM-Tado)|[WouterEekhout](https://github.com/WouterEekhout)| Module for your Tado Smart Thermostat.|
 |[MMM-ServiceViewer](https://github.com/cybex-dev/MMM-ServiceViewer)| [cybex-dev](https://github.com/cybex-dev) | Displays all Bonjour/Avahi services on your local network in a readable format, also allowing some interaction with the services, works well with [XMMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN) |
 |[MMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN)| [cybex-dev](https://github.com/cybex-dev) | Opens a file, URL, etc using default applications for a particular MIME, all done by using the [Notification Mechanism](https://github.com/michMich/MagicMirror/wiki/notifications) |
