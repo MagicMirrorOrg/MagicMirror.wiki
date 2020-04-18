@@ -413,6 +413,7 @@ The following modules are created by their respective authors.
 |[MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) |PaViRo |FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)|
 |[MMM-Fibaro](https://github.com/SpoturDeal/MMM-Fibaro)|Carl|Retrieves temperature and energy use data from your Fibaro Home Center. |
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free.|
+|[MMM-Freebox](https://github.com/bugsounet/MMM-Freebox)|bugsounet|Affiche les informations de votre Freebox en temps réél [Fr only].|
 |[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux|Track your GCP (Google Cloud Platform) activity.|
 |[MMM-GmailFeed](https://github.com/shaneapowell/MMM-GmailFeed) |shaneapowell|Show a list of unread gmails.|
