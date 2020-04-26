@@ -263,6 +263,8 @@ The following modules are created by their respective authors.
 |[MMM-voice](https://github.com/fewieden/MMM-voice) |fewieden |Offline Voice Recognition Module for MagicMirror2, with ability to control other modules, based on pocketsphinx.|
 |[magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice) |whyjustin |Voice control based on based on Sphinx and Alexa.|
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Voice control based on snowboy.|
+|[MMM-Snowboy](https://github.com/bugsounet/MMM-Snowboy) |bugsounet |Snowboy hotword detection, works with MMM-AssistantMk2|
+|[MMM-Porcupine](https://github.com/bugsounet/MMM-Snowboy) |SikandAlex |Picovoice Porcupine hotword detection, works with MMM-AssistantMk2|
 
 ### Weather
 
