@@ -71,6 +71,8 @@ The following modules are created by their respective authors.
 |[MMM-ViewNotifications](https://github.com/glitch452/MMM-ViewNotifications)|glitch452|Display a list of notifications that have been broadcast to all the modules.|
 |[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template) |MichMich |Module to help developers to start building their own modules for the MagicMirror.|
 |[MMM-HTMLSnippet](https://github.com/ulrichwisser/MMM-HTMLSnippet)|ulrichwisser|Module to include arbitrary HTML snippets in an iframe (script tags work).|
+|[MMM-SmartTouch](https://github.com/EbenKouao/MMM-SmartTouch)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to transform your MagicMirror into a touchscreen interactive experience. This includes hiding all modules (Standby Mode) and Side Menu Option to shutdown your mirror via MagicMirror UI.|
+
 
 
 ### Finance
