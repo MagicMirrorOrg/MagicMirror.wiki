@@ -587,6 +587,7 @@ The following modules are created by their respective authors.
 |[MMM-ncdeck](https://github.com/motey/MMM_ncdeck) | motey | Viewer for Nextcloud Deck app decks |
 |[MMM-swatch](https://github.com/hangorazvan/swatch.beat) | hangorazvan | Simple Swatch .beat Internet Time MM2 module |
 |[MMM-BluetoothDevices](https://github.com/timodejong95/MMM-BluetoothDevices) | [timodejong95](https://github.com/timodejong95) | Connecting Bluetooth devices, currently only Oral-B toothbrushes |
+|KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) | MJØD | Use the keyboard to open and close new popupwindow in the magicmirror. Like lets say using the "q" key which is for the news, will open a popupwindow on magicmirror's webpage. Using the iFrame to display web content|
 
 ### Entertainment / Misc
 
