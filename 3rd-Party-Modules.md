@@ -138,6 +138,7 @@ The following modules are created by their respective authors.
 |[MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) |Arve |Display public transport information/departure boards for any public transport in Norway|
 |[MMM-FAA-Delay](https://github.com/nigel-daniels/MMM-FAA-Delay) |[nigel-daniels](https://github.com/nigel-daniels) |Display information published by the FAA on delays and weather conditions at some US airports.  Note: this has been updated following a change by the FAA to the API.|
 |[MMM-FlightsAbove](https://github.com/E3V3A/MMM-FlightsAbove) | [E:V:A](https://github.com/E3V3A/) | A flight radar that display airplane/flight details of what is currently flying in the airspace above some location. |
+|[MMM-FlightRadarTracker](https://github.com/jesmak/MMM-FlightRadarTracker) | [jesmak](https://github.com/jesmak/) | MagicMirror module that tracks nearby planes based on Flightradar24 data. |
 |[MMM-FlightTracker](https://github.com/tbouron/MMM-FlightTracker) | [tbouron](https://github.com/tbouron/) | MagicMirror module that uses ADS-B systems to track and display nearby planes. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display Gas Station prices.|
 |[MMM-Futar](https://github.com/balassy/MMM-Futar)| [balassy](https://github.com/balassy) | Displays Budapest public transport information directly from the Futár webservice.
