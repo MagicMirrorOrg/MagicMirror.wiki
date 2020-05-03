@@ -692,6 +692,7 @@ The following modules are created by their respective authors.
 |[MMM-NameDay](https://github.com/RichieCZ/MMM-NameDay) | RichieCZ | Nameday module for MagicMirror2 (multiple countries)|
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag)|[Menturan](https://github.com/Menturan)|Displays Swedish name of the day.|
 |[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar)|Mykle1|Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages.|
+|[MMM-NowPlayingOnAIMP](https://github.com/jesmak/MMM-NowPlayingOnAIMP) | [jesmak](https://github.com/jesmak) | Display the song you are currently listening to on AIMP. |
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) | raywo | Display the song you are currently listening to on Spotify. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock)| eouia | O-clock inspired by PolarClock Screensaver.|
 |[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex|Shows stats for Overwatch players.|
