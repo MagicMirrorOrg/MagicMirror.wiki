@@ -376,6 +376,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-OpenSprinkler](https://github.com/johnny-co/MMM-OpenSprinkler)|[johnny-co](https://github.com/johnny-co)|Sprinkler module for displaying OpenSprinkler lawn care station and programs|
 |[MMM-Multimonth](https://github.com/BKeyport/MMM-Multimonth)|[BKeyport](https://github.com/BKeyport)|Calendar module for displaying multiple mini-calendars at the same time|
 |[Shelly-HT](https://github.com/Medve01/Shelly-HT)|[Medve](https://github.com/Medve01)| Module for displaying data from 1 Shelly HT sensor.|
 |[MMM-Tado](https://github.com/WouterEekhout/MMM-Tado)|[WouterEekhout](https://github.com/WouterEekhout)| Module for your Tado Smart Thermostat.|
