@@ -417,6 +417,7 @@ The following modules are created by their respective authors.
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer)|aaron64|See your docker swarm running in real time through docker-swarm-visualizer|
 |[MMM-edgerouter-throughput](https://github.com/mscharl/MMM-edgerouter-throughput) | Michael Scharl |Show the interface throughput of an Ubiquity EdgeRouter|
 |[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video and playlist.|
+|[MMM-FinParcel](https://github.com/jesmak/MMM-FinParcel) | [jesmak](https://github.com/jesmak) | MagicMirror module that tracks packages from Finnish Posti and/or Matkahuolto|
 |[MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) |PaViRo |FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)|
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free.|
 |[MMM-Freebox](https://github.com/bugsounet/MMM-Freebox)|bugsounet|Affiche les informations de votre Freebox en temps réél [Fr only].|
