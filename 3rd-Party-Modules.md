@@ -86,6 +86,7 @@ The following modules are created by their respective authors.
 |[MMM-SingleStock](https://github.com/balassy/MMM-SingleStock) |[balassy](https://github.com/balassy)|Displays the stock price of a single company without any fancy animation.|
 |[MMM-Stock](https://github.com/hakanmhmd/MMM-Stock) |hakanmhmd |Displays current stock prices of companies using YAHHO FINANCE API...|
 |[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price.|
+|[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio|
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time.|
 |[MMM-ethereum](https://github.com/Deathrid3r747/MMM-ethereum) |Deathrid3r747 |Display ticker with ethereum USD price|
 |[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker.|
@@ -497,7 +498,7 @@ The following modules are created by their respective authors.
 |[MMM-RescueTime](https://github.com/Duske/MMM-RescueTime) | Duske | Show your daily time spent using your digital devices with [RescueTime](https://www.rescuetime.com/)|
 |[MMM-Rest](https://github.com/Tuxdiver/MMM-Rest) |Tuxdiver |Fetching REST data and display them on the mirror.|
 |[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) |relm |Display status of local Roomba.|
-|[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) | jeroenpeters1986 | Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
+|[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) | [jeroenpeters1986](https://github.com/jeroenpeters1986) | Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) | Parnic | Module to read data from a Pentair ScreenLogic pool system. |
 |[MMM-Selfie](https://github.com/Txukie/MMM-Selfie) |Txukie |Takes a Selfie with an official Raspberry Pi Cam and can publish it to Facebook or Twitter. Needs API keys. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
 |[MMM-Selfieshot](https://github.com/eouia/MMM-Selfieshot) | eouia | Taking a Selfie with USB cam on MagicMirror.|
@@ -512,7 +513,7 @@ The following modules are created by their respective authors.
 |[MMM-SmartWebDisplay](https://github.com/AgP42/MMM-SmartWebDisplay) |[AgP42](https://github.com/AgP42) |An iFrame module to display web content to your MagicMirror (including YouTube, IP Cameras, ...). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm)|
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system.|
 |[MMM-SolarEdge](https://github.com/bertieuk/MMM-SolarEdge) |bertieuk |Display statistics from your SolarEdge PV inverter system.|
-|[MMM-SolarEdgeLite](https://github.com/jeroenpeters1986/MMM-SolarEdgeLite) |jeroenpeters1986 |Display simple statistics from your SolarEdge (based on bertieuk).|
+|[MMM-SolarEdgeLite](https://github.com/jeroenpeters1986/MMM-SolarEdgeLite) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display simple statistics from your SolarEdge (based on bertieuk).|
 |[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep | Uses SNMP to display bandwidth usage from a network device interface. |
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system.|
 |[MMM-Sonos](https://github.com/tbouron/MMM-Sonos) |[tbouron](https://github.com/tbouron) |MagicMirror module that displays playing tracks on your Sonos network.|
