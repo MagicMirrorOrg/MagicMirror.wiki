@@ -603,6 +603,7 @@ The following modules are created by their respective authors.
 |[Daily Pokemon](https://github.com/NolanKingdon/MMM-DailyPokemon)|Nolan Kingdon|Displays a random Pokemon, it's type, and stats daily.|
 |[DailyXKCD](https://github.com/Blastitt/DailyXKCD) |Blastitt |Displays the daily XKCD web comic.|
 |[German Word Clock ](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth | Displays a Word Clock written in German.|
+|[Text Clock](https://github.com/ngnijland/MMM-text-clock) |ngnijland |A clock which shows the time as text.|
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Using voice commands, hide or show individual modules, all modules, or pages of modules with custom sound support|
 |[MMM-ATM](https://github.com/mykle1/MMM-ATM) |Mykle1 |Another Trivia Module? Really?.|
 |[MMM-AoC](https://github.com/JonasTriki/MMM-AoC)| [JonasTriki](https://github.com/JonasTriki) | Displays a private leaderboard in Advent of Code |
