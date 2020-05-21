@@ -460,6 +460,7 @@ The following modules are created by their respective authors.
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/) | Snille | A module that adds touch buttons for showing/hiding other modules.|
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons)|
 |[MMM-MQTT](https://github.com/ottopaulsen/MMM-MQTT) |ottopaulsen |A Magic Mirror Module that subscribes topics from MQTT message queues, and displays the payload values in a table, with configurable labels.|
+|[MMM-MQTTbind](https://github.com/janm84/MMM-MQTTbind) |Janm84 | A MagicMirror Module to subscribe to MQTT Topics and forward the payload (as it is) as notification and vice versa. Features QoS, Clean Session, Retained Messages and Shortcuts... |
 |[MMM-MQTT-Publisher](https://github.com/cybex-dev/MMM-MQTT-Publisher) |cybex-dev |MM Module that publishes notifications with any payload (messages, values, etc) sent via received by ```sendNotification()``` method to specified topics on MQTT Broker(s). |
 |[MMM-MQTTfloorplan](https://github.com/DMailMan/MMM-MQTTfloorplan) |DMailMan |A Magic Mirror Module that subscribes to topics from MQTT message queues, and displays the sensor results on a floor plan of your house.|
 |[MMM-Memo](https://github.com/schnibel/MMM-Memo) |schnibel |Add one to many memo notes ("post-it look & feel") on your Magic Mirror. Content is manageable through HTTP get requests.|
