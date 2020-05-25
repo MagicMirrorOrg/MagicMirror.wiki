@@ -102,7 +102,6 @@ The following modules are created by their respective authors.
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London.|
 |[MMM-GoogleFit](https://github.com/amcolash/MMM-GoogleFit) |amcolash |Display google fit daily step count and weights.|
 |[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |HTilburgs |MyPrayerTimes is a simple Module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API |
-|[MMM-News](https://github.com/eouia/MMM-News)|eouia | Displaying NEWS with picture, touchable and customizable. |
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module)|
 |[MMM-OpeningHours](https://github.com/Menturan/MMM-OpeningHours)|[Menturan](https://github.com/Menturan)|Module that displays places opening hours.|
 |[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |[Slamet PS](https://github.com/slametps) |Displays moslem praying time with Adhan recital.|
@@ -254,7 +253,6 @@ The following modules are created by their respective authors.
 |[MMM-GoogleTTS](https://github.com/eouia/MMM-GoogleTTS) |eouia | Text-to-Speech module for MagicMirror with Google Cloud TTS API. Give a voice to your Mirror. |
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create.|
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control for the MagicMirror based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection.|
-|[MMM-Hotword](https://github.com/eouia/MMM-Hotword) |eouia |Hotword detector with snowboy.|
 |[MMM-MirrorMirrorOnTheWall](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall) |joanaz |Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror.|
 |[MMM-Polly](https://github.com/dgburr/MMM-Polly) |dgburr |Text-to-Speech using Amazon Polly.|
 |[MMM-TTS](https://github.com/fewieden/MMM-TTS) |fewieden |Offline Text-To-Speech based on festival.|
@@ -526,12 +524,9 @@ The following modules are created by their respective authors.
 |[MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats) |BenRoe |Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime.|
 |[MMM-SystemTemperature](https://github.com/MichMich/mmm-systemtemperature) |MichMich |Display your Raspberry Pi's processor temperature on your MagicMirror.|
 |[MMM-TFL-Arrivals](https://github.com/ryck/MMM-TFL-Arrivals) |MMM-TFL-Arrivals |This module gets real time arrival predictions for specifc stops using the TfL API.|
-|[MMM-TelegramBot](https://github.com/eouia/MMM-TelegramBot) |eouia | Remote controlling your MagicMirror on Telegram. |
 |[MMM-Tibber](https://github.com/ottopaulsen/MMM-Tibber) |ottopaulsen |Show electricity related data for Tibber customers. Shows power, prices, consumption, voltage, current and more |
-|[MMM-Timetable](https://github.com/eouia/MMM-Timetable) |eouia |Display static structured timetable for school or work. |
 |[MMM-ToDoLive](https://github.com/mykle1/MMM-ToDoLive) |mykle1 |Edit ToDo's, lists, reminders, messages etc without quitting or restarting your MagicMirror.|
 |[MMM-Todoist](https://github.com/cbrooker/MMM-Todoist) |CBrooker |Displays your todos from Todoist on your MagicMirror.|
-|[MMM-Tools](https://github.com/eouia/MMM-Tools) |eouia |Display system stats and control. With `MMM-TelegramBot` you can command screen on/off, capture screen. Asus Tinker Board also supported. |
 |[MMM-Toon](https://github.com/MichMich/MMM-Toon) |MichMich |A Magic Mirror Module for the Toon Thermostat.|
 |[MMM-Touch](https://github.com/eouia/MMM-Touch) |eouia | MagicMirror module for universal touch gesture commander using touchscreen |
 |[MMM-TPLink](https://github.com/slametps/MMM-TPLink) |[Slamet PS](https://github.com/slametps) |Display the status of TPLink lights/plugs in your local network.|
@@ -724,7 +719,6 @@ The following modules are created by their respective authors.
 |[MMM-Scrobbler](https://github.com/PtrBld/MMM-Scrobbler) |PtrBld |Display the current playing song from Spotify, ITunes and Co.|
 |[MMM-Snow](https://github.com/MichMich/MMM-Snow) |MichMich |More realistic snow plugin to improve your winter experience|
 |[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information.|
-|[MMM-Spotify](https://github.com/eouia/MMM-Spotify)| eouia | Spotify Controller |
 |[MMM-SpotifyHelper](https://github.com/victor-paumier/MMM-SpotifyHelper)|victor-paumier |Add events to MMM-Spotify to manage volume and playlists|
 |[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime)| buxxi | Displays time spent on games on steam for a specific user.|
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun.|
