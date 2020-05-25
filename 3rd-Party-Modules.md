@@ -249,10 +249,7 @@ The following modules are created by their respective authors.
 |:-|:-|:-|
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff)|shbatm| Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io)
 |[MMM-Alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using Javascript only.|
-|[MMM-AssistantMk2](https://github.com/eouia/MMM-AssistantMk2) | eouia / bugsounet | New Google Assistant embeding with screen output. |
-|[MMM-Assistant2Display](https://github.com/bugsounet/MMM-Assistant2Display) | bugsounet | MMM-AssistantMk2 Addon to display links / photos / YouTube video and more... |
 |[MMM-AlexaControl](https://github.com/JoChef2/MMM-AlexaControl) | JoChef2 | The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules. |
-|[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |bugsounet|Google Assistant with audio output only (pure version)|
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'|
 |[MMM-GoogleTTS](https://github.com/eouia/MMM-GoogleTTS) |eouia | Text-to-Speech module for MagicMirror with Google Cloud TTS API. Give a voice to your Mirror. |
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create.|
@@ -268,7 +265,6 @@ The following modules are created by their respective authors.
 |[MMM-voice](https://github.com/fewieden/MMM-voice) |fewieden |Offline Voice Recognition Module for MagicMirror2, with ability to control other modules, based on pocketsphinx.|
 |[magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice) |whyjustin |Voice control based on based on Sphinx and Alexa.|
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Voice control based on snowboy.|
-|[MMM-Snowboy](https://github.com/bugsounet/MMM-Snowboy) |bugsounet |Snowboy hotword detection, works with MMM-AssistantMk2|
 |[MMM-Porcupine](https://github.com/SikandAlex/MMM-Porcupine) |SikandAlex |Picovoice Porcupine hotword detection, works with MMM-AssistantMk2|
 
 ### Weather
@@ -279,7 +275,6 @@ The following modules are created by their respective authors.
 |[MMM-AareGuru](https://github.com/buge/MMM-AareGuru) |[buge](https://github.com/buge) |Displays the temperature from [aare.guru](https://aare.guru/) for the river Aare in Switzerland (in Brienz, Interlaken, Thun, Bern, Hagneck, Biel or Brugg).|
 |[MMM-AirNow](https://github.com/nigel-daniels/MMM-AirNow) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of air quality based on the US AirNow API.|
 |[MMM-UVIndex](https://bitbucket.org/rspereznMMM-uvindex) |[rsperezn](https://bitbucket.org/rsperezn) |Displays the current and forecasted UV Index fo a given location given its longitude and latitude. It requires a free API token from https://www.openuv.io/|
-|[MMM-AirParif](https://github.com/bugsounet/MMM-AirParif) |bugsounet |Air quality via AirParif API (Paris region).|
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location.|
 |[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from airly (https://airly.eu/)|
 |[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |MagigMirror module to get the Air Quality Index (AQI) using the World Air Quality Index project API.|
@@ -426,7 +421,6 @@ The following modules are created by their respective authors.
 |[MMM-FinParcel](https://github.com/jesmak/MMM-FinParcel) | [jesmak](https://github.com/jesmak) | MagicMirror module that tracks packages from Finnish Posti and/or Matkahuolto|
 |[MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) |PaViRo |FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)|
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free.|
-|[MMM-Freebox](https://github.com/bugsounet/MMM-Freebox)|bugsounet|Affiche les informations de votre Freebox en temps réél [Fr only].|
 |[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux|Track your GCP (Google Cloud Platform) activity.|
 |[MMM-GmailFeed](https://github.com/shaneapowell/MMM-GmailFeed) |shaneapowell|Show a list of unread gmails.|
@@ -478,7 +472,6 @@ The following modules are created by their respective authors.
 |[MMM-Netatmo-Thermostat](https://github.com/overflOw11/MMM-Netatmo-Thermostat) |overflOw11 | Netatmo thermostat module.|
 |[MMM-NetworkScanner](https://github.com/ianperrin/MMM-NetworkScanner) |ianperrin |Display the status of devices on the network based on their MAC address|
 |[MMM-NetworkScanner](https://github.com/spitzlbergerj/MMM-NetworkScanner) |[spitzlbergerj](https://github.com/spitzlbergerj)|Display the status of devices on the network based on their MAC address with nice columnview|
-|[MMM-NewPIR](https://github.com/bugsounet/MMM-NewPIR) |bugsounet | Display Control with or without PIR sensor.|
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels.|
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).|
 |[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) | [Legion2](https://github.com/Legion2) | Displays the network connection availability of the browser. |
@@ -745,7 +738,6 @@ The following modules are created by their respective authors.
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |A module for playing video on your magic mirror from any device on the same network.|
 |[MMM-Volume](https://github.com/eouia/MMM-Volume) |eouia | Control volume of MagicMirror |
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit.|
-|[MMM-Xbox](https://github.com/bugsounet/MMM-Xbox) |bugsounet | Xbox SmartGlass for Magic Mirror.|
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY | Enables easy integration of YouTube videos.|
 |[MMM-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu.|
 |[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope) |MMM-horoscope |Displays Daily Horoscope.|
