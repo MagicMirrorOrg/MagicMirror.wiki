@@ -619,6 +619,7 @@ The following modules are created by their respective authors.
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror.|
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) | Nischi | Send Notification to this module to turn TV over HDMI on or off |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100.|
+|[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef)|Display your chess.com games on your mirror (chess skills optional!)|
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris)|[Todd Santoro](https://toddsantoro.com)|Displays a random Chuck Norris fact using a free public API|
 |[MMM-Clash-Royale](https://github.com/ianperrin/MMM-Clash-Royale) |ian |A module that displays random Clash Royale decks.|
 |[MMM-Clockinese](https://github.com/mykle1/MMM-Clockinese) |Mykle1 |A simple analog clock module using Chinese numbers. For MagicMirror²|
