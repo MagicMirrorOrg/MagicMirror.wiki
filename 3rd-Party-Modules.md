@@ -116,6 +116,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) | [Brian Hepler](https://github.com/BrianHepler) | Displays a clock that shows your family's location via OwnTracks. |
 |[mmm-miami-transit](https://github.com/istvanfedak/mmm-miami-transit) | [istvanfedak](https://github.com/istvanfedak) | Displays the Miami Metrorail times for a given train station! |
 |[DWD-RealtimeIrishRail](https://github.com/archerydwd/DWD-RealtimeIrishRail) |archerydwd |Display Realtime Irish Rail data for a targeted station.|
 |[JIR-EMT](https://github.com/jirsis/emt) | [jirsis](https://github.com/jirsis/) | Estimated arrival time and distance Madrid Buses |
@@ -325,7 +326,7 @@ The following modules are created by their respective authors.
 |[MMM-WWI](https://github.com/mykle1/MMM-WWI) |Mykle1 |Nope! Not World War I. It's **Weather Without Icons**. Up to the minute weather. Full weather information, yet a small footprint.|
 |[MMM-Weather-Now](https://github.com/nigel-daniels/MMM-Weather-Now) |[nigel-daniels](https://github.com/nigel-daniels) |Simple clean display of the weather now, designed to go with MMM-3Day-Forecast. Now uses WeatherBit API as Wunderground are cancelling the free service :( Please update and update config!|
 |[MMM-Weather-SMHI-Hourly](https://github.com/Menturan/MMM-Weather-SMHI-Hourly)|[Menturan](https://github.com/Menturan) | Displays weather from Swedish SMHI hourly
-|[MMM-WeatherBackground](https://github.com/eouia/MMM-WeatherBackground)| eouia | MagicMirror Module - for Weather image background from Unsplash. This is a plugin of other weather modules. |
+|[MMM-WeatherBackground](https://github.com/BrianHepler/MMM-WeatherBackground)| [Brian Hepler](https://github.com/BrianHepler) | Dynamically loaded weather image background from Unsplash. This is a plugin of other weather modules. (originally eouia's module) |
 |[MMM-WeatherDependentClothes](https://github.com/fruestueck/MMM-WeatherDependentClothes)| [fruestueck](https://github.com/fruestueck) | Display clothing depending on the weather forecast and your personal preferences. |
 |[MMM-Windy](https://github.com/santi4488/MMM-windy)|santi4488 | Adds the windy weather map which covers the whole screen
 |[MMM-WorldTides](https://github.com/yawnsde/MMM-WorldTides) |yawns |Displays low and high water time predictions for a given tide station, derived from worldtides.info|
@@ -501,7 +502,7 @@ The following modules are created by their respective authors.
 |[Rubbish Collection](https://github.com/nikobix/MMM-RubbishCollection) | [nikobix] (https://github.com/nikobix)  | Module to skim council website and extract rubish collection times|
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) | Parnic | Module to read data from a Pentair ScreenLogic pool system. |
 |[MMM-Selfie](https://github.com/Txukie/MMM-Selfie) |Txukie |Takes a Selfie with an official Raspberry Pi Cam and can publish it to Facebook or Twitter. Needs API keys. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
-|[MMM-Selfieshot](https://github.com/eouia/MMM-Selfieshot) | eouia | Taking a Selfie with USB cam on MagicMirror.|
+|[MMM-Selfieshot](https://github.com/BrianHepler/MMM-Selfieshot) | [Brian Hepler](https://github.com/BrianHepler) | Taking a Selfie with USB cam on MagicMirror. (originally eouia's module)|
 |[MMM-Seneye](https://github.com/Si-Hill/MMM-Seneye)|Si-Hill|Connects to the Seneye Aquarium Monitor API and displays water parameters from the most recent test data|
 |[MMM-ShairportMetadata](https://github.com/surekap/MMM-ShairportMetadata) | surekap | A module to integrate Apple AirTunes/Airplay metadata coming via shairport-sync into the MagicMirror. Does not work with video or mirroring.
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status.|
