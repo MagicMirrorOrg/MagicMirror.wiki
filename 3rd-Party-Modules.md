@@ -461,10 +461,11 @@ The following modules are created by their respective authors.
 |[MMM-MusicOnDemand](https://github.com/ptrk95/MMM-MusicOnDemand) | Ptrk95 | Play music with deezer on a browser in the background.
 |[MMM-MyCalendar](https://github.com/jclarke0000/MMM-MyCalendar) |Jeff Clarke |Same functionality as the default Calendar app but different display formatting.|
 |[MMM-MyGarbage](https://github.com/htilburgs/MMM-MyGarbage) |HTilburgs |Displays your Custom Garbage Calendar.|
-|[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |framboise-pi |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more.|
+|[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi] (https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more.|
 |[MMM-MyWastePickup](https://github.com/jclarke0000/MMM-MyWastePickup) |Jeff Clarke |Displays your schedule for Toronto curb-side waste collection.|
 |[MMM-MysqlQuery](https://github.com/ralberth/MMM-MysqlQuery) |ralberth |Run a SQL SELECT against a MySQL database and display the results in an HTML table.|
 |[MMM-MyStudyLife](https://github.com/ethanpartida/MMM-MyStudyLife) |Ethan Partida |Displays upcoming classes, tasks and exams from the [My Study Life](https://www.mystudylife.com/) app and website.|
+|[MMM-MyWordsRandomed](https://github.com/framboise-pi/MMM-MyWordsRandomed) |[framboise-pi] (https://github.com/framboise-pi)|Display sentences built with randomed words.|
 |[MMM-NearCompliments](https://github.com/semox/MMM-NearCompliments) |semox |Uses HC-SR04 sensors to measure distance and display compliments if USER_PRESENCE is detected by MMM-PIR-Sensor and user is near the magic mirror.|
 |[MMM-Nest-Cameras](https://github.com/michael5r/mmm-nest-cameras) |[michael5r](https://github.com/michael5r) |Displays your [Nest](https://www.nest.com) cameras on your Magic Mirror and gives you the option to show either live streams or constantly-updated snapshots.|
 |[MMM-Nest-Status](https://github.com/michael5r/mmm-nest-status) |[michael5r](https://github.com/michael5r) |Displays both your [Nest](https://www.nest.com) thermostats and protect smoke detectors on your Magic Mirror. Supports multiple designs & sizes.|
