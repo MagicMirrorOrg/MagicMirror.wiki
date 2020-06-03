@@ -599,6 +599,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-rbtv-sendeplan](https://github.com/juliankern/MMM-rbtv-sendeplan)| [juliankern](https://github.com/juliankern) | Displays the live timetable of the German pop culture TV/Streaming channel RocketBeansTV |
 |[MMM-ConcertsCalendar](https://github.com/muilpp/MM-concert-calendar)|Marc Pratllusà|Shows concerts around you of the bands you listen to the most|
 |[on-this-day](https://github.com/elliefairholm/on-this-day)|elliefairholm|Make mirrors great again (?): a daily historical fact.|
 |[MMM-PoemOfTheDay](https://github.com/Steven-Gassert/MMM-PoemOfTheDay)|Steven Gassert|Display a poem of the day, in the language(s) of your choice|
