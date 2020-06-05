@@ -669,6 +669,7 @@ The following modules are created by their respective authors.
 |[MMM-ISS-Live](https://github.com/mykle1/MMM-ISS-Live) |Mykle1 |Displays live video from the International Space Station on your MagicMirror.|
 |[MMM-ISS](https://github.com/mykle1/MMM-ISS) |Mykle1 |Know when the International Space Station is visible from your location. Can be seen with the naked eye.|
 |[MMM-SpaceX](https://github.com/koxm/MMM-SpaceX) |koxm |Show the previous and upcoming launches of SpaceX rockets.|
+|[MMM-SpaceLaunchNow](https://github.com/koxm/MMM-SpaceLaunchNow) |koxm |Show the previous and upcoming launches of any rocket, bases on SpaceLaunchNow API.|
 |[MMM-ITCH-IO](https://github.com/Xanthus1/MMM-ITCH-IO)|[Xanthus1](https://github.com/Xanthus1)|Displays recently featured and highly rated free games from https://itch.io .|
 |[MMM-ImageFileWatcher](https://github.com/basknol/MMM-ImageFileWatcher) |basknol |Displays an image for a period of time when added/uploaded to a directory.|
 |[MMM-ImageSlideshow](https://github.com/AdamMoses-GitHub/MMM-ImageSlideshow) |AdamMoses-GitHub |Displays images one-at-a-time from local folders.|
