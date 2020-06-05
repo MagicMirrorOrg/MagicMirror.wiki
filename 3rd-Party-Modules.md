@@ -37,19 +37,21 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-:|:-|
-|[mmpm](https://github.com/Bee-Mar/mmpm) |Bee-Mar |The unofficial MagicMirror 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror modules.|
-|[MMM-Button](https://github.com/ptrbld/MMM-Button) |PtrBld |Use a button to hide or show different modules via a broadcast message.|
-|[MMM-Buttons](https://github.com/Jopyth/MMM-Buttons) |Jopyth |More complicated, but also more powerful: multiple buttons, configurable notifications, different actions on short and long press.|
-|[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) | werthdavid | A module that flickers the whole screen to prevent a burn-in effect on your display. |
+|[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template) |MichMich |Module to help developers to start building their own modules for the MagicMirror.|
+|[mmpm](https://github.com/Bee-Mar/mmpm) |[Bee-Mar](https://github.com/Bee-Mar) |The unofficial MagicMirror 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror modules.|
+|[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) | [werthdavid](https://github.com/werthdavid) | A module that flickers the whole screen to prevent a burn-in effect on your display. |
+|[MMM-Button](https://github.com/ptrbld/MMM-Button) |[PtrBld](https://github.com/ptrbld) |Use a button to hide or show different modules via a broadcast message.|
+|[MMM-Buttons](https://github.com/Jopyth/MMM-Buttons) |[Jopyth](https://github.com/Jopyth) |More complicated, but also more powerful: multiple buttons, configurable notifications, different actions on short and long press.|
+|[MMM-Carousel](https://github.com/barnabycolby/MMM-Carousel) |[barnabycolby](https://github.com/barnabycolby) |Rotate modules, to save space on screen.|
 |[MMM-Carousel w/ Navigation](https://github.com/shbatm/MMM-Carousel) |barnabycolby & shbatm |Fork of MMM-Carousel with page indicators and navigation buttons.|
-|[MMM-Carousel](https://github.com/barnabycolby/MMM-Carousel) |barnabycolby |Rotate modules, to save space on screen.
-|[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status for MagicMirror<sup>2</sup>||
+|[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status for MagicMirror<sup>2</sup>|
 |[MMM-Dynamic-Modules](https://github.com/Toreke/MMM-Dynamic-Modules.git)|Toreke|Change positions of modules.|
-|[MMM-Glance](https://github.com/eouia/MMM-Glance) |eouia |Show specific module(s) and hide others for a some time by notification or command. |
-|[MMM-GroveGestures](https://github.com/eouia/MMM-GroveGestures) |eouia |detecting 3D gesture with GroveGesture Sensor(PAJ7620u2)|
 |[MMM-Flick-Gestures](https://github.com/jancalve/MMM-flick-gestures) |jancalve |detecting 3D gesture with GestIC Sensor(MGC3130)|
 |[MMM-Gestures](https://github.com/thobach/MMM-Gestures) |thobach |allows gesture control of compliments (only show when stepping in front of mirror), newsfeed (wave left / right, up for full-screen) and pages with two types of infrared sensors. Gestures can be up, down, left, right, far and close movements of the hand in front of a gesture sensor (APDS-9960) and present and away gestures in front of an IR distance sensor (GP2Y0A21YK) |
+|[MMM-Glance](https://github.com/eouia/MMM-Glance) |eouia |Show specific module(s) and hide others for a some time by notification or command. |
+|[MMM-GroveGestures](https://github.com/eouia/MMM-GroveGestures) |eouia |detecting 3D gesture with GroveGesture Sensor(PAJ7620u2)|
 |[mm-hide-all](https://github.com/masters1222/mm-hide-all) |masters1222 |Hide all modules on your screen.|
+|[MMM-HTMLSnippet](https://github.com/ulrichwisser/MMM-HTMLSnippet)|ulrichwisser|Module to include arbitrary HTML snippets in an iframe (script tags work).|
 |[MMM-JokeAPI](https://github.com/Kreshnik/MMM-JokeAPI) |[Kreshnik](https://github.com/Kreshnik) | Module that shows jokes from the JokeAPI.|
 |[MMM-Logging](https://github.com/shbatm/MMM-Logging) |shbatm |More details and customization for MM's Node.js console logs. |
 |[MMM-ModuleScheduler](https://github.com/ianperrin/MMM-ModuleScheduler) |ianperrin |Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules.|
@@ -67,28 +69,24 @@ The following modules are created by their respective authors.
 |[MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control) |Jopyth |Cleanly shutdown (or reboot) your mirror, edit which modules are shown on your mirror and turn your monitor off and on from a simple website, i.e. from your smartphone.|
 |[MMM-SendNotificationButton](https://github.com/ralberth/MMM-SendNotificationButton) |ralberth |Web form to send arbitrary messages via `this.sendNotification()`|
 |[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar; OttoJuba |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages|
+|[MMM-SmartTouch](https://github.com/EbenKouao/MMM-SmartTouch)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to transform your MagicMirror into a touchscreen interactive experience. This includes hiding all modules (Standby Mode) and Side Menu Option to shutdown your mirror via MagicMirror UI.|
 |[MMM-Tabulator](https://github.com/E3V3A/MMM-Tabulator) | [E:V:A](https://github.com/E3V3A/) | A Demo module for using [Tabulator](http://tabulator.info/) to directly parse JSON/XML into MM DHTML tables. |
 |[MMM-ViewNotifications](https://github.com/glitch452/MMM-ViewNotifications)|glitch452|Display a list of notifications that have been broadcast to all the modules.|
-|[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template) |MichMich |Module to help developers to start building their own modules for the MagicMirror.|
-|[MMM-HTMLSnippet](https://github.com/ulrichwisser/MMM-HTMLSnippet)|ulrichwisser|Module to include arbitrary HTML snippets in an iframe (script tags work).|
-|[MMM-SmartTouch](https://github.com/EbenKouao/MMM-SmartTouch)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to transform your MagicMirror into a touchscreen interactive experience. This includes hiding all modules (Standby Mode) and Side Menu Option to shutdown your mirror via MagicMirror UI.|
-
-
 
 ### Finance
 
 |Title|Author|Description|
 |:-|:-|:-|
 |[MMM-AVStock](https://github.com/eouia/MMM-AVStock) |eouia |MagicMirror module for displaying stock price with Alphavantage API.|
-|[MMM-CoinMarketCap](https://github.com/glitch452/MMM-CoinMarketCap)|glitch452|Display cryptocurrency information from the Coin Market Cap website.  Ticker Price, Logos, Sparkline Graphs, etc... |
+|[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price.|
+|[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio|
 |[MMM-Coinbase](https://github.com/mlbonniec/MMM-Coinbase)|[mlbonniec](https://github.com/mlbonniec/)|Display your Bitcoin Coinbase balance on your MagicMirror.|
+|[MMM-CoinMarketCap](https://github.com/glitch452/MMM-CoinMarketCap)|glitch452|Display cryptocurrency information from the Coin Market Cap website.  Ticker Price, Logos, Sparkline Graphs, etc... |
+|[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time.|
+|[MMM-ethereum](https://github.com/Deathrid3r747/MMM-ethereum) |Deathrid3r747 |Display ticker with ethereum USD price|
 |[MMM-LICE](https://github.com/mykle1/MMM-LICE) |Mykle1 |Live International Currency Exchange|
 |[MMM-SingleStock](https://github.com/balassy/MMM-SingleStock) |[balassy](https://github.com/balassy)|Displays the stock price of a single company without any fancy animation.|
 |[MMM-Stock](https://github.com/hakanmhmd/MMM-Stock) |hakanmhmd |Displays current stock prices of companies using YAHHO FINANCE API...|
-|[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price.|
-|[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio|
-|[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time.|
-|[MMM-ethereum](https://github.com/Deathrid3r747/MMM-ethereum) |Deathrid3r747 |Display ticker with ethereum USD price|
 |[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker.|
 
 ### News / Religion / Information
