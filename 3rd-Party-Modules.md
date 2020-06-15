@@ -595,7 +595,7 @@ The following modules are created by their respective authors.
 |[MMM-BluetoothDevices](https://github.com/timodejong95/MMM-BluetoothDevices) | [timodejong95](https://github.com/timodejong95) | Connecting Bluetooth devices, currently only Oral-B toothbrushes |
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) | MJØD | Use the keyboard to open and close a popupwindow in the magicmirror. Like lets say using the "q" key will open a popupwindow on magicmirror's webpage. Using the iFrame to display web content|
 |[MMM-PiTemp](https://github.com/ckoutavas/MMM-PiTemp) | ckoutavas | MMM-PiTemp works in conjunction with MagicMirror2 and tells you the temperature of your raspberry pi's CPU. If the temperature is ever greater than 85 degrees then the pi shuts down.|
-
+|[MMM-DateCounter](https://github.com/alltopafi/MMM-DateCounter) | alltopafi | A module that can show either the time remaining to an event, or the time since an event. This module also supports having a supporting image. |
 ### Entertainment / Misc
 
 |Title|Author|Description|
