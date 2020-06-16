@@ -783,3 +783,4 @@ The following modules are created by their respective authors.
 |[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip| Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie| Displays last reading from your Dexcom G6 via the share API |
 |[MMM-COVID19](https://github.com/bibaldo/MMM-COVID19) |bibaldo| Keep track of Corona Virus (COVID-19) cases via rapidapi API |
+|[MMM-Pregnancy](https://github.com/bibaldo/MMM-Pregnancy) |bibaldo| Allows you to get instant info of your developing pregnancy |
