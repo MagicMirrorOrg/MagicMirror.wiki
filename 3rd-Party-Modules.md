@@ -72,6 +72,7 @@ The following modules are created by their respective authors.
 |[MMM-SmartTouch](https://github.com/EbenKouao/MMM-SmartTouch)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to transform your MagicMirror into a touchscreen interactive experience. This includes hiding all modules (Standby Mode) and Side Menu Option to shutdown your mirror via MagicMirror UI.|
 |[MMM-Tabulator](https://github.com/E3V3A/MMM-Tabulator) | [E:V:A](https://github.com/E3V3A/) | A Demo module for using [Tabulator](http://tabulator.info/) to directly parse JSON/XML into MM DHTML tables. |
 |[MMM-ViewNotifications](https://github.com/glitch452/MMM-ViewNotifications)|glitch452|Display a list of notifications that have been broadcast to all the modules.|
+|[MMM-MagicMover](https://github.com/Lavve/MMM-MagicMover)|Lavve|Prevent screen burn-in on your MagicMirror²|
 
 ### Finance
 
