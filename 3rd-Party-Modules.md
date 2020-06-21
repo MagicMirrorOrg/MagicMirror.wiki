@@ -376,7 +376,6 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly/) |KirAsh4 |Display a compact monthly calendar view.|
 |[camera](https://github.com/alexyak/camera) |alexyak |Display a webcamera video feed.|
 |[email-mirror](https://github.com/ronny3050/email-mirror) |ronny3050 |Display incoming emails.|
