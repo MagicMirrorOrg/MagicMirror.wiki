@@ -315,6 +315,7 @@ The following modules are created by their respective authors.
 |[MMM-MoonPhase](https://github.com/NolanKingdon/MMM-MoonPhase)| Nolan Kingdon | Presents the real-time moon phase | 
 |[MMM-MyDutchWeather](https://github.com/htilburgs/MMM-MyDutchWeather) |HTilburgs | Displays local Dutch weather from the KNMI 10-minutes netwerk|
 |[MMM-MyWeather](https://github.com/martinkooij/MMM-MyWeather) |Jeff Clarke / Martin Kooij |Fork of MMM-WunderGround, with a few more display options and slightly different formatting. Updated under the hood to use weatherbit API, Wunderground free API is discontinued.|
+|[MMM-NL-rain-intensity](https://github.com/thekampany/MMM-NL-rain-intensity)|theKampany|Do I need an umbrella when i go out, or shall i take my chances? Shows rainintensity for a location in the Netherlands in the next hour.|
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |Cowboysdude |Different providers for users to choose from.  Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.|
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Display of weather with a variety of config options and providers.  Shows current plus 3 day forecast|
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data on your MagicMirror.|
@@ -685,6 +686,7 @@ The following modules are created by their respective authors.
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn | MagicMirror Module - This module displays the current Jewish date. |
 |[MMM-KudaGo](https://github.com/polarbearjngl/MMM-KudaGo) |polarbearjngl | Can show upcoming events (concerts, theater plays, exhibitions and etc.), that collected from [KudaGo](https://kudago.com/). |
 |[MMM-Launch](https://github.com/mykle1/MMM-Launch) |Mykle1 |Ever wonder just how often mankind is launching things into space? Once a year? Twice? WRONG! On a daily basis. Often, several times a day! Don’t believe it? Neither did I.|
+|[MMM-learnlanguage](https://github.com/thekampany/MMM-learnlanguage) |theKampany |Learn a (new foreign language) word every time you look in the mirror.|
 |[MMM-Lottery](https://github.com/mykle1/MMM-Lottery) |Mykle1 |A MagicMirror module that gives you truly random lottery numbers, coinciding with many International lotteries.|
 |[MMM-LunarDate](https://github.com/eouia/MMM-LunarDate) |eouia | MagicMirror Module - Lunar date of today (Chinese Zodiac) |
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot!|
