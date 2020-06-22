@@ -110,6 +110,7 @@ The following modules are created by their respective authors.
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules.|
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules.|
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets.|
+|[MMM-IPT](https://github.com/uok825/MMM-IPT) |uok825 |Displays Islamic Prayer Times for the place you want.|
 
 ### Transport / Travel
 
