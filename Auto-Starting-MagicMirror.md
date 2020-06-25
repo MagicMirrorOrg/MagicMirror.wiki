@@ -24,7 +24,7 @@ nano mm.sh
 ````
 Add the following lines:
 ````shell
-cd ~/MagicMirror
+cd ./MagicMirror
 DISPLAY=:0 npm start
 ````
 Save and close, using the commands `CTRL-O` and `CTRL-X`.
