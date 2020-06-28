@@ -600,6 +600,7 @@ The following modules are created by their respective authors.
 |[MMM-ncdeck](https://github.com/motey/MMM_ncdeck) | motey | Viewer for Nextcloud Deck app decks |
 |[MMM-swatch](https://github.com/hangorazvan/MMM-swatch) | hangorazvan | Simple Swatch .beat Internet Time MM2 module |
 |[MMM-video](https://github.com/hangorazvan/MMM-video) | hangorazvan | HTML5 video module |
+|[MMM-SE-Reputation](https://github.com/ChielChiel/MMM-SE-Reputation) | [ChielChiel](https://github.com/ChielChiel) | See your reputation of a StackExchange site on your MagicMirror (like stackoverlow) |
 
 ### Entertainment / Misc
 
