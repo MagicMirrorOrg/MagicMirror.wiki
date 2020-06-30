@@ -321,7 +321,6 @@ The following modules are created by their respective authors.
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Display of weather with a variety of config options and providers.  Shows current plus 3 day forecast|
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data on your MagicMirror.|
 |[MMM-OpenmapWeather](https://github.com/sathyarajv/MMM-OpenmapWeather) |SathyarajV | Display current weather as image based on the Openmap Weather API data with different formatting.| 
-|[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode|
 |[MMM-pollen](https://github.com/devduisburg/MMM-pollen) |devduisburg |Display 2 day pollen forecast based on DWD geoserver data|
 |[MMM-RBB-Weather](https://github.com/nkl-kst/MMM-RBB-Weather) |[nkl-kst](https://github.com/nkl-kst)|Display RBB weather data|
 |[MMM-RainFc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar|
@@ -363,7 +362,7 @@ The following modules are created by their respective authors.
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |A module that displays the driver standings from the current Formula 1 season.|
 |[MMM-Liquipedia-Dota2](https://github.com/buxxi/MMM-Liquipedia-Dota2) |buxxi |Displays current and upcoming pro matches in Dota2.|
 |[MMM-MyScoreboard](https://github.com/jclarke0000/MMM-MyScoreboard) |jclarke000 |Module for MagicMirror to display today's scores for your favourite teams across multiple sports.
-|[MMM-MyStandings](https://github.com/vincep5/MMM-MyStandings) |vincep5 |Display ESPN standings for the big 4 US sports
+|[MMM-MyStandings](https://github.com/vincep5/MMM-MyStandings) |vincep5 |Display ESPN standings for major US Sports and international soccer leagues
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control).|
 |[MMM-NHL](https://github.com/fewieden/MMM-NHL) |fewieden |Display scores of National Hockey League.|
 |[MMM-Olympia](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |A module that displays the medals for the current summer olympics.|
