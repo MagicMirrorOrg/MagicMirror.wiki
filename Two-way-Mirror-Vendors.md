@@ -14,10 +14,11 @@ There are no guarantees to their legibility, and if you have any complaint about
 |:----------- |:------------ |:------- |:-------- |
 | [MS Glass / GlassKote](http://www.glasskote.com/) | yes | Australia (Victoria only) | 2 week turnaround, pickup only |
 
-### Region: `Asia`
+### Region: `Asia` 
 
 | Vendor Name | Custom Size? | Country | Comments |
 |:----------- |:------------ |:------- |:-------- |
+| illegal | no | Thailand | 2-way mirror is illegal here. We're experimenting. |
 
 ### Region: `Europe`
 
