@@ -111,6 +111,7 @@ The following modules are created by their respective authors.
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules.|
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets.|
 |[MMM-IPT](https://github.com/uok825/MMM-IPT) |uok825 |Displays Islamic Prayer Times for the place you want.|
+|[MMM-Zmanim](https://github.com/jseidman95/MMM-Zmanim) |jseidman95 |Displays daily Jewish calendar information.|
 
 ### Transport / Travel
 
