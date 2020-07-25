@@ -606,6 +606,7 @@ The following modules are created by their respective authors.
 |[MMM-swatch](https://github.com/hangorazvan/MMM-swatch) | hangorazvan | Simple Swatch .beat Internet Time MM2 module |
 |[MMM-video](https://github.com/hangorazvan/MMM-video) | hangorazvan | HTML5 video module |
 |[MMM-SE-Reputation](https://github.com/ChielChiel/MMM-SE-Reputation) | [ChielChiel](https://github.com/ChielChiel) | See your reputation of a StackExchange site on your MagicMirror (like stackoverlow) |
+|[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) | [eric-h-st](https://github.com/eric-h-st/) | Ambient brightness detection and Auto-Brightness of the mirror modules accordingly |
 
 ### Entertainment / Misc
 
