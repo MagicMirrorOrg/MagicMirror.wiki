@@ -1,9 +1,9 @@
 # Introduction
 That MagicMirror core has the ability to send notifications to modules. Or even better: the modules have the possibility to send notifications to other modules. This page tries to create a central overview of 
 
-Additional technical information on the notifications can be found in the [modules README](https://github.com/MichMich/MagicMirror/blob/master/modules/README.md):
-- [notificationReceived](https://github.com/MichMich/MagicMirror/tree/master/modules#notificationreceivednotification-payload-sender)
-- [sendNotification](https://github.com/MichMich/MagicMirror/tree/master/modules#thissendnotificationnotification-payload)
+Additional technical information on the notifications can be found in the [modules documentation](https://docs.magicmirror.builders/development/introduction.html#general-advice):
+- [notificationReceived](https://docs.magicmirror.builders/development/core-module-file.html#subclassable-module-methods)
+- [sendNotification](https://docs.magicmirror.builders/development/core-module-file.html#module-instance-methods)
 
 # System notifications
 The system sends three notifications when starting up. These notifications could come in handy!
