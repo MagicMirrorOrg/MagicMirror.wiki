@@ -381,6 +381,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-Worldclock](https://github.com/BKeyport/MMM-Worldclock/) |[BKeyport](https://github.com/BKeyport) & eouia | Fully supported version of worldclock |
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly/) |KirAsh4 |Display a compact monthly calendar view.|
 |[camera](https://github.com/alexyak/camera) |alexyak |Display a webcamera video feed.|
 |[email-mirror](https://github.com/ronny3050/email-mirror) |ronny3050 |Display incoming emails.|
