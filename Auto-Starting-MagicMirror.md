@@ -96,7 +96,7 @@ ExecStart=/usr/bin/node serveronly
 [Install]
 WantedBy=multi-user.target
 ```
-### Start MM with systemctl
+### Control MM with systemctl
 Now try starting MM with the commands below.  If start is successful work, use the 'enable' command below to automatically start when MM fails or is rebooted.  If MM does not start, use the "status" command below to see most recent errors.
 
 Note: For any of the below commands 'magicmirror.service` can be replaced with `magicmirror` as systemd will automatically look for `*.service`
