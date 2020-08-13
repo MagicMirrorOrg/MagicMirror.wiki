@@ -356,8 +356,8 @@ The following modules are created by their respective authors.
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](http://yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.|
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](http://yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.|
 |[MMM-yrWeather](https://github.com/wkra/MMM-yrWeather)| wkra | Display weather based on www.yr.no| 
-|[MMM-hourlyforecast](https://github.com/MatthiPi/MMM-DefaultWeatherAnimated) | hangorazvan | Modified weatherforecast including snow amount only for winter mounths |
-|[MMM-DefaultWeatherAnimated](https://github.com/hangorazvan/MMM-hourlyforecast) | MatthiPi | Adds animated icons and changes layout of default weather plugin |
+|[MMM-hourlyforecast](https://github.com/hangorazvan/MMM-hourlyforecast) | hangorazvan | Modified weatherforecast including snow amount only for winter mounths |
+|[MMM-DefaultWeatherAnimated](https://github.com/MatthiPi/MMM-DefaultWeatherAnimated) | MatthiPi | Adds animated icons and changes layout of default weather plugin |
 
 ### Sports
 
