@@ -67,3 +67,61 @@ pm2 logs mm
 ````shell
 pm2 show mm
 ````
+
+## Using systemd/systemctl
+Note: Systemctl is a control interface for systemd, a powerful service manager often found in full Linux systems.  This approach is most like only applicable for those using the "server only" setup running on a linux server.
+
+### Create service file
+To start, you'll need to create a config file via your editor of choice (nano used in these examples):
+```
+sudo nano /etc/systemd/system/magicmirror.service
+```
+Place the below text into your new file, modify as needed (see notes below) then save & exit.
+Notes:
+The example assumes your Magic Mirror is installed in the "WorkingDirectory" of "/home/server/MagicMirror/" and your node install is located at "/usr/bin/node" (run `which node` if you're unsure where to find node) this means your full manual start command would be "/usr/bin/node /home/server/MagicMirror/serveronly".  While you almost certainly don't type this all out when you run manually, systemctl requires full paths.  This example also assumes you have an existing Linux user of "server", but any user will do.  "root" will certainly work but has the potential to do more damage, so you should avoid it if possible.
+```
+[Unit]
+Description=Magic Mirror
+After=network.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=1
+User=server
+WorkingDirectory=/home/server/MagicMirror/
+ExecStart=/usr/bin/node serveronly
+
+[Install]
+WantedBy=multi-user.target
+```
+### Start MM with systemctl
+Now try starting MM with the commands below.  If start is successful work, use the 'enable' command below to automatically start when MM fails or is rebooted.  If MM does not start, use the "status" command below to see most recent errors.
+
+Note: For any of the below commands 'magicmirror.service` can be replaced with `magicmirror` as systemd will automatically look for `*.service`
+
+#### Start MM with systemctl
+```
+sudo systemctl start magicmirror.service
+```
+
+#### Stop MM with systemctl
+```
+sudo systemctl stop magicmirror.service
+```
+
+#### To check the status of Magic Mirror
+```
+sudo systemctl status magicmirror.service
+```
+#### Allow autostart Magic Mirror on boot
+Note: does not start immediately, need to run start command or reboot
+```
+sudo systemctl enable magicmirror.service
+```
+
+#### Disable autostart of Magic Mirror
+```
+sudo systemctl disable magicmirror.service
+```
