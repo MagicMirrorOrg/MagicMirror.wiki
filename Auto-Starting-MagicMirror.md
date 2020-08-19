@@ -125,3 +125,39 @@ sudo systemctl enable magicmirror.service
 ```
 sudo systemctl disable magicmirror.service
 ```
+
+### Autostart browser for server mode
+
+Create file `/home/server/.config/lxsession/LXDE-pi/autostart` with the following contents:
+
+```
+@lxpanel --profile LXDE-pi
+@pcmanfm --desktop --profile LXDE-pi
+@xscreensaver -no-splash
+@point-rpi
+@sh /home/server/bin/start-chromium.sh
+```
+
+Create file `/home/server/bin/start-chromium.sh` with the following contents:
+
+```
+#!/bin/sh
+
+set -e
+
+CHROMIUM_TEMP=~/tmp/chromium
+rm -Rf ~/.config/chromium/
+rm -Rf $CHROMIUM_TEMP
+mkdir -p $CHROMIUM_TEMP
+
+chromium-browser \
+        --disable \
+        --disable-translate \
+        --disable-infobars \
+        --disable-suggestions-service \
+        --disable-save-password-bubble \
+        --disk-cache-dir=$CHROMIUM_TEMP/cache/ \
+        --user-data-dir=$CHROMIUM_TEMP/user_data/ \
+        --start-maximized \
+        --kiosk http://localhost:8080 &
+```
