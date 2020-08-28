@@ -188,7 +188,7 @@ The following modules are created by their respective authors.
 |[MMM-nyc-transit](https://github.com/elaniobro/MMM-nyc-transit)|[Elaniobro](https://github.com/elaniobro)| Real-time MTA subway countdown clock for stations you choose. Configurable for marquee and or list view|
 |[MMM-oebb-station-board](https://github.com/mscharl/MMM-oebb-station-board)| Michael Scharl |Shows trains and other public transports for a configured ÖBB-Station.|
 |[MMM-OneBusAway](https://github.com/jugler/MMM-OneBusAway) |Jesus Silva |Shows ETA for buses for a given stop using OneBusAway API|
-|[MMM-OpelStatuses](https://github.com/santanachia/MMM-OpelStatuses) |Santanachia |Shows current production satatus of your Opel/Vauxhall|
+|[MMM-OpelStatuses](https://github.com/santanachia/MMM-OpelStatuses) |Santanachia |Shows current production status of your Opel/Vauxhall|
 |[MMM-OsloCityBike](https://github.com/TobbenTM/MMM-OsloCityBike) |TobbenTM |Shows nearby CityBike stations in Oslo, and the number of bikes available at each.|
 |[MMM-PasadenaTransit](https://github.com/pbuabthong/MMM-PasadenaTransit) |[pbuabthong](https://github.com/pbuabthong/) |Shows real-time departures for Pasadena Transit.|
 |[MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG) |da4throux |Time to the next buses, metros, rers & tramways for Paris Network (RATP), along with: the traffic status for selected lines, the risk of rain in the next hour, autolib and velib stations status.|
