@@ -800,6 +800,7 @@ The following modules are created by their respective authors.
 |[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, lights based on an individual's face profile being recognised.|
 |[MMM-SimpleText](https://github.com/SaltyRiver/MMM-SimpleText) |SaltyRiver|Simple and plain text module with some minor formatting options. |
 |[MMM-Faceit](https://github.com/BastijnKostense/MMM-Faceit) |[BastijnKostense](https://github.com/BastijnKostense)|Simple module for displaying some basic FACEIT information for CS:GO players. |
+|[MMM-Cronixie](https://github.com/timophey/MMM-Cronixie) | [timophey](https://github.com/timophey) | Virtual model of physical Cronixie (Led Nixie) clock
 
 ### Health
 
