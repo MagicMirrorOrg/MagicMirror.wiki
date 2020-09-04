@@ -612,7 +612,7 @@ The following modules are created by their respective authors.
 |[MMM-ncdeck](https://github.com/motey/MMM_ncdeck) | motey | Viewer for Nextcloud Deck app decks |
 |[MMM-swatch](https://github.com/hangorazvan/MMM-swatch) | hangorazvan | Simple Swatch .beat Internet Time MM2 module |
 |[MMM-yframe](https://github.com/hangorazvan/yframe) | hangorazvan | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
-|[MMM-SE-Reputation](https://github.com/ChielChiel/MMM-SE-Reputation) | [ChielChiel](https://github.com/ChielChiel) | See your reputation of a StackExchange site on your MagicMirror (like stackoverlow) |
+|[MMM-SE-Reputation](https://github.com/ChielChiel/MMM-SE-Reputation) | [ChielChiel](https://github.com/ChielChiel) | See your reputation of a StackExchange site (such as StackOverflow) on your MagicMirror |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) | [eric-h-st](https://github.com/eric-h-st/) | Ambient brightness detection and Auto-Brightness of the mirror modules accordingly |
 |[MMM-jitsi](https://github.com/nomis6432/MMM-jitsi) | [nomis6432](https://github.com/nomis6432) | Jitsi meet IFrame integration |
 |[MMM-flicio](https://github.com/nomis6432/MMM-flicio) | [nomis6432](https://github.com/nomis6432) | send notifications to other modules with flic.io buttons. |
