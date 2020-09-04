@@ -99,7 +99,8 @@ The following modules are created by their respective authors.
 |[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse.git) |Arthur Garza |A module that displays the verse of the day from www.biblegateway.com.|
 |[MMM-DailyBuddismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham|A Magic Mirror module that displays a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home".|
 |[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |A module that displays the verse of the day from [DailyPower](https://dailypower.oemel09.de)|
-|[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter)|rehne|Displays the tree counter from [Ecosia](https://ecosia.org/)|
+|[MMM-Ecosia-Tree-Counter](https://github.com/Defjam121/MMM-Ethos)|Defjam121|Displays the rig infos from [Ethos API](http://ethosdistro.com/)|
+|[MMM-Ethos](https://github.com/rehne/MMM-Ecosia-Tree-Counter)|rehne|Displays the tree counter from [Ecosia](https://ecosia.org/)|
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London.|
 |[MMM-GoogleFit](https://github.com/amcolash/MMM-GoogleFit) |amcolash |Display google fit daily step count and weights.|
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version).|
