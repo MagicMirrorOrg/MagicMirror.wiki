@@ -631,7 +631,7 @@ The following modules are created by their respective authors.
 |[Daily Pokemon](https://github.com/NolanKingdon/MMM-DailyPokemon)|Nolan Kingdon|Displays a random Pokemon, it's type, and stats daily.|
 |[DailyXKCD](https://github.com/Blastitt/DailyXKCD) |Blastitt |Displays the daily XKCD web comic.|
 |[German Word Clock ](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth | Displays a Word Clock written in German.|
-|[Text Clock](https://github.com/ngnijland/MMM-text-clock) |ngnijland |A clock which shows the time as text.|
+|[Text Clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text.|
 |[MMM-ATM](https://github.com/mykle1/MMM-ATM) |Mykle1 |Another Trivia Module? Really?.|
 |[MMM-AoC](https://github.com/JonasTriki/MMM-AoC)| [JonasTriki](https://github.com/JonasTriki) | Displays a private leaderboard in Advent of Code |
 |[MMM-ApexLegends](https://github.com/retroflex/MMM-ApexLegends) |retroflex|Shows stats (level, kills and global rank) for players of Apex Legends.|
@@ -764,6 +764,7 @@ The following modules are created by their respective authors.
 |[MMM-Trakt](https://github.com/Kiina/MMM-trakt) |Kiina | A module to display your upcoming Shows from your [trakt.tv](https://trakt.tv) account.|
 |[MMM-TweetsByTimelineOrList](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList) |AdamMoses-GitHub |Displays tweets a few at a time from a user's home timeline or list.|
 |[MMM-TwitterTrendsByPlace](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace) |AdamMoses-GitHub |Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.|
+|[MMM-social-counter](https://github.com/ngnijland/MMM-social-counter) |[ngnijland](https://github.com/ngnijland) |Displays the follower count of a Twitter user of choice.|
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash)|Parnic|Display a random image from Unsplash categories.|
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |A module for playing video on your magic mirror from any device on the same network.|
 |[MMM-Volume](https://github.com/eouia/MMM-Volume) |eouia | Control volume of MagicMirror |
