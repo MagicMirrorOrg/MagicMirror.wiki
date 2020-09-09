@@ -101,7 +101,7 @@ The following modules are created by their respective authors.
 |[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |A module that displays the verse of the day from [DailyPower](https://dailypower.oemel09.de)|
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter)|rehne|Displays the tree counter from [Ecosia](https://ecosia.org/)|
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London.|
-|[MMM-Ethos](https://github.com/Defjam121/MMM-Ethos)|Defjam121|Displays the rig infos from [Ethos API](http://ethosdistro.com/)|
+|[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos)|Helpi90|Displays the rig infos from [Ethos API](http://ethosdistro.com/)|
 |[MMM-GoogleFit](https://github.com/amcolash/MMM-GoogleFit) |amcolash |Display google fit daily step count and weights.|
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version).|
 |[MMM-MataChuan](https://github.com/Hcreak/MMM-MataChuan) |Hcreak |Chinese online godfather NM$L Sun Xiaochuan |
@@ -139,7 +139,7 @@ The following modules are created by their respective authors.
 | [MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) | wkra | Real time tram departure from selected stop in Cracow (Poland). |
 |[MMM-CTA](https://github.com/NateDee/MMM-CTA)|[NateDee](https://github.com/NateDee)|Displays arrival times for the Chicago Transit Authority 'L' system buses and trains.| 
 |[MMM-CuandoLlega](https://github.com/bibaldo/MMM-CuandoLlega) | bibaldo | Real time bus information from Rosario, Santa Fe, Argentina |
-|[MMM-DBF](https://github.com/Defjam121/MMM-DBF) | Defjam121 | Module to display train arrivals/departures (unofficial frontend for db navigator) with details for Germany |
+|[MMM-DBF](https://github.com/Helpi90/MMM-DBF) | Helpi90 | Module to display train arrivals/departures (unofficial frontend for db navigator) with details for Germany |
 |[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.|
 |[MMM-DCMetroTimes](https://github.com/kyle-kelly/MMM-DCMetroTimes)|[Kyle Kelly](https://github.com/kyle-kelly)|A fork of [MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) (above) that also displays arrival times for buses.|
 |[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.|
