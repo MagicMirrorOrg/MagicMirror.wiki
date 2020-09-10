@@ -720,6 +720,7 @@ The following modules are created by their respective authors.
 |[MMM-MovieInfo](https://github.com/fewieden/MMM-MovieInfo) |fewieden |Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters.|
 |[MMM-MovieListings](https://github.com/Tueti/MMM-MovieListings) |Tueti|Displays the currently airing top movies in theaters around you.|
 |[MMM-MplayerRadio](https://github.com/Tom-Hirschberger/MMM-MplayerRadio) |Tom-Hirschberger|Play m3u radio streams. Controllable by touch and notification.|
+|[MMM-slamfm-playing-now](https://github.com/ngnijland/MMM-slamfm-playing-now) |[ngnijland](https://github.com/ngnijland) |Show what's currently playing now on the dutch radio station Slam!.|
 |[MMM-buxxi/MMM-MPRIS2-WebSocket](https://github.com/buxxi/MMM-MPRIS2-WebSocket) |buxxi | Displays current playing media on a remote machine with a MPRIS2 capable player.|
 |[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft)|[framboise-pi](https://github.com/framboise-pi)| Displays Minecraft server(s) informations.|
 |[MMM-MyTraktSeries](https://github.com/TheVieiraAkA/MMM-MyTraktSeries) |TheVieiraAkA| A module to display your show's watch progress in a private list in your [trakt.tv](https://trakt.tv) account.|
