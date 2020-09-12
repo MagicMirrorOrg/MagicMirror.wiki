@@ -805,6 +805,7 @@ The following modules are created by their respective authors.
 |[MMM-CountUP](https://github.com/bibaldo/MMM-CountUP) |bibaldo |Shows a progressive counter from a specific date. |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv)|jdonge|Instead of default compliments with classical poems,just supports Chinese.随机产生一句古诗词。|
 |[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, lights based on an individual's face profile being recognised.|
+|[MMM-Face-Multi-User-Recognition-SMAI](https://github.com/jimbydude/MMM-Face-Multi-User-Recognition-SMAI)|[jimbydude](https://github.com/jimbydude)|This is a fork of Ebens module above. This version can handle multi-user and uses MMM-Face-Reco-DNN to hide/show modules based on user logged in.|
 |[MMM-SimpleText](https://github.com/SaltyRiver/MMM-SimpleText) |SaltyRiver|Simple and plain text module with some minor formatting options. |
 |[MMM-Faceit](https://github.com/BastijnKostense/MMM-Faceit) |[BastijnKostense](https://github.com/BastijnKostense)|Simple module for displaying some basic FACEIT information for CS:GO players. |
 |[MMM-Cronixie](https://github.com/timophey/MMM-Cronixie) | [timophey](https://github.com/timophey) | Virtual model of physical Cronixie (Led Nixie) clock
