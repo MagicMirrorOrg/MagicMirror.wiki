@@ -713,6 +713,7 @@ The following modules are created by their respective authors.
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot!|
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions.|
 |[MMM-MP3Player](https://github.com/asimhsidd/MMM-MP3Player) |Asimsidd |A module for playing music from USB pen drive as soon as it is inserted.|
+|[MMM-MP3Player](https://github.com/x3mEr/MMM-MP3Player) |x3mEr |A MagicMirror² module for playing music from folder. It's a remade asimhsidd's MMM-MP3Player module.|
 |[MMM-MPD](https://github.com/timjong93/MMM-MPD) |timjong93 |Uses MPD to show the state and playlist of your music player. |
 |[MMM-Meniny](https://github.com/eouia/MMM-Meniny) |eouia |Display Slovak name of day. |
 |[MMM-MinecraftStatus](https://github.com/ralberth/MMM-MinecraftStatus) | ralberth | Player status of Minecraft server |
