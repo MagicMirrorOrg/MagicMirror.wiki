@@ -161,7 +161,6 @@ The following modules are created by their respective authors.
 |[MMM-HH-LocalTransport](https://github.com/georg90/MMM-HH-LocalTransport) |georg90 |Display local transport in Hamburg/Germany.|
 |[MMM-HK-KMB](https://github.com/winstonma/MMM-HK-KMB) |MMM-HK-KMB |Display the KMB Estimated Time of Arrival in Hong Kong.|
 |[MMM-HK-Transport](https://github.com/winstonma/MMM-HK-Transport) |MMM-HK-Transport |Display the transport info in Hong Kong.|
-|[MMM-Hive](https://github.com/flick116/MMM-Hive) |MMM-Hive |Displays Hive (British Gas) inside / outside temperature.|
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) | ZakarFin | Display departures for public transport in Helsinki region - Finland.|
 |[MMM-Ilevia-Lille](https://github.com/Jilano5/MMM-Ilevia-Lille) | Jilano5| time to the next buses, tramways from a list of stations / lines for Lille (Ilevia). |
 |[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) | [Adman](https://github.com/Adman) | Display real-time estimations for public transport stops in Bratislava, Slovakia |
@@ -455,6 +454,7 @@ The following modules are created by their respective authors.
 |[MMM-HabiticaStats](https://github.com/delightedCrow/MMM-HabiticaStats) | delightedCrow, ArrayOfFrost | Display your an overview of your [Habitica](https://habitica.com) player stats.|
 |[MMM-hass](https://github.com/aserramonner/MMM-HASS) | aserramonner | An alternate home-assistant integration.|
 |[MMM-HideAll](https://github.com/Snille/MMM-HideAll) | Snille |A fork of masters1222s module. Module to Hide Everything on Screen. I have added lot's of new features and consummations.|
+|[MMM-Hive](https://github.com/flick116/MMM-Hive) |flick116 |Displays Hive (British Gas) inside / outside temperature.|
 |[MMM-HomeAssistant](https://github.com/zuo000/MMM-HomeAssistant) | [zuo000](https://github.com/zuo000) | HomeAssistant frontend module using HA REST API, including Light, Switch, Sensor.|
 |[MMM-homeassistant-sensors](https://github.com/leinich/MMM-homeassistant-sensors) | leinich | Display information from Home Assistant using the home assistant REST API.|
 |[MMM-homeassistant-sensors](https://github.com/Snille/MMM-homeassistant-sensors) | Snille | Fork of leinich module. Many new features added. Display information from Home Assistant using the home assistant REST API.|
@@ -491,6 +491,7 @@ The following modules are created by their respective authors.
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo/) |thobach |Displays your Microsoft To Do tasks on your mirror.|
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/) | Snille | A module that adds touch buttons for showing/hiding other modules.|
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons)|
+|[MMM-qnapDownloadStation](https://github.com/flick116/MMM-Hive) |flick116 |Displays downloads from Download Station running on a QNAP NAS.|
 |[MMM-MQTT](https://github.com/ottopaulsen/MMM-MQTT) |ottopaulsen |A Magic Mirror Module that subscribes topics from MQTT message queues, and displays the payload values in a table, with configurable labels.|
 |[MMM-MQTTbind](https://github.com/janm84/MMM-MQTTbind) |Janm84 | A MagicMirror Module to subscribe to MQTT Topics and forward the payload (as it is) as notification and vice versa. Features QoS, Clean Session, Retained Messages and Shortcuts... |
 |[MMM-MQTT-Publisher](https://github.com/cybex-dev/MMM-MQTT-Publisher) |cybex-dev |MM Module that publishes notifications with any payload (messages, values, etc) sent via received by ```sendNotification()``` method to specified topics on MQTT Broker(s). |
