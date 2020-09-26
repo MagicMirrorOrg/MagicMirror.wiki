@@ -378,6 +378,7 @@ The following modules are created by their respective authors.
 |[MMM-NHL](https://github.com/fewieden/MMM-NHL) |fewieden |Display scores of National Hockey League.|
 |[MMM-Olympia](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |A module that displays the medals for the current summer olympics.|
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic winter games in Pyeongchang 2018.|
+|[MMM-PGA](https://github.com/mcl8on/MMM-PGA) |[mcl8on](https://github.com/mcl8on)|A module to show PGA tournaments scores.|
 |[MMM-SHL](https://github.com/bureus/MMM-SHL) |bureus |Display stands of Svenska Hockey Ligan (SHL).|
 |[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings.|
 |[MMM-SoccerLiveScore](https://github.com/LukeSkywalker92/MMM-SoccerLiveScore) |LukeSkywalker92 |A module that displays live scores of your favorite soccer leagues/competitions.|
