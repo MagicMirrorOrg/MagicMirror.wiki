@@ -392,7 +392,6 @@ The following modules are created by their respective authors.
 |[MMM-Worldclock](https://github.com/BKeyport/MMM-Worldclock/) |[BKeyport](https://github.com/BKeyport) & eouia | Fully supported version of worldclock |
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly/) |KirAsh4 |Display a compact monthly calendar view.|
 |[camera](https://github.com/alexyak/camera) |alexyak |Display a webcamera video feed.|
-|[email-mirror](https://github.com/ronny3050/email-mirror) |ronny3050 |Display incoming emails.|
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content to your MagicMirror. Seem to be abandoned.|
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) | MJØD | Use the keyboard to open and close a popupwindow in the magicmirror. Like lets say using the "q" key will open a popupwindow on magicmirror's webpage. Using the iFrame to display web content|
 |[motiondetector](https://github.com/alexyak/motiondetector) |alexyak |Camera based motion detector.|
