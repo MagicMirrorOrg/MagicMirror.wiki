@@ -430,6 +430,7 @@ The following modules are created by their respective authors.
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event.|
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
 |[MMM-CzechPost](https://github.com/RichieCZ/MMM-CzechPost) | RichieCZ | Display tracking information for parcels handled by Czech Post|
+|[MMM-Daikin](https://github.com/kymeyer/MMM-daikin)|[KyMeyer]|Displays information retreived from a Daikin Air Conditioner Unit|
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) | eouia | MagicMirror module for daily recurrent event alarms |
 |[MMM-DateCounter](https://github.com/alltopafi/MMM-DateCounter) | alltopafi | A module that can show either the time remaining to an event, or the time since an event. This module also supports having a supporting image. |
 |[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs)|mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com/) music collection.|
