@@ -465,8 +465,8 @@ The following modules are created by their respective authors.
 |[MMM-homeassistant-sensors](https://github.com/leinich/MMM-homeassistant-sensors) | leinich | Display information from Home Assistant using the home assistant REST API.|
 |[MMM-homeassistant-sensors](https://github.com/Snille/MMM-homeassistant-sensors) | Snille | Fork of leinich module. Many new features added. Display information from Home Assistant using the home assistant REST API.|
 |[MMM-HomeAutomationNotifications](https://github.com/john3300/MMM-HomeAutomationNotifications)|[john3300](https://github.com/john3300)|Displays notifications sent with a simple HTTP POST request.|
-|[MMM-HomeConnect](https://github.com/Sickboy78/MMM-Homematic)|[Sickboy78](https://github.com/Sickboy78/)|Shows values and warnings from HomeMatic smart home components and system variables as text and/or icons. Highly flexible and customizable design.|
 |[MMM-HomeConnect](https://github.com/djerik/MMM-HomeConnect)|[djerik](https://github.com/djerik/)|Shows status such as remaining program time of your Home Connect appliances.|
+|[MMM-Homematic](https://github.com/Sickboy78/MMM-Homematic)|[Sickboy78](https://github.com/Sickboy78/)|Shows values and warnings from HomeMatic smart home components and system variables as text and/or icons. Highly flexible and customizable design.|
 |[MMM-Homematic-Rooms](https://github.com/JFWenisch/MMM-Homematic-Rooms)|[JFWenisch](https://github.com/JFWenisch/)|Requests device information from the HomeMatic CCU and displays them grouped by the assigned room.|
 |[MMM-Homematic-Thermostats](https://github.com/spitzlbergerj/MMM-Homematic-Thermostats)|[spitzlbergerj](https://github.com/spitzlbergerj)|Shows values from HomeMatic smart home radiator and wall thermostats.|
 |[MMM-Hover](https://github.com/dancj/MMM-Hover) |dancj |Connects to HoverLabs hover gesture detector and can raise notifications on swipes and taps|
