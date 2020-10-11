@@ -459,11 +459,11 @@ The following modules are created by their respective authors.
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response.|
 |[MMM-HabiticaStats](https://github.com/delightedCrow/MMM-HabiticaStats) | delightedCrow, ArrayOfFrost | Display your an overview of your [Habitica](https://habitica.com) player stats.|
 |[MMM-hass](https://github.com/aserramonner/MMM-HASS) | aserramonner | An alternate home-assistant integration.|
-|[MMM-HideAll](https://github.com/Snille/MMM-HideAll) | Snille |A fork of masters1222s module. Module to Hide Everything on Screen. I have added lot's of new features and consummations.|
+|[MMM-HideAll](https://github.com/Snille/MMM-HideAll)|[Snille](https://github.com/Snille)|A fork of masters1222s module. Module to Hide Everything on Screen. I have added lot's of new features and consummations.|
 |[MMM-Hive](https://github.com/flick116/MMM-Hive) |flick116 |Displays Hive (British Gas) inside / outside temperature.|
 |[MMM-HomeAssistant](https://github.com/zuo000/MMM-HomeAssistant) | [zuo000](https://github.com/zuo000) | HomeAssistant frontend module using HA REST API, including Light, Switch, Sensor.|
 |[MMM-homeassistant-sensors](https://github.com/leinich/MMM-homeassistant-sensors) | leinich | Display information from Home Assistant using the home assistant REST API.|
-|[MMM-homeassistant-sensors](https://github.com/Snille/MMM-homeassistant-sensors) | Snille | Fork of leinich module. Many new features added. Display information from Home Assistant using the home assistant REST API.|
+|[MMM-homeassistant-sensors](https://github.com/Snille/MMM-homeassistant-sensors)|[Snille](https://github.com/Snille)|Fork of leinich module. Many new features added. Display information from Home Assistant using the home assistant REST API.|
 |[MMM-HomeAutomationNotifications](https://github.com/john3300/MMM-HomeAutomationNotifications)|[john3300](https://github.com/john3300)|Displays notifications sent with a simple HTTP POST request.|
 |[MMM-HomeConnect](https://github.com/djerik/MMM-HomeConnect)|[djerik](https://github.com/djerik/)|Shows status such as remaining program time of your Home Connect appliances.|
 |[MMM-Homematic](https://github.com/Sickboy78/MMM-Homematic)|[Sickboy78](https://github.com/Sickboy78/)|Shows values and warnings from HomeMatic smart home components and system variables as text and/or icons. Highly flexible and customizable design.|
@@ -497,7 +497,7 @@ The following modules are created by their respective authors.
 |[MMM-Mashie-Skolmat](https://github.com/Alvinger/MMM-Mashie-Skolmat) |Alvinger|Show school lunch menus from Mashie.com. (based on MMM-Skolmaten with different source for menus)|
 |[MMM-max](https://github.com/mirko3000/MMM-max) |mirko3000 |Displays the status of you MAX! radiator thermostats via the MAX! cube gateway.|
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo/) |thobach |Displays your Microsoft To Do tasks on your mirror.|
-|[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/) | Snille | A module that adds touch buttons for showing/hiding other modules.|
+|[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/)|[Snille](https://github.com/Snille)|A module that adds touch buttons for showing/hiding other modules.|
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons)|
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS.|
 |[MMM-MQTTbridge](https://github.com/sergge1/MMM-MQTTbridge) |sergge1 | A simple MagicMirror module that subscribes to MQTT broker and read/send MQTT messages and MM Notifications. Allows you to integrate MM into smart home like Home Assistant. Powerfull automation with structured Noti and mqtt dictionaries rules (e.g. one mqtt message could trigger many predefined noti, and one mm-noti could trigger different predefined mqtt messages) |
@@ -548,7 +548,7 @@ The following modules are created by their respective authors.
 |[MMM-Powerwall](https://github.com/MikeBishop/MMM-Powerwall) | MikeBishop | Display status of Tesla Powerwall & Tesla vehicle charging|
 |[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep.git) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions.|
-|[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |Snille |A module for adding a background picture to the current profile.|
+|[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture)|[Snille](https://github.com/Snille)|A module for adding a background picture to the current profile.|
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) | mboskamp | Module to pull changes from module/MagicMirror repositories and restart your MagicMirror via Telegram commands. |
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol | Display notifications from phone and PC and control your mirror using Pushbullet (API)|
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text.|
@@ -584,7 +584,7 @@ The following modules are created by their respective authors.
 |[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep | Uses SNMP to display bandwidth usage from a network device interface. |
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system.|
 |[MMM-Sonos](https://github.com/tbouron/MMM-Sonos) |[tbouron](https://github.com/tbouron) |MagicMirror module that displays playing tracks on your Sonos network.|
-|[MMM-Sonos](https://github.com/Snille/MMM-Sonos) | Snille |A fork of CFenners module with new features. It's used to display informations about the currently playing songs on your Sonos system.|
+|[MMM-Sonos](https://github.com/Snille/MMM-Sonos)|[Snille](https://github.com/Snille)|A fork of CFenners module with new features. It's used to display informations about the currently playing songs on your Sonos system.|
 |[MMM-StopwatchTimer](https://github.com/Klettner/MMM-StopwatchTimer) | [Klettner](https://github.com/Klettner) | Display an alert-style timer or stopwatch. Controllable via notifications or the [MM-Remote](https://github.com/Klettner/MM-Remote) android app. |
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app.|
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |A module that displays your activity data from [Strava.com](https://www.strava.com).|
@@ -783,7 +783,7 @@ The following modules are created by their respective authors.
 |[MMM-social-counter](https://github.com/ngnijland/MMM-social-counter) |[ngnijland](https://github.com/ngnijland) |Displays the follower count of a Twitter user of choice.|
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash)|Parnic|Display a random image from Unsplash categories.|
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |A module for playing video on your magic mirror from any device on the same network.|
-|[MMM-Videoplayer](https://github.com/Snille/MMM-Videoplayer) |Snille|Play a videofile (from local folder or internet) in any region, will pause the video when hidden and resume when shown. You can also pause and play by using notifications.|
+|[MMM-Videoplayer](https://github.com/Snille/MMM-Videoplayer)|[Snille](https://github.com/Snille)|Play a videofile (from local folder or internet) in any region. The module will pause the video when hidden and resume when shown. You can also pause and play by using notifications.|
 |[MMM-Volume](https://github.com/eouia/MMM-Volume) |eouia | Control volume of MagicMirror |
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit.|
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example.|
