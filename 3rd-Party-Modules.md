@@ -783,6 +783,7 @@ The following modules are created by their respective authors.
 |[MMM-social-counter](https://github.com/ngnijland/MMM-social-counter) |[ngnijland](https://github.com/ngnijland) |Displays the follower count of a Twitter user of choice.|
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash)|Parnic|Display a random image from Unsplash categories.|
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |A module for playing video on your magic mirror from any device on the same network.|
+|[MMM-Videoplayer](https://github.com/Snille/MMM-Videoplayer) |Snille|Play a videofile (from local folder or internet) in any region, will pause the video when hidden and resume when shown. You can also pause and play by using notifications.|
 |[MMM-Volume](https://github.com/eouia/MMM-Volume) |eouia | Control volume of MagicMirror |
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit.|
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example.|
