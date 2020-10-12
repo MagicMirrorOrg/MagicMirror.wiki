@@ -67,6 +67,7 @@ The following modules are created by their respective authors.
 |[MMM-Page-Pusher](https://github.com/zerosamski/MMM-Page-Pusher) |zerosamski |A module that uses 2 HCSR04 sensors to enable switching between pages by making a push gesture.|
 |[MMM-Page-Selector](https://github.com/Veldrovive/MMM-Page-Selector) |Veldrovive |Configure location and visibity of modules on defined pages.|
 |[MMM-ProfileSwitcher](https://github.com/tosti007/MMM-ProfileSwitcher) |toasti007 |This Module adds the ability to have different layouts for different profiles.|
+|[MMM-RaiderIO](https://github.com/jwcnewton/MMM-RaiderIO) |jwcnewton |Module that displays Raider IO score for multiple characters over any realms or regions.|
 |[MMM-Remote-Control-Repository](https://github.com/eouia/MMM-Remote-Control-Repository) |eouia |Plugin for `MMM-Remote-Control` to update installable modules automatically.|
 |[MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control) |Jopyth |Cleanly shutdown (or reboot) your mirror, edit which modules are shown on your mirror and turn your monitor off and on from a simple website, i.e. from your smartphone.|
 |[MM-Remote](https://github.com/Klettner/MM-Remote) | [Klettner](https://github.com/Klettner) | Android app to control your MagicMirror remotely via smartphone. (Shutdown, reboot, toggle monitor on/off, change brightness of monitor, custom-commands...) |
