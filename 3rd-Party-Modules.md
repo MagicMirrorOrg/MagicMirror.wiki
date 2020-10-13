@@ -431,6 +431,7 @@ The following modules are created by their respective authors.
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing|
 |[MMM-compliments_plus](https://github.com/hangorazvan/MMM-compliments_plus) | hangorazvan | More day and night compliments |
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event.|
+|[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from MMM-CalendarExt2.|
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
 |[MMM-CzechPost](https://github.com/RichieCZ/MMM-CzechPost) | RichieCZ | Display tracking information for parcels handled by Czech Post|
 |[MMM-Daikin](https://github.com/kymeyer/MMM-daikin)| KyMeyer |Displays information retreived from a Daikin Air Conditioner Unit|
