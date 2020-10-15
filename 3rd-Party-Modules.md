@@ -1,4 +1,4 @@
-## Module Authors
+``````## Module Authors
 There is always a need for more modules.  Check out the forums to see what people are requesting. If you have created an module, feel free to edit this page and add your module to the list. 
 
 ### General Advice
@@ -409,6 +409,7 @@ The following modules are created by their respective authors.
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle).|
 |[MMM-AfterShip](https://github.com/mykle1/MMM-AfterShip) |Mykle1 |Track all your deliveries in one module. Supports 428 couriers worldwide!|
 |[MMM-AfterShip](https://github.com/vanhoekd/MMM-AfterShip) | vanhoekd | Displays all your tracked parcels from AfterShip. |
+|[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries by forwarding from any email address! |
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock ) |fewieden |Alarm Clock Module for MagicMirror2. (touch and non-touch)|
 |[MMM-AquareaSmartCloud](https://github.com/martinburheimtingstad/MMM-AquareaSmartCloud) | <a href="https://github.com/martinburheimtingstad">martinburheimtingstad</a> | This module integrates with Panasonic Aquarea Smart Cloud to display data from your heat pump.
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) | Dentrax | This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module.|
