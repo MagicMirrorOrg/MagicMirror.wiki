@@ -409,7 +409,6 @@ The following modules are created by their respective authors.
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle).|
 |[MMM-AfterShip](https://github.com/mykle1/MMM-AfterShip) |Mykle1 |Track all your deliveries in one module. Supports 428 couriers worldwide!|
 |[MMM-AfterShip](https://github.com/vanhoekd/MMM-AfterShip) | vanhoekd | Displays all your tracked parcels from AfterShip. |
-|[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries/packages by forwarding from any email address! |
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock ) |fewieden |Alarm Clock Module for MagicMirror2. (touch and non-touch)|
 |[MMM-AquareaSmartCloud](https://github.com/martinburheimtingstad/MMM-AquareaSmartCloud) | <a href="https://github.com/martinburheimtingstad">martinburheimtingstad</a> | This module integrates with Panasonic Aquarea Smart Cloud to display data from your heat pump.
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) | Dentrax | This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module.|
@@ -530,6 +529,7 @@ The following modules are created by their respective authors.
 |[MMM-NetworkScanner](https://github.com/spitzlbergerj/MMM-NetworkScanner) |[spitzlbergerj](https://github.com/spitzlbergerj)|Display the status of devices on the network based on their MAC address with nice columnview|
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels.|
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).|
+|[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries/packages by forwarding from any email address! |
 |[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) | [Legion2](https://github.com/Legion2) | Displays the network connection availability of the browser. |
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server.|
 |[MMM-OpenSprinkler](https://github.com/johnny-co/MMM-OpenSprinkler)|[johnny-co](https://github.com/johnny-co)|Sprinkler module for displaying OpenSprinkler lawn care station and programs|
