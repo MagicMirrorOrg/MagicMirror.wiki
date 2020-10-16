@@ -500,6 +500,7 @@ The following modules are created by their respective authors.
 |[MMM-max](https://github.com/mirko3000/MMM-max) |mirko3000 |Displays the status of you MAX! radiator thermostats via the MAX! cube gateway.|
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo/) |thobach |Displays your Microsoft To Do tasks on your mirror.|
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/)|[Snille](https://github.com/Snille)|A module that adds touch buttons for showing/hiding other modules.|
+|[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay/)|[PJestico](https://github.com/pjestico)|A module displays motion detected by your security camera.|
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons)|
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS.|
 |[MMM-MQTTbridge](https://github.com/sergge1/MMM-MQTTbridge) |sergge1 | A simple MagicMirror module that subscribes to MQTT broker and read/send MQTT messages and MM Notifications. Allows you to integrate MM into smart home like Home Assistant. Powerfull automation with structured Noti and mqtt dictionaries rules (e.g. one mqtt message could trigger many predefined noti, and one mm-noti could trigger different predefined mqtt messages) |
