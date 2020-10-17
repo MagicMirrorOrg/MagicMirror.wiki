@@ -88,6 +88,7 @@ The following modules are created by their respective authors.
 |[MMM-Coinbase](https://github.com/mlbonniec/MMM-Coinbase)|[mlbonniec](https://github.com/mlbonniec/)|Display your Bitcoin Coinbase balance on your MagicMirror.|
 |[MMM-CoinMarketCap](https://github.com/glitch452/MMM-CoinMarketCap)|glitch452|Display cryptocurrency information from the Coin Market Cap website.  Ticker Price, Logos, Sparkline Graphs, etc... |
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time.|
+|[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg.git) |consus2903 |Display the dollar price in real time.|
 |[MMM-ethereum](https://github.com/Deathrid3r747/MMM-ethereum) |Deathrid3r747 |Display ticker with ethereum USD price|
 |[MMM-LICE](https://github.com/mykle1/MMM-LICE) |Mykle1 |Live International Currency Exchange|
 |[MMM-SingleStock](https://github.com/balassy/MMM-SingleStock) |[balassy](https://github.com/balassy)|Displays the stock price of a single company without any fancy animation.|
