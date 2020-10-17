@@ -828,7 +828,8 @@ The following modules are created by their respective authors.
 |[MMM-Face-Multi-User-Recognition-SMAI](https://github.com/jimbydude/MMM-Face-Multi-User-Recognition-SMAI)|[jimbydude](https://github.com/jimbydude)|This is a fork of Ebens module above. This version can handle multi-user and uses MMM-Face-Reco-DNN to hide/show modules based on user logged in.|
 |[MMM-SimpleText](https://github.com/SaltyRiver/MMM-SimpleText) |SaltyRiver|Simple and plain text module with some minor formatting options. |
 |[MMM-Faceit](https://github.com/BastijnKostense/MMM-Faceit) |[BastijnKostense](https://github.com/BastijnKostense)|Simple module for displaying some basic FACEIT information for CS:GO players. |
-|[MMM-Cronixie](https://github.com/timophey/MMM-Cronixie) | [timophey](https://github.com/timophey) | Virtual model of physical Cronixie (Led Nixie) clock
+|[MMM-Cronixie](https://github.com/timophey/MMM-Cronixie) | [timophey](https://github.com/timophey) | Virtual model of physical Cronixie (Led Nixie) clock|
+|[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero)|Lavve|Shows super heroes on your MagicMirror²!|
 
 ### Health
 
