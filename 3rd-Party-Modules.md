@@ -764,7 +764,7 @@ The following modules are created by their respective authors.
 |[MMM-Podcast](https://github.com/ptrbld/MMM-Podcast) |PtrBld |This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module).|
 |[MMM-PopulationClock](https://github.com/mykle1/MMM-PopulationClock) |Mykle1 |Live World Population Clock|
 |[MMM-Profile](https://github.com/kurtern84/MMM-profile)|[Kurtern84](https://github.com/kurtern84)|A simple module to show a profilpicture with your name and wheater report for your MagicMirrorDisplays Swedish name of the day.|
-|[MMM-RandomPhoto](https://github.com/diego-vieira/MMM-RandomPhoto) |diego-vieira |A module that will load a random photo from an URL.|
+|[MMM-RandomPhoto](https://github.com/skuethe/MMM-RandomPhoto) |skuethe |A module that will load a random photo from picsum. Originally by diego-vieira, now with support for local paths and NextCloud shares|
 |[MMM-RandomYouTubePlayer](https://github.com/justjim1220/MMM-RandomYouTubePlayer) | justjim1220 |A module that will load a playlist into a YouTube player, AND shuffle the videos in the playlist. |
 |[MMM-Recipe](https://github.com/cowboysdude/MMM-Recipe) |Cowboysdude |Displays a new recipe everyday on your MM2.|
 |[MMM-Reddit](https://github.com/kjb085/MMM-Reddit) |kjb085 |Displays top level content from Reddit in either headlines or image based display types.|
