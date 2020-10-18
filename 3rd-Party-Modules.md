@@ -777,6 +777,7 @@ The following modules are created by their respective authors.
 |[MMM-Scrobbler](https://github.com/PtrBld/MMM-Scrobbler) |PtrBld |Display the current playing song from Spotify, ITunes and Co.|
 |[MMM-Snow](https://github.com/MichMich/MMM-Snow) |MichMich |More realistic snow plugin to improve your winter experience|
 |[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information.|
+|[MMM-Spotify](https://github.com/skuethe/MMM-Spotify)| skuethe | Spotify Controller - originally by eouia now with device and account switch buttons, easier volume change via touch and much more |
 |[MMM-SpotifyHelper](https://github.com/victor-paumier/MMM-SpotifyHelper)|victor-paumier |Add events to MMM-Spotify to manage volume and playlists|
 |[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime)| buxxi | Displays time spent on games on steam for a specific user.|
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun.|
