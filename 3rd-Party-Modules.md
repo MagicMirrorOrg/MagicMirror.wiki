@@ -394,8 +394,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[next-train-transilien](https://github.com/trizome/next-train-transilien/) |[trizome](https://github.com/trizome) | 
-Next trains / RER transilien (SNCF) Ile-de-France from a station |
+|[next-train-transilien](https://github.com/trizome/next-train-transilien/) |[trizome](https://github.com/trizome) |  Next trains / RER transilien (SNCF) Ile-de-France from a station |
 |[MMM-Worldclock](https://github.com/BKeyport/MMM-Worldclock/) |[BKeyport](https://github.com/BKeyport) & eouia | Fully supported version of worldclock |
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly/) |KirAsh4 |Display a compact monthly calendar view.|
 |[camera](https://github.com/alexyak/camera) |alexyak |Display a webcamera video feed.|
