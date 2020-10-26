@@ -135,6 +135,7 @@ The following modules are created by their respective authors.
 |[MMM-BartTimes](https://github.com/falafel2222/MMM-BartTimes)| Alex Goldstein |Bay Area Rapid Transit (BART) departure times|
 |[MMM-BdxBus](https://github.com/kuitin/MMM-BdxBus)| [kuitin](https://github.com/kuitin) |Hour bus station of Bordeaux|
 |[MMM-Bluebikes](https://github.com/jschless/MMM-Bluebikes)| [jschless](https://github.com/jschless) | Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes). 
+|[MMM-Bluelinky](https://github.com/Cyw00d/MMM-Bluelinky) | <a href="https://github.com/Cyw00d">Cyw00d</a> | Displays some of your Hyundai's data on your Mirror, the code is based on [MMM-Tesla2](https://github.com/martinburheimtingstad/MMM-Tesla2)|
 |[MMM-BMWConnected](https://github.com/hdurdle/MMM-BMWConnected)| [hdurdle](https://github.com/hdurdle) | Displays information about your BMW from the BMW Connected Drive API.
 |[MMM-Bixi](https://github.com/nictruong/MMM-Bixi)| [Nicolas Truong](https://github.com/nictruong) | Displays the number of available bikes and electric bikes on any Bixi stations in Montreal
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi)| [balassy](https://github.com/balassy) | Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi).
