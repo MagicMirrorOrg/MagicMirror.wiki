@@ -452,6 +452,7 @@ The following modules are created by their respective authors.
 |[MMM-FinParcel](https://github.com/jesmak/MMM-FinParcel) | [jesmak](https://github.com/jesmak) | MagicMirror module that tracks packages from Finnish Posti and/or Matkahuolto|
 |[MMM-fitbit](https://github.com/SVendittelli/MMM-fitbit) |SVendittelli |Display your Fitbit statistics.|
 |[MMM-FortniteStats](https://github.com/yourdawi/MMM-FortniteStats) | Dawi | Module to display Fortnite Stats. |
+|[MMM-AOE2-STATS](https://github.com/FabianNiehaus89/MMM-AOE2-STATS) | Fabian Niehaus | Module to display Age of Empire stats by player ID |
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free.|
 |[MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) |PaViRo |FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...)|
 |[MMM-fronius](https://github.com/peteyjaym/MMM-fronius) |peteyjaym |Fronius Solar Module (Display data from a Fronius Solar Inverter)|
