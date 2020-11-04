@@ -351,6 +351,7 @@ The following modules are created by their respective authors.
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state|
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature)| [balassy](https://github.com/balassy) | Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON.
 |[MMM-SmokedMirror](https://github.com/Santanachia/MMM-SmokedMirror) |Santanachia |Air pollution in Polish cities.|
+|[MMM-SwissLakeTemperature](https://github.com/roufri/MMM-SwissLakeTemperature) |[roufri](https://github.com/roufri) |Display the water temperature of a Swiss lake at a given point.|
 |[MMM-TAF](https://github.com/imperian/MMM-TAF)|imperian |Display METAR and TAF data for airports world-wide.|
 |[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings)|maloakes |Display weather warnings for the UK issued by UK Met Office.|
 |[mmm-uk-pollen-forecast](https://github.com/szech/mmm-uk-pollen-forecast)| szech | Displays pollen forecast for your area in the UK.|
