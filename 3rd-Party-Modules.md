@@ -427,6 +427,7 @@ The following modules are created by their respective authors.
 |[MMM-Bring](https://github.com/werthdavid/MMM-Bring) | werthdavid| Display a Bring! shopping list in a flexible view and touch support |
 |[MMM-BringList](https://github.com/rseidt/MMM-bringList) | rseidt | Display a Bring! shopping list in a tabular view |
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) | da4throux | Dynamic compliments leveraging Google Tasks |
+|[MMM-BME280](https://github.com/awitwicki/MMM-BME280) | [awitwicki](https://github.com/awitwicki) | Display temperature, humidity, and pressure readings from BME280 I2C sensor |
 |[MMM-CalendarExt](https://github.com/eouia/MMM-CalendarExt) |eouia |Extended calendar and event view. |
 |[MMM-CalendarExt2](https://github.com/eouia/MMM-CalendarExt2) |eouia |Extended calendar and event view. Improved than `MMM-CalendarExt`|
 |[MMM-CalendarExtTimeline](https://github.com/eouia/MMM-CalendarExtTimeline) |eouia |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
@@ -559,6 +560,7 @@ The following modules are created by their respective authors.
 |[MMM-Ping](https://github.com/CFenner/MagicMirror-Ping-Module) |CFenner |Display the mirrors connection status.|
 |[MMM-ping](https://github.com/fewieden/MMM-ping) |fewieden |Display status from website/ip's.|
 |[MMM-PiTemp](https://github.com/ckoutavas/MMM-PiTemp) | ckoutavas | MMM-PiTemp works in conjunction with MagicMirror2 and tells you the temperature of your raspberry pi's CPU. If the temperature is ever greater than 85 degrees then the pi shuts down.|
+|[MMM-Plantower](https://github.com/gimdh/MMM-Plantower) | [gimdh](https://github.com/gimdh) | Displays air quality readings from Plantower PMSx003 series sensors |
 |[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of your services with opened/closed ports|
 |[MMM-Powerwall](https://github.com/MikeBishop/MMM-Powerwall) | MikeBishop | Display status of Tesla Powerwall & Tesla vehicle charging|
 |[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep.git) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
