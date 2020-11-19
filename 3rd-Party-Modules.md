@@ -731,6 +731,7 @@ The following modules are created by their respective authors.
 |[MMM-Insults](https://github.com/mykle1/MMM-Insults) |Mykle1 |Alternative to the compliments module|
 |[MMM-ISS-Live](https://github.com/mykle1/MMM-ISS-Live) |Mykle1 |Displays live video from the International Space Station on your MagicMirror.|
 |[MMM-ISS](https://github.com/mykle1/MMM-ISS) |Mykle1 |Know when the International Space Station is visible from your location. Can be seen with the naked eye.|
+|[MMM-ISS](https://github.com/daterrell/MMM-ISS) |daterrell |Like Mykle1's, but different.|
 |[MMM-SpaceX](https://github.com/koxm/MMM-SpaceX) |koxm |Show the previous and upcoming launches of SpaceX rockets.|
 |[MMM-SpaceLaunchNow](https://github.com/koxm/MMM-SpaceLaunchNow) |koxm |Show the previous and upcoming launches of any rocket, bases on SpaceLaunchNow API.|
 |[MMM-ITCH-IO](https://github.com/Xanthus1/MMM-ITCH-IO)|[Xanthus1](https://github.com/Xanthus1)|Displays recently featured and highly rated free games from https://itch.io .|
