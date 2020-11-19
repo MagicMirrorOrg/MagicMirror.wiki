@@ -666,6 +666,7 @@ The following modules are created by their respective authors.
 |[MMM-ATM](https://github.com/mykle1/MMM-ATM) |Mykle1 |Another Trivia Module? Really?.|
 |[MMM-AoC](https://github.com/JonasTriki/MMM-AoC)| [JonasTriki](https://github.com/JonasTriki) | Displays a private leaderboard in Advent of Code |
 |[MMM-ApexLegends](https://github.com/retroflex/MMM-ApexLegends) |retroflex|Shows stats (level, kills and global rank) for players of Apex Legends.|
+|[MMM-APOD](https://github.com/grenagit/MMM-APOD) |Grena |A Magic Mirror Module displaying the last Astronomy Picture Of the Day (APOD). This is an evolution of MMM-nasaastropic : supports image and video and display title, description and copyright.|
 |[MMM-Astrology](https://github.com/cowboysdude/MMM-Astrology) |Cowboysdude |Displays daily, weekly or monthly horoscopes for MM2.|
 |[MMM-Astronauts](https://github.com/mykle1/MMM-Astronauts) |Mykle1 |A rotation of astronauts that are currently in space and the spacecraft they are on.|
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock.|
@@ -686,9 +687,12 @@ The following modules are created by their respective authors.
 |[MMM-CloneWarsQuotes](https://github.com/macd2point0/MMM-CloneWarsQuotes) |macd2point0 |Module displays a random intro quote from _The Clone Wars_ television series, seasons 1-6. For MagicMirror²|
 |[MMM-Cocktails](https://github.com/mykle1/MMM-Cocktails) |Mykle1 |How to make all kinds of mixed drinks - Instructions, ingredients and images. For MagicMirror²|
 |[MMM-CountEvents](https://github.com/eouia/MMM-CountEvents) |eouia | Countdown or countup for events. |
+|[MMM-CountUP](https://github.com/bibaldo/MMM-CountUP) |bibaldo |Shows a progressive counter from a specific date. |
+|[MMM-Cronixie](https://github.com/timophey/MMM-Cronixie) | [timophey](https://github.com/timophey) | Virtual model of physical Cronixie (Led Nixie) clock|
 |[MMM-CyanideHappiness](https://github.com/werthdavid/MMM-CyanideHappiness) |werthdavid| Displays the daily Cyanide&Happiness Comic |
 |[MMM-Dad-Jokes](https://github.com/echang15/MMM-Dad-Jokes) | Echang15 | Simple display of dad jokes from icanhazdadjoke.com |
 |[MMM-DailyDilbert](https://github.com/andrecarlucci/MMM-DailyDilbert) |andrecarlucci |Displays the daily Dilbert strip.|
+|[MMM-DateOnly](https://github.com/grabenhenrich/MMM-DateOnly) |grabenhenrich |Shows the date without a clock (if you have one in another place).|
 |[MMM-DigClock](https://github.com/justjim1220/MMM-DigClock) |justjim1220 |modified defult clock showing only the digital part|
 |[MMM-DigitalAlarmClock](https://github.com/justjim1220/MMM-DigitalAlarmClock) |justjim1220 | A vintage-style Digital Alarm Clock integrating MMM-DigClock and MMM-AlarmClock. |
 |[MMM-Dreambox](https://github.com/Ax-LED/MMM-Dreambox) |AxLED|A module to connect a Dreambox or a Enigma2 Receiver (like VU or VU+) to MagicMirror and stream stations via omxplayer.|
@@ -704,11 +708,13 @@ The following modules are created by their respective authors.
 |[MMM-EveryNews](https://github.com/mykle1/MMM-EveryNews) |Mykle1 |Over 30,000 News sources! Up to 10 at once. Simplified addition to your config entry.|
 |[MMM-EyeCandy](https://github.com/mykle1/MMM-EyeCandy) |Mykle1 |Add some EyeCandy to your mirror. You can even choose your own local images or internet images.|
 |[MMM-FMI](https://github.com/mykle1/MMM-FMI) |Mykle1 |Find My iPhone tells you the location of your iPhone and sends loud, beeping tones, even when muted.|
+|[MMM-Faceit](https://github.com/BastijnKostense/MMM-Faceit) |[BastijnKostense](https://github.com/BastijnKostense)|Simple module for displaying some basic FACEIT information for CS:GO players. |
 |[MMM-Face-Reco-DNN](https://github.com/nischi/MMM-Face-Reco-DNN) |Nischi | All new Version of Face Recognition with Open CV 4.1 and Deep Neural Network |
 |[MMM-Facial-Recognition-OCV3](https://github.com/normyx/MMM-Facial-Recognition-OCV3) |normyx | Modified version of the above PaViRo one that works with OpenCV 3.3+, where training tools is merge in one project and code simplifications. |
 |[MMM-Facial-Recognition](https://github.com/paviro/MMM-Facial-Recognition) |PaViRo |Facial recognition and module swapping based on the current user ...|
 |[MMM-Fish](https://github.com/nigel-daniels/MMM-Fish) |[nigel-daniels](https://github.com/nigel-daniels) | Shows a fish every day, fish is good for you :) |
 |[MMM-Flickr](http://bit.ly/MMM-Flickr) |kapsolas |A module to load last 20 images posted to user's Flickr photostream to mirror and animate them; with the need of an API_KEY|
+|[MMM-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu.|
 |[MMM-Fortnite](https://github.com/retroflex/MMM-Fortnite) |retroflex|Shows Fortnite players' stats (score, matches played and kills).|
 |[MMM-Fortune](https://github.com/mykle1/MMM-Fortune) |Mykle1 |A fortune cookie for your MagicMirror.|
 |[MMM-Globe](https://github.com/LukeSkywalker92/MMM-Globe) |LukeSkywalker92 |Displays live image of our planet.|
@@ -717,7 +723,8 @@ The following modules are created by their respective authors.
 |[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga | See what's playing in your Google Cast device in your MagicMirror |
 |[MMM-HappyHours](https://github.com/aleckeller/MMM-HappyHours) |aleckeller |A module that finds and displays local happy hours|
 |[MMM-History](https://github.com/cowboysdude/MMM-History) |Cowboysdude |Displays History that happened on today's date.|
-|[MMM-HolidayLights](https://github.com/justjim1220/MMM-HolidayLights) |justjim1220 |Modified from cowboydude's MMM-Xmas for different holidays, events, et.al.
+|[MMM-HolidayLights](https://github.com/justjim1220/MMM-HolidayLights) |justjim1220 |Modified from cowboydude's MMM-Xmas for different holidays, events, et.al.|
+|[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope) |MMM-horoscope |Displays Daily Horoscope.|
 |[MMM-HumanCalendar](https://github.com/mykle1/MMM-HumanCalendar) |Mykle1 |A different kind of calendar for MagicMirror|
 |[MMM-HumanClock](https://github.com/mykle1/MMM-HumanClock) |Mykle1 |A different kind of clock for MagicMirror|
 |[MMM-Insults](https://github.com/mykle1/MMM-Insults) |Mykle1 |Alternative to the compliments module|
@@ -735,12 +742,16 @@ The following modules are created by their respective authors.
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020)|[AlexanderSalter](https://github.com/AlexanderSalter/)|This is a module for the [MagicMirror2](https://github.com/MichMich/MagicMirror/tree/develop) for displaying your Instagram photos and comments on your MagicMirror2. It makes use of the new Facebook Instagram Graph API.|
 |[MMM-JEOPARDY](https://github.com/mykle1/MMM-JEOPARDY) |Mykle1 |Spanning more than 40 years, the widely popular game show comes to your Magic Mirror. With more than 156,800 clues and answers from the show.|
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn | MagicMirror Module - This module displays the current Jewish date. |
+|[MMM-jokes](https://github.com/pvyParts/MMM-jokes) |pvyParts |A module to load random jokes from the web.|
 |[MMM-KudaGo](https://github.com/polarbearjngl/MMM-KudaGo) |polarbearjngl | Can show upcoming events (concerts, theater plays, exhibitions and etc.), that collected from [KudaGo](https://kudago.com/). |
+|[MMM-kudos](https://github.com/thomo/MMM-kudos) |thomo |Compliment clone - allows to define when (at which hour) the used kudo(compliment) subset will change and you can define further subsets - up to one for each hour.|
 |[MMM-Launch](https://github.com/mykle1/MMM-Launch) |Mykle1 |Ever wonder just how often mankind is launching things into space? Once a year? Twice? WRONG! On a daily basis. Often, several times a day! Don’t believe it? Neither did I.|
 |[MMM-learnlanguage](https://github.com/thekampany/MMM-learnlanguage) |theKampany |Learn a (new foreign language) word every time you look in the mirror.|
+|[MMM-lichess-daily](https://github.com/tonymorris/MMM-lichess-daily) |tonymorris |The lichess.org daily puzzle|
 |[MMM-Lottery](https://github.com/mykle1/MMM-Lottery) |Mykle1 |A MagicMirror module that gives you truly random lottery numbers, coinciding with many International lotteries.|
 |[MMM-LunarDate](https://github.com/eouia/MMM-LunarDate) |eouia | MagicMirror Module - Lunar date of today (Chinese Zodiac) |
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot!|
+|[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero)|Lavve|Shows super heroes on your MagicMirror²!|
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions.|
 |[MMM-MP3Player](https://github.com/asimhsidd/MMM-MP3Player) |Asimsidd |A module for playing music from USB pen drive as soon as it is inserted.|
 |[MMM-MP3Player](https://github.com/x3mEr/MMM-MP3Player) |x3mEr |A MagicMirror² module for playing music from folder. It's a remade asimhsidd's MMM-MP3Player module.|
@@ -751,17 +762,17 @@ The following modules are created by their respective authors.
 |[MMM-MovieInfo](https://github.com/fewieden/MMM-MovieInfo) |fewieden |Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters.|
 |[MMM-MovieListings](https://github.com/Tueti/MMM-MovieListings) |Tueti|Displays the currently airing top movies in theaters around you.|
 |[MMM-MplayerRadio](https://github.com/Tom-Hirschberger/MMM-MplayerRadio) |Tom-Hirschberger|Play m3u radio streams. Controllable by touch and notification.|
-|[MMM-slamfm-playing-now](https://github.com/ngnijland/MMM-slamfm-playing-now) |[ngnijland](https://github.com/ngnijland) |Show what's currently playing now on the dutch radio station Slam!.|
 |[MMM-buxxi/MMM-MPRIS2-WebSocket](https://github.com/buxxi/MMM-MPRIS2-WebSocket) |buxxi | Displays current playing media on a remote machine with a MPRIS2 capable player.|
 |[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft)|[framboise-pi](https://github.com/framboise-pi)| Displays Minecraft server(s) informations.|
 |[MMM-MyTraktSeries](https://github.com/TheVieiraAkA/MMM-MyTraktSeries) |TheVieiraAkA| A module to display your show's watch progress in a private list in your [trakt.tv](https://trakt.tv) account.|
 |[MMM-MyVideoPlayer](https://github.com/justjim1220/MMM-MyVideoPlayer) |justjim1220|A video player with buttons to select a video to play.|
 |[MMM-NASA](https://github.com/mykle1/MMM-NASA) |Mykle1 |Stunning imagery and information about your universe. Choose from a host of categories. Looks amazing on your mirror!|
-|[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix| Simple virtual Nixie Clock|
-|[MMM-NEO](https://github.com/mykle1/MMM-NEO) |Mykle1 |Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid!|
 |[MMM-NameDay](https://github.com/RichieCZ/MMM-NameDay) | RichieCZ | Nameday module for MagicMirror2 (multiple countries)|
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag)|[Menturan](https://github.com/Menturan)|Displays Swedish name of the day.|
+|[MMM-nasaastropic](https://github.com/nebulx29/MMM-nasaastropic) |nebulx29 |A Magic Mirror Module displaying NASA's astronomy picture of the day.|
 |[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar)|Mykle1|Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages.|
+|[MMM-NEO](https://github.com/mykle1/MMM-NEO) |Mykle1 |Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid!|
+|[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix| Simple virtual Nixie Clock|
 |[MMM-NowPlayingOnAIMP](https://github.com/jesmak/MMM-NowPlayingOnAIMP) | [jesmak](https://github.com/jesmak) | Display the song you are currently listening to on AIMP. |
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) | raywo | Display the song you are currently listening to on Spotify. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock)| eouia | O-clock inspired by PolarClock Screensaver.|
@@ -779,14 +790,19 @@ The following modules are created by their respective authors.
 |[MMM-RandomYouTubePlayer](https://github.com/justjim1220/MMM-RandomYouTubePlayer) | justjim1220 |A module that will load a playlist into a YouTube player, AND shuffle the videos in the playlist. |
 |[MMM-Recipe](https://github.com/cowboysdude/MMM-Recipe) |Cowboysdude |Displays a new recipe everyday on your MM2.|
 |[MMM-Reddit](https://github.com/kjb085/MMM-Reddit) |kjb085 |Displays top level content from Reddit in either headlines or image based display types.|
+|[MMM-Reddito](https://github.com/bittiez/MMM-Reddito) |bittiez |Shows specified subreddits(Text only), can have multiple instances. |
 |[MMM-Rijks](https://github.com/eouia/MMM-Rijks) | eouia | MagicMirror module for Rijks Museum. This was developed using the Rijksmuseum API.|
 |[MMM-RottenTomatoes](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes) |AdamMoses-GitHub |Displays the Rotten Tomatoes meter score for the current box office and movies coming soon.|
 |[MMM-SearchLight](https://github.com/mykle1/MMM-SearchLight) |Mykle1 |Screensaver for your MagicMirror|
-|[MMM-SORT](https://github.com/mykle1/MMM-SORT) |Mykle1 |Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides.|
 |[MMM-Screencast](https://github.com/kevinatown/MMM-Screencast) |kevinatown |Cast a video from your phone to the magic mirror (currently can only cast YouTube) |
 |[MMM-ScriptScheduler](https://github.com/ralberth/MMM-ScriptScheduler) |ralberth |Run a set of command-line scripts on a cron schedule and display an icon to differentiate|
 |[MMM-Scrobbler](https://github.com/PtrBld/MMM-Scrobbler) |PtrBld |Display the current playing song from Spotify, ITunes and Co.|
+|[MMM-SimpleText](https://github.com/SaltyRiver/MMM-SimpleText) |SaltyRiver|Simple and plain text module with some minor formatting options. |
+|[MMM-slamfm-playing-now](https://github.com/ngnijland/MMM-slamfm-playing-now) |[ngnijland](https://github.com/ngnijland) |Show what's currently playing now on the dutch radio station Slam!.|
 |[MMM-Snow](https://github.com/MichMich/MMM-Snow) |MichMich |More realistic snow plugin to improve your winter experience|
+|[MMM-SolarPicture](https://github.com/grenagit/MMM-SolarPicture) |Grena |A Magic Mirror Module displaying the last Solar Dynamics Observatory (SDO) picture.|
+|[MMM-SORT](https://github.com/mykle1/MMM-SORT) |Mykle1 |Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides.|
+|[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules.|
 |[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information.|
 |[MMM-Spotify](https://github.com/skuethe/MMM-Spotify)| skuethe | Spotify Controller - originally by eouia now with device and account switch buttons, easier volume change via touch and much more |
 |[MMM-SpotifyHelper](https://github.com/victor-paumier/MMM-SpotifyHelper)|victor-paumier |Add events to MMM-Spotify to manage volume and playlists|
@@ -794,6 +810,7 @@ The following modules are created by their respective authors.
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun.|
 |[MMM-TautulliActivity](https://github.com/derekn/MMM-TautulliActivity) |derekn |Displays the currently playing Plex stream activity from [Tautulli](https://tautulli.com).|
 |[MMM-TextPerWeek](https://github.com/retroflex/MMM-TextPerWeek) |retroflex|Shows a different text each week.|
+|[MMM-TimeTreeEvent](https://github.com/sabo10o29/MMM-TimeTreeEvent) |sabo10o29|Shows your TimeTree event on your magic mirror. |
 |[MMM-tns](https://github.com/JulienPeloton/MMM-tns) |[JulienPeloton](https://github.com/JulienPeloton) | Module to display latest new astronomical transients from [TNS](https://wis-tns.weizmann.ac.il/) such as [supernova](https://en.wikipedia.org/wiki/Supernova) candidates.|
 |[MMM-Trakt](https://github.com/Kiina/MMM-trakt) |Kiina | A module to display your upcoming Shows from your [trakt.tv](https://trakt.tv) account.|
 |[MMM-TweetsByTimelineOrList](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList) |AdamMoses-GitHub |Displays tweets a few at a time from a user's home timeline or list.|
@@ -806,16 +823,8 @@ The following modules are created by their respective authors.
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit.|
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example.|
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY | Enables easy integration of YouTube videos.|
-|[MMM-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu.|
-|[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope) |MMM-horoscope |Displays Daily Horoscope.|
-|[MMM-jokes](https://github.com/pvyParts/MMM-jokes) |pvyParts |A module to load random jokes from the web.|
-|[MMM-kudos](https://github.com/thomo/MMM-kudos) |thomo |Compliment clone - allows to define when (at which hour) the used kudo(compliment) subset will change and you can define further subsets - up to one for each hour.|
-|[MMM-lichess-daily](https://github.com/tonymorris/MMM-lichess-daily) |tonymorris |The lichess.org daily puzzle|
 |[MMM-moon-phases](https://github.com/spectroman/mmm-moon-phases) |Spectroman |Show an image of the current moon phase|
 |[MMM-mumble](https://github.com/ThePirateWhoSmellsOfSunflowers/MMM-mumble) |TPWSOS | Display users currently connected on the mumble server (murmur).|
-|[MMM-SolarPicture](https://github.com/grenagit/MMM-SolarPicture) |Grena |A Magic Mirror Module displaying the last Solar Dynamics Observatory (SDO) picture.|
-|[MMM-APOD](https://github.com/grenagit/MMM-APOD) |Grena |A Magic Mirror Module displaying the last Astronomy Picture Of the Day (APOD). This is an evolution of MMM-nasaastropic : supports image and video and display title, description and copyright.|
-|[MMM-nasaastropic](https://github.com/nebulx29/MMM-nasaastropic) |nebulx29 |A Magic Mirror Module displaying NASA's astronomy picture of the day.|
 |[MMM-quote-of-the-day](https://github.com/Sispheor/MMM-quote-of-the-day)| Sispheor|Show a random quote from an online collection of quotations by authors, celebrities, and newsmakers. Multi language supported |
 |[MMM-teamspeak3](https://github.com/Thlb/MMM-teamspeak3) |Thlb |Display client list of a Teamspeak3 server on your MagicMirror.|
 |[MMM-volumio-playing](https://github.com/mrdis/MMM-volumio-playing) |mrdis |Displays what a Volumio device is currently playing |
@@ -829,29 +838,20 @@ The following modules are created by their respective authors.
 |[random_quotes](https://github.com/KirAsh4/random_quotes/) |KirAsh4 |Display random quotes from brainyquote.|
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed.|
 |[worldclock](https://github.com/eouia/worldclock) |eouia |Display local time of several locations.|
-|[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules.|
-|[MMM-DateOnly](https://github.com/grabenhenrich/MMM-DateOnly) |grabenhenrich |Shows the date without a clock (if you have one in another place).|
-|[MMM-Reddito](https://github.com/bittiez/MMM-Reddito) |bittiez |Shows specified subreddits(Text only), can have multiple instances. |
 |[MMM-WordOfTheDay](https://github.com/bittiez/MMM-MWWordOfTheDay) |bittiez |Shows the word of the day from the Merriam Webster's dictionary. |
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny"holidays around world (datasource www.webcal.fi). |
-|[MMM-TimeTreeEvent](https://github.com/sabo10o29/MMM-TimeTreeEvent) |sabo10o29|Shows your TimeTree event on your magic mirror. |
-|[MMM-CountUP](https://github.com/bibaldo/MMM-CountUP) |bibaldo |Shows a progressive counter from a specific date. |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv)|jdonge|Instead of default compliments with classical poems,just supports Chinese.随机产生一句古诗词。|
 |[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, lights based on an individual's face profile being recognised.|
 |[MMM-Face-Multi-User-Recognition-SMAI](https://github.com/jimbydude/MMM-Face-Multi-User-Recognition-SMAI)|[jimbydude](https://github.com/jimbydude)|This is a fork of Ebens module above. This version can handle multi-user and uses MMM-Face-Reco-DNN to hide/show modules based on user logged in.|
-|[MMM-SimpleText](https://github.com/SaltyRiver/MMM-SimpleText) |SaltyRiver|Simple and plain text module with some minor formatting options. |
-|[MMM-Faceit](https://github.com/BastijnKostense/MMM-Faceit) |[BastijnKostense](https://github.com/BastijnKostense)|Simple module for displaying some basic FACEIT information for CS:GO players. |
-|[MMM-Cronixie](https://github.com/timophey/MMM-Cronixie) | [timophey](https://github.com/timophey) | Virtual model of physical Cronixie (Led Nixie) clock|
-|[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero)|Lavve|Shows super heroes on your MagicMirror²!|
 
 ### Health
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus| Keep track of blood glucose levels with ease thru your magic mirror |
-|[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip| Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter |
-|[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie| Displays last reading from your Dexcom G6 via the share API |
 |[MMM-COVID19](https://github.com/bibaldo/MMM-COVID19) |bibaldo| Keep track of Corona Virus (COVID-19) cases via rapidapi API |
 |[MMM-COVID19-AMPEL](https://github.com/magic21nrw/MMM-COVID19-AMPEL) |magic21nrw| German Ampel for Incidence Value for your City |
 |[MMM-covid19](https://github.com/0m4r/MMM-covid19) |0m4r| Live covid19 numbers provided via https://covid19api.com/  |
+|[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus| Keep track of blood glucose levels with ease thru your magic mirror |
+|[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip| Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter |
 |[MMM-Pregnancy](https://github.com/bibaldo/MMM-Pregnancy) |bibaldo| Allows you to get instant info of your developing pregnancy |
+|[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie| Displays last reading from your Dexcom G6 via the share API |
