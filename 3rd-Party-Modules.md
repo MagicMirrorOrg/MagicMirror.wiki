@@ -470,6 +470,7 @@ The following modules are created by their respective authors.
 |[MMM-GoogleShoppingList](https://github.com/eouia/MMM-GoogleShoppingList) | eouia | Display a google shoppinglist items|
 |[MMM-GoogleTasks](https://github.com/jayked/MMM-GoogleTasks) | jayked | Display Google Tasks |
 |[MMM-GoogleSheets](https://github.com/ryan-d-williams/MMM-GoogleSheets) | ryan-d-williams | Display Google Sheets data. Highly customizable |
+|[MMM-gpsd](https://github.com/brentpabst/MMM-gpsd) | [brentpabst](https://github.com/brentpabst/) | Display real-time GPS data from GPSD |
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response.|
 |[MMM-HabiticaStats](https://github.com/delightedCrow/MMM-HabiticaStats) | delightedCrow, ArrayOfFrost | Display your an overview of your [Habitica](https://habitica.com) player stats.|
 |[MMM-hass](https://github.com/aserramonner/MMM-HASS) | aserramonner | An alternate home-assistant integration.|
