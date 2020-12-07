@@ -654,7 +654,7 @@ The following modules are created by their respective authors.
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) | [eric-h-st](https://github.com/eric-h-st/) | Ambient brightness detection and Auto-Brightness of the mirror modules accordingly |
 |[MMM-jitsi](https://github.com/nomis6432/MMM-jitsi) | [nomis6432](https://github.com/nomis6432) | Jitsi meet IFrame integration |
 |[MMM-flicio](https://github.com/nomis6432/MMM-flicio) | [nomis6432](https://github.com/nomis6432) | send notifications to other modules with flic.io buttons. |
-|[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) | [rubinho101] | Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity Sensor values |
+|[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) | rubinho101 | Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity Sensor values |
 
 ### Entertainment / Misc
 
