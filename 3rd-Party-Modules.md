@@ -382,6 +382,7 @@ The following modules are created by their respective authors.
 |Title|Author|Description|
 |:-|:-|:-|
 |[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings)|retroflex|Shows the current standings of Allsvenskan (the top Swedish football league).|
+|[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |A Magic Mirror Module displaying the current biathlon results (World Cup and IBU Cup).|
 |[MMM-CollegeFootballTop25](https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25) |AdamMoses-GitHub |Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling.|
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |A module that displays the driver standings from the current Formula 1 season.|
 |[MMM-Liquipedia-Dota2](https://github.com/buxxi/MMM-Liquipedia-Dota2) |buxxi |Displays current and upcoming pro matches in Dota2.|
