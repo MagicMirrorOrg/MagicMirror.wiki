@@ -294,7 +294,7 @@ The following modules are created by their respective authors.
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses WeatherBit API as Wunderground are cancelling the free service :( Please update and update config!|
 |[MMM-AareGuru](https://github.com/buge/MMM-AareGuru) |[buge](https://github.com/buge) |Displays the temperature from [aare.guru](https://aare.guru/) for the river Aare in Switzerland (in Brienz, Interlaken, Thun, Bern, Hagneck, Biel or Brugg).|
 |[MMM-AirNow](https://github.com/nigel-daniels/MMM-AirNow) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of air quality based on the US AirNow API.|
-|[MMM-UVIndex](https://bitbucket.org/rspereznMMM-uvindex) |[rsperezn](https://bitbucket.org/rsperezn) |Displays the current and forecasted UV Index fo a given location given its longitude and latitude. It requires a free API token from https://www.openuv.io/|
+|[MMM-UVIndex](https://bitbucket.org/rsperezn/mmm-uvindex/src/master/) |[rsperezn](https://bitbucket.org/rsperezn) |Displays the current and forecasted UV Index fo a given location given its longitude and latitude. It requires a free API token from https://www.openuv.io/|
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location.|
 |[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from airly (https://airly.eu/)|
 |[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |MagigMirror module to get the Air Quality Index (AQI) using the World Air Quality Index project API.|
@@ -337,8 +337,7 @@ The following modules are created by their respective authors.
 |[MMM-MyDutchWeather](https://github.com/htilburgs/MMM-MyDutchWeather) |HTilburgs | Displays local Dutch weather from the KNMI 10-minutes netwerk|
 |[MMM-MyWeather](https://github.com/martinkooij/MMM-MyWeather) |Jeff Clarke / Martin Kooij |Fork of MMM-WunderGround, with a few more display options and slightly different formatting. Updated under the hood to use weatherbit API, Wunderground free API is discontinued.|
 |[MMM-NL-rain-intensity](https://github.com/thekampany/MMM-NL-rain-intensity)|theKampany|Do I need an umbrella when i go out, or shall i take my chances? Shows rainintensity for a location in the Netherlands in the next hour.|
-|[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |Cowboysdude |Different providers for users to choose from.  Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.|
-|[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Display of weather with a variety of config options and providers.  Shows current plus 3 day forecast|
+|[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Different providers for users to choose from.  Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.|
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data on your MagicMirror.|
 |[MMM-OpenmapWeather](https://github.com/sathyarajv/MMM-OpenmapWeather) |SathyarajV | Display current weather as image based on the Openmap Weather API data with different formatting.|
 |[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode|
