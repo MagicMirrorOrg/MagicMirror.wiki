@@ -397,6 +397,7 @@ The following modules are created by their respective authors.
 |[MMM-SoccerLiveScore](https://github.com/LukeSkywalker92/MMM-SoccerLiveScore) |LukeSkywalker92 |A module that displays live scores of your favorite soccer leagues/competitions.|
 |[MMM-soccer](https://github.com/fewieden/MMM-soccer) |fewieden |A module that displays standings from European Soccer (Football) leagues. (optional voice-control)|
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose)|A module that displays the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa).|
+|[MMM-GHIN](https://github.com/C-Deck/MMM-GHIN) |[C-Deck](https://github.com/C-Deck)|A module that displays your official USGA Ghin handicap.|
 
 ### Utility / IOT / 3rd Party / Integration
 
