@@ -724,6 +724,7 @@ The following modules are created by their respective authors.
 |[MMM-Facial-Recognition](https://github.com/paviro/MMM-Facial-Recognition) |PaViRo |Facial recognition and module swapping based on the current user ...|
 |[MMM-Fish](https://github.com/nigel-daniels/MMM-Fish) |[nigel-daniels](https://github.com/nigel-daniels) | Shows a fish every day, fish is good for you :) |
 |[MMM-Flickr](http://bit.ly/MMM-Flickr) |kapsolas |A module to load last 20 images posted to user's Flickr photostream to mirror and animate them; with the need of an API_KEY|
+|[MMM-FlipClock](https://github.com/MarcLandis/MMM-FlipClock) |MarcLandis |A classic flip clock that is powered by the awesome [flip plugin](https://pqina.nl/flip/).|
 |[MMM-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu.|
 |[MMM-Fortnite](https://github.com/retroflex/MMM-Fortnite) |retroflex|Shows Fortnite players' stats (score, matches played and kills).|
 |[MMM-Fortune](https://github.com/mykle1/MMM-Fortune) |Mykle1 |A fortune cookie for your MagicMirror.|
