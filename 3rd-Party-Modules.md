@@ -786,6 +786,7 @@ The following modules are created by their respective authors.
 |[MMM-NEO](https://github.com/mykle1/MMM-NEO) |Mykle1 |Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid!|
 |[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix| Simple virtual Nixie Clock|
 |[MMM-NowPlayingOnAIMP](https://github.com/jesmak/MMM-NowPlayingOnAIMP) | [jesmak](https://github.com/jesmak) | Display the song you are currently listening to on AIMP. |
+|[MMM-SpotifyReleases](https://github.com/Ruud14/MMM-SpotifyReleases) | [Ruud14](https://github.com/Ruud14) |  Displays the latest releases from your favorite spotify artists. |
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) | raywo | Display the song you are currently listening to on Spotify. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock)| eouia | O-clock inspired by PolarClock Screensaver.|
 |[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex|Shows stats for Overwatch players.|
