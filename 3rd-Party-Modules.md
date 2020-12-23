@@ -168,7 +168,7 @@ The following modules are created by their respective authors.
 |[MMM-google-route](https://github.com/mrdis/MMM-google-route)|mrdis |Displays the two best routes from an origin to a destination, using Google Directions API.|
 |[MMM-GoogleMaps-Tracking](https://github.com/MartinGris/MMM-GoogleMaps-Tracking)|[MartinGris](https://github.com/MartinGris/)  | Tracking of multiple objects on a google map. Position can be updated by a notification.|
 |[MMM-GoogleMapsTraffic](https://github.com/vicmora/MMM-GoogleMapsTraffic)|vicmora |Displays a Google map, centered at provided coordinates, with traffic information.|
-|[MMM-GoogleTraffic](https://github.com/pjestico/MMM-GoogleTrafficTimes)|pjestico |Lists travel times to requested locations taking into account Google traffic information.|
+|[MMM-GoogleTrafficTimes](https://github.com/pjestico/MMM-GoogleTrafficTimes)|pjestico |Lists travel times to requested locations taking into account Google traffic information.|
 |[MMM-HH-LocalTransport](https://github.com/georg90/MMM-HH-LocalTransport) |georg90 |Display local transport in Hamburg/Germany.|
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. Now up to date|
 |[MMM-HK-KMB](https://github.com/winstonma/MMM-HK-KMB) |MMM-HK-KMB |Display the KMB Estimated Time of Arrival in Hong Kong.|
