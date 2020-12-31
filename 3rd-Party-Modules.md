@@ -536,7 +536,6 @@ The following modules are created by their respective authors.
 |[MMM-MyWastePickup](https://github.com/jclarke0000/MMM-MyWastePickup) |Jeff Clarke |Displays your schedule for Toronto curb-side waste collection.|
 |[MMM-MysqlQuery](https://github.com/ralberth/MMM-MysqlQuery) |ralberth |Run a SQL SELECT against a MySQL database and display the results in an HTML table.|
 |[MMM-ObjectBlocks](https://github.com/jimmykh/MMM-ObjectBlocks) |jimmykh |Module to talk to Arduino two-way via web-socket and ObjectBlocks platform.|
-|[MMM-Peloton](https://github.com/chicohernando/MMM-Peloton) |chicohernando |This will show you your Peloton information to keep you motivated to achieve your goals.|
 |[MMM-RecyclingCalendar](https://github.com/FatTony123/MMM-RecyclingCalendar) |[FatTony123](https://github.com/FatTony123) |Displays recycling calendar data from Stadt Zürich, Switzerland.|
 |[MMM-MyStudyLife](https://github.com/ethanpartida/MMM-MyStudyLife) |Ethan Partida |Displays upcoming classes, tasks and exams from the [My Study Life](https://www.mystudylife.com/) app and website.|
 |[MMM-MyWordsRandomed](https://github.com/framboise-pi/MMM-MyWordsRandomed) |[framboise-pi](https://github.com/framboise-pi)|Display sentences built with randomed words.|
@@ -560,7 +559,8 @@ The following modules are created by their respective authors.
 |[MMM-OctoMon](https://github.com/christopherpthomas/MMM-OctoMon) |ChrisThomas |Displays energy usage history for your Octopus Energy account.|
 |[MMM-PageReader](https://github.com/dgburr/MMM-PageReader) |dgburr |Loads a website and highlights each sentence in turn (timer or event-driven).|
 |[MMM-ParticleStatus](https://github.com/NickEngmann/MMM-ParticleStatus)|[NickEngmann & yummypasta](https://github.com/NickEngmann)| Module for displaying Particle.io device data. |
-|[MMM-PC-Stats](https://github.com/mykle1/MMM-PC-Stats) |mykle1 |A MagicMirror module to get system stats from a PC board. Supports multiple core CPU's.
+|[MMM-PC-Stats](https://github.com/mykle1/MMM-PC-Stats) |mykle1 |A MagicMirror module to get system stats from a PC board. Supports multiple core CPU's.|
+|[MMM-Peloton](https://github.com/chicohernando/MMM-Peloton) |[chicohernando](https://github.com/chicohernando)|This will show you your Peloton information to keep you motivated to achieve your goals.|
 |[MMM-Pins](https://github.com/ptrbld/mmm-pins) | PtrBld | Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled. |
 |[MMM-PIR-Sensor](https://github.com/paviro/MMM-PIR-Sensor) |PaViRo |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it.|
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands.|
