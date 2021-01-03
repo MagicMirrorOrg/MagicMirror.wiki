@@ -502,7 +502,8 @@ The following modules are created by their respective authors.
 |[MMM-ip](https://github.com/fewieden/MMM-ip) |fewieden |Display IPv4/IPv6 Network Address.|
 |[MMM-IPCam](https://github.com/RedNax67/MMM-IPCam) |RedNax67 |Display ipcam feed on MagicMirror.|
 |[MMM-ISY](https://github.com/shbatm/MMM-ISY) |shbatm |Display status of lights and variables on a floor plan connected to an ISY-994i Device.|
-|[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |Display data from any JSON source.|
+|[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |(Deprecated) Display data from any JSON source.|
+|[MMM-json](https://github.com/DanielHabenicht/MMM-json) |danielhabenicht|Display data from any JSON source.|
 |[MMM-JSONStatusChecker](https://github.com/shbatm/MMM-JSONStatusChecker) |shbatm |Display a True/False status from any JSON source (e.g. VPN Connected/Disconnected).|
 |[MMM-Jeedom](https://github.com/prysme01/MMM-Jeedom) |prysme| Display values from Home automation software [JEEDOM](https://www.jeedom.com).|
 |[MMM-JsonGraph](https://github.com/timdows/MMM-JsonGraph) |Timdows |Creates a SVG bar chart based on a list gathered from a json request|
