@@ -661,6 +661,7 @@ The following modules are created by their respective authors.
 |[MMM-jitsi](https://github.com/nomis6432/MMM-jitsi) | [nomis6432](https://github.com/nomis6432) | Jitsi meet IFrame integration |
 |[MMM-flicio](https://github.com/nomis6432/MMM-flicio) | [nomis6432](https://github.com/nomis6432) | send notifications to other modules with flic.io buttons. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) | rubinho101 | Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
+|[MMM-MALList](https://github.com/NikosNtigas/MMM-MALList) | NikosNtigas | Display the currently watching anime / currently reading manga of an [MyAnimeList](https://myanimelist.net) account. |
 
 ### Entertainment / Misc
 
