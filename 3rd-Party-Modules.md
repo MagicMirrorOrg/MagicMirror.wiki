@@ -590,8 +590,9 @@ The following modules are created by their respective authors.
 |[MMM-Rest](https://github.com/Tuxdiver/MMM-Rest) |Tuxdiver |Fetching REST data and display them on the mirror.|
 |[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) |relm |Display status of local Roomba.|
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) | [jeroenpeters1986](https://github.com/jeroenpeters1986) | Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
-|[MMM-TRV-WastePlan](https://github.com/reidarw/MMM-TRV-WastePlan) | [reidarw](https://github.com/reidarw) | Module for showing the waste plan for your destination in Trondheim, Norway|
 |[Rubbish Collection](https://github.com/nikobix/MMM-RubbishCollection) | [nikobix] (https://github.com/nikobix)  | Module to skim council website and extract rubish collection times|
+|[MMM-TRV-WastePlan](https://github.com/reidarw/MMM-TRV-WastePlan) | [reidarw](https://github.com/reidarw) | Module for showing the waste plan for your destination in Trondheim, Norway|
+|[MMM-PostDelivery-Norway](https://github.com/reidarw/MMM-PostDelivery-Norway) | [reidarw](https://github.com/reidarw) | Module for showing showing the next post delivery day for your zip code in Norway|
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) | Parnic | Module to read data from a Pentair ScreenLogic pool system. |
 |[MMM-Selfie](https://github.com/Txukie/MMM-Selfie) |Txukie |Takes a Selfie with an official Raspberry Pi Cam and can publish it to Facebook or Twitter. Needs API keys. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
 |[MMM-Selfieshot](https://github.com/BrianHepler/MMM-Selfieshot) | [Brian Hepler](https://github.com/BrianHepler) | Taking a Selfie with USB cam on MagicMirror. (originally eouia's module)|
