@@ -83,7 +83,6 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu)| A vertical or horizontal ticker for stock and crypto symbols based on Alphavantage API. Multiple currencies, depot value growth summary, etc..|
 |[MMM-AVStock](https://github.com/eouia/MMM-AVStock) |eouia |MagicMirror module for displaying stock price with Alphavantage API.|
 |[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price.|
 |[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio|
@@ -92,6 +91,7 @@ The following modules are created by their respective authors.
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time.|
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg.git) |consus2903 |Display the dollar price in real time.|
 |[MMM-ethereum](https://github.com/Deathrid3r747/MMM-ethereum) |Deathrid3r747 |Display ticker with ethereum USD price|
+|[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu)| A vertical or horizontal ticker for stock and crypto symbols based on Alphavantage API. Multiple currencies, depot value growth summary, etc..|
 |[MMM-LICE](https://github.com/mykle1/MMM-LICE) |Mykle1 |Live International Currency Exchange|
 |[MMM-Questrade](https://github.com/Daniel1145/MMM-Questrade) |Daniel1145 |Displays your Questrade positions|
 |[MMM-SingleStock](https://github.com/balassy/MMM-SingleStock) |[balassy](https://github.com/balassy)|Displays the stock price of a single company without any fancy animation.|
@@ -430,7 +430,7 @@ The following modules are created by their respective authors.
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) | Dentrax | This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module.|
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) | vincep5 | Display Ecobee runtime data from beestat.io API|
 |[MMM-BluetoothDevices](https://github.com/timodejong95/MMM-BluetoothDevices) | [timodejong95](https://github.com/timodejong95) | Connecting Bluetooth devices, currently only Oral-B toothbrushes |
-|[MMM-BoschSmartHome](https://github.com/jalibu/MMM-BoschSmartHome) |[Jalibu](https://github.com/jalibu/MMM-BoschSmartHome) |A client interface for the Bosch Smart Home System. Supports rooms, Shutter Contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge|
+|[MMM-BoschSmartHome](https://github.com/jalibu/MMM-BoschSmartHome) |[Jalibu](https://github.com/jalibu/MMM-BoschSmartHome) |A client interface for the Bosch Smart Home System. Supports rooms, Window/Door contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge|
 |[MMM-BornBeforeDate](https://github.com/justjim1220/MMM-BornBeforeDate) | justjim1220 | module request to show the date you must be born before to enter premises. |
 |[MMM-Bose-Soundtouch](https://github.com/spoturdeal/MMM-Bose-Soundtouch) |Carl |Shows the music that plays on your Soundtouch |
 |[MMM-Bring](https://github.com/werthdavid/MMM-Bring) | werthdavid| Display a Bring! shopping list in a flexible view and touch support |
