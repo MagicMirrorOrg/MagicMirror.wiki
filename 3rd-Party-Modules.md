@@ -349,6 +349,7 @@ The following modules are created by their respective authors.
 |[MMM-RBB-Weather](https://github.com/nkl-kst/MMM-RBB-Weather) |[nkl-kst](https://github.com/nkl-kst)|Display RBB weather data|
 |[MMM-RainFc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar|
 |[MMM-rain-forecast](https://github.com/spoturdeal/MMM-rain-forecast) |Carl |Graphical rain forecast for the Netherlands, no dependies or outside scripts needed. Superfast with scalable vector graphics in desired color|
+|[MMM-RAIN-MAP](https://github.com/jalibu/MMM-RAIN-MAP) |[Jalibu](https://github.com/jalibu)|A rain radar map with OpenStreetMap and GoogleMaps support. Multiple location markers, option for alternating zoom levels|
 |[MMM-RainForecast-FR](https://github.com/tttooommm56/MMM-RainForecast-FR) |tttooommm56 |Graphical and textual rain forecast for France.|
 |[MMM-RAIN-RADAR](https://github.com/jojoduquartier/MMM-RAIN-RADAR)|jojoDuQuartier| Displays a Precipitation Radar for your Location|
 |[MMM-VigilanceMeteoFrance](https://github.com/grenagit/MMM-VigilanceMeteoFrance) |Grena |A Magic Mirror Module displaying the current level of vigilance of weather phenomena and associated risks for France.|
