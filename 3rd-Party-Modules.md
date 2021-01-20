@@ -555,6 +555,7 @@ The following modules are created by their respective authors.
 |[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) | [Legion2](https://github.com/Legion2) | Displays the network connection availability of the browser. |
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server.|
 |[MMM-OpenHAB-Items](https://github.com/hggh/MMM-OpenHAB-Items) |hggh |Show OpenHAB Items (label, values) in a list. Also supports touchscreen to toggle Switches or use RollerShutter items.|
+|[MMM-openhabQuickWatch](https://github.com/steve415/MMM-openhabQuickWatch) |steve415 |Show item states from openhab on your MagicMirror.|
 |[MMM-OpenSprinkler](https://github.com/johnny-co/MMM-OpenSprinkler)|[johnny-co](https://github.com/johnny-co)|Sprinkler module for displaying OpenSprinkler lawn care station and programs|
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway.|
 |[MMM-OctoMon](https://github.com/christopherpthomas/MMM-OctoMon) |ChrisThomas |Displays energy usage history for your Octopus Energy account.|
