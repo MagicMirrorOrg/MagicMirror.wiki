@@ -430,6 +430,7 @@ The following modules are created by their respective authors.
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) | Dentrax | This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module.|
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) | vincep5 | Display Ecobee runtime data from beestat.io API|
 |[MMM-BluetoothDevices](https://github.com/timodejong95/MMM-BluetoothDevices) | [timodejong95](https://github.com/timodejong95) | Connecting Bluetooth devices, currently only Oral-B toothbrushes |
+|[MMM-BoschSmartHome](https://github.com/jalibu/MMM-BoschSmartHome) |[Jalibu](https://github.com/jalibu/MMM-BoschSmartHome) |A client interface for the Bosch Smart Home System. Supports rooms, Shutter Contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge|
 |[MMM-BornBeforeDate](https://github.com/justjim1220/MMM-BornBeforeDate) | justjim1220 | module request to show the date you must be born before to enter premises. |
 |[MMM-Bose-Soundtouch](https://github.com/spoturdeal/MMM-Bose-Soundtouch) |Carl |Shows the music that plays on your Soundtouch |
 |[MMM-Bring](https://github.com/werthdavid/MMM-Bring) | werthdavid| Display a Bring! shopping list in a flexible view and touch support |
