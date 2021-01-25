@@ -255,6 +255,7 @@ The following modules are created by their respective authors.
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status)|[nigel-daniels](https://github.com/nigel-daniels)|Simple at-a-glance display of the London Underground system status.|
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) | kyle-kelly | Estimated arrival times for UBER |
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it.|
+|[MMM-UKLiveTrainDepartures](https://github.com/XBCreepinJesus/MMM-UKLiveTrainDepartures)|[CreepinJesus](https://github.com/XBCreepinJesus)|A module showing live train departure/arrival times for the UK's National Rail network.|
 |[MMM-UKNationalRail](https://github.com/nwootton/MMM-UKNationalRail) |nwootton |This module displays LIVE UK National Rail train arrivals & departures from a specified station.|
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live)|[nigel-daniels](https://github.com/nigel-daniels)|Updated: You can now monitor live arrival times at many CA, Bay Area transit stops.  This covers BART, VTA, etc.|
 |[MMM-Vasttrafik-PublicTransport](https://github.com/bureus/MMM-Vasttrafik-PublicTransport) |bureus |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg.|
@@ -603,6 +604,7 @@ The following modules are created by their respective authors.
 |[MMM-Selfieshot](https://github.com/BrianHepler/MMM-Selfieshot) | [Brian Hepler](https://github.com/BrianHepler) | Taking a Selfie with USB cam on MagicMirror. (originally eouia's module)|
 |[MMM-Seneye](https://github.com/Si-Hill/MMM-Seneye)|Si-Hill|Connects to the Seneye Aquarium Monitor API and displays water parameters from the most recent test data|
 |[MMM-SensorGateway](https://github.com/mattileh/MMM-SensorGateway) | Mattileh | This module enables having live sensor data without touching the Pi hardware by utilizing the BLE advertisment beacons from sensors and routing that live info into MagicMirror² platform |
+|[MMM-ServerStatus](https://github.com/XBCreepinJesus/MMM-ServerStatus)|[CreepinJesus](https://github.com/XBCreepinJesus)|A module to check the up/down status of servers/devices on your network.|
 |[MMM-ServiceViewer](https://github.com/cybex-dev/MMM-ServiceViewer)| [cybex-dev](https://github.com/cybex-dev) | Displays all Bonjour/Avahi services on your local network in a readable format, also allowing some interaction with the services, works well with [XMMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN) |
 |[MMM-ShairportMetadata](https://github.com/surekap/MMM-ShairportMetadata) | surekap | A module to integrate Apple AirTunes/Airplay metadata coming via shairport-sync into the MagicMirror. Does not work with video or mirroring.
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status.|
