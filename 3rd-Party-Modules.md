@@ -305,6 +305,7 @@ The following modules are created by their respective authors.
 |[MMM-aqicn](https://github.com/gpailler/MMM-aqicn) |[gpailler](https://github.com/gpailler) |Display the air quality index from [aqicn](http://aqicn.org/) project.|
 |[MMM-aviationwx](https://github.com/stuloh/MMM-aviationwx) |stuloh |Display aviation weather (METAR) and FAA delay data for continental U.S. airports.|
 |[MMM-bergfex.at](https://github.com/nebulx29/MMM-bergfex) |nebulx |Displays snow reports from bergfex.at|
+|[MMM-bergfex.at](https://github.com/FatTony404/MMM-bergfex) |FatTony404 |Displays snow reports from bergfex.at, forked version. Countries provided by bergfex.at can be configured and set.|
 |[MMM-BMW-CC](https://github.com/mykle1/MMM-BMW-CC) |Mykle1 |Weather designed for bottom bar position, now using the ClimaCell API|
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position, now using the DarkSky API|
 |[MMM-BMW-OW](https://github.com/mykle1/MMM-BMW-OW) |Mykle1 |Weather designed for bottom bar position, now using the OpenWeather API|
