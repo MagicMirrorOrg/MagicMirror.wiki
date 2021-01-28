@@ -644,6 +644,7 @@ The following modules are created by their respective authors.
 |[MMM-Trello](https://github.com/Jopyth/MMM-Trello) |Jopyth |This module can show [Trello](https://trello.com/) cards on your mirror.|
 |[MMM-TuyaSL](https://github.com/slametps/MMM-TuyaSL) |[Slamet PS](https://github.com/slametps) |Display the status of smarthome devices based on Tuya IoT-Platform (managed by SmartLife app).|
 |[MMM-UDR](https://github.com/crimsonclyde/mmm-udr) | CrimsonClyde | Display own events in default compliments module style|
+|[MMM-UniFi-Voucher](https://github.com/bacherd/MMM-UniFi-Voucher.git) | bacherd | Displays UniFi hotspot vouchers. |
 |[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).|
 |[MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) |mrVragec |Display monitor data (online/offline detection) from https://uptimerobot.com/.|
 |[MMM-UserPresenceToMQTT](https://github.com/olexs/MMM-UserPresenceToMQTT) | olexs | Publish USER_PRESENCE from PIR or motion detector modules to MQTT, allowing to use the mirror as a smart home presence sensor.|
