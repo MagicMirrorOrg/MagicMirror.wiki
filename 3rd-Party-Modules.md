@@ -772,6 +772,7 @@ The following modules are created by their respective authors.
 |[MMM-JEOPARDY](https://github.com/mykle1/MMM-JEOPARDY) |Mykle1 |Spanning more than 40 years, the widely popular game show comes to your Magic Mirror. With more than 156,800 clues and answers from the show.|
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn | MagicMirror Module - This module displays the current Jewish date. |
 |[MMM-jokes](https://github.com/pvyParts/MMM-jokes) |pvyParts |A module to load random jokes from the web.|
+|[MMM-Kanji-Random](https://github.com/njwilliams/MMM-Kanji-Random)| njwilliams|Show a random Kanji|
 |[MMM-KudaGo](https://github.com/polarbearjngl/MMM-KudaGo) |polarbearjngl | Can show upcoming events (concerts, theater plays, exhibitions and etc.), that collected from [KudaGo](https://kudago.com/). |
 |[MMM-kudos](https://github.com/thomo/MMM-kudos) |thomo |Compliment clone - allows to define when (at which hour) the used kudo(compliment) subset will change and you can define further subsets - up to one for each hour.|
 |[MMM-Launch](https://github.com/mykle1/MMM-Launch) |Mykle1 |Ever wonder just how often mankind is launching things into space? Once a year? Twice? WRONG! On a daily basis. Often, several times a day! Don’t believe it? Neither did I.|
