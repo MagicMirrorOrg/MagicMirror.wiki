@@ -118,6 +118,7 @@ The following modules are created by their respective authors.
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module)|
 |[MMM-OpeningHours](https://github.com/Menturan/MMM-OpeningHours)|[Menturan](https://github.com/Menturan)|Module that displays places opening hours.|
 |[MMM-OnThisDay](https://github.com/nkl-kst/MMM-OnThisDay) |[nkl-kst](https://github.com/nkl-kst) |Display historical events from Wikipedia based on the current date.|
+|[MMM-PlaceInfo](https://github.com/njwilliams/MMM-PlaceInfo)|njwilliams|Displays brief information (flag, weather, exchange rate) about multiple locations at once|
 |[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |[Slamet PS](https://github.com/slametps) |Displays moslem praying time with Adhan recital.|
 |[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |[Slamet PS](https://github.com/slametps) |Display ayah/verse of Qur'an randomly.|
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules.|
