@@ -656,6 +656,7 @@ The following modules are created by their respective authors.
 |[MMM-Widget](https://github.com/eouia/MMM-Widget) |eouia | Inserting, evaluating, excuting external web widgets on MM. |
 |[MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) | TeraTech | Displays WiFi Password and QRCode |
 |[MMM-wordnik](https://github.com/SVendittelli/MMM-wordnik) |Vendittelli |Get the word of the day, its definition, and origin ...|
+|[MMM-WS281X-Server](https://github.com/coderpussy/MMM-WS281X-Server) |c0d3rpu55y |Have ws2812 LEDs on your mirror with [RPI-WS2812-Server](https://github.com/coderpussy/MMM-WS281X-Server).|
 |[MMM-Wunderlist-Enhanced](https://github.com/funsocietyirc/MMM-Wunderlist-Enhanced) |DaveRicher |A modified MMM-Wunderlist that allows you to create sub groupings using multiple lists...|
 |[MMM-Wunderlist](https://github.com/paviro/MMM-Wunderlist) |PaViRo |Displays your Wunderlist todos on your mirror ...|
 |[MMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN)| [cybex-dev](https://github.com/cybex-dev) | Opens a file, URL, etc using default applications for a particular MIME, all done by using the [Notification Mechanism](https://github.com/michMich/MagicMirror/wiki/notifications) |
@@ -788,6 +789,7 @@ The following modules are created by their respective authors.
 |[MMM-MP3Player](https://github.com/asimhsidd/MMM-MP3Player) |Asimsidd |A module for playing music from USB pen drive as soon as it is inserted.|
 |[MMM-MP3Player](https://github.com/x3mEr/MMM-MP3Player) |x3mEr |A MagicMirror² module for playing music from folder. It's a remade asimhsidd's MMM-MP3Player module.|
 |[MMM-MPD](https://github.com/timjong93/MMM-MPD) |timjong93 |Uses MPD to show the state and playlist of your music player. |
+|[MMM-Mopidy-MPD](https://github.com/coderpussy/MMM-Mopidy-MPD) |c0d3rpu55y |Same like MMM-MPD but restyled and additional with volume level and played time.|
 |[MMM-Meniny](https://github.com/eouia/MMM-Meniny) |eouia |Display Slovak name of day. |
 |[MMM-MinecraftStatus](https://github.com/ralberth/MMM-MinecraftStatus) | ralberth | Player status of Minecraft server |
 |[MMM-MotionControl](https://github.com/nischi/MMM-MotionControl) | Nischi | Control HDMI TV if some movement are detected from 3rd Party modules |
