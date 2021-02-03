@@ -651,6 +651,7 @@ The following modules are created by their respective authors.
 |[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).|
 |[MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) |mrVragec |Display monitor data (online/offline detection) from https://uptimerobot.com/.|
 |[MMM-UserPresenceToMQTT](https://github.com/olexs/MMM-UserPresenceToMQTT) | olexs | Publish USER_PRESENCE from PIR or motion detector modules to MQTT, allowing to use the mirror as a smart home presence sensor.|
+|[MMM-vCard2Calendar](https://github.com/n-gao/MMM-vCard2Calendar) | [n-gao](https://github.com/n-gao) | Enables you to display birthdays from a contacts via a vCard. |
 |[MMM-WatchDog](https://github.com/MichMich/MMM-WatchDog) |MichMich |Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure.|
 |[MMM-Wattvision](https://github.com/vincep5/MMM-Wattvision) |vincep5 |Displays energy consumption from Wattvision|
 |[MMM-WestBerksBinDay](https://github.com/hdurdle/MMM-WestBerksBinDay) |hdurdle|Displays next refuse and recycling collections for West Berkshire (UK) houses based on Unique Property Reference Number.|
