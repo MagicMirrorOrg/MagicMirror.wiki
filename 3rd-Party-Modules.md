@@ -837,7 +837,6 @@ The following modules are created by their respective authors.
 |[MMM-SimpleText](https://github.com/SaltyRiver/MMM-SimpleText) |SaltyRiver|Simple and plain text module with some minor formatting options. |
 |[MMM-slamfm-playing-now](https://github.com/ngnijland/MMM-slamfm-playing-now) |[ngnijland](https://github.com/ngnijland) |Show what's currently playing now on the dutch radio station Slam!.|
 |[MMM-Snow](https://github.com/MichMich/MMM-Snow) |MichMich |More realistic snow plugin to improve your winter experience|
-|[MMM-Snow-Automatic](https://github.com/schrammalama/MMM-Snow-Automatic) |schrammalama |An improvement on MichMich's MMM-Snow module that automatically turns on when it is snowing|
 |[MMM-SolarPicture](https://github.com/grenagit/MMM-SolarPicture) |Grena |A Magic Mirror Module displaying the last Solar Dynamics Observatory (SDO) picture.|
 |[MMM-SORT](https://github.com/mykle1/MMM-SORT) |Mykle1 |Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides.|
 |[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules.|
