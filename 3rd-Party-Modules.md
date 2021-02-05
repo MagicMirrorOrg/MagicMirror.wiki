@@ -97,6 +97,7 @@ The following modules are created by their respective authors.
 |[MMM-SingleStock](https://github.com/balassy/MMM-SingleStock) |[balassy](https://github.com/balassy)|Displays the stock price of a single company without any fancy animation.|
 |[MMM-Stock](https://github.com/hakanmhmd/MMM-Stock) |hakanmhmd |Displays current stock prices of companies using YAHHO FINANCE API...|
 |[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker.|
+|[MMM-YNAB](https://github.com/thesoftwarejedi/MMM-YNAB) |[thesoftwarejedi](https://github.com/thesoftwarejedi) | Displays categories of your choosing from your YNAB budget.|
 
 ### News / Religion / Information
 
