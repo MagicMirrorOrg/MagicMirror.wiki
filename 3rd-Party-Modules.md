@@ -326,6 +326,7 @@ The following modules are created by their respective authors.
 |[MMM-darksky-hourly](https://github.com/jacquesCedric/MMM-darksky-hourly) |JacquesCedric |Hourly weather and precipitation pulled from DarkSky|
 |[MMM-DarkSkyRadar](https://github.com/vincep5/MMM-DarkSkyRadar) |vincep5 |Display a radar map from DarkSky |
 |[MMM-dht22](https://github.com/nebulx29/MMM-dht22) |nebulx29 |displays temperature/humidity readings from DHT22 sensor connected via GPIOs|
+|[MMM-DynamicWeather](https://github.com/scottcl88/MMM-DynamicWeather) |scottcl88|A heavily configurable MagicMirror Module to display different animations based on current weather and show customized event effects.|
 |[MMM-Farevarsel](https://github.com/mabahj/MMM-Farevarsel) |mabahj |Shows the text based weather alerts from the Norwegian Meteorological Institute (the Yr weather providers). Norwegian language only. |
 |[MMM-FHEM](https://github.com/BenRoe/MMM-FHEM) |BenRoe |Display Readings/Values from your FHEM device like temperature or humidity.|
 |[MMM-FloGraph](https://github.com/kagjerde/MMM-FloGraph)|KAG| Displays tide graph for Norway|
