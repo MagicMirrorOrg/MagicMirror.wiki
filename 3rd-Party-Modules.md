@@ -423,6 +423,7 @@ The following modules are created by their respective authors.
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content to your MagicMirror. Seem to be abandoned.|
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) | MJØD | Use the keyboard to open and close a popupwindow in the magicmirror. Like lets say using the "q" key will open a popupwindow on magicmirror's webpage. Using the iFrame to display web content|
 |[motiondetector](https://github.com/alexyak/motiondetector) |alexyak |Camera based motion detector.|
+|[MMM-Thingiverse](https://github.com/appdevelopmentandsuch/MMM-Thingiverse) | appdevelopmentandsuch | View the latest popular things on Thingiverse. |
 |[octoprint-module](https://github.com/shbatm/octomirror-module/) |DongerZonnie & shbatm|View & Control an OctoPrint 3d Printer Server Instance.|
 |[phone-notification-mirror](https://github.com/ronny3050/phone-notification-mirror) |ronny3050 |Displays and alerts mirror users on new phone notifications.|
 |[Shelly-HT](https://github.com/Medve01/Shelly-HT)|[Medve](https://github.com/Medve01)| Module for displaying data from 1 Shelly HT sensor.|
