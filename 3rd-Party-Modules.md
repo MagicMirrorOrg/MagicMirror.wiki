@@ -227,6 +227,7 @@ The following modules are created by their respective authors.
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway. Abandoned - see [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead.|
 |[MMM-SeawayLockTraffic](https://github.com/ProfKP/MMM-SeawayLockTraffic)|ProfKP|Display order of turn information for ships transiting the St Lawrence Seaway Locks.|
 |[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes)|[vikramraja1995](https://github.com/vikramraja1995/)| Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. |
+|[MMM-SG-Transport-V2](https://github.com/mosesyong/MMM-SG-Transport-V2) | [mosesyong](https://github.com/mosesyong) | Display bus transport info in Singapore |
 |[MMM-SL-PublicTransport](https://github.com/boghammar/MMM-SL-PublicTransport) |boghammar |Display public transport in Stockholm/**Sweden**.|
 |[MMM-Skyss](https://github.com/PabloDons/MMM-Skyss) |PabloDons |Based on MMM-Ruter, but for the municipality of Hordaland in Norway|
 |[MMM-SNCF](https://github.com/jvanoost/MMM-SNCF) | jvanoost |Display upcoming trains between 2 SNCF stations (France)|
@@ -269,7 +270,6 @@ The following modules are created by their respective authors.
 |[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) | ottopaulsen | Show status for your Volkswagen electric car, based on VW We Connect software formerly Car-Net)|
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) | DimmanT | Displays car routes on the map, using Yandex.Maps API |
-|[MMM-SG-Transport-V2](https://github.com/mosesyong/MMM-SG-Transport-V2) | mosesyong | Display bus transport info in Singapore |
 |[MMM-MercedesMe](https://github.com/ashishtank/MMM-MercedesMe) | [Ashish Tank](https://github.com/ashishtank)| Displays EV/Fuel status and Range of Mercedes cars|
 
 ### Voice Control
