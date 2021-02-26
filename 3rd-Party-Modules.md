@@ -860,6 +860,7 @@ The following modules are created by their respective authors.
 |[MMM-TweetsByTimelineOrList](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList) |AdamMoses-GitHub |Displays tweets a few at a time from a user's home timeline or list.|
 |[MMM-TwitterTrendsByPlace](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace) |AdamMoses-GitHub |Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic.|
 |[MMM-social-counter](https://github.com/ngnijland/MMM-social-counter) |[ngnijland](https://github.com/ngnijland) |Displays the follower count of a Twitter user of choice.|
+|[MMM-Udvaronc](https://github.com/balassy/MMM-Udvaronc) |[balassy](https://github.com/balassy) |Displays Hungarian compliments from [Uvaronc](https://udvaronc.hu).|
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash)|Parnic|Display a random image from Unsplash categories.|
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |A module for playing video on your magic mirror from any device on the same network.|
 |[MMM-Videoplayer](https://github.com/Snille/MMM-Videoplayer)|[Snille](https://github.com/Snille)|Play a videofile (from local folder or internet) in any region. The module will pause the video when hidden and resume when shown. You can also pause and play by using notifications.|
