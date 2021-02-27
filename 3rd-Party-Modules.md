@@ -836,6 +836,7 @@ The following modules are created by their respective authors.
 |[MMM-Reddit](https://github.com/kjb085/MMM-Reddit) |kjb085 |Displays top level content from Reddit in either headlines or image based display types.|
 |[MMM-Reddito](https://github.com/bittiez/MMM-Reddito) |bittiez |Shows specified subreddits(Text only), can have multiple instances. |
 |[MMM-Rijks](https://github.com/eouia/MMM-Rijks) | eouia | MagicMirror module for Rijks Museum. This was developed using the Rijksmuseum API.|
+|[MMM-RocketLeague](https://github.com/Alexxiioo/MMM-RocketLeague) | Alexxiioo | MagicMirror module for displaying Rocket League ranks (solos, doubles, standard).|
 |[MMM-RottenTomatoes](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes) |AdamMoses-GitHub |Displays the Rotten Tomatoes meter score for the current box office and movies coming soon.|
 |[MMM-SearchLight](https://github.com/mykle1/MMM-SearchLight) |Mykle1 |Screensaver for your MagicMirror|
 |[MMM-Screencast](https://github.com/kevinatown/MMM-Screencast) |kevinatown |Cast a video from your phone to the magic mirror (currently can only cast YouTube) |
