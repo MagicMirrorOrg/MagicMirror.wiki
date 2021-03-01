@@ -909,3 +909,4 @@ The following modules are created by their respective authors.
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie| Displays last reading from your Dexcom G6 via the share API |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides| A simple Water Reminder Module for MagicMirror |
 |[MMM-Oura](https://github.com/erchenger/MMM-Oura) |[erchenger](https://github.com/erchenger)| Allows you to see last night's sleep data from your Oura sleep tracker. WIP|
+|[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |[blighter](https://github.com/blighter)| This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government.|
