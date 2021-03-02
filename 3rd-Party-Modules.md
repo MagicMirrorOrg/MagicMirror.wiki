@@ -917,4 +917,4 @@ latest statistics for COVID-19 New Vaccinations as published by the UK Governmen
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell |MagicMirror module to display upcoming assignments from Canvas LMS platform.|
+|[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell)|MagicMirror module to display upcoming assignments from Canvas LMS platform.|
