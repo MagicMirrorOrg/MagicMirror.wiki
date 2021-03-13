@@ -100,6 +100,7 @@ The following modules are created by their respective authors.
 |[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker.|
 |[mmm-uah-currency](https://github.com/wzooff/mmm-uah-currency) |wzooff |Display UAH currency from bank.gov.ua|
 |[MMM-YNAB](https://github.com/thesoftwarejedi/MMM-YNAB) |[thesoftwarejedi](https://github.com/thesoftwarejedi) | Displays categories of your choosing from your YNAB budget.|
+|[MMM-Sbanken](https://github.com/reidarw/MMM-Sbanken) |[reidarw](https://github.com/reidarw) | Displaying transactions and account balance from Sbanken (Norway).|
 
 ### News / Religion / Information
 
