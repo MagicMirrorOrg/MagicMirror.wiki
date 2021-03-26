@@ -2,14 +2,14 @@ An open source modular smart mirror platform. With a growing list of installable
 
 ## Default modules
 The following modules are installed by default.
-- [**Clock**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/clock)
-- [**Calendar**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/calendar)
-- [**Current Weather**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/currentweather)
-- [**Weather Forecast**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/weatherforecast)
-- [**News Feed**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/newsfeed)
-- [**Compliments**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/compliments)
-- [**Hello World**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/helloworld)
 - [**Alert**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/alert)
+- [**Calendar**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/calendar)
+- [**Clock**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/clock)
+- [**Compliments**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/compliments)
+- [**Current Weather**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/currentweather)
+- [**Hello World**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/helloworld)
+- [**News Feed**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/newsfeed)
+- [**Weather Forecast**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/weatherforecast)
 
 ## Optional Modules
 [List of 3rd Party Modules](3rd-party-modules)
