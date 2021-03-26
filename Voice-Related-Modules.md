@@ -34,7 +34,6 @@ Description     = --                : The most important points what the module 
 | [MMM-SUSI-AI](https://github.com/fossasia/MMM-SUSI-AI)                            | stale | 2017-08-03 | ? | yes | no |  |  | Snowboy & Bing dependent |
 | [MMM-Voice-Control](https://github.com/dr4ke616/MMM-Voice-Control)                |  | 2017-03-26 | yes | no | no |  |  |  Minimalistic Voice-Control using Googles Annyang. Low MMM support|
 | [MMM-voice](https://github.com/fewieden/MMM-voice)                                |  | 2017-06-07 | yes | no | yes |  |  | Offline Voice Recognition Module using PocketSphinx |
-|  |  |  |  |  |  |  |  |  |
 | [alexa-voice-service.js](https://github.com/miguelmota/alexa-voice-service.js)    |  | days ago   |  |  |  |  |  |  |
 | [AlexaPi](https://github.com/alexa-pi/AlexaPi)                                    |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [Hello-Lucy](https://github.com/mykle1/Hello-Lucy)                                | ok | 2018-03-05 | yes | no | yes |  |  | Plug-in/enhancement for [MMM-voice](https://github.com/fewieden/MMM-voice) |
