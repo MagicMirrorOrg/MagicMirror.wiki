@@ -92,7 +92,7 @@ The following modules are created by their respective authors.
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time.|
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg.git) |consus2903 |Display the dollar price in real time.|
 |[MMM-ethereum](https://github.com/Deathrid3r747/MMM-ethereum) |Deathrid3r747 |Display ticker with ethereum USD price|
-|[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu)| A vertical or horizontal ticker for stock, crypto and index symbols based on Yahoo's finance API. Multiple currencies, depot value growth summary, etc..|
+|[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu)| A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API.<br />- Supports international stocks, crypto currencies and index symbols<br />- Option for depot summary.<br />- No API key required.<br />- Very customizable.|
 |[MMM-LICE](https://github.com/mykle1/MMM-LICE) |Mykle1 |Live International Currency Exchange|
 |[MMM-Questrade](https://github.com/Daniel1145/MMM-Questrade) |Daniel1145 |Displays your Questrade positions|
 |[MMM-SingleStock](https://github.com/balassy/MMM-SingleStock) |[balassy](https://github.com/balassy)|Displays the stock price of a single company without any fancy animation.|
