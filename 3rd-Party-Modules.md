@@ -102,6 +102,7 @@ The following modules are created by their respective authors.
 |[mmm-uah-currency](https://github.com/wzooff/mmm-uah-currency) |wzooff |Display UAH currency from bank.gov.ua|
 |[MMM-YNAB](https://github.com/thesoftwarejedi/MMM-YNAB) |[thesoftwarejedi](https://github.com/thesoftwarejedi) | Displays categories of your choosing from your YNAB budget.|
 |[MMM-Sbanken](https://github.com/reidarw/MMM-Sbanken) |[reidarw](https://github.com/reidarw) | Displaying transactions and account balance from Sbanken (Norway).|
+|[MMM-bunq](https://github.com/choffmann/MMM-bunq) |[choffmann](https://github.com/choffmann) | Displaying your bunq account balance on the MagicMirror.|
 
 ### News / Religion / Information
 
