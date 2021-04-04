@@ -775,6 +775,7 @@ The following modules are created by their respective authors.
 |[MMM-HumanCalendar](https://github.com/mykle1/MMM-HumanCalendar) |Mykle1 |A different kind of calendar for MagicMirror|
 |[MMM-HumanClock](https://github.com/mykle1/MMM-HumanClock) |Mykle1 |A different kind of clock for MagicMirror|
 |[MMM-Insults](https://github.com/mykle1/MMM-Insults) |Mykle1 |Alternative to the compliments module|
+|[MMM-IronManGIF](https://github.com/2hdlockness/MMM-IronManGIF) |[2hdlockness](https://github.com/2hdlockness) |Nice gifs on the theme of "IronMan" for your MagicMirror|
 |[MMM-ISS-Live](https://github.com/mykle1/MMM-ISS-Live) |Mykle1 |Displays live video from the International Space Station on your MagicMirror.|
 |[MMM-ISS](https://github.com/mykle1/MMM-ISS) |Mykle1 |Know when the International Space Station is visible from your location. Can be seen with the naked eye.|
 |[MMM-ISS](https://github.com/daterrell/MMM-ISS) |daterrell |Like Mykle1's, but different.|
