@@ -555,6 +555,7 @@ The following modules are created by their respective authors.
 |[MMM-Multimonth](https://github.com/BKeyport/MMM-Multimonth)|[BKeyport](https://github.com/BKeyport)|Calendar module for displaying multiple mini-calendars at the same time|
 |[MMM-MusicOnDemand](https://github.com/ptrk95/MMM-MusicOnDemand) | Ptrk95 | Play music with deezer on a browser in the background.
 |[MMM-MyCalendar](https://github.com/jclarke0000/MMM-MyCalendar) |Jeff Clarke |Same functionality as the default Calendar app but different display formatting.|
+|[MMM-mycroft-wakeword](https://github.com/smartgic/MMM-mycroft-wakeword) | Smart'Gic | When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears.|
 |[MMM-MyGarbage](https://github.com/htilburgs/MMM-MyGarbage) |HTilburgs |Displays your Custom Garbage Calendar.|
 |[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more.|
 |[MMM-MyWastePickup](https://github.com/jclarke0000/MMM-MyWastePickup) |Jeff Clarke |Displays your schedule for Toronto curb-side waste collection.|
