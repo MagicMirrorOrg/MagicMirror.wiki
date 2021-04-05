@@ -503,6 +503,7 @@ The following modules are created by their respective authors.
 |[MMM-HomeAssistant](https://github.com/zuo000/MMM-HomeAssistant) | [zuo000](https://github.com/zuo000) | HomeAssistant frontend module using HA REST API, including Light, Switch, Sensor.|
 |[MMM-homeassistant-sensors](https://github.com/leinich/MMM-homeassistant-sensors) | leinich | Display information from Home Assistant using the home assistant REST API.|
 |[MMM-homeassistant-sensors](https://github.com/Snille/MMM-homeassistant-sensors)|[Snille](https://github.com/Snille)|Fork of leinich module. Many new features added. Display information from Home Assistant using the home assistant REST API.|
+|[MMM-HomeAssistant-Touch](https://github.com/mathewmeconry/MMM-HomeAssistant-Touch)|[mathewmeconry](https://github.com/mathewmeconry)|Displays information from HomeAssistant via Rest API. Litens for State changes with Websockets. Touch control for Entities|
 |[MMM-HomeAutomationNotifications](https://github.com/john3300/MMM-HomeAutomationNotifications)|[john3300](https://github.com/john3300)|Displays notifications sent with a simple HTTP POST request.|
 |[MMM-HomeConnect](https://github.com/djerik/MMM-HomeConnect)|[djerik](https://github.com/djerik/)|Shows status such as remaining program time of your Home Connect appliances.|
 |[MMM-Homematic](https://github.com/Sickboy78/MMM-Homematic)|[Sickboy78](https://github.com/Sickboy78/)|Shows values and warnings from HomeMatic smart home components and system variables as text and/or icons. Highly flexible and customizable design.|
