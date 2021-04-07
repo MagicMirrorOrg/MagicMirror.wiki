@@ -50,7 +50,7 @@ The following modules are created by their respective authors.
 |[MMM-Flick-Gestures](https://github.com/jancalve/MMM-flick-gestures) |jancalve |detecting 3D gesture with GestIC Sensor(MGC3130)|
 |[MMM-Gestures](https://github.com/thobach/MMM-Gestures) |thobach |allows gesture control of compliments (only show when stepping in front of mirror), newsfeed (wave left / right, up for full-screen) and pages with two types of infrared sensors. Gestures can be up, down, left, right, far and close movements of the hand in front of a gesture sensor (APDS-9960) and present and away gestures in front of an IR distance sensor (GP2Y0A21YK) |
 |[MMM-Gitlab-MergeRequests](https://github.com/jkschoen/MMM-Gitlab-MergeRequests) | jkschoen | Displays merge requests from gitlab and their status. |
-|[MMM-GitHub-Monitor](https://github.com/BrainConverter/MMM-GitHub-Monitor) |BrainConverter | displays GitHub repository information |
+|[MMM-GitHub-Monitor](https://github.com/fpfuetsch/MMM-GitHub-Monitor) |fpfuetsch | Displays GitHub repository information |
 |[MMM-Glance](https://github.com/eouia/MMM-Glance) |eouia |Show specific module(s) and hide others for a some time by notification or command. |
 |[MMM-GroveGestures](https://github.com/eouia/MMM-GroveGestures) |eouia |detecting 3D gesture with GroveGesture Sensor(PAJ7620u2)|
 |[mm-hide-all](https://github.com/masters1222/mm-hide-all) |masters1222 |Hide all modules on your screen.|
