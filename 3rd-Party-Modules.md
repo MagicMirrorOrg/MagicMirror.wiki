@@ -541,6 +541,7 @@ The following modules are created by their respective authors.
 |[MMM-Mashie-Skolmat](https://github.com/Alvinger/MMM-Mashie-Skolmat) |Alvinger|Show school lunch menus from Mashie.com. (based on MMM-Skolmaten with different source for menus)|
 |[MMM-max](https://github.com/mirko3000/MMM-max) |mirko3000 |Displays the status of you MAX! radiator thermostats via the MAX! cube gateway.|
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo/) |thobach |Displays your Microsoft To Do tasks on your mirror.|
+|[MMM-MieleAtHome](https://github.com/SAR71/MMM-MieleAtHome/) |ViDiBi |Displays the status of you Miele@Home Devices.|
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/)|[Snille](https://github.com/Snille)|A module that adds touch buttons for showing/hiding other modules.|
 |[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay/)|[PJestico](https://github.com/pjestico)|A module that displays motion detected by your security camera.|
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons)|
