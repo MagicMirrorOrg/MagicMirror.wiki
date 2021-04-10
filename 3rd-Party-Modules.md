@@ -499,7 +499,7 @@ The following modules are created by their respective authors.
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response.|
 |[MMM-HabiticaStats](https://github.com/delightedCrow/MMM-HabiticaStats) | delightedCrow, ArrayOfFrost | Display your an overview of your [Habitica](https://habitica.com) player stats.|
 |[MMM-hass](https://github.com/aserramonner/MMM-HASS) | aserramonner | An alternate home-assistant integration.|
-|[MMM-HideAll](https://github.com/Snille/MMM-HideAll)|[Snille](https://github.com/Snille)|A fork of masters1222s module. Module to Hide Everything on Screen. I have added lot's of new features and consummations.|
+|[MMM-HideAll](https://github.com/Snille/MMM-HideAll)|[Snille](https://github.com/Snille)|A fork of masters1222s module. Module to Hide Everything on Screen. I have added lot's of new features and customizations.|
 |[MMM-Hive](https://github.com/flick116/MMM-Hive) |flick116 |Displays Hive (British Gas) inside / outside temperature.|
 |[MMM-HomeAssistant](https://github.com/zuo000/MMM-HomeAssistant) | [zuo000](https://github.com/zuo000) | HomeAssistant frontend module using HA REST API, including Light, Switch, Sensor.|
 |[MMM-homeassistant-sensors](https://github.com/leinich/MMM-homeassistant-sensors) | leinich | Display information from Home Assistant using the home assistant REST API.|
