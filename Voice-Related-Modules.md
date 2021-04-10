@@ -24,7 +24,6 @@ Description     = --                : The most important points what the module 
 |:---- |:------ |:------ |:---- |:--- |:-------- |:---------- |:---------- |:----------- |
 | [MMM-alexa](https://github.com/sakirtemel/MMM-alexa/)                             |  | 2016-11-08 |  |  |  |  |  | npm: https://www.npmjs.com/package/MMM-alexa |
 | [MMM-AlexaPi](https://github.com/dgonano/MMM-AlexaPi)                             |  | 2017-03-31 |  |  |  |  |  |  |
-| [MMM-AssistantMk2](https://github.com/eouia/MMM-AssistantMk2)                           | ok | 2019-03-26 |  |  |  |  |  | embedded Google Assistant |
 | [MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa/)               |  | 2018-03-03 | yes | yes | no | medium |  |  A hands free Alexa module|
 | [MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant)          | ok | 2018-02-07 | no | yes | no | hard |  | "Ok Google" thing... |
 | [MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror)             | stale | 2017-03-02 |  |  |  |  |  |  Voice-Control for the MagicMirror based on Google Speech Recognizer (annyang) |
@@ -37,7 +36,6 @@ Description     = --                : The most important points what the module 
 | [alexa-voice-service.js](https://github.com/miguelmota/alexa-voice-service.js)    |  | days ago   |  |  |  |  |  |  |
 | [AlexaPi](https://github.com/alexa-pi/AlexaPi)                                    |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [Hello-Lucy](https://github.com/mykle1/Hello-Lucy)                                | ok | 2018-03-05 | yes | no | yes |  |  | Plug-in/enhancement for [MMM-voice](https://github.com/fewieden/MMM-voice) |
-| [MMM-Hotword](https://github.com/eouia/MMM-Hotword)                           | ok | 2018-07-18 |  |  |  |  |  | Hotword detector with snowboy |
 | [magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice)             |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [snowboy](https://github.com/Kitt-AI/snowboy)                                     |  | xxxx-xx-xx |  |  |  |  |  |  |
 | [voicecontrol](https://github.com/alexyak/voicecontrol)                           |  | xxxx-xx-xx |  |  |  |  |  |  |
