@@ -701,6 +701,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+| [MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) | [AndreaGrandieri](https://github.com/AndreaGrandieri) | Write MD. Render it on the MagicMirror! |
 |[MMM-1-Second-A-Day](https://github.com/GaryLChew/MMM-1-Second-A-Day)| [GaryLChew](https://github.com/GaryLChew) and [Kyle-Stadelmann](https://github.com/Kyle-Stadelmann) | Record daily 1-second-clips and automatically generate a 1-second-a-day video of your life. |
 |[MMM-rbtv-sendeplan](https://github.com/juliankern/MMM-rbtv-sendeplan)| [juliankern](https://github.com/juliankern) | Displays the live timetable of the German pop culture TV/Streaming channel RocketBeansTV |
 |[MMM-ConcertsCalendar](https://github.com/muilpp/MM-concert-calendar)|Marc Pratllusà|Shows concerts around you of the bands you listen to the most|
