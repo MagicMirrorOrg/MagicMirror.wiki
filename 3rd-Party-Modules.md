@@ -357,6 +357,7 @@ The following modules are created by their respective authors.
 |[MMM-NL-rain-intensity](https://github.com/thekampany/MMM-NL-rain-intensity)|theKampany|Do I need an umbrella when i go out, or shall i take my chances? Shows rainintensity for a location in the Netherlands in the next hour.|
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Different providers for users to choose from.  Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.|
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data on your MagicMirror.|
+|[MMM-OneCallWeather](https://github.com/Captsi/MMM-OneCallWeather) |Captsi | Display current and forecast weather based on the Openweathermap OneCall API data with alternative formatting.|
 |[MMM-OpenmapWeather](https://github.com/sathyarajv/MMM-OpenmapWeather) |SathyarajV | Display current weather as image based on the Openmap Weather API data with different formatting.|
 |[MMM-OpenWeatherMapForecast](https://github.com/MarcLandis/MMM-OpenWeatherMapForecast) |MarcLandis |A weather module that displays current, hourly and daily forecast information using data from the OpenWeatherMap One Call API. This is based on the MMM-DarkSkyForecast module by jclarke0000.|
 |[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode|
@@ -376,6 +377,7 @@ The following modules are created by their respective authors.
 |[MMM-TAF](https://github.com/imperian/MMM-TAF)|imperian |Display METAR and TAF data for airports world-wide.|
 |[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings)|maloakes |Display weather warnings for the UK issued by UK Met Office.|
 |[mmm-uk-pollen-forecast](https://github.com/szech/mmm-uk-pollen-forecast)| szech | Displays pollen forecast for your area in the UK.|
+|[MMM-UKTide](https://github.com/Captsi/MMM-UKTide) |Captsi | Display tidal data in British Isles with free data from UKHO/Admiralty. |
 |[MMM-Vindsiden](https://github.com/erikmohn/MMM-Vindsiden) |erikmohn |Display weather data from weather stations available at vindsiden.no(Norway)...|
 |[MMM-WeatherOrNot](https://github.com/mykle1/MMM-WeatherOrNot) |Mykle1 |Squeeze or stretch it. Watch it respond by reformatting itself. Fully customizable. Also driven by Darksky API|
 |[MMM-Weather-Now](https://github.com/nigel-daniels/MMM-Weather-Now) |[nigel-daniels](https://github.com/nigel-daniels) |Simple clean display of the weather now, designed to go with MMM-3Day-Forecast. Now uses WeatherBit API as Wunderground are cancelling the free service :( Please update and update config!|
