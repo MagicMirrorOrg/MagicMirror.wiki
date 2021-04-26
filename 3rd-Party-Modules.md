@@ -395,7 +395,7 @@ The following modules are created by their respective authors.
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](http://yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.|
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](http://yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.|
 |[MMM-yrWeather](https://github.com/wkra/MMM-yrWeather)| wkra | Display weather based on www.yr.no| 
-|[MMM-hourlyforecast](https://github.com/hangorazvan/MMM-hourlyforecast) | hangorazvan | Modified weatherforecast including snow amount only for winter mounths |
+|[MMM-forecast_plus](https://github.com/hangorazvan/forecast_plus) | [hangorazvan](https://github.com/hangorazvan) | Modified weatherforecast including snow amount only for winter mounths |
 |[MMM-DefaultWeatherAnimated](https://github.com/MatthiPi/MMM-DefaultWeatherAnimated) | MatthiPi | Adds animated icons and changes layout of default weather plugin |
 
 ### Sports
@@ -466,7 +466,7 @@ The following modules are created by their respective authors.
 |[MMM-Chart](https://github.com/MarinescuEvghenii/MMM-Chart) |MarinescuEvghenii |Chart module. This is a simple wrapper for [Chart.js](http://www.chartjs.org/)|
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |A module to directly cast from the MagicMirror server to a chromecast.|
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing|
-|[MMM-compliments_plus](https://github.com/hangorazvan/MMM-compliments_plus) | hangorazvan | More day and night compliments |
+|[MMM-Compliments_plus](https://github.com/hangorazvan/compliments_plus) | [hangorazvan](https://github.com/hangorazvan) | More day and night compliments |
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event.|
 |[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2).|
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
@@ -538,7 +538,7 @@ The following modules are created by their respective authors.
 |[MMM-KeyBindings](https://github.com/shbatm/MMM-KeyBindings) |shbatm |A module for getting bluetooth remote control and keyboard inputs|
 |[MMM-Koket-by-Sodexo](https://github.com/Alvinger/MMM-Koket-by-Sodexo) |Alvinger|Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus)|
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
-|[MMM-lifecounter](https://github.com/hangorazvan/MMM-lifecounter) | hangorazvan | Measure 1 billion with the seconds of your life. |
+|[MMM-lifecounter](https://github.com/hangorazvan/lifecounter) | [hangorazvan](https://github.com/hangorazvan) | Measure 1 billion with the seconds of your life. |
 |[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh/) | Display HLS live feeds with Arduino powered channel changing!
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer)|RayTCosgrove|A lightweight local video player for Magic Mirror.|
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) | idoodler| MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
@@ -691,8 +691,8 @@ The following modules are created by their respective authors.
 |[MMM-toggle-by-mqtt](https://github.com/moejetz/mmm-toggle-by-mqtt) | moejetz | Shows/hides modules and turns on/off hdmi display based on mqtt command. |
 |[MMM-ncdeck](https://github.com/motey/MMM_ncdeck) | motey | Viewer for Nextcloud Deck app decks |
 |[MMM-NextCloud-Tasks](https://github.com/SoulOfNoob/MMM-NextCloud-Tasks) | SoulOfNoob | Displays ToDo list(s) from NextCloud Tasks app |
-|[MMM-swatch](https://github.com/hangorazvan/MMM-swatch) | hangorazvan | Simple Swatch .beat Internet Time MM2 module |
-|[MMM-yframe](https://github.com/hangorazvan/yframe) | hangorazvan | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
+|[MMM-swatch](https://github.com/hangorazvan/swatch) | [hangorazvan](https://github.com/hangorazvan) | Simple Swatch .beat Internet Time MM2 module |
+|[MMM-yframe](https://github.com/hangorazvan/yframe) | [hangorazvan](https://github.com/hangorazvan) | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
 |[MMM-SE-Reputation](https://github.com/ChielChiel/MMM-SE-Reputation) | [ChielChiel](https://github.com/ChielChiel) | See your reputation of a StackExchange site (such as StackOverflow) on your MagicMirror |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) | [eric-h-st](https://github.com/eric-h-st/) | Ambient brightness detection and Auto-Brightness of the mirror modules accordingly |
 |[MMM-jitsi](https://github.com/nomis6432/MMM-jitsi) | [nomis6432](https://github.com/nomis6432) | Jitsi meet IFrame integration |
