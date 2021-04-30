@@ -154,6 +154,7 @@ The following modules are created by their respective authors.
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display the availability of the city bikes around in Norway from A to B. |
 |[MMM-Caltrain](https://github.com/zzhenney/MMM-Caltrain) | [Zac Henney](https://github.com/zzhenney) | Display departure times or estimated time to departure for the selected Caltrain station. | 
 | [MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) | efritz09 | Caltrain (San Francisco Bay Area) status monitoring |
+| [MMM-ClosestFlight](https://github.com/rc7/MMM-ClosestFlight) | RC7| Displays the closest aircraft's callsign and altitude using ADS-B data. |
 |[MMM-CoupEscooters](https://github.com/bogomips/MMM-CoupEscooters)| Bogomips | Display COUP e-scooters around you and sort them by distance. It works for Berlin and other cities|
 | [MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) | wkra | Real time tram departure from selected stop in Cracow (Poland). |
 |[MMM-CTA](https://github.com/NateDee/MMM-CTA)|[NateDee](https://github.com/NateDee)|Displays arrival times for the Chicago Transit Authority 'L' system buses and trains.| 
