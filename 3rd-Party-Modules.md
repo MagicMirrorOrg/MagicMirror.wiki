@@ -482,6 +482,7 @@ The following modules are created by their respective authors.
 |[MMM-DiscordWatch](https://github.com/Smiche/MMM-DiscordWatch)|smiche|A module to display messages from discord channels.|
 |[MMM-Discourse-notifications](https://github.com/jordy-u/MMM-Discourse-notifications)|jordy-u & OsinixXx|Show user notifications of a site that runs on [Discourse](https://www.discourse.org).|
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer)|aaron64|See your docker swarm running in real time through docker-swarm-visualizer|
+|[MMM-Domoticz-ext](https://github.com/goedh452/MMM-Domoticz-ext)|goedh452|A highly configurable module for displaying domoticz information and performing actions on Domoticz.|
 |[MMM-edgerouter-throughput](https://github.com/mscharl/MMM-edgerouter-throughput) | Michael Scharl |Show the interface throughput of an Ubiquity EdgeRouter|
 |[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video and playlist.|
 |[MMM-FastNotes](https://github.com/polarbearjngl/MMM-FastNotes) |polarbearjngl |Can be used for adding notes on MagicMirror using fast and easy web interface.|
