@@ -360,6 +360,7 @@ The following modules are created by their respective authors.
 |[MMM-NL-rain-intensity](https://github.com/thekampany/MMM-NL-rain-intensity)|theKampany|Do I need an umbrella when i go out, or shall i take my chances? Shows rainintensity for a location in the Netherlands in the next hour.|
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Different providers for users to choose from.  Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set.|
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data on your MagicMirror.|
+|[MMM-Netatmo](https://github.com/RaymondMolenaar/MMM-Netatmo) |[RaymondMolenaar](https://github.com/RaymondMolenaar) |Fork of CFenner's module with improved UI.|
 |[MMM-OneCallWeather](https://github.com/Captsi/MMM-OneCallWeather) |Captsi | Display current and forecast weather based on the Openweathermap OneCall API data with alternative formatting.|
 |[MMM-OpenmapWeather](https://github.com/sathyarajv/MMM-OpenmapWeather) |SathyarajV | Display current weather as image based on the Openmap Weather API data with different formatting.|
 |[MMM-OpenWeatherMapForecast](https://github.com/MarcLandis/MMM-OpenWeatherMapForecast) |MarcLandis |A weather module that displays current, hourly and daily forecast information using data from the OpenWeatherMap One Call API. This is based on the MMM-DarkSkyForecast module by jclarke0000.|
