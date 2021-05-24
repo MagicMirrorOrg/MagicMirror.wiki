@@ -420,7 +420,7 @@ The following modules are created by their respective authors.
 |[MMM-PGA](https://github.com/mcl8on/MMM-PGA) |[mcl8on](https://github.com/mcl8on)|A module to show PGA tournaments scores.|
 |[MMM-SHL](https://github.com/bureus/MMM-SHL) |bureus |Display stands of Svenska Hockey Ligan (SHL).|
 |[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings.|
-|[MMM-SoccerLiveScore](https://github.com/LukeSkywalker92/MMM-SoccerLiveScore) |LukeSkywalker92 |A module that displays live scores of your favorite soccer leagues/competitions.|
+|[MMM-SoccerLiveScore](https://github.com/0m4r/MMM-SoccerLiveScore) |0m4r |A module that displays live scores of your favorite soccer leagues/competitions.|
 |[MMM-soccer](https://github.com/fewieden/MMM-soccer) |fewieden |A module that displays standings from European Soccer (Football) leagues. (optional voice-control)|
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose)|A module that displays the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa).|
 |[MMM-GHIN](https://github.com/C-Deck/MMM-GHIN) |[C-Deck](https://github.com/C-Deck)|A module that displays your official USGA Ghin handicap.|
