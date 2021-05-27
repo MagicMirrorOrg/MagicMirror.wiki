@@ -119,6 +119,7 @@ The following modules are created by their respective authors.
 |[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV)|Helpi90|MagicMirror² module which will show CS:GO matches provided by HLTV|
 |[MMM-JustForTodayMeditation](https://github.com/LeftBrainCreated/MMM-JustForTodayMeditation) | LeftBrainCreated | Displays today's NA "Just For Today" Header |
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version).|
+|[MMM-Losung](https://github.com/Dobherrmann/MMM-Losung) | Dobherrmann |Displays the daily bible verse from ther german “Losungstext” and the additional teaching text.|
 |[MMM-MataChuan](https://github.com/Hcreak/MMM-MataChuan) |Hcreak |Chinese online godfather NM$L Sun Xiaochuan |
 |[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |HTilburgs |MyPrayerTimes is a simple Module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API |
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module)|
