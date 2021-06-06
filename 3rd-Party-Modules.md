@@ -553,7 +553,7 @@ The following modules are created by their respective authors.
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo/) |thobach |Displays your Microsoft To Do tasks on your mirror.|
 |[MMM-MieleAtHome](https://github.com/SAR71/MMM-MieleAtHome/) |ViDiBi |Displays the status of you Miele@Home Devices.|
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/)|[Snille](https://github.com/Snille)|A module that adds touch buttons for showing/hiding other modules.|
-|[MMM-ModularHandler](https://github.com/ahmedwab/MMM-ModularHandler)|[ahmedwab](https://github.com/ahmedwab)|An application that retrieves and deletes any desired module found on this website.|
+|[MMM-ModuleHandler](https://github.com/ahmedwab/MMM-ModuleHandler)|[ahmedwab](https://github.com/ahmedwab)|An application that adds and removes any desired modules found on this website.|
 |[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay/)|[PJestico](https://github.com/pjestico)|A module that displays motion detected by your security camera.|
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons)|
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS.|
