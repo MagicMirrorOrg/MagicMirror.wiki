@@ -134,6 +134,7 @@ The following modules are created by their respective authors.
 |[MMM-IPT](https://github.com/uok825/MMM-IPT) |uok825 |Displays Islamic Prayer Times for the place you want.|
 |[MMM-Zmanim](https://github.com/jseidman95/MMM-Zmanim) |jseidman95 |Displays daily Jewish calendar information.|
 |[MMM-CyberSecurityNews](https://github.com/gueguet/MMM-CyberSecurityNews) |[gueguet](https://github.com/gueguet) |This module allows you to display the last news about CyberSecurity.
+|[JIR-Tarifa-luz](https://github.com/jirsis/JIR-tarifa-luz) |[jirsis](https://github.com/jirsis) |This module shows the different ranges of electricity prices in Spain during the day.
 
 ### Transport / Travel
 
