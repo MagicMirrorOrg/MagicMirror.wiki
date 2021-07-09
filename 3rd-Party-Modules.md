@@ -462,7 +462,7 @@ The following modules are created by their respective authors.
 |[MMM-BringList](https://github.com/rseidt/MMM-bringList) | rseidt | Display a Bring! shopping list in a tabular view |
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) | da4throux | Dynamic compliments leveraging Google Tasks |
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) | [awitwicki](https://github.com/awitwicki) | Display temperature, humidity, and pressure readings from BME280 I2C sensor |
-|[MMM-CalendarExt](https://github.com/eouia/MMM-CalendarExt) |eouia |Extended calendar and event view. |
+|[MMM-CalendarExt](https://github.com/eouia/MMM-CalendarExt) |eouia |Extended calendar and event view.(read only repo) |
 |[MMM-CalendarExt2](https://github.com/eouia/MMM-CalendarExt2) |eouia |Extended calendar and event view. Improved than `MMM-CalendarExt`|
 |[MMM-CalendarExtTimeline](https://github.com/eouia/MMM-CalendarExtTimeline) |eouia |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
 |[MMM-CalendarExtMinimonth](https://github.com/eouia/MMM-CalendarExtMinimonth) |eouia |Display mini month calendar. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
