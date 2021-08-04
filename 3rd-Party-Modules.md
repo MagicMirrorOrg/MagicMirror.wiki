@@ -135,7 +135,7 @@ The following modules are created by their respective authors.
 |[MMM-Zmanim](https://github.com/jseidman95/MMM-Zmanim) |jseidman95 |Displays daily Jewish calendar information.|
 |[MMM-CyberSecurityNews](https://github.com/gueguet/MMM-CyberSecurityNews) |[gueguet](https://github.com/gueguet) |This module allows you to display the last news about CyberSecurity.
 |[JIR-Tarifa-luz](https://github.com/jirsis/JIR-tarifa-luz) |[jirsis](https://github.com/jirsis) |This module shows the different ranges of electricity prices in Spain during the day.
-|[MMM-NewsAPI](https://github.com/mumblebaj/MMM-NewsAPI) |A [MagicMirror²](https://magicmirror.builders) module to to get news from [NewsAPi.org](https://newsapi.org/)
+|[MMM-NewsAPI](https://github.com/mumblebaj/MMM-NewsAPI) |[mumblebaj](https://github.com/mumblebaj) |A [MagicMirror²](https://magicmirror.builders) module to to get news from [NewsAPi.org](https://newsapi.org/)
 
 ### Transport / Travel
 
