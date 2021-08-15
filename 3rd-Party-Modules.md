@@ -379,6 +379,7 @@ The following modules are created by their respective authors.
 |[MMM-VigiCrues](https://github.com/grenagit/MMM-VigiCrues) |Grena |A Magic Mirror Module displaying the last value of water level at a station in the Vigicrues network in France.|
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state|
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature)| [balassy](https://github.com/balassy) | Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON.
+|[MMM-NestRemoteThermostat](https://github.com/sisimomo/MMM-NestRemoteThermostat)| [sisimomo](https://github.com/sisimomo) | Display a Nest Like thermostat from a remote sensor that is capable to POST values through HTTP protocol. It is designed to be generic. Useful when having Home Assistant and Magic Mirror.
 |[MMM-SmokedMirror](https://github.com/Santanachia/MMM-SmokedMirror) |Santanachia |Air pollution in Polish cities.|
 |[MMM-SwissLakeTemperature](https://github.com/roufri/MMM-SwissLakeTemperature) |[roufri](https://github.com/roufri) |Display the water temperature of a Swiss lake at a given point.|
 |[MMM-TAF](https://github.com/imperian/MMM-TAF)|imperian |Display METAR and TAF data for airports world-wide.|
