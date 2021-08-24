@@ -460,6 +460,7 @@ The following modules are created by their respective authors.
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock ) |fewieden |Alarm Clock Module for MagicMirror2. (touch and non-touch)|
 |[MMM-AquareaSmartCloud](https://github.com/martinburheimtingstad/MMM-AquareaSmartCloud) | <a href="https://github.com/martinburheimtingstad">martinburheimtingstad</a> | This module integrates with Panasonic Aquarea Smart Cloud to display data from your heat pump.
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) | Dentrax | This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module.|
+|[MMM-August-Lock](https://github.com/relm923/MMM-August-Lock) | relm923 | This module pulls data (lock and door status) from August Locks connected to the configured account using august-connect.|
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) | vincep5 | Display Ecobee runtime data from beestat.io API|
 |[MMM-BluetoothDevices](https://github.com/timodejong95/MMM-BluetoothDevices) | [timodejong95](https://github.com/timodejong95) | Connecting Bluetooth devices, currently only Oral-B toothbrushes |
 |[MMM-BoschSmartHome](https://github.com/jalibu/MMM-BoschSmartHome) |[Jalibu](https://github.com/jalibu/MMM-BoschSmartHome) |A client interface for the Bosch Smart Home System. Supports rooms, Window/Door contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge|
@@ -635,7 +636,7 @@ The following modules are created by their respective authors.
 |[MMM-RepRapFirmware](https://github.com/arirobinson/MMM-RepRapFirmware/) |[arirobinson](https://github.com/arirobinson/)|Display live info from your 3D printer running [RepRapFirmware](https://github.com/dc42/RepRapFirmware). This firmware is mainly used on [Duet3D control boards (Duet Wifi & Ethernet)](https://www.duet3d.com/).|
 |[MMM-RescueTime](https://github.com/Duske/MMM-RescueTime) | Duske | Show your daily time spent using your digital devices with [RescueTime](https://www.rescuetime.com/)|
 |[MMM-Rest](https://github.com/Tuxdiver/MMM-Rest) |Tuxdiver |Fetching REST data and display them on the mirror.|
-|[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) |relm |Display status of local Roomba.|
+|[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) | relm923 |Display status of local Roomba.|
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) | [jeroenpeters1986](https://github.com/jeroenpeters1986) | Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
 |[Rubbish Collection](https://github.com/nikobix/MMM-RubbishCollection) | [nikobix] (https://github.com/nikobix)  | Module to skim council website and extract rubish collection times|
 |[MMM-TRV-WastePlan](https://github.com/reidarw/MMM-TRV-WastePlan) | [reidarw](https://github.com/reidarw) | Module for showing the waste plan for your destination in Trondheim, Norway|
