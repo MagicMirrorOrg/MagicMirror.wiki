@@ -696,7 +696,7 @@ The following modules are created by their respective authors.
 |[MMM-WatchDog](https://github.com/MichMich/MMM-WatchDog) |MichMich |Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure.|
 |[MMM-Wattvision](https://github.com/vincep5/MMM-Wattvision) |vincep5 |Displays energy consumption from Wattvision|
 |[MMM-WestBerksBinDay](https://github.com/hdurdle/MMM-WestBerksBinDay) |hdurdle|Displays next refuse and recycling collections for West Berkshire (UK) houses based on Unique Property Reference Number.|
-|[MMM-WebView](https://github.com/Iketaki/MMM-WebView) | Iketaki | Embed any web pages by using a webview instead of an iframe. |
+|[MMM-WebView](https://github.com/Iketaki/MMM-WebView) | [Iketaki](https://github.com/Iketaki) | Embed any web pages by using a webview instead of an iframe. |
 |[MMM-Widget](https://github.com/eouia/MMM-Widget) |eouia | Inserting, evaluating, excuting external web widgets on MM. |
 |[MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) | TeraTech | Displays WiFi Password and QRCode |
 |[MMM-wordnik](https://github.com/SVendittelli/MMM-wordnik) |Vendittelli |Get the word of the day, its definition, and origin ...|
