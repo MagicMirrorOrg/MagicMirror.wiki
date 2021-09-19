@@ -440,6 +440,7 @@ The following modules are created by their respective authors.
 |Title|Author|Description|
 |:-|:-|:-|
 |[MMM-Block](https://github.com/BKeyport/MMM-Block)|[BKeyport](https://github.com/BKeyport)|Quick Module to easily move modules up or down for blank space|
+|[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock.git)|[mumblebaj](https://github.com/mumblebaj/)|A Module to display a clasic Railway Clock|
 |[next-train-transilien](https://github.com/trizome/next-train-transilien/) |[trizome](https://github.com/trizome) |  Next trains / RER transilien (SNCF) Ile-de-France from a station |
 |[MMM-Worldclock](https://github.com/BKeyport/MMM-Worldclock/) |[BKeyport](https://github.com/BKeyport) & eouia | Fully supported version of worldclock |
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly/) |KirAsh4 |Display a compact monthly calendar view.|
