@@ -439,6 +439,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-Pinfo](https://github.com/SalekurPolas/MMM-Pinfo)|[Salekur Rahaman](https://github.com/SalekurPolas)|Informational module to display mirror information like Raspberry Pi model, unique serial number, network information, IPv4, IPv6, MAC address, OS information, CPU information, and more.|
 |[MMM-Block](https://github.com/BKeyport/MMM-Block)|[BKeyport](https://github.com/BKeyport)|Quick Module to easily move modules up or down for blank space|
 |[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock.git)|[mumblebaj](https://github.com/mumblebaj/)|A Module to display a clasic Railway Clock|
 |[next-train-transilien](https://github.com/trizome/next-train-transilien/) |[trizome](https://github.com/trizome) |  Next trains / RER transilien (SNCF) Ile-de-France from a station |
