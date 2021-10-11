@@ -46,6 +46,7 @@ The following modules are created by their respective authors.
 |[MMM-Carousel](https://github.com/barnabycolby/MMM-Carousel) |[barnabycolby](https://github.com/barnabycolby) |Rotate modules, to save space on screen.|
 |[MMM-Carousel w/ Slide Navigation](https://github.com/schramkef/MMM-Carousel) |schramkef |Fork of MMM-Carousel with page indicators and navigation buttons.|
 |[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status for MagicMirror<sup>2</sup>|
+|[MMM-CustomElementTime](https://github.com/MMRIZE/MMM-CustomElementTime)|MMRIZE |Custom element `mm-time` launcher |
 |[MMM-Dynamic-Modules](https://github.com/Toreke/MMM-Dynamic-Modules.git)|Toreke|Change positions of modules.|
 |[MMM-Flick-Gestures](https://github.com/jancalve/MMM-flick-gestures) |jancalve |detecting 3D gesture with GestIC Sensor(MGC3130)|
 |[MMM-Gestures](https://github.com/thobach/MMM-Gestures) |thobach |allows gesture control of compliments (only show when stepping in front of mirror), newsfeed (wave left / right, up for full-screen) and pages with two types of infrared sensors. Gestures can be up, down, left, right, far and close movements of the hand in front of a gesture sensor (APDS-9960) and present and away gestures in front of an IR distance sensor (GP2Y0A21YK) |
@@ -73,6 +74,7 @@ The following modules are created by their respective authors.
 |[MMM-Remote-Control-Repository](https://github.com/eouia/MMM-Remote-Control-Repository) |eouia |Plugin for `MMM-Remote-Control` to update installable modules automatically.|
 |[MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control) |Jopyth |Cleanly shutdown (or reboot) your mirror, edit which modules are shown on your mirror and turn your monitor off and on from a simple website, i.e. from your smartphone.|
 |[MM-Remote](https://github.com/Klettner/MM-Remote) | [Klettner](https://github.com/Klettner) | Android 📱  and Windows-desktop 💻  app to control your MagicMirror remotely. (Shutdown, reboot, toggle monitor on/off, change brightness of monitor, custom-commands...) |
+|[MMM-Scenes](https://github.com/MMRIZE/MMM-Scenes) |MMRIZE |MagicMirror module to change screen scenes by time and order with ANIMATION EFFECT.|
 |[MMM-SendNotificationButton](https://github.com/ralberth/MMM-SendNotificationButton) |ralberth |Web form to send arbitrary messages via `this.sendNotification()`|
 |[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar; OttoJuba |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages|
 |[MMM-SmartTouch](https://github.com/EbenKouao/MMM-SmartTouch)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to transform your MagicMirror into a touchscreen interactive experience. This includes hiding all modules (Standby Mode) and Side Menu Option to shutdown your mirror via MagicMirror UI.|
@@ -473,6 +475,7 @@ The following modules are created by their respective authors.
 |[MMM-BringList](https://github.com/rseidt/MMM-bringList) | rseidt | Display a Bring! shopping list in a tabular view |
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) | da4throux | Dynamic compliments leveraging Google Tasks |
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) | [awitwicki](https://github.com/awitwicki) | Display temperature, humidity, and pressure readings from BME280 I2C sensor |
+|[MMM-CalDAV](https://github.com/MMRIZE/MMM-CalDAV)|MMRIZE | CalDav Parser to convert to iCal format. |
 |[MMM-CalendarExt](https://github.com/eouia/MMM-CalendarExt) |eouia |Extended calendar and event view.(read only repo) |
 |[MMM-CalendarExt2](https://github.com/eouia/MMM-CalendarExt2) |eouia |Extended calendar and event view. Improved than `MMM-CalendarExt`|
 |[MMM-CalendarExtTimeline](https://github.com/eouia/MMM-CalendarExtTimeline) |eouia |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
