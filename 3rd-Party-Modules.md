@@ -713,6 +713,7 @@ The following modules are created by their respective authors.
 |[MMM-Yeelight](https://github.com/slametps/MMM-Yeelight) |[Slamet PS](https://github.com/slametps) |Display the status of Yeelight bulbs in your local network.|
 |[MMM-YouLess2](https://github.com/eckonator/MMM-YouLess2) |eckonator |This module reads from a YouLess energy meter in your network to display a gauge of realtime energy usage information. It´s a optimized fork from QNimbus first module.|
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information.|
+|[MMM-YouTubeWebView](https://gitlab.com/doctorfree/MMM-YouTubeWebView) | [doctorfree](https://github.com/doctorfree) | Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe. |
 |[MMM-Zabbix-Alerts](https://github.com/spectroman/mmm-zabbix-alerts) | Spectroman | Show the status of triggers from Zabbix via API calls. |
 |[MMM-Postnord](https://github.com/bureus/MMM-Postnord) | bureus | Automatically track and trace PostNords letters, parcels and pallets with your phone number or email |
 |[MMM-toggle-by-mqtt](https://github.com/moejetz/mmm-toggle-by-mqtt) | moejetz | Shows/hides modules and turns on/off hdmi display based on mqtt command. |
