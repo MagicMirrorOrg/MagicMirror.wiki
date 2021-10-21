@@ -429,7 +429,7 @@ The following modules are created by their respective authors.
 |[MMM-MyStandings](https://github.com/vincep5/MMM-MyStandings) |vincep5 |Display ESPN standings for major US Sports and international soccer leagues
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control).|
 |[MMM-NHL](https://github.com/fewieden/MMM-NHL) |fewieden |Display scores of National Hockey League.|
-|[MMM-NBA](https://github.com/jupadin/MMM-NBA) | [jupadin](https://github.com/jupadin) | Display scores of National Basketball National Basketball Association.|
+|[MMM-NBA](https://github.com/jupadin/MMM-NBA) | [jupadin](https://github.com/jupadin) | Display scores of National Basketball Association.|
 |[MMM-Olympia](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |A module that displays the medals for the current summer olympics.|
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic winter games in Pyeongchang 2018.|
 |[MMM-PGA](https://github.com/mcl8on/MMM-PGA) |[mcl8on](https://github.com/mcl8on)|A module to show PGA tournaments scores.|
