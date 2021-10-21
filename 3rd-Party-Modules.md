@@ -422,6 +422,7 @@ The following modules are created by their respective authors.
 |[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |A Magic Mirror Module displaying the current biathlon results (World Cup and IBU Cup).|
 |[MMM-CollegeFootballTop25](https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25) |AdamMoses-GitHub |Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling.|
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |A module that displays the driver standings from the current Formula 1 season.|
+|[MMM-F1](https://github.com/jupadin/MMM-F1) | [jupadin](https://github.com/jupadin) | Displays the current driver standings of the current Formula 1 season.|
 |[MMM-Liquipedia-Dota2](https://github.com/buxxi/MMM-Liquipedia-Dota2) |buxxi |Displays current and upcoming pro matches in Dota2.|
 |[MMM-LOLESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-LOLESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league schedules on your Magic Mirror!|
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings on your Magic Mirror!|
@@ -578,6 +579,7 @@ The following modules are created by their respective authors.
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS.|
 |[MMM-MQTTbridge](https://github.com/sergge1/MMM-MQTTbridge) |sergge1 | A powerful MagicMirror's module that subscribes to MQTT broker and read/send MQTT messages and MM Notifications with a lot of individual setup/rules. Allows you to integrate MM into smart home like Home Assistant. Powerful automation with structured Noti and MQTT dictionaries rules (e.g. one mqtt message could trigger many predefined noti, and one mm-noti could trigger different predefined mqtt messages) |
 |[MMM-MQTT](https://github.com/ottopaulsen/MMM-MQTT) |ottopaulsen |A Magic Mirror Module that subscribes topics from MQTT message queues, and displays the payload values in a table, with configurable labels.|
+|[MMM-MQTT](https://github.com/jupadin/MMM-MQTT) | [jupadin](https://github.com/jupadin) | Display received MQTT messages from a MQTT-Broker.|
 |[MMM-MQTTbind](https://github.com/janm84/MMM-MQTTbind) |Janm84 | A MagicMirror Module to subscribe to MQTT Topics and forward the payload (as it is) as notification and vice versa. Features QoS, Clean Session, Retained Messages and Shortcuts... |
 |[MMM-MQTT-Publisher](https://github.com/cybex-dev/MMM-MQTT-Publisher) |cybex-dev |MM Module that publishes notifications with any payload (messages, values, etc) sent via received by ```sendNotification()``` method to specified topics on MQTT Broker(s). |
 |[MMM-MQTTfloorplan](https://github.com/DMailMan/MMM-MQTTfloorplan) |DMailMan |A Magic Mirror Module that subscribes to topics from MQTT message queues, and displays the sensor results on a floor plan of your house.|
