@@ -835,6 +835,7 @@ The following modules are created by their respective authors.
 |[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.me.|
 |[MMM-Instagram](http://bit.ly/MMM-Instagram) |kapsolas |A module load the images from a users Instagram feed. The images are displayed on the mirror and animated; it requires an API_KEY|
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020)|[AlexanderSalter](https://github.com/AlexanderSalter/)|This is a module for the [MagicMirror2](https://github.com/MichMich/MagicMirror/tree/develop) for displaying your Instagram photos and comments on your MagicMirror2. It makes use of the new Facebook Instagram Graph API.|
+|[MMM-InstagramView](https://gitlab.com/doctorfree/MMM-InstagramView)|[doctorfree](https://github.com/doctorfree/)|Display your Instagram photos, videos, multiple media postings, and post description on your MagicMirror. Makes use of the Facebook Instagram Graph API.|
 |[MMM-JEOPARDY](https://github.com/mykle1/MMM-JEOPARDY) |Mykle1 |Spanning more than 40 years, the widely popular game show comes to your Magic Mirror. With more than 156,800 clues and answers from the show.|
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn | MagicMirror Module - This module displays the current Jewish date. |
 |[MMM-jokes](https://github.com/pvyParts/MMM-jokes) |pvyParts |A module to load random jokes from the web.|
