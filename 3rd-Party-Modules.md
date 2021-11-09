@@ -119,7 +119,7 @@ The following modules are created by their respective authors.
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter)|rehne|Displays the tree counter from [Ecosia](https://ecosia.org/)|
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London.|
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos)|Helpi90|Displays the rig infos from [Ethos API](http://ethosdistro.com/)|
-|[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic)|joschi27|Displays information from the [flatastic](https://www.flatastic-app.com/)] commune management app|
+|[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic)|joschi27|Displays information from the [flatastic](https://www.flatastic-app.com/) commune management app|
 |[MMM-GoogleFit](https://github.com/amcolash/MMM-GoogleFit) |amcolash |Display google fit daily step count and weights.|
 |[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV)|Helpi90|MagicMirror² module which will show CS:GO matches provided by HLTV|
 |[MMM-JustForTodayMeditation](https://github.com/LeftBrainCreated/MMM-JustForTodayMeditation) | LeftBrainCreated | Displays today's NA "Just For Today" Header |
