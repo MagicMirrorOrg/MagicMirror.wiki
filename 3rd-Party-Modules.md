@@ -257,6 +257,7 @@ The following modules are created by their respective authors.
 |[MMM-swisstransport](https://github.com/Bangee44/MMM-swisstransport) |Bangee44 |Display train departures from your favourite train station.|
 |[MMM-SwissCommute](https://github.com/nixnuex/MMM-SwissCommute) |nixnuex |Display the next departures for your favorite (train) connection in Switzerland (SBB)|
 |[MMM-SwissStationboard](https://github.com/vanhoekd/MMM-SwissStationboard) |vanhoekd |Display the next departures in every direction for your favorite trainstation in Switzerland with delay information|
+|[MMM-TakeAndDrive](https://github.com/sejka/MMM-TakeAndDrive) | sejka | Shows nearest scooters/cars/mopeds/bikes to rent in your area. Comes with direction and distance info. |
 |[MMM-TFL](https://github.com/SilverBirchh/MMM-TFL) | SilverBirchh | Transport For London tube status board |
 |[MMM-Tesla](https://github.com/janhenrik/MMM-Tesla) |janhenrik |Displays some of your Tesla's data on your Mirror (early prototype)|
 |[MMM-Tesla2](https://github.com/martinburheimtingstad/MMM-Tesla2) | <a href="https://github.com/martinburheimtingstad/">martinburheimtingstad</a> |Displays some of your Tesla's data on your Mirror, fork from [MMM-Tesla](https://github.com/janhenrik/MMM-Tesla)|
