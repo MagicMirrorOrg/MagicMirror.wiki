@@ -579,6 +579,7 @@ The following modules are created by their respective authors.
 |[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh/) | Display HLS live feeds with Arduino powered channel changing!
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer)|RayTCosgrove|A lightweight local video player for Magic Mirror.|
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) | idoodler| MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
+|[MMM-MacAddressScan](https://github.com/doctorfree/MMM-MacAddressScan) | [doctorfree](https://github.com/doctorfree) | A MagicMirror module which determines the status of devices on the network based on their MAC address. It can also look up devices by IP addresses or hostnames. This module is an enhanced clone of the excellent MMM-NetworkScanner module by [Ian Perrin](https://github.com/ianperrin) |
 |[MMM-Mashie-Skolmat](https://github.com/Alvinger/MMM-Mashie-Skolmat) |Alvinger|Show school lunch menus from Mashie.com. (based on MMM-Skolmaten with different source for menus)|
 |[MMM-Mattermost](https://github.com/O5ten/MMM-Mattermost) |O5ten|Show specific messages from mattermost chat. (Similar to MMM-SlackAnnouncements, but not bound to a specific channel)
 |[MMM-max](https://github.com/mirko3000/MMM-max) |mirko3000 |Displays the status of you MAX! radiator thermostats via the MAX! cube gateway.|
