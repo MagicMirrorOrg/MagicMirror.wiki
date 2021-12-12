@@ -698,6 +698,7 @@ The following modules are created by their respective authors.
 |[MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats) |BenRoe |Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime.|
 |[MMM-SystemTemperature](https://github.com/MichMich/mmm-systemtemperature) |MichMich |Display your Raspberry Pi's processor temperature on your MagicMirror.|
 |[MMM-Tado](https://github.com/WouterEekhout/MMM-Tado)|[WouterEekhout](https://github.com/WouterEekhout)| Module for your Tado Smart Thermostat.|
+|[MMM-TelegramCommands](https://github.com/doctorfree/MMM-TelegramCommands) | [doctorfree](https://github.com/doctorfree) | Creates and manages Telegram commands to control a MagicMirror via the MirrorCommandLine tools. MMM-TelegramCommands requires the installation and configuration of the [MMM-TelegramBot](https://github.com/bugsounet/MMM-TelegramBot) module and the [MirrorCommandLine](https://gitlab.com/doctorfree/MirrorCommandLine) suite of command line utilites for the MagicMirror.|
 |[MMM-temp-ds18b20](https://github.com/Thlb/MMM-temp-ds18b20) |Thlb |Display DS18B20 sensor's temperature on your MagicMirror.|
 |[MMM-TFL-Arrivals](https://github.com/ryck/MMM-TFL-Arrivals) |MMM-TFL-Arrivals |This module gets real time arrival predictions for specifc stops using the TfL API.|
 |[MMM-Tibber](https://github.com/ottopaulsen/MMM-Tibber) |ottopaulsen |Show electricity related data for Tibber customers. Shows power, prices, consumption, voltage, current and more |
