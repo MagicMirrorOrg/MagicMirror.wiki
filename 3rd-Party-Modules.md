@@ -777,6 +777,7 @@ The following modules are created by their respective authors.
 |[MMM-BMI](https://github.com/mykle1/MMM-BMI) |Mykle1 |Body Mass Index Calculator. For those seeking separation or divorce.|
 |[MMM-BMW](https://github.com/mykle1/MMM-BMW) |Mykle1 |Minimalist Weather for the bottom_bar or thirds position of your MagicMirror.|
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame.|
+|[BIRTHDAYS](https://github.com/marcomerens/anniversarymodule) |marcomerens |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays.|
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex|Shows stats (level, trophies and victories) for players of mobile game Brawl Stars.|
 |[MMM-Brewdog](https://github.com/jsteel715/MMM-Brewdog) |jsteel715 | Displays information about beers available from Brewdog.|
 |[MMM-Bob-Ross](https://github.com/Veldrovive/MMM-Bob-Ross) |Veldrovive | Spice up your life with a happy little painting and video of the man himself. |
