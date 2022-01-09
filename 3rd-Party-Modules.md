@@ -992,4 +992,4 @@ The following modules are created by their respective authors.
 |:-|:-|:-|
 |[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell)|MagicMirror module to display upcoming assignments from Canvas LMS platform.|
 |[MMM-eswordoftheday](https://github.com/daniel-windsor/MMM-eswordoftheday)|[Dan Windsor](https://github.com/daniel-windsor)|Display a Spanish word of the day along with translations and example sentences.|
-|[facts](https://github.com/alanshen111/facts)|[Alan Shen](https://github.com/alanshen111)|Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. |
+|[facts](https://github.com/alanshen111/facts)|[Alan Shen](https://github.com/alanshen111)|Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
