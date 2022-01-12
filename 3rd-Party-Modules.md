@@ -83,6 +83,8 @@ The following modules are created by their respective authors.
 |[MMM-ViewNotifications](https://github.com/glitch452/MMM-ViewNotifications)|glitch452|Display a list of notifications that have been broadcast to all the modules.|
 |[MMM-MagicMover](https://github.com/Lavve/MMM-MagicMover)|Lavve|Prevent screen burn-in on your MagicMirror²|
 [MMM-ProxyImage](https://github.com/daxiang28/MMM-ProxyImage)|[daxiang28](https://github.com/daxiang28)|Display basic auth images through a simple Express proxy.
+|[MMM-Config](https://github.com/CFenner/MMM-Config-Template)|CFenner|Module to version your config in a separate repository.|
+
 ### Finance
 
 |Title|Author|Description|
