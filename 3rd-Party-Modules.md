@@ -967,6 +967,7 @@ The following modules are created by their respective authors.
 |[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, lights based on an individual's face profile being recognised.|
 |[MMM-Face-Multi-User-Recognition-SMAI](https://github.com/jimbydude/MMM-Face-Multi-User-Recognition-SMAI)|[jimbydude](https://github.com/jimbydude)|This is a fork of Ebens module above. This version can handle multi-user and uses MMM-Face-Reco-DNN to hide/show modules based on user logged in.|
 |[MMM-nixie-clock](https://github.com/Isaac-the-Man/MMM-nixie-clock)|[Isaac-the-Man](https://github.com/Isaac-the-Man)|Retro nixie clock display.|
+|[MMM-BoredDaily](https://github.com/CptMeetKat/MMM-BoredDaily)|[CptMeetKat](https://github.com/CptMeetKat)|Display ideas for when you're bored to keep your boring life fresh.|
 
 ### Health
 
