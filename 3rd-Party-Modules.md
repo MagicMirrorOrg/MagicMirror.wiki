@@ -422,7 +422,7 @@ The following modules are created by their respective authors.
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](http://yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.|
 |[MMM-yrWeather](https://github.com/wkra/MMM-yrWeather)| wkra | Display weather based on www.yr.no| 
 |[MMM-DefaultWeatherAnimated](https://github.com/MatthiPi/MMM-DefaultWeatherAnimated) | MatthiPi | Adds animated icons and changes layout of default weather plugin |
-|[onecall](https://github.com/hangorazvan/onecall) | [hangorazvan](https://github.com/hangorazvan) | Modified current & forecast weather module based on Openweathermap with Onecall endpoint |
+|[onecall](https://github.com/hangorazvan/onecall) | [hangorazvan](https://github.com/hangorazvan) | Modified deprecated current & forecast weather module based on Openweathermap with Onecall endpoint |
 
 ### Sports
 
