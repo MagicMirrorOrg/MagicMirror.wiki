@@ -197,8 +197,8 @@ The following modules are created by their respective authors.
 |[MMM-GoogleTrafficTimes](https://github.com/pjestico/MMM-GoogleTrafficTimes)|pjestico |Lists travel times to requested locations taking into account Google traffic information.|
 |[MMM-HH-LocalTransport](https://github.com/georg90/MMM-HH-LocalTransport) |georg90 |Display local transport in Hamburg/Germany.|
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. Now up to date|
-|[MMM-HK-KMB](https://github.com/winstonma/MMM-HK-KMB) |winstonma |Display the KMB Estimated Time of Arrival in Hong Kong.|
-|[MMM-HK-Transport](https://github.com/winstonma/MMM-HK-Transport) |winstonma  |Display the transport info in Hong Kong.|
+|[MMM-HK-KMB](https://github.com/winstonma/MMM-HK-KMB) |[winstonma](https://github.com/winstonma/) |Display the KMB Estimated Time of Arrival in Hong Kong.|
+|[MMM-HK-Transport](https://github.com/winstonma/MMM-HK-Transport) |[winstonma](https://github.com/winstonma/) |Display the transport info in Hong Kong.|
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) | ZakarFin | Display departures for public transport in Helsinki region - Finland.|
 |[MMM-Ilevia-Lille](https://github.com/Jilano5/MMM-Ilevia-Lille) | Jilano5| time to the next buses, tramways from a list of stations / lines for Lille (Ilevia). |
 |[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) | [Adman](https://github.com/Adman) | Display real-time estimations for public transport stops in Bratislava, Slovakia |
