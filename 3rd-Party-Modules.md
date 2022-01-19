@@ -423,6 +423,7 @@ The following modules are created by their respective authors.
 |[MMM-yrWeather](https://github.com/wkra/MMM-yrWeather)| wkra | Display weather based on www.yr.no| 
 |[MMM-DefaultWeatherAnimated](https://github.com/MatthiPi/MMM-DefaultWeatherAnimated) | MatthiPi | Adds animated icons and changes layout of default weather plugin |
 |[onecall](https://github.com/hangorazvan/onecall) | [hangorazvan](https://github.com/hangorazvan) | Modified deprecated current & forecast weather module based on Openweathermap with Onecall endpoint |
+|[weather](https://github.com/hangorazvan/weather) | [hangorazvan](https://github.com/hangorazvan) | Modified default weather module with OpenWeatherMap OneCall endpoint, enhancements and extra data |
 
 ### Sports
 
