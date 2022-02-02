@@ -448,8 +448,8 @@ The following modules are created by their respective authors.
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control).|
 |[MMM-NHL](https://github.com/fewieden/MMM-NHL) |fewieden |Display scores of National Hockey League.|
 |[MMM-NBA](https://github.com/jupadin/MMM-NBA) | [jupadin](https://github.com/jupadin) | Display scores of National Basketball Association.|
-|[MMM-Olympia](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |A module that displays the medals for the current summer olympics.|
-|[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic winter games in Pyeongchang 2018.|
+|[MMM-Olympia](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |A module that displays the medals for the summer olympics 2016.|
+|[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic games.|
 |[MMM-PGA](https://github.com/mcl8on/MMM-PGA) |[mcl8on](https://github.com/mcl8on)|A module to show PGA tournaments scores.|
 |[MMM-SHL](https://github.com/bureus/MMM-SHL) |bureus |Display stands of Svenska Hockey Ligan (SHL).|
 |[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings.|
