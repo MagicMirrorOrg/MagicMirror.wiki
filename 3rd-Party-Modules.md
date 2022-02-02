@@ -463,6 +463,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-PhilipsHue](https://github.com/mumblebaj/MMM-PhilipsHue)|[mumblebaj](https://github.com/mumblebaj)|Module to grab the status of your lights from your Hue Bridge with some updated features to display status of lights or groups.|
 |[MMM-HRS-PickupPlan](https://github.com/maan75/MMM-HRS-PickupPlan)|[Martin Andreassen](https://github.com/maan75)|Module to display upcoming pickup dates for garbage in the Norwegian municipalities of Harstad, Narvik, Evenes, Gratangen, Ibestad, Kvæfjord, Lavangen and Tjeldsund.|
 |[MMM-Pinfo](https://github.com/SalekurPolas/MMM-Pinfo)|[Salekur Rahaman](https://github.com/SalekurPolas)|Informational module to display mirror information like Raspberry Pi model, unique serial number, network information, IPv4, IPv6, MAC address, OS information, CPU information, and more.|
 |[MMM-Block](https://github.com/BKeyport/MMM-Block)|[BKeyport](https://github.com/BKeyport)|Quick Module to easily move modules up or down for blank space|
