@@ -44,7 +44,7 @@ The following modules are created by their respective authors.
 |[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) | [werthdavid](https://github.com/werthdavid) | A module that flickers the whole screen to prevent a burn-in effect on your display. |
 |[MMM-Button](https://github.com/ptrbld/MMM-Button) |[PtrBld](https://github.com/ptrbld) |Use a button to hide or show different modules via a broadcast message.|
 |[MMM-Buttons](https://github.com/Jopyth/MMM-Buttons) |[Jopyth](https://github.com/Jopyth) |More complicated, but also more powerful: multiple buttons, configurable notifications, different actions on short and long press.|
-|[MMM-Carousel](https://github.com/barnabycolby/MMM-Carousel) |[barnabycolby](https://github.com/barnabycolby) |Rotate modules, to save space on screen.|
+|[MMM-Carousel](https://github.com/shbatm/MMM-Carousel) |[shbatm](https://github.com/shbatm) |Rotate modules, to save space on screen.|
 |[MMM-Carousel w/ Slide Navigation](https://github.com/schramkef/MMM-Carousel) |schramkef |Fork of MMM-Carousel with page indicators and navigation buttons.|
 |[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status for MagicMirror<sup>2</sup>|
 |[MMM-CustomElementTime](https://github.com/MMRIZE/MMM-CustomElementTime)|MMRIZE |Custom element `mm-time` launcher |
