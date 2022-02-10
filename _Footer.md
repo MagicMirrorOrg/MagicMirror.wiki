@@ -1,2 +1,2 @@
 made with <3 by michmich
-  made with lovee
+  made with loveee
