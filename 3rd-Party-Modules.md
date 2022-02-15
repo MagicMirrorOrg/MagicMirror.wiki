@@ -758,6 +758,7 @@ The following modules are created by their respective authors.
 |[MMM-MALList](https://github.com/NikosNtigas/MMM-MALList) | NikosNtigas | Display the currently watching anime / currently reading manga of an [MyAnimeList](https://myanimelist.net) account. |
 |[swatch](https://github.com/hangorazvan/swatch) | [hangorazvan](https://github.com/hangorazvan) | Simple Swatch .beat Internet Time MM2 module |
 |[yframe](https://github.com/hangorazvan/yframe) | [hangorazvan](https://github.com/hangorazvan) | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
+|[MMM-FTP-image](https://github.com/jboucly/MMM-FTP-image) | [jboucly](https://github.com/jboucly) | Displays images from an FTP server with a display delay |
 
 ### Entertainment / Misc
 
