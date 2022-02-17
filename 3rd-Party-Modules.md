@@ -775,6 +775,7 @@ The following modules are created by their respective authors.
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) | [jupadin](https://github.com/jupadin) | Displays either the daily XKCD comic or a random XKCD comic.|
 |[German Word Clock ](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth | Displays a Word Clock written in German.|
 |[Text Clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text.|
+|[mmm-amazon-photos](https://github.com/sthuber90/mmm-amazon-photos) | sthuber90 | Amazon Photos as background images |
 |[MMM-AmLich](https://github.com/diyeverythingvn/MMM-AmLich) |CuongNV |Am Lich - Lunar Date - Vietnamese Language.|
 |[MMM-ATM](https://github.com/mykle1/MMM-ATM) |Mykle1 |Another Trivia Module? Really?.|
 |[MMM-AoC](https://github.com/JonasTriki/MMM-AoC)| [JonasTriki](https://github.com/JonasTriki) | Displays a private leaderboard in Advent of Code |
