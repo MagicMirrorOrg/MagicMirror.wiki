@@ -500,11 +500,10 @@ The following modules are created by their respective authors.
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) | da4throux | Dynamic compliments leveraging Google Tasks |
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) | [awitwicki](https://github.com/awitwicki) | Display temperature, humidity, and pressure readings from BME280 I2C sensor |
 |[MMM-CalDAV](https://github.com/MMRIZE/MMM-CalDAV)|MMRIZE | CalDav Parser to convert to iCal format. |
-|[MMM-CalendarExt](https://github.com/eouia/MMM-CalendarExt) |eouia |Extended calendar and event view.(read only repo) |
-|[MMM-CalendarExt2](https://github.com/eouia/MMM-CalendarExt2) |eouia |Extended calendar and event view. Improved than `MMM-CalendarExt`|
-|[MMM-CalendarExtTimeline](https://github.com/eouia/MMM-CalendarExtTimeline) |eouia |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
-|[MMM-CalendarExtMinimonth](https://github.com/eouia/MMM-CalendarExtMinimonth) |eouia |Display mini month calendar. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
-|[MMM-CalendarExtPlan](https://github.com/eouia/MMM-CalendarExtPlan) |eouia |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt` and `MMM-CalendarExt2`. |
+|[MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2) |klaernie |Extended calendar and event view.|
+|[MMM-CalendarExtTimeline](https://github.com/MMM-CalendarExt2/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt2`. |
+|[MMM-CalendarExtMinimonth](https://github.com/MMM-CalendarExt2/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
+|[MMM-CalendarExtPlan](https://github.com/MMM-CalendarExt2/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) | heskja | Display a weekly (n days) calendar view |
 |[MMM-Callmonitor-Current-Call](https://github.com/paviro/MMM-Callmonitor-Current-Call) |PaViRo |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) (Displays the currently active call)|
 |[MMM-Chart](https://github.com/MarinescuEvghenii/MMM-Chart) |MarinescuEvghenii |Chart module. This is a simple wrapper for [Chart.js](http://www.chartjs.org/)|
