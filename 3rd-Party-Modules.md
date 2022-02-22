@@ -499,7 +499,6 @@ The following modules are created by their respective authors.
 |[MMM-Chart](https://github.com/MarinescuEvghenii/MMM-Chart) |MarinescuEvghenii |Chart module. This is a simple wrapper for [Chart.js](http://www.chartjs.org/)|
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |A module to directly cast from the MagicMirror² server to a chromecast.|
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing|
-|[compliments_plus](https://github.com/hangorazvan/compliments_plus) | [hangorazvan](https://github.com/hangorazvan) | More day and night compliments with icons for Air Quality index from [onecall](https://github.com/hangorazvan/onecall) or [pollution](https://github.com/hangorazvan/pollution) and [moon phases](https://github.com/hangorazvan/redesigned/tree/master/phases) module |
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event.|
 |[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2).|
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
@@ -582,7 +581,6 @@ The following modules are created by their respective authors.
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) | MJØD | Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the "q" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content|
 |[MMM-Koket-by-Sodexo](https://github.com/Alvinger/MMM-Koket-by-Sodexo) |Alvinger|Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus)|
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
-|[lifecounter](https://github.com/hangorazvan/lifecounter) | [hangorazvan](https://github.com/hangorazvan) | Measure 1 billion with the seconds of your life. |
 |[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh/) | Display HLS live feeds with Arduino powered channel changing!
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer)|RayTCosgrove|A lightweight local video player.|
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) | idoodler| MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
@@ -712,7 +710,6 @@ The following modules are created by their respective authors.
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app.|
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |A module that displays your activity data from [Strava.com](https://www.strava.com).|
 |[MMM-SunnyPortal](https://github.com/linuxtuxie/MMM-SunnyPortal) |linuxtuxie |A module for displaying the current, monthly and yearly power output of your SunnyPortal Solar Panels.(https://www.sunnyportal.com).|
-|[swatch](https://github.com/hangorazvan/swatch) | [hangorazvan](https://github.com/hangorazvan) | Simple Swatch .beat Internet Time module|
 |[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock.git)|[mumblebaj](https://github.com/mumblebaj/)|A Module to display a clasic Railway Clock|
 |[MMM-Swipe](https://github.com/mochman/MMM-Swipe) |mochman |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press".|
 |[MMM-synology-ds](https://github.com/Thlb/MMM-synology-ds) |Thlb |Display Synology Download Station tasks.|
@@ -756,6 +753,9 @@ The following modules are created by their respective authors.
 |[MMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN)| [cybex-dev](https://github.com/cybex-dev) | Opens a file, URL, etc using default applications for a particular MIME, all done by using the [Notification Mechanism](https://github.com/michMich/MagicMirror/wiki/notifications) |
 |[MMM-xiaomi](https://github.com/mirko3000/MMM-xiaomi) |mirko3000 |Integrate temperature and humidity from your xiaomi smarthome system.|
 |[MMM-Yeelight](https://github.com/slametps/MMM-Yeelight) |[Slamet PS](https://github.com/slametps) |Display the status of Yeelight bulbs in your local network.|
+|[compliments_plus](https://github.com/hangorazvan/compliments_plus) | [hangorazvan](https://github.com/hangorazvan) | More day and night compliments with icons for Air Quality index from [onecall](https://github.com/hangorazvan/onecall) or [pollution](https://github.com/hangorazvan/pollution) and [moon phases](https://github.com/hangorazvan/redesigned/tree/master/phases) module |
+|[lifecounter](https://github.com/hangorazvan/lifecounter) | [hangorazvan](https://github.com/hangorazvan) | Measure 1 billion with the seconds of your life. |
+|[swatch](https://github.com/hangorazvan/swatch) | [hangorazvan](https://github.com/hangorazvan) | Simple Swatch .beat Internet Time module|
 |[yframe](https://github.com/hangorazvan/yframe) | [hangorazvan](https://github.com/hangorazvan) | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
 |[MMM-YouLess2](https://github.com/eckonator/MMM-YouLess2) |eckonator |This module reads from a YouLess energy meter in your network to display a gauge of realtime energy usage information. It´s a optimized fork from QNimbus first module.|
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information.|
