@@ -698,6 +698,7 @@ The following modules are created by their respective authors.
 |[MMM-Smappee](https://github.com/CFenner/MMM-Smappee) | CFenner | Module to integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor. |
 |[MMM-SmartWebDisplay](https://github.com/AgP42/MMM-SmartWebDisplay) |[AgP42](https://github.com/AgP42) |An iFrame module to display web content to your MagicMirror² (including YouTube, IP Cameras, ...). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm)|
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system.|
+|[MMM-SolarEdge](https://github.com/st3v0rr/MMM-SolarEdge) | [st3v0rr](https://github.com/st3v0rr) |Display live data and statistics from your SolarEdge inverter system. PV and optional battery support.|
 |[MMM-SolarEdge](https://github.com/bertieuk/MMM-SolarEdge) |bertieuk |Display statistics from your SolarEdge PV inverter system.|
 |[MMM-SolarEdge](https://github.com/pizidavi/MMM-SolarEdge) | pizidavi | Displays, updated every minute, the energy produced, used and received/released to the grid by your SolarEdge System. |
 |[MMM-SolarEdgeLite](https://github.com/jeroenpeters1986/MMM-SolarEdgeLite) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display simple statistics from your SolarEdge (based on bertieuk).|
