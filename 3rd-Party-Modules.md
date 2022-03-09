@@ -428,7 +428,7 @@ The following modules are created by their respective authors.
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](http://yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.|
 |[MMM-yrWeather](https://github.com/wkra/MMM-yrWeather)| wkra | Display weather based on www.yr.no| 
 |[MMM-DefaultWeatherAnimated](https://github.com/MatthiPi/MMM-DefaultWeatherAnimated) | MatthiPi | Adds animated icons and changes layout of default weather plugin |
-|[onecall](https://github.com/hangorazvan/onecall) | [hangorazvan](https://github.com/hangorazvan) | Modified current & forecast weather module based on Openweathermap with Onecall endpoint and Air Quality Index with compliments. This module call only once your appid no matter how many instances are loaded, for current, hourly, daily or AQI, with this reason it was designed for. |
+|[onecall](https://github.com/hangorazvan/onecall) | [hangorazvan](https://github.com/hangorazvan) | Modified current & forecast weather module based on Openweathermap with Onecall endpoint and compliments. This module call only once your appid no matter how many instances are loaded, for current, hourly or daily, with this reason it was designed for. |
 |[pollution](https://github.com/hangorazvan/pollution) | [hangorazvan](https://github.com/hangorazvan) | Openweathermap Air Pollution with compliments |
 |[weather_extra](https://github.com/hangorazvan/weather_extra) | [hangorazvan](https://github.com/hangorazvan) | Modified default weather module with OpenWeatherMap OneCall endpoint, enhancements and extra data |
 
