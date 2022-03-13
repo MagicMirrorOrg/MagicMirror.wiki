@@ -758,7 +758,7 @@ The following modules are created by their respective authors.
 |[MMM-Yeelight](https://github.com/slametps/MMM-Yeelight) |[Slamet PS](https://github.com/slametps) |Display the status of Yeelight bulbs in your local network.|
 |[compliments_plus](https://github.com/hangorazvan/compliments_plus) | [hangorazvan](https://github.com/hangorazvan) | More day and night compliments with icons for [onecall](https://github.com/hangorazvan/onecall) or [pollution](https://github.com/hangorazvan/pollution) and [moon phases](https://github.com/hangorazvan/phases) module |
 |[lifecounter](https://github.com/hangorazvan/lifecounter) | [hangorazvan](https://github.com/hangorazvan) | Measure 1 billion with the seconds of your life. |
-|[phases](https://github.com/hangorazvan/phases) | [hangorazvan](https://github.com/hangorazvan) | Show the current moon phase|
+|[phases](https://github.com/hangorazvan/phases) | [hangorazvan](https://github.com/hangorazvan) | Show the current moon phase with compliments|
 |[swatch](https://github.com/hangorazvan/swatch) | [hangorazvan](https://github.com/hangorazvan) | Simple Swatch .beat Internet Time module|
 |[yframe](https://github.com/hangorazvan/yframe) | [hangorazvan](https://github.com/hangorazvan) | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
 |[MMM-YouLess2](https://github.com/eckonator/MMM-YouLess2) |[Eckonator](https://github.com/eckonator) |This module reads from a YouLess energy meter in your network to display a gauge of realtime energy usage information. It´s a optimized fork from QNimbus first module.|
