@@ -592,6 +592,7 @@ The following modules are created by their respective authors.
 |[MMM-Mashie-Skolmat](https://github.com/Alvinger/MMM-Mashie-Skolmat) |Alvinger|Show school lunch menus from Mashie.com. (based on MMM-Skolmaten with different source for menus)|
 |[MMM-Mattermost](https://github.com/O5ten/MMM-Mattermost) |O5ten|Show specific messages from mattermost chat. (Similar to MMM-SlackAnnouncements, but not bound to a specific channel)
 |[MMM-max](https://github.com/mirko3000/MMM-max) |mirko3000 |Displays the status of you MAX! radiator thermostats via the MAX! cube gateway.|
+|[MMM-MHZ19](https://github.com/awitwicki/MMM-MHZ19) | [awitwicki](https://github.com/awitwicki) | Display CO2 readings from MH-Z19 sensor. |
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo/) |thobach |Displays your Microsoft To Do tasks on your mirror.|
 |[MMM-MieleAtHome](https://github.com/SAR71/MMM-MieleAtHome/) |ViDiBi |Displays the status of you Miele@Home Devices.|
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/)|[Snille](https://github.com/Snille)|A module that adds touch buttons for showing/hiding other modules.|
