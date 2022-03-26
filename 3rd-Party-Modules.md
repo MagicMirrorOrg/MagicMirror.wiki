@@ -294,6 +294,7 @@ The following modules are created by their respective authors.
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live)|[nigel-daniels](https://github.com/nigel-daniels)|Updated: You can now monitor live arrival times at many CA, Bay Area transit stops.  This covers BART, VTA, etc.|
 |[MMM-Vasttrafik-PublicTransport](https://github.com/bureus/MMM-Vasttrafik-PublicTransport) |bureus |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg.|
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia | Display Volvo car status and trip information by VolvoOnCall |
+|[MMM-MyVolvo](https://github.com/mazim-co/MMM-MyVolvo) |[mazim](https://github.com/mazim-co) | Displays information about your Volvo from the Volvo Connect API. (Updated version from eouia)|
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |[Klizzy](https://github.com/Klizzy/) |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA).|
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
 |[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) | [Brian Hepler](https://github.com/BrianHepler) | Displays a clock that shows your family's location via OwnTracks. |
