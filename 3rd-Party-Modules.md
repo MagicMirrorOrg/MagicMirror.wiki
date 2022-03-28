@@ -679,6 +679,7 @@ The following modules are created by their respective authors.
 |[MMM-RepoStats](https://gitlab.com/khassel/MMM-RepoStats)|[karsten13](https://gitlab.com/karsten13) |Shows repository statistics for DockerHub, GitHub and GitLab.|
 |[MMM-RepRapFirmware](https://github.com/arirobinson/MMM-RepRapFirmware/) |[arirobinson](https://github.com/arirobinson/)|Display live info from your 3D printer running [RepRapFirmware](https://github.com/dc42/RepRapFirmware). This firmware is mainly used on [Duet3D control boards (Duet Wifi & Ethernet)](https://www.duet3d.com/).|
 |[MMM-RescueTime](https://github.com/Duske/MMM-RescueTime) | Duske | Show your daily time spent using your digital devices with [RescueTime](https://www.rescuetime.com/)|
+|[MMM-Resova](https://github.com/philip-johnson36/MMM-Resova) | philip-johnson36 |Display a Resova schedule|
 |[MMM-Rest](https://github.com/Tuxdiver/MMM-Rest) |Tuxdiver |Fetching REST data and display them on the mirror.|
 |[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) | relm923 |Display status of local Roomba.|
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) | [jeroenpeters1986](https://github.com/jeroenpeters1986) | Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
