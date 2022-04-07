@@ -782,7 +782,7 @@ The following modules are created by their respective authors.
 |[on-this-day](https://github.com/elliefairholm/on-this-day)|elliefairholm|Make mirrors great again (?): a daily historical fact.|
 |[MMM-PoemOfTheDay](https://github.com/Steven-Gassert/MMM-PoemOfTheDay)|Steven Gassert|Display a poem of the day, in the language(s) of your choice|
 |[Daily Pokemon](https://github.com/NolanKingdon/MMM-DailyPokemon)|Nolan Kingdon|Displays a random Pokemon, it's type, and stats daily.|
-|[MMMM-PokemonGOEvents](https://github.com/bigfoott/MMM-PokemonGOEvents)|[bigfoott](https://github.com/bigfoott)|Displays current/upcoming Pokemon GO Events. Event data scraped from [LeekDuck](https://www.leekduck.com/events/).|
+|[MMM-PokemonGOEvents](https://github.com/bigfoott/MMM-PokemonGOEvents)|[bigfoott](https://github.com/bigfoott)|Displays current or upcoming Pokemon GO Events. Event data is scraped from [LeekDuck](https://www.leekduck.com/events/).|
 |[DailyXKCD](https://github.com/Blastitt/DailyXKCD) |Blastitt |Displays the daily XKCD web comic.|
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) | [jupadin](https://github.com/jupadin) | Displays either the daily XKCD comic or a random XKCD comic.|
 |[German Word Clock ](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth | Displays a Word Clock written in German.|
