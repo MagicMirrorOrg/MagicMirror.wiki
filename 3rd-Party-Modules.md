@@ -1015,5 +1015,6 @@ The following modules are created by their respective authors.
 |:-|:-|:-|
 |[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell)|Module to display upcoming assignments from Canvas LMS platform.|
 |[MMM-eswordoftheday](https://github.com/daniel-windsor/MMM-eswordoftheday)|[Dan Windsor](https://github.com/daniel-windsor)|Display a Spanish word of the day along with translations and example sentences.|
+|[MMM-Skola24](https://github.com/retroflex/MMM-Skola24)|retroflex|Shows this week's school timetable from the Swedish school system Skola24.|
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occassionally, it's origin.|
 |[facts](https://github.com/alanshen111/facts)|[Alan Shen](https://github.com/alanshen111)|Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
