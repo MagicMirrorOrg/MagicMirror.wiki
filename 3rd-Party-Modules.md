@@ -504,6 +504,7 @@ The following modules are created by their respective authors.
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |A module to directly cast from the MagicMirror² server to a chromecast.|
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing|
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event.|
+|[MMM-CountDown2](https://github.com/BKeyport/MMM-CountDown) |BKeyport |Display a count down to a date/event - Improved.|
 |[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2).|
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
 |[MMM-CzechPost](https://github.com/RichieCZ/MMM-CzechPost) | RichieCZ | Display tracking information for parcels handled by Czech Post|
