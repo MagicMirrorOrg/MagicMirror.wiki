@@ -493,6 +493,7 @@ The following modules are created by their respective authors.
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) | [awitwicki](https://github.com/awitwicki) | Display temperature, humidity, and pressure readings from BME280 I2C sensor |
 |[MMM-CalDAV](https://github.com/MMRIZE/MMM-CalDAV)|MMRIZE | CalDav Parser to convert to iCal format. |
 |[MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2) |klaernie |Extended calendar and event view.|
+|[MMM-CalendarExt3](https://github.com/MMRIZE/MMM-CalendarExt3) |MMRIZE |Extended calendar and event view.|
 |[MMM-CalendarExtTimeline](https://github.com/MMM-CalendarExt2/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtMinimonth](https://github.com/MMM-CalendarExt2/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtPlan](https://github.com/MMM-CalendarExt2/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
