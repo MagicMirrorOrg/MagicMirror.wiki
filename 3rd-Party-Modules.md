@@ -340,7 +340,7 @@ The following modules are created by their respective authors.
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location.|
 |[MMM-AirQualityv2](https://github.com/cslev/MMM-AirQuality) | cslev | Fork from CFenner's repo and extended with a new layout setting to print location data as a header. |
 |[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from airly (https://airly.eu/)|
-|[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |MagigMirror module to get the Air Quality Index (AQI) using the World Air Quality Index project API.|
+|[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |MagicMirror module to get the Air Quality Index (AQI) using the World Air Quality Index project API.|
 |[MMM-aqicn](https://github.com/gpailler/MMM-aqicn) |[gpailler](https://github.com/gpailler) |Display the air quality index from [aqicn](http://aqicn.org/) project.|
 |[MMM-aviationwx](https://github.com/stuloh/MMM-aviationwx) |stuloh |Display aviation weather (METAR) and FAA delay data for continental U.S. airports.|
 |[MMM-bergfex.at](https://github.com/nebulx29/MMM-bergfex) |nebulx |Displays snow reports from bergfex.at|
