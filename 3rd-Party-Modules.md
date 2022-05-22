@@ -287,7 +287,7 @@ The following modules are created by their respective authors.
 |[MMM-TrainConnections](https://github.com/Bangee44/MMM-TrainConnections) |Bangee44 |Display trains from your favorite departure station to any destination in Europe.|
 |[MMM-Trains-Trafikverket](https://github.com/per-garden/MMM-Trains-Trafikverket) |per-garden | Module to display train departure times for railway stations within Sweden, as supplied by the Swedish Transport Administration (Trafikverket).|
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App|
-|[MMM-Tronity]{https://github.com/robotfishe/MMM-Tronity) | [robotfishe](https://github.com/robotfishe) | Pull charging and range data from your EV via Tronity Platform.|
+|[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) | [robotfishe](https://github.com/robotfishe) | Pull charging and range data from your EV via Tronity Platform.|
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status)|[nigel-daniels](https://github.com/nigel-daniels)|Simple at-a-glance display of the London Underground system status.|
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) | kyle-kelly | Estimated arrival times for UBER |
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it.|
