@@ -1,0 +1,1 @@
+DISPLAY=:0 python3 ~/MagicMirror/modules/MMM-Face-Recognition-SMAI/MMM-Face-Recognition-SMAI.py
