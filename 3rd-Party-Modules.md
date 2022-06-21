@@ -152,6 +152,8 @@ The following modules are created by their respective authors.
 |[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar|
 |[MMM-hukamnama](https://github.com/harv-singh/MMM-hukamnama) |[harv-singh](https://github.com/harv-singh) |This module loads the latest Hukamnama from Sri Harmandir Sahib powered by the GurbaniNow API: https://github.com/GurbaniNow/api |
 |[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MMM-air-raid-monitor-ua) | [PavlenkoM](https://github.com/PavlenkoM) | This module shows the current status of air raid sirens in Ukraine. |
+|[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) | [Qunu](https://github.com/qunu) | This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
+
 
 ### Transport / Travel
 
