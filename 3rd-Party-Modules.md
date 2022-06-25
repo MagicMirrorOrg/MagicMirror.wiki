@@ -845,6 +845,7 @@ The following modules are created by their respective authors.
 |[MMM-EveryNews](https://github.com/mykle1/MMM-EveryNews) |Mykle1 |Over 30,000 News sources! Up to 10 at once. Simplified addition to your config entry.|
 |[MMM-EyeCandy](https://github.com/mykle1/MMM-EyeCandy) |Mykle1 |Add some EyeCandy to your mirror. You can even choose your own local images or internet images.|
 |[MMM-FF-tenor-gif](https://github.com/shin10/MMM-FF-tenor-gif)| shin10 | Display random gifs by topic from [tenor](https://tenor.com/) (API key required) |
+|[MMM-FF-XKCD](https://github.com/shin10/MMM-FF-XKCD)| shin10 | Show latest, random or your favourite [XKCD](https://xkcd.com/) comic. Navigate by events and read on where you left yesterday. |
 |[MMM-FMI](https://github.com/mykle1/MMM-FMI) |Mykle1 |Find My iPhone tells you the location of your iPhone and sends loud, beeping tones, even when muted.|
 |[MMM-Face-Reco-DNN](https://github.com/nischi/MMM-Face-Reco-DNN) |Nischi | All new Version of Face Recognition with Open CV 4.1 and Deep Neural Network |
 |[MMM-Faces](https://github.com/njwilliams/MMM-Faces)|njwilliams|Yet Another Facial Recognition system, with admin tooling to make all the AI/ML easy to maintain and supporting hardware acceleration|
