@@ -844,6 +844,8 @@ The following modules are created by their respective authors.
 |[MMM-Events](https://github.com/mykle1/MMM-Events) |Mykle1 |**NOTE:** Eventful API discontinued. This module needs updated. Upcoming events in your city. Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more.|
 |[MMM-EveryNews](https://github.com/mykle1/MMM-EveryNews) |Mykle1 |Over 30,000 News sources! Up to 10 at once. Simplified addition to your config entry.|
 |[MMM-EyeCandy](https://github.com/mykle1/MMM-EyeCandy) |Mykle1 |Add some EyeCandy to your mirror. You can even choose your own local images or internet images.|
+|[MMM-FF-digital-rain](https://github.com/shin10/MMM-FF-digital-rain)| shin10 | Wake up, $USER...
+ A module giving you the cyberpunk feeling in the morning that you deserve. The Matrix has you...|
 |[MMM-FF-Dilbert](https://github.com/shin10/MMM-FF-Dilbert)| shin10 | Show latest, random or your favourite [Dilbert](https://dilbert.com/) comic. Navigate by events and read on where you left yesterday. |
 |[MMM-FF-tenor-gif](https://github.com/shin10/MMM-FF-tenor-gif)| shin10 | Display random gifs by topic from [tenor](https://tenor.com/) (API key required) |
 |[MMM-FF-XKCD](https://github.com/shin10/MMM-FF-XKCD)| shin10 | Show latest, random or your favourite [XKCD](https://xkcd.com/) comic. Navigate by events and read on where you left yesterday. |
