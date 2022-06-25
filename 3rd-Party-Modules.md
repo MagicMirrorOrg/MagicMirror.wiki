@@ -368,6 +368,7 @@ The following modules are created by their respective authors.
 |[MMM-dht22](https://github.com/nebulx29/MMM-dht22) |nebulx29 |displays temperature/humidity readings from DHT22 sensor connected via GPIOs|
 |[MMM-DynamicWeather](https://github.com/scottcl88/MMM-DynamicWeather) |scottcl88|A heavily configurable module to display different animations based on current weather and show customized event effects.|
 |[MMM-Farevarsel](https://github.com/mabahj/MMM-Farevarsel) |mabahj |Shows the text based weather alerts from the Norwegian Meteorological Institute (the Yr weather providers). Norwegian language only. |
+|[MMM-FF-multigeiger](https://github.com/shin10/MMM-FF-multigeiger) | shin10 | A module for [MagicMirror²](https://github.com/MichMich/MagicMirror) showing radiation charts from [https://multigeiger.citysensor.de](https://multigeiger.citysensor.de/). Want to help us? [Join the project and build your own Geiger-Müller counter!](https://ecocurious.de/projekte/multigeiger-2/)|
 |[MMM-FHEM](https://github.com/BenRoe/MMM-FHEM) |BenRoe |Display Readings/Values from your FHEM device like temperature or humidity.|
 |[MMM-FloGraph](https://github.com/kagjerde/MMM-FloGraph)|KAG| Displays tide graph for Norway|
 |[MMM-Flo](https://github.com/kagjerde/MMM-Flo)|KAG| Displays tide table for Norway|
