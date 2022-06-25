@@ -48,6 +48,7 @@ The following modules are created by their respective authors.
 |[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status.|
 |[MMM-CustomElementTime](https://github.com/MMRIZE/MMM-CustomElementTime)|MMRIZE |Custom element `mm-time` launcher |
 |[MMM-Dynamic-Modules](https://github.com/Toreke/MMM-Dynamic-Modules.git)|Toreke|Change positions of modules.|
+|[MMM-FF-code-injector](https://github.com/shin10/MMM-FF-code-injector)| shin10 | Multi purpose module to inject code and mess around with your mirror without developing a complete new module. |
 |[MMM-Flick-Gestures](https://github.com/jancalve/MMM-flick-gestures) |jancalve |detecting 3D gesture with GestIC Sensor(MGC3130)|
 |[MMM-Gestures](https://github.com/thobach/MMM-Gestures) |thobach |allows gesture control of compliments (only show when stepping in front of mirror), newsfeed (wave left / right, up for full-screen) and pages with two types of infrared sensors. Gestures can be up, down, left, right, far and close movements of the hand in front of a gesture sensor (APDS-9960) and present and away gestures in front of an IR distance sensor (GP2Y0A21YK) |
 |[MMM-Gitlab-MergeRequests](https://github.com/jkschoen/MMM-Gitlab-MergeRequests) | jkschoen | Displays merge requests from gitlab and their status. |
