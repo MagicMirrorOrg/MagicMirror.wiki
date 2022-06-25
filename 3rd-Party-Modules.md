@@ -527,6 +527,7 @@ The following modules are created by their respective authors.
 |[MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor) | deg0nz | Visualizes production and consumption of electrical energy in your home. Is meant to be used with solar energy converters and (optional) energy storage systems. |
 |[MMM-FastNotes](https://github.com/polarbearjngl/MMM-FastNotes) |polarbearjngl |Can be used for adding notes using fast and easy web interface.|
 |[MMM-fbPageCounter](https://github.com/eouia/MMM-fbPageCounter) |eouia | `Likes` counter of FACEBOOK page. |
+|[MMM-FF-process-stats](https://github.com/shin10/MMM-FF-process-stats)| shin10 | Display electron process information. |
 |[MMM-FF-StatsJS](https://github.com/shin10/MMM-FF-StatsJS)| shin10 | Inject Ricardo Cabello's ([mrdoob](https://github.com/mrdoob)) [stats.js](https://github.com/mrdoob/stats.js/) to display FPS, MS and MEM consumption |
 |[MMM-FinParcel](https://github.com/jesmak/MMM-FinParcel) | [jesmak](https://github.com/jesmak) | Module that tracks packages from Finnish Posti and/or Matkahuolto|
 |[MMM-fitbit](https://github.com/SVendittelli/MMM-fitbit) |SVendittelli |Display your Fitbit statistics.|
