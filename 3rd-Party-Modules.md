@@ -437,9 +437,9 @@ The following modules are created by their respective authors.
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](http://yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.|
 |[MMM-yrWeather](https://github.com/wkra/MMM-yrWeather)| wkra | Display weather based on www.yr.no| 
 |[MMM-DefaultWeatherAnimated](https://github.com/MatthiPi/MMM-DefaultWeatherAnimated) | MatthiPi | Adds animated icons and changes layout of default weather plugin |
-|[onecall](https://github.com/hangorazvan/onecall) | [hangorazvan](https://github.com/hangorazvan) | Modified current & forecast weather module based on Openweathermap with Onecall endpoint and compliments. This module call only once your appid no matter how many instances are loaded, for current, hourly or daily, with this reason it was designed for. |
-|[pollution](https://github.com/hangorazvan/pollution) | [hangorazvan](https://github.com/hangorazvan) | Openweathermap Air Pollution with compliments |
-|[weather_extra](https://github.com/hangorazvan/weather_extra) | [hangorazvan](https://github.com/hangorazvan) | Modified default weather module with OpenWeatherMap OneCall endpoint, enhancements and extra data |
+|[onecall](https://github.com/cristearazvanh/onecall) | [hangorazvan](https://github.com/cristearazvanh) | Modified current & forecast weather module based on Openweathermap with Onecall endpoint and compliments. This module call only once your appid no matter how many instances are loaded, for current, hourly or daily, with this reason it was designed for. |
+|[pollution](https://github.com/cristearazvanh/pollution) | [hangorazvan](https://github.com/cristearazvanh) | Openweathermap Air Pollution with compliments |
+|[weather_extra](https://github.com/cristearazvanh/weather_extra) | [hangorazvan](https://github.com/cristearazvanh) | Modified default weather module with OpenWeatherMap OneCall endpoint, enhancements and extra data |
 
 ### Sports
 
@@ -770,11 +770,11 @@ The following modules are created by their respective authors.
 |[MMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN)| [cybex-dev](https://github.com/cybex-dev) | Opens a file, URL, etc using default applications for a particular MIME, all done by using the [Notification Mechanism](https://github.com/michMich/MagicMirror/wiki/notifications) |
 |[MMM-xiaomi](https://github.com/mirko3000/MMM-xiaomi) |mirko3000 |Integrate temperature and humidity from your xiaomi smarthome system.|
 |[MMM-Yeelight](https://github.com/slametps/MMM-Yeelight) |[Slamet PS](https://github.com/slametps) |Display the status of Yeelight bulbs in your local network.|
-|[compliments_plus](https://github.com/hangorazvan/compliments_plus) | [hangorazvan](https://github.com/hangorazvan) | More day and night compliments with icons for [onecall](https://github.com/hangorazvan/onecall) or [pollution](https://github.com/hangorazvan/pollution) and [moon phases](https://github.com/hangorazvan/phases) module |
-|[lifecounter](https://github.com/hangorazvan/lifecounter) | [hangorazvan](https://github.com/hangorazvan) | Measure 1 billion with the seconds of your life. |
-|[phases](https://github.com/hangorazvan/phases) | [hangorazvan](https://github.com/hangorazvan) | Show the current moon phase with compliments|
-|[swatch](https://github.com/hangorazvan/swatch) | [hangorazvan](https://github.com/hangorazvan) | Simple Swatch .beat Internet Time module|
-|[yframe](https://github.com/hangorazvan/yframe) | [hangorazvan](https://github.com/hangorazvan) | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
+|[compliments_plus](https://github.com/cristearazvanh/compliments_plus) | [hangorazvan](https://github.com/cristearazvanh) | More day and night compliments with icons for [onecall](https://github.com/cristearazvanh/onecall) or [pollution](https://github.com/cristearazvanh/pollution) and [moon phases](https://github.com/cristearazvanh/phases) module |
+|[lifecounter](https://github.com/cristearazvanh/lifecounter) | [hangorazvan](https://github.com/cristearazvanh) | Measure 1 billion with the seconds of your life. |
+|[phases](https://github.com/cristearazvanh) | [hangorazvan](https://github.com/cristearazvanh) | Show the current moon phase with compliments|
+|[swatch](https://github.com/cristearazvanh) | [hangorazvan](https://github.com/cristearazvanh) | Simple Swatch .beat Internet Time module|
+|[yframe](https://github.com/cristearazvanh) | [hangorazvan](https://github.com/cristearazvanh) | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
 |[MMM-YouLess2](https://github.com/eckonator/MMM-YouLess2) |[Eckonator](https://github.com/eckonator) |This module reads from a YouLess energy meter in your network to display a gauge of realtime energy usage information. It´s a optimized fork from QNimbus first module.|
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information.|
 |[MMM-YouTubeWebView](https://gitlab.com/doctorfree/MMM-YouTubeWebView) | [doctorfree](https://github.com/doctorfree) | Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe. |
