@@ -470,6 +470,7 @@ The following modules are created by their respective authors.
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose)|A module that displays the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa).|
 |[MMM-GHIN](https://github.com/C-Deck/MMM-GHIN) |[C-Deck](https://github.com/C-Deck)|A module that displays your official USGA Ghin handicap.|
 |[MMM-CricketScores](https://github.com/dsouzadrian/MMM-CricketScores) |[dsouzadrian](https://github.com/dsouzadrian)|A module that displays cicket scores for ongoing live cricket matches.|
+|[MMM-GConnect](https://github.com/tderflinger/MMM-GConnect) |[td](https://github.com/tderflinger)|A module that displays sports data from your Garmin Connect(tm) account.|
 
 ### Utility / IOT / 3rd Party / Integration
 
