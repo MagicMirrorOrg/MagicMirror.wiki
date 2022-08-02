@@ -775,9 +775,9 @@ The following modules are created by their respective authors.
 |[MMM-Yeelight](https://github.com/slametps/MMM-Yeelight) |[Slamet PS](https://github.com/slametps) |Display the status of Yeelight bulbs in your local network.|
 |[compliments_plus](https://github.com/cristearazvanh/compliments_plus) | [cristearazvanh](https://github.com/cristearazvanh) | More day and night compliments with icons for [onecall](https://github.com/cristearazvanh/onecall) or [pollution](https://github.com/cristearazvanh/pollution) and [moon phases](https://github.com/cristearazvanh/phases) module |
 |[lifecounter](https://github.com/cristearazvanh/lifecounter) | [cristearazvanh](https://github.com/cristearazvanh) | Measure 1 billion with the seconds of your life. |
-|[phases](https://github.com/cristearazvanh) | [cristearazvanh](https://github.com/cristearazvanh) | Show the current moon phase with compliments|
-|[swatch](https://github.com/cristearazvanh) | [cristearazvanh](https://github.com/cristearazvanh) | Simple Swatch .beat Internet Time module|
-|[yframe](https://github.com/cristearazvanh) | [cristearazvanh](https://github.com/cristearazvanh) | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
+|[phases](https://github.com/cristearazvanh/phases) | [cristearazvanh](https://github.com/cristearazvanh) | Show the current moon phase with compliments|
+|[swatch](https://github.com/cristearazvanh/swatch) | [cristearazvanh](https://github.com/cristearazvanh) | Simple Swatch .beat Internet Time module|
+|[yframe](https://github.com/cristearazvanh/yframe) | [cristearazvanh](https://github.com/cristearazvanh) | HTML5 Video, Audio, Youtube, Vimeo, Soundcloud, Bandcamp, Audiomack & Web iframe module |
 |[MMM-YouLess2](https://github.com/eckonator/MMM-YouLess2) |[Eckonator](https://github.com/eckonator) |This module reads from a YouLess energy meter in your network to display a gauge of realtime energy usage information. It´s a optimized fork from QNimbus first module.|
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information.|
 |[MMM-YouTubeWebView](https://gitlab.com/doctorfree/MMM-YouTubeWebView) | [doctorfree](https://github.com/doctorfree) | Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe. |
