@@ -782,6 +782,7 @@ The following modules are created by their respective authors.
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information.|
 |[MMM-YouTubeWebView](https://gitlab.com/doctorfree/MMM-YouTubeWebView) | [doctorfree](https://github.com/doctorfree) | Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe. |
 |[MMM-Zabbix-Alerts](https://github.com/spectroman/mmm-zabbix-alerts) | Spectroman | Show the status of triggers from Zabbix via API calls. |
+|[MMM-Transmission](https://github.com/nikxif/MMM-Transmission) | [nikxif](https://github.com/nikxif) | Connect to the Transmission BitTorrent client and display current torrent list information. |
 
 ### Entertainment / Misc
 
