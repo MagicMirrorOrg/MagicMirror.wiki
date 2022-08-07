@@ -101,6 +101,7 @@ The following modules are created by their respective authors.
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg.git) |consus2903 |Display the dollar price in real time.|
 |[MMM-ethereum](https://github.com/Deathrid3r747/MMM-ethereum) |Deathrid3r747 |Display ticker with ethereum USD price|
 |[MMM-Ethermine](https://github.com/AjaxCarroway/MMM-ethermine) |AjaxCarroway |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool|
+|[MMM-Helium-Wallet](https://github.com/hayseedbyte/mmm-helium-wallet) |[hayseedbyte](https://github.com/hayseedbyte) |Display your helium wallet balance and value (in your chosen currency) on your Magic Mirror. |
 |[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu)| A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API.<br />- Supports international stocks, crypto currencies and index symbols<br />- Option for depot summary.<br />- No API key required.<br />- Very customizable.|
 |[MMM-LICE](https://github.com/mykle1/MMM-LICE) |Mykle1 |Live International Currency Exchange|
 |[MMM-NiceHash](https://github.com/mlbonniec/MMM-NiceHash) |[mlbonniec](https://github.com/mlbonniec) |Display your NiceHash projected income and rigs highest temperature|
