@@ -508,6 +508,7 @@ The following modules are created by their respective authors.
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) | heskja | Display a weekly (n days) calendar view |
 |[MMM-Callmonitor-Current-Call](https://github.com/paviro/MMM-Callmonitor-Current-Call) |PaViRo |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor) (Displays the currently active call)|
 |[camera](https://github.com/alexyak/camera) |alexyak |Display a webcamera video feed.|
+|[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) | Ulrich Wisser | Birthday calendar from your CardDav contacts|
 |[MMM-Chart](https://github.com/MarinescuEvghenii/MMM-Chart) |MarinescuEvghenii |Chart module. This is a simple wrapper for [Chart.js](http://www.chartjs.org/)|
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |A module to directly cast from the MagicMirror² server to a chromecast.|
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing|
