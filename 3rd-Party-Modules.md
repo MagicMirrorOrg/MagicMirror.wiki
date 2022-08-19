@@ -171,53 +171,52 @@ The following modules are created by their respective authors.
 |[MMM-Avinor](https://github.com/kagjerde/MMM-Avinor)| KAG |Avinor flight schedule for airports in Norway|
 |[MMM-BartTimes](https://github.com/falafel2222/MMM-BartTimes)| Alex Goldstein |Bay Area Rapid Transit (BART) departure times|
 |[MMM-BdxBus](https://github.com/kuitin/MMM-BdxBus)| [kuitin](https://github.com/kuitin) |Hour bus station of Bordeaux|
+|[MMM-Bixi](https://github.com/nictruong/MMM-Bixi)| [Nicolas Truong](https://github.com/nictruong) | Displays the number of available bikes and electric bikes on any Bixi stations in Montreal
 |[MMM-Bluebikes](https://github.com/jschless/MMM-Bluebikes)| [jschless](https://github.com/jschless) | Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes). 
 |[MMM-Bluelinky](https://github.com/Cyw00d/MMM-Bluelinky) | <a href="https://github.com/Cyw00d">Cyw00d</a> | Displays some of your Hyundai's data on your Mirror, the code is based on [MMM-Tesla2](https://github.com/martinburheimtingstad/MMM-Tesla2)|
 |[MMM-BMWConnected](https://github.com/hdurdle/MMM-BMWConnected)| [hdurdle](https://github.com/hdurdle) | Displays information about your BMW from the BMW Connected Drive API.
-|[MMM-Bixi](https://github.com/nictruong/MMM-Bixi)| [Nicolas Truong](https://github.com/nictruong) | Displays the number of available bikes and electric bikes on any Bixi stations in Montreal
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi)| [balassy](https://github.com/balassy) | Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi).
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes)|cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops.|
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display the availability of the city bikes around in Norway from A to B. |
+|[MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) | efritz09 | Caltrain (San Francisco Bay Area) status monitoring |
 |[MMM-Caltrain](https://github.com/zzhenney/MMM-Caltrain) | [Zac Henney](https://github.com/zzhenney) | Display departure times or estimated time to departure for the selected Caltrain station. | 
-| [MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) | efritz09 | Caltrain (San Francisco Bay Area) status monitoring |
-| [MMM-ClosestFlight](https://github.com/rc7/MMM-ClosestFlight) | RC7| Displays the closest aircraft's callsign and altitude using ADS-B data. |
+|[MMM-ClosestFlight](https://github.com/rc7/MMM-ClosestFlight) | RC7| Displays the closest aircraft's callsign and altitude using ADS-B data. |
 |[MMM-CoupEscooters](https://github.com/bogomips/MMM-CoupEscooters)| Bogomips | Display COUP e-scooters around you and sort them by distance. It works for Berlin and other cities|
-| [MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) | wkra | Real time tram departure from selected stop in Cracow (Poland). |
+|[MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) | wkra | Real time tram departure from selected stop in Cracow (Poland). |
 |[MMM-CTA](https://github.com/NateDee/MMM-CTA)|[NateDee](https://github.com/NateDee)|Displays arrival times for the Chicago Transit Authority 'L' system buses and trains.| 
 |[MMM-CuandoLlega](https://github.com/bibaldo/MMM-CuandoLlega) | bibaldo | Real time bus information from Rosario, Santa Fe, Argentina |
 |[MMM-DBF](https://github.com/Helpi90/MMM-DBF) | Helpi90 | Module to display train arrivals/departures (unofficial frontend for db navigator) with details for Germany |
-|[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.|
 |[MMM-DCMetroTimes](https://github.com/kyle-kelly/MMM-DCMetroTimes)|[Kyle Kelly](https://github.com/kyle-kelly)|A fork of [MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) (above) that also displays arrival times for buses.|
+|[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors.|
 |[MMM-DeLijn](https://github.com/wouter-heerwegh/MMM-DeLijn)| [wouter-heerwegh](https://github.com/wouter-heerwegh) | Retrieves live timings of busses for a specific bus stop|
-|[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.|
 |[MMM-DisneyWaitTimes](https://github.com/gberg927/MMM-DisneyWaitTimes)| [gberg927](https://github.com/gberg927) | Displays ride wait times at the Disney World Parks.|
 |[MMM-Dorba-Trails](https://github.com/drventure/MMM-Dorba-Trails) |[drventure](https://github.com/drventure) |Display status of mountain bike trails via the trailforks.com website|
 |[MMM-DublinRTPI](https://github.com/galaktor/MMM-DublinRTPI)|[galaktor](https://github.com/galaktor)|Customisable real-time stop data for Dublin Bus, Luas and IrishRail stops|
+|[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system.|
 |[MMM-EFA-departures](https://github.com/Dom1n1c/MMM-EFA-departures) |Dom1n1c |Station monitor for local transport companies using the EFA system.|
 |[MMM-EMTValencia](https://github.com/TheRaulXP/MMM-EMTValencia) | TheRaulXP | Get estimations for bus stops in the city of Valencia (Spain) |
-|[MMM-TUZSAZaragoza](https://github.com/rafagale/MMM-TUZSAZaragoza)|[rafagale](https://github.com/rafagale)| Get estimations for bus stops in the city of Zaragoza (Spain) |
 |[MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) |Arve |Display public transport information/departure boards for any public transport in Norway|
 |[MMM-FAA-Delay](https://github.com/nigel-daniels/MMM-FAA-Delay) |[nigel-daniels](https://github.com/nigel-daniels) |Display information published by the FAA on delays and weather conditions at some US airports.  Note: this has been updated following a change by the FAA to the API.|
+|[MMM-FlightRadarTracker](https://github.com/jesmak/MMM-FlightRadarTracker) | [jesmak](https://github.com/jesmak/) | Module that tracks nearby planes based on Flightradar24 data. |
 |[MMM-Flights](https://gitlab.com/khassel/MMM-Flights)|[karsten13](https://gitlab.com/karsten13) |Displays current flights in a defined area with a map containing the plane positions.|
 |[MMM-FlightsAbove](https://github.com/E3V3A/MMM-FlightsAbove) | [E:V:A](https://github.com/E3V3A/) | A flight radar that display airplane/flight details of what is currently flying in the airspace above some location. |
-|[MMM-FlightRadarTracker](https://github.com/jesmak/MMM-FlightRadarTracker) | [jesmak](https://github.com/jesmak/) | Module that tracks nearby planes based on Flightradar24 data. |
 |[MMM-FlightTracker](https://github.com/tbouron/MMM-FlightTracker) | [tbouron](https://github.com/tbouron/) | Module that uses ADS-B systems to track and display nearby planes. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display Gas Station prices.|
 |[MMM-Futar](https://github.com/balassy/MMM-Futar)| [balassy](https://github.com/balassy) | Displays Budapest public transport information directly from the Futár webservice.
 |[MMM-GeoTracking](https://github.com/asimhsidd/MMM-GeoTracking)|[asimhsidd](https://github.com/asimhsidd/)|Geo-track a moving object on the map by continuously listening to a pubnub channel where the publisher (example file attached) has to publish the new location (lat, lon) as and when moves|
-|[MMM-google-route](https://github.com/mrdis/MMM-google-route)|mrdis |Displays the two best routes from an origin to a destination, using Google Directions API.|
 |[MMM-GoogleMaps-Tracking](https://github.com/MartinGris/MMM-GoogleMaps-Tracking)|[MartinGris](https://github.com/MartinGris/)  | Tracking of multiple objects on a google map. Position can be updated by a notification.|
 |[MMM-GoogleMapsTraffic](https://github.com/vicmora/MMM-GoogleMapsTraffic)|vicmora |Displays a Google map, centered at provided coordinates, with traffic information.|
+|[MMM-google-route](https://github.com/mrdis/MMM-google-route)|mrdis |Displays the two best routes from an origin to a destination, using Google Directions API.|
 |[MMM-GoogleTrafficTimes](https://github.com/pjestico/MMM-GoogleTrafficTimes)|pjestico |Lists travel times to requested locations taking into account Google traffic information.|
 |[MMM-GyeonggiBus](https://github.com/iceship/MMM-GyeonggiBus)|iceship|Gyeonggi-Do, South Korea Bus Location ETA Time, Remaining Seat information.|
 |[MMM-HH-LocalTransport](https://github.com/georg90/MMM-HH-LocalTransport) |georg90 |Display local transport in Hamburg/Germany.|
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. Now up to date|
 |[MMM-HK-Transport-ETA](https://github.com/winstonma/MMM-HK-Transport-ETA) |[winstonma](https://github.com/winstonma/) |Display Estimated Time of Arrival (ETA) of Hong Kong public transport.|
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) | ZakarFin | Display departures for public transport in Helsinki region - Finland.|
-|[MMM-Ilevia-Lille](https://github.com/Jilano5/MMM-Ilevia-Lille) | Jilano5| time to the next buses, tramways from a list of stations / lines for Lille (Ilevia). |
-|[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) | [Adman](https://github.com/Adman) | Display real-time estimations for public transport stops in Bratislava, Slovakia |
 |[MMM-idos](https://github.com/soyrubio/MMM-idos) | [soyrubio](https://github.com/soyrubio) | Display estimated departures for public transport stops in the Czech Republic |
 |[MMM-iHaveBeenThere](https://github.com/basti0001/MMM-iHaveBeenThere) |basti0001 |Visulizes your places where you have been traveled..or intend to go.......or or or.|
+|[MMM-Ilevia-Lille](https://github.com/Jilano5/MMM-Ilevia-Lille) | Jilano5| time to the next buses, tramways from a list of stations / lines for Lille (Ilevia). |
+|[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) | [Adman](https://github.com/Adman) | Display real-time estimations for public transport stops in Bratislava, Slovakia |
 |[MMM-JNV](https://github.com/michgue/MMM-JNV) |michgue |Station monitor for the Jena/Germany local transport (JNV) bus and tram.
 |[MMM-KVV](https://github.com/yo-less/MMM-KVV) |yo-less |Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system.|
 |[MMM-LAMetro](https://github.com/pbuabthong/MMM-LAMetro) |[pbuabthong](https://github.com/pbuabthong/) |Shows real-time departures for LA Metro (Los Angeles, CA).|
@@ -226,6 +225,7 @@ The following modules are created by their respective authors.
 |[MMM-Luxembourg-Public-Transport](https://github.com/MarinescuEvghenii/MMM-Luxembourg-Public-Transport) | MarinescuEvghenii | Luxembourg public transport departures in real time. |
 |[MMM-lyft](https://github.com/kyle-kelly/MMM-lyft) | kyle-kelly | Estimated arrival times for lyft |
 |[MMM-MBTA](https://github.com/edward-shen/MMM-MBTA) |edward-shen |Displays information about a Massachusetts Bay Transportation Authority (MBTA) station, including upcoming arrivals and alerts and warnings.|
+|[MMM-MercedesMe](https://github.com/ashishtank/MMM-MercedesMe) | [Ashish Tank](https://github.com/ashishtank)| Displays EV/Fuel status and Range of Mercedes cars|
 |[mmm-miami-transit](https://github.com/istvanfedak/mmm-miami-transit) | [istvanfedak](https://github.com/istvanfedak) | Displays the Miami Metrorail times for a given train station! |
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) | bibaldo | Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI) |
 |[MMM-MTA-NextBus](https://github.com/tie624/MMM-MTA-NextBus) |Tie |Displays the arrival time of the next few buses for a particular bus stop. This is for the Metropolitan Transit Authority (MTA) in New York City.|
@@ -233,22 +233,23 @@ The following modules are created by their respective authors.
 |[MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute) |Jeff Clarke |Displays your commute times to several destinations. Highly configurable.|
 |[MMM-MyTraffic](https://github.com/htilburgs/MMM-MyTraffic) | HTilburgs | Module is dead for now... Real Time Dutch traffic information from the ANWB|
 |[MMM-MyTTC](https://github.com/jclarke0000/MMM-MyTTC) |Jeff Clarke |Displays Toronto Transit schedule for your selected routes and stops.|
+|[MMM-MyVolvo](https://github.com/mazim-co/MMM-MyVolvo) |[mazim](https://github.com/mazim-co) | Displays information about your Volvo from the Volvo Connect API. (Updated version from eouia)|
+|[MMM-Nantes-TAN](https://github.com/normyx/MMM-Nantes-TAN) | normyx | time to the next buses, tramways or navibus from a list of stations / lines for Nantes (TAN). |
 |[MMM-NCTtimes](https://github.com/dnmmrdr/MMM-NCTtimes) | dnmmrdr | Displays bus information for the Nottingham bus company, NCT.|
+|[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB) |ottopaulsen |A module that shows how many minutes until the next bus(es) goes from given bus stops.|
+|[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network.|
 |[MMM-NJTransit](https://github.com/dimitrystd/MMM-NJTransit) |Dmitry Studynskyi |Real-time bus tracking for NJ Transit.|
 |[MMM-NLDepartureTimes](https://github.com/Travelbacon/MMM-NLDepartureTimes)| [travelbacon](https://github.com/Travelbacon) | Shows departure times of Dutch public transport. Where you can sort on destination and group stops in one stop. Good for hubs where multiple lines and authorities merge, so yo have one stop instead of multiple.|
 |[MMM-NMBS-Connection](https://github.com/Jan-Bart/MMM-NMBS-Connection) |Jan-Bart |Display upcoming trains between 2 NMBS/SNCB stations. (Belgium)|
-|[MMM-Nantes-TAN](https://github.com/normyx/MMM-Nantes-TAN) | normyx | time to the next buses, tramways or navibus from a list of stations / lines for Nantes (TAN). |
-|[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB) |ottopaulsen |A module that shows how many minutes until the next bus(es) goes from given bus stops.|
-|[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network.|
-|[MMM-nstreinen](https://github.com/qistoph/MMM-nstreinen) |qistoph |Shows information on trains departuring a configurable Dutch trainstation.|
 |[MMM-NsInfo](https://github.com/mfurious/MMM-NsInfo) |MFurious |Shows Dutch train departures from the NS (Dutch railways), based on a configurable train station.|
+|[MMM-nstreinen](https://github.com/qistoph/MMM-nstreinen) |qistoph |Shows information on trains departuring a configurable Dutch trainstation.|
 |[MMM-nyc-transit](https://github.com/elaniobro/MMM-nyc-transit)|[Elaniobro](https://github.com/elaniobro)| Real-time MTA subway countdown clock for stations you choose. Configurable for marquee and or list view|
 |[MMM-oebb-station-board](https://github.com/mscharl/MMM-oebb-station-board)| Michael Scharl |Shows trains and other public transports for a configured ÖBB-Station.|
 |[MMM-OneBusAway](https://github.com/jugler/MMM-OneBusAway) |Jesus Silva |Shows ETA for buses for a given stop using OneBusAway API|
 |[MMM-OpelStatuses](https://github.com/santanachia/MMM-OpelStatuses) |Santanachia |Shows current production status of your Opel/Vauxhall|
 |[MMM-OsloCityBike](https://github.com/TobbenTM/MMM-OsloCityBike) |TobbenTM |Shows nearby CityBike stations in Oslo, and the number of bikes available at each.|
-|[MMM-PasadenaTransit](https://github.com/pbuabthong/MMM-PasadenaTransit) |[pbuabthong](https://github.com/pbuabthong/) |Shows real-time departures for Pasadena Transit.|
 |[MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG) |da4throux |Time to the next buses, metros, rers & tramways for Paris Network (RATP), along with: the traffic status for selected lines, the risk of rain in the next hour, autolib and velib stations status.|
+|[MMM-PasadenaTransit](https://github.com/pbuabthong/MMM-PasadenaTransit) |[pbuabthong](https://github.com/pbuabthong/) |Shows real-time departures for Pasadena Transit.|
 |[MMM-pathtime](https://github.com/Comf0rTS1997/MMM-pathtime) | comf0rts |An unofficial module to show Port Autority Trans-Hudson(PATH) Train schedules.|
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań.|
 |[MMM-PGHBus](https://github.com/yuhanx0728/MMM-PGHBus) | yuhanx0728 | Real Time Pittsburgh bus information from Port Authority|
@@ -256,37 +257,37 @@ The following modules are created by their respective authors.
 |[MMM-PublicTransportHafas](https://github.com/KristjanESPERANTO/MMM-PublicTransportHafas)|KristjanESPERANTO|Displays departure information for public transport in Germany. The [hafas-client](https://github.com/public-transport/hafas-client) is used to query the information. The interface of the Deutsche Bahn is used as standard, this includes most of the local networks with buses, trams, etc. However, other hafas interfaces can also be used.|
 |[MMM-PublicTransportVVO](https://github.com/ChristianGeie/MMM-PublicTransportVVO) |ChristianGeie |Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO).|
 |[MMM-RATP](https://gitlab.com/closingin/mmm-ratp) | [closingin](https://gitlab.com/closingin) | Display next passing times and traffic information from the RATP for Metros, RERs, and Tramways of Paris, France. Fully featured. |
-|[MMM-RMV](https://github.com/Com-Lum/MMM-RMV) | Com-Lum | Rhein-Main local transport system (RMV) - Departure Monitor |
-|[MMM-RNV](https://github.com/jupadin/MMM-RNV) | [jupadin](https://github.com/jupadin) | Departure Monitor for stations in the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
-|[MMM-RNV](https://github.com/jalibu/MMM-RNV) | [jalibu](https://github.com/jalibu) | A departure monitor for stations within the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
-|[MMM-RNV](https://github.com/yawnsde/MMM-RNV) | yawns |Monitor a given station in the RNV traffic network|
-|[MMM-RVV](https://github.com/sebikolon/MMM-RVV) |[sebikolon](https://github.com/sebikolon/MMM-RVV "github.com/sebikolon") |Departure monitor for the RVV (Regensburger Verkehrsverbund) public transport (bus) system (Bavaria/Germany)|
 |[MMM-ResRobot](https://github.com/Alvinger/MMM-ResRobot) |Alvinger |Public transport information for Sweden.|
+|[MMM-RMV](https://github.com/Com-Lum/MMM-RMV) | Com-Lum | Rhein-Main local transport system (RMV) - Departure Monitor |
+|[MMM-RNV](https://github.com/jalibu/MMM-RNV) | [jalibu](https://github.com/jalibu) | A departure monitor for stations within the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
+|[MMM-RNV](https://github.com/jupadin/MMM-RNV) | [jupadin](https://github.com/jupadin) | Departure Monitor for stations in the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
+|[MMM-RNV](https://github.com/yawnsde/MMM-RNV) | yawns |Monitor a given station in the RNV traffic network|
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway. Abandoned - see [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead.|
+|[MMM-RVV](https://github.com/sebikolon/MMM-RVV) |[sebikolon](https://github.com/sebikolon/MMM-RVV "github.com/sebikolon") |Departure monitor for the RVV (Regensburger Verkehrsverbund) public transport (bus) system (Bavaria/Germany)|
 |[MMM-SeawayLockTraffic](https://github.com/ProfKP/MMM-SeawayLockTraffic)|ProfKP|Display order of turn information for ships transiting the St Lawrence Seaway Locks.|
 |[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes)|[vikramraja1995](https://github.com/vikramraja1995/)| Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. |
 |[MMM-SG-Transport-V2](https://github.com/mosesyong/MMM-SG-Transport-V2) | [mosesyong](https://github.com/mosesyong) | Display bus transport info in Singapore |
-|[MMM-SL-PublicTransport](https://github.com/boghammar/MMM-SL-PublicTransport) |boghammar |Display public transport in Stockholm/**Sweden**.|
 |[MMM-Skyss](https://github.com/PabloDons/MMM-Skyss) |PabloDons |Based on MMM-Ruter, but for the municipality of Hordaland in Norway|
+|[MMM-SL-PublicTransport](https://github.com/boghammar/MMM-SL-PublicTransport) |boghammar |Display public transport in Stockholm/**Sweden**.|
 |[MMM-SNCF](https://github.com/jvanoost/MMM-SNCF) | jvanoost |Display upcoming trains between 2 SNCF stations (France)|
 |[MMM-socialbicycles](https://github.com/0lek/MMM-socialbicycles) |0lek |Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland.|
 |[MMM-Star-Metro](https://github.com/alexandreLavenant/MMM-Star-Metro) | alexandreLavenant |Display upcoming metros in Rennes (France)|
 |[MMM-stib](https://github.com/danito/MMM-stib) |danito |Display the next transports for any given STIB (Brussel/Belgium) station.|
 |[MMM-stib2](https://github.com/bendardenne/MMM-stib2) |bendardenne | STIB waiting times. Re-write of danito's MMM-stib, using the official STIB API and no XML parsing. |
-|[MMM-swisstransport](https://github.com/Bangee44/MMM-swisstransport) |Bangee44 |Display train departures from your favourite train station.|
 |[MMM-SwissCommute](https://github.com/nixnuex/MMM-SwissCommute) |nixnuex |Display the next departures for your favorite (train) connection in Switzerland (SBB)|
 |[MMM-SwissStationboard](https://github.com/vanhoekd/MMM-SwissStationboard) |vanhoekd |Display the next departures in every direction for your favorite trainstation in Switzerland with delay information|
+|[MMM-swisstransport](https://github.com/Bangee44/MMM-swisstransport) |Bangee44 |Display train departures from your favourite train station.|
 |[MMM-TakeAndDrive](https://github.com/sejka/MMM-TakeAndDrive) | sejka | Shows nearest scooters/cars/mopeds/bikes to rent in your area. Comes with direction and distance info. |
-|[MMM-TFL](https://github.com/SilverBirchh/MMM-TFL) | SilverBirchh | Transport For London tube status board |
 |[MMM-Tesla](https://github.com/janhenrik/MMM-Tesla) |janhenrik |Displays some of your Tesla's data on your Mirror (early prototype)|
 |[MMM-Tesla2](https://github.com/martinburheimtingstad/MMM-Tesla2) | <a href="https://github.com/martinburheimtingstad/">martinburheimtingstad</a> |Displays some of your Tesla's data on your Mirror, fork from [MMM-Tesla](https://github.com/janhenrik/MMM-Tesla)|
-|[MMM-TeslaLogger](https://github.com/spitzlbergerj/MMM-TeslaLogger) |[spitzlbergerj](https://github.com/spitzlbergerj) |Displays data from [TeslaLogger](https://github.com/bassmaster187/TeslaLogger) or/and [TeslaMate](https://github.com/adriankumpf/teslamate) via MQTT|
-|[MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate) |denverquane |Display live Tesla status using the Teslamate self-hosted monitoring system and MQTT Broker|
 |[MMM-TeslaFi](https://github.com/f00d4tehg0dz/MMM-TeslaFi) |f00d4tehg0dz |Displays your Tesla data, live on your Mirror, using the Teslafi.com API. Subscription required|
 |[MMM-TeslaFi](https://github.com/mattdy/MMM-TeslaFi) |mattdy |Enhanced version of MMM-TeslaFi by f00d4tehg0dz. Adds additional fields, plus configuration of which fields to display |
+|[MMM-TeslaLogger](https://github.com/spitzlbergerj/MMM-TeslaLogger) |[spitzlbergerj](https://github.com/spitzlbergerj) |Displays data from [TeslaLogger](https://github.com/bassmaster187/TeslaLogger) or/and [TeslaMate](https://github.com/adriankumpf/teslamate) via MQTT|
+|[MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate) |denverquane |Display live Tesla status using the Teslamate self-hosted monitoring system and MQTT Broker|
 |[MMM-TeslaStatus](https://github.com/aduyng/MMM-TeslaStatus) |aduyng |Display my tesla status using data from firebase realtime database|
-|[mm-tkl-timetable](https://github.com/JurnetFIN/mm-tkl-timetable) | JurnetFIN | Display departures for public transport in Tampere region - Finland.|
+|[MMM-TFL](https://github.com/SilverBirchh/MMM-TFL) | SilverBirchh | Transport For London tube status board |
 |[MMM-TMB](https://github.com/jaumebosch/MMM-TMB) | [jaumebosch](https://github.com/jaumebosch) | Display Barcelona's TMB bus times by line and stop |
+|[mm-tkl-timetable](https://github.com/JurnetFIN/mm-tkl-timetable) | JurnetFIN | Display departures for public transport in Tampere region - Finland.|
 |[MMM-TomTomTraffic](https://github.com/bendardenne/MMM-TomTomTraffic) | bendardenne | Show a map of a given area with TomTom traffic information |
 |[MMM-TomTomTrafficIncidents](https://github.com/Travelbacon/MMM-TomTomTrafficIncidents) | [travelbacon](https://github.com/Travelbacon) | Shows on a TomTom map of your location the current traffic and actual traffic incidents like crashes and road construction. You can choose if you want traffic delay/jam or traffic speed/flow to be displayed.|
 |[MMM-Toulouse-Transports](https://lonewanderer-gh.github.io/MMM-Toulouse-Transports/) | [LoneWanderer-GH](https://github.com/LoneWanderer-GH) | time to the next buses lines for Toulouse (Tisseo). |
@@ -295,23 +296,23 @@ The following modules are created by their respective authors.
 |[MMM-TrainConnections](https://github.com/Bangee44/MMM-TrainConnections) |Bangee44 |Display trains from your favorite departure station to any destination in Europe.|
 |[MMM-Trains-Trafikverket](https://github.com/per-garden/MMM-Trains-Trafikverket) |per-garden | Module to display train departure times for railway stations within Sweden, as supplied by the Swedish Transport Administration (Trafikverket).|
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App|
+|[MMM-TransporteCABA](https://github.com/Lenox548/MMM-TransporteCABA)|[Lenox548](https://github.com/Lenox548) / [Satoshiwoniisama](https://github.com/Satoshiwoniisama)|Module that displays real time information of the public transportation service in CABA, Buenos Aires, Argentina.|
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) | [robotfishe](https://github.com/robotfishe) | Pull charging and range data from your EV via Tronity Platform.|
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status)|[nigel-daniels](https://github.com/nigel-daniels)|Simple at-a-glance display of the London Underground system status.|
+|[MMM-TUZSAZaragoza](https://github.com/rafagale/MMM-TUZSAZaragoza)|[rafagale](https://github.com/rafagale)| Get estimations for bus stops in the city of Zaragoza (Spain) |
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) | kyle-kelly | Estimated arrival times for UBER |
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it.|
 |[MMM-UKLiveTrainDepartures](https://github.com/XBCreepinJesus/MMM-UKLiveTrainDepartures)|[CreepinJesus](https://github.com/XBCreepinJesus)|A module showing live train departure/arrival times for the UK's National Rail network.|
 |[MMM-UKNationalRail](https://github.com/nwootton/MMM-UKNationalRail) |nwootton |This module displays LIVE UK National Rail train arrivals & departures from a specified station.|
-|[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live)|[nigel-daniels](https://github.com/nigel-daniels)|Updated: You can now monitor live arrival times at many CA, Bay Area transit stops.  This covers BART, VTA, etc.|
 |[MMM-Vasttrafik-PublicTransport](https://github.com/bureus/MMM-Vasttrafik-PublicTransport) |bureus |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg.|
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia | Display Volvo car status and trip information by VolvoOnCall |
-|[MMM-MyVolvo](https://github.com/mazim-co/MMM-MyVolvo) |[mazim](https://github.com/mazim-co) | Displays information about your Volvo from the Volvo Connect API. (Updated version from eouia)|
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |[Klizzy](https://github.com/Klizzy/) |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA).|
+|[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live)|[nigel-daniels](https://github.com/nigel-daniels)|Updated: You can now monitor live arrival times at many CA, Bay Area transit stops.  This covers BART, VTA, etc.|
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
 |[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) | [Brian Hepler](https://github.com/BrianHepler) | Displays a clock that shows your family's location via OwnTracks. |
 |[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) | ottopaulsen | Show status for your Volkswagen electric car, based on VW We Connect software formerly Car-Net)|
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) | DimmanT | Displays car routes on the map, using Yandex.Maps API |
-|[MMM-MercedesMe](https://github.com/ashishtank/MMM-MercedesMe) | [Ashish Tank](https://github.com/ashishtank)| Displays EV/Fuel status and Range of Mercedes cars|
 
 ### Voice Control
 
