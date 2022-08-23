@@ -278,10 +278,7 @@ The following modules are created by their respective authors.
 |[MMM-SwissStationboard](https://github.com/vanhoekd/MMM-SwissStationboard) |vanhoekd |Display the next departures in every direction for your favorite trainstation in Switzerland with delay information|
 |[MMM-swisstransport](https://github.com/Bangee44/MMM-swisstransport) |Bangee44 |Display train departures from your favourite train station.|
 |[MMM-TakeAndDrive](https://github.com/sejka/MMM-TakeAndDrive) | sejka | Shows nearest scooters/cars/mopeds/bikes to rent in your area. Comes with direction and distance info. |
-|[MMM-Tesla](https://github.com/janhenrik/MMM-Tesla) |janhenrik |Displays some of your Tesla's data on your Mirror (early prototype)|
-|[MMM-Tesla2](https://github.com/martinburheimtingstad/MMM-Tesla2) | <a href="https://github.com/martinburheimtingstad/">martinburheimtingstad</a> |Displays some of your Tesla's data on your Mirror, fork from [MMM-Tesla](https://github.com/janhenrik/MMM-Tesla)|
-|[MMM-TeslaFi](https://github.com/f00d4tehg0dz/MMM-TeslaFi) |f00d4tehg0dz |Displays your Tesla data, live on your Mirror, using the Teslafi.com API. Subscription required|
-|[MMM-TeslaFi](https://github.com/mattdy/MMM-TeslaFi) |mattdy |Enhanced version of MMM-TeslaFi by f00d4tehg0dz. Adds additional fields, plus configuration of which fields to display |
+|[MMM-Tesla](https://github.com/mattdy/MMM-Tesla) |mattdy |Display Tesla data from either [TeslaFi](https://teslafi.com/) or [Tessie](http://tessie.com/)|
 |[MMM-TeslaLogger](https://github.com/spitzlbergerj/MMM-TeslaLogger) |[spitzlbergerj](https://github.com/spitzlbergerj) |Displays data from [TeslaLogger](https://github.com/bassmaster187/TeslaLogger) or/and [TeslaMate](https://github.com/adriankumpf/teslamate) via MQTT|
 |[MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate) |denverquane |Display live Tesla status using the Teslamate self-hosted monitoring system and MQTT Broker|
 |[MMM-TeslaStatus](https://github.com/aduyng/MMM-TeslaStatus) |aduyng |Display my tesla status using data from firebase realtime database|
