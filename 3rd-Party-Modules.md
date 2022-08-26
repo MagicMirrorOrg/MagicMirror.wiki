@@ -520,7 +520,7 @@ The following modules are created by their respective authors.
 |[MMM-Daikin](https://github.com/kymeyer/MMM-daikin)| KyMeyer |Displays information retreived from a Daikin Air Conditioner Unit|
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) | eouia | Module for daily recurrent event alarms |
 |[MMM-DateCounter](https://github.com/alltopafi/MMM-DateCounter) | alltopafi | A module that can show either the time remaining to an event, or the time since an event. This module also supports having a supporting image. |
-|[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs)|mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com/) music collection.|
+|[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs)|mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com/) music collection. ⚠️ **Module not maintained (GitHub repo has been archived)**|
 |[MMM-DiscordWatch](https://github.com/Smiche/MMM-DiscordWatch)|smiche|A module to display messages from discord channels.|
 |[MMM-Discourse-notifications](https://github.com/jordy-u/MMM-Discourse-notifications)|jordy-u & OsinixXx|Show user notifications of a site that runs on [Discourse](https://www.discourse.org).|
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer)|aaron64|See your docker swarm running in real time through docker-swarm-visualizer|
@@ -668,7 +668,7 @@ The following modules are created by their respective authors.
 |[MMM-Pins](https://github.com/ptrbld/mmm-pins) | PtrBld | Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled. |
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |A module managing monitor with PIR motion sensor (automatic standby when presence isn't detected).|
 |[MMM-PIR-Sensor](https://github.com/paviro/MMM-PIR-Sensor) |PaViRo |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it.<br>⚠️ **Module not maintained (GitHub repo has been archived)**|
-|[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands.|
+|[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. ⚠️ **Module not maintained (GitHub repo has been archived)**|
 |[MMM-pihole-stats](https://github.com/sheyabernstein/MMM-pihole-stats) |SheyaBernstein |Display stats from Pi-Hole DNS ad blocking.|
 |[MMM-PimaticFloorplan](https://github.com/marcelwinh/MMM-PimaticFloorplan) |marcelwinh|Show lights and window states on a floorplan given from a pimatic server.|
 |[MMM-Pinfo](https://github.com/SalekurPolas/MMM-Pinfo)|[Salekur Rahaman](https://github.com/SalekurPolas)|Informational module to display mirror information like Raspberry Pi model, unique serial number, network information, IPv4, IPv6, MAC address, OS information, CPU information, and more.|
@@ -682,7 +682,7 @@ The following modules are created by their respective authors.
 |[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep.git) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions.|
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture)|[Snille](https://github.com/Snille)|A module for adding a background picture to the current profile.|
-|[MMM-Pull](https://github.com/mboskamp/MMM-Pull) | mboskamp | Module to pull changes from module/MagicMirror repositories and restart your MagicMirror² via Telegram commands. |
+|[MMM-Pull](https://github.com/mboskamp/MMM-Pull) | mboskamp | Module to pull changes from module/MagicMirror repositories and restart your MagicMirror² via Telegram commands. ⚠️ **Module not maintained (GitHub repo has been archived)**|
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol | Display notifications from phone and PC and control your mirror using Pushbullet (API)|
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text.|
 |[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) | Dustin Bryant | Displays a video stream of your Ring doorbell when someone rings your doorbell. |
