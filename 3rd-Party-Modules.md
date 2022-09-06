@@ -698,6 +698,7 @@ The following modules are created by their respective authors.
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) | [jeroenpeters1986](https://github.com/jeroenpeters1986) | Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
 |[Rubbish Collection](https://github.com/nikobix/MMM-RubbishCollection) | [nikobix] (https://github.com/nikobix)  | Module to skim council website and extract rubish collection times|
 |[Shelly-HT](https://github.com/Medve01/Shelly-HT)|[Medve](https://github.com/Medve01)| Module for displaying data from 1 Shelly HT sensor.|
+|[Shelly-PM](https://github.com/stefanjacobs/MMM-Shelly-PM)|[stefanjacobs](https://github.com/stefanjacobs/)| Module for displaying data from 1 Shelly PM sensor, forked and modified by [Shelly-HT](https://github.com/Medve01/Shelly-HT)|
 |[MMM-TRV-WastePlan](https://github.com/reidarw/MMM-TRV-WastePlan) | [reidarw](https://github.com/reidarw) | Module for showing the waste plan for your destination in Trondheim, Norway|
 |[MMM-PostDelivery-Norway](https://github.com/reidarw/MMM-PostDelivery-Norway) | [reidarw](https://github.com/reidarw) | Module for showing showing the next post delivery day for your zip code in Norway|
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) | Parnic | Module to read data from a Pentair ScreenLogic pool system. |
