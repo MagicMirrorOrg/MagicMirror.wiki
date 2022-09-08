@@ -138,7 +138,7 @@ The following modules are created by their respective authors.
 |[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |HTilburgs |MyPrayerTimes is a simple Module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API |
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module)|
 |[MMM-NINA](https://github.com/jalibu/MMM-NINA)|[Jalibu](https://github.com/Jalibu)|Client implementation for German NINA Warn API. Supports alerts of KatWarn, Biwapp and Mowas.|
-|[MMM-Oelpreise](https://github.com/eckonator/MMM-Oelpreise) |[Eckonator](https://github.com/eckonator) |The module displays oil prices for the current year based on Chart.js and the API of heizpellets24.de.|
+|[MMM-Oelpreise](https://github.com/eckonator/MMM-Oelpreise) |[Eckonator](https://github.com/eckonator) |The module displays oil prices for the current year based on Chart.js and the API of heizoel24.de.|
 |[MMM-OpeningHours](https://github.com/Menturan/MMM-OpeningHours)|[Menturan](https://github.com/Menturan)|Module that displays places opening hours.|
 |[MMM-OnThisDay](https://github.com/nkl-kst/MMM-OnThisDay) |[nkl-kst](https://github.com/nkl-kst) |Display historical events from Wikipedia based on the current date.|
 |[MMM-PlaceInfo](https://github.com/njwilliams/MMM-PlaceInfo)|njwilliams|Displays brief information (flag, weather, exchange rate) about multiple locations at once|
