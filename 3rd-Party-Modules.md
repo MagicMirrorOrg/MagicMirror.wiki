@@ -125,7 +125,7 @@ The following modules are created by their respective authors.
 |[MMM-DailyUnreachedPeopleGroup](https://github.com/MStoltzfus/MMM-DailyUnreachedPeopleGroup) |[MStoltzfus](https://github.com/MStoltzfus) |A module that displays the "Unreached of the Day" data from [Joshua Project](www.joshuaproject.net/pray/unreachedoftheday/today)|
 |[MMM-Dorba-Trails](https://github.com/drventure/MMM-Dorba-Trails) |[drventure](https://github.com/drventure) |Display status of mountain bike trails via the trailforks.com website|
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter)|rehne|Displays the tree counter from [Ecosia](https://ecosia.org/)|
-|[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual Ecowatt informations (France).|
+|[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual informations from [Ecowatt](https://www.monecowatt.fr/).|
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London.|
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos)|Helpi90|Displays the rig infos from [Ethos API](http://ethosdistro.com/)|
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic)|joschi27|Displays information from the [flatastic](https://www.flatastic-app.com/) commune management app|
