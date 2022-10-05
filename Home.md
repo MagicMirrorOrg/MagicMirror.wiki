@@ -18,7 +18,7 @@ The following modules are installed by default.
 
 ### Windows
 
-- [Download](https://linkify.me/0DM9SyW) modules
+- [Download](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) modules
 
 - Manually start modules by running installer
 
