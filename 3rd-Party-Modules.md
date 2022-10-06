@@ -347,7 +347,7 @@ The following modules are created by their respective authors.
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses WeatherBit API as Wunderground are cancelling the free service :( Please update and update config!|
 |[MMM-AareGuru](https://github.com/buge/MMM-AareGuru) |[buge](https://github.com/buge) |Displays the temperature from [aare.guru](https://aare.guru/) for the river Aare in Switzerland (in Brienz, Interlaken, Thun, Bern, Hagneck, Biel or Brugg).|
 |[MMM-AirNow](https://github.com/nigel-daniels/MMM-AirNow) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of air quality based on the US AirNow API.|
-|[MMM-IQAir](https://github.com/PavlenkoM/MMM-IQAir) |[PavlenkoM](https://github.com/PavlenkoM) | Air quality widget based on [IQAir](https://www.iqair.com) |
+|[MMM-IQAir](https://github.com/PavlenkoM/MMM-IQAir) |[PavlenkoM](https://github.com/PavlenkoM) | Air quality widget based on [IQAir API](https://www.iqair.com) |
 |[MMM-UVIndex](https://bitbucket.org/rsperezn/mmm-uvindex/src/master/) |[rsperezn](https://bitbucket.org/rsperezn) |Displays the current and forecasted UV Index fo a given location given its longitude and latitude. It requires a free API token from https://www.openuv.io/|
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location.|
 |[MMM-AirQualityv2](https://github.com/cslev/MMM-AirQuality) | cslev | Fork from CFenner's repo and extended with a new layout setting to print location data as a header. |
