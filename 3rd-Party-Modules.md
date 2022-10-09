@@ -424,7 +424,7 @@ The following modules are created by their respective authors.
 |[MMM-SwissLakeTemperature](https://github.com/roufri/MMM-SwissLakeTemperature) |[roufri](https://github.com/roufri) |Display the water temperature of a Swiss lake at a given point.|
 |[MMM-TAF](https://github.com/imperian/MMM-TAF)|imperian |Display METAR and TAF data for airports world-wide.|
 |[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings)|maloakes |Display weather warnings for the UK issued by UK Met Office.|
-|[MMM-Temperature|(https://github.com/Tom-Hirschberger/MMM-Temperature) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | A module to display tempature, humdity, and more of DHT11, DHT22, BMT280, HTU21, DS18B20 or other sensors |
+|[MMM-Temperature](https://github.com/Tom-Hirschberger/MMM-Temperature) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | A module to display tempature, humdity, and more of DHT11, DHT22, BMT280, HTU21, DS18B20 or other sensors |
 |[mmm-uk-pollen-forecast](https://github.com/szech/mmm-uk-pollen-forecast)| szech | Displays pollen forecast for your area in the UK.|
 |[MMM-UKTide](https://github.com/Captsi/MMM-UKTide) |Captsi | Display tidal data in British Isles with free data from UKHO/Admiralty. |
 |[MMM-Vindsiden](https://github.com/erikmohn/MMM-Vindsiden) |erikmohn |Display weather data from weather stations available at vindsiden.no(Norway)...|
