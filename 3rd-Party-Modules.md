@@ -73,6 +73,7 @@ The following modules are created by their respective authors.
 |[MMM-Page-Pusher](https://github.com/zerosamski/MMM-Page-Pusher) |zerosamski |A module that uses 2 HCSR04 sensors to enable switching between pages by making a push gesture.|
 |[MMM-Page-Selector](https://github.com/Veldrovive/MMM-Page-Selector) |Veldrovive |Configure location and visibity of modules on defined pages.|
 |[MMM-ProfileSwitcher](https://github.com/tosti007/MMM-ProfileSwitcher) |toasti007 |This Module adds the ability to have different layouts for different profiles.|
+|[MMM-ProfileControl](https://github.com/Tom-Hirschberger/MMM-ProfileControl) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | Indicator module for MMM-ProfileSwitcher. |
 |[MMM-RaiderIO](https://github.com/jwcnewton/MMM-RaiderIO) |jwcnewton |Module that displays Raider IO score for multiple characters over any realms or regions.|
 |[MMM-Remote-Control-Repository](https://github.com/eouia/MMM-Remote-Control-Repository) |eouia |Plugin for `MMM-Remote-Control` to update installable modules automatically.|
 |[MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control) |Jopyth |Cleanly shutdown (or reboot) your mirror, edit which modules are shown on your mirror and turn your monitor off and on from a simple website, i.e. from your smartphone.|
@@ -423,6 +424,7 @@ The following modules are created by their respective authors.
 |[MMM-SwissLakeTemperature](https://github.com/roufri/MMM-SwissLakeTemperature) |[roufri](https://github.com/roufri) |Display the water temperature of a Swiss lake at a given point.|
 |[MMM-TAF](https://github.com/imperian/MMM-TAF)|imperian |Display METAR and TAF data for airports world-wide.|
 |[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings)|maloakes |Display weather warnings for the UK issued by UK Met Office.|
+|[MMM-Temperature|(https://github.com/Tom-Hirschberger/MMM-Temperature) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | A module to display tempature, humdity, and more of DHT11, DHT22, BMT280, HTU21, DS18B20 or other sensors |
 |[mmm-uk-pollen-forecast](https://github.com/szech/mmm-uk-pollen-forecast)| szech | Displays pollen forecast for your area in the UK.|
 |[MMM-UKTide](https://github.com/Captsi/MMM-UKTide) |Captsi | Display tidal data in British Isles with free data from UKHO/Admiralty. |
 |[MMM-Vindsiden](https://github.com/erikmohn/MMM-Vindsiden) |erikmohn |Display weather data from weather stations available at vindsiden.no(Norway)...|
@@ -922,7 +924,7 @@ The following modules are created by their respective authors.
 |[MMM-MotionControl](https://github.com/nischi/MMM-MotionControl) | Nischi | Control HDMI TV if some movement are detected from 3rd Party modules |
 |[MMM-MovieInfo](https://github.com/fewieden/MMM-MovieInfo) |fewieden |Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters.|
 |[MMM-MovieListings](https://github.com/Tueti/MMM-MovieListings) |Tueti|Displays the currently airing top movies in theaters around you.|
-|[MMM-MplayerRadio](https://github.com/Tom-Hirschberger/MMM-MplayerRadio) |Tom-Hirschberger|Play m3u radio streams. Controllable by touch and notification.|
+|[MMM-MplayerRadio](https://github.com/Tom-Hirschberger/MMM-MplayerRadio) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger)|Play m3u radio streams. Controllable by touch and notification.|
 |[MMM-MPRIS2-WebSocket](https://github.com/buxxi/MMM-MPRIS2-WebSocket) |buxxi | Displays current playing media on a remote machine with a MPRIS2 capable player.|
 |[MMM-MusicButler](https://github.com/jrettsch/MMM-MusicButler) | jrettsch | Displays new music releases from tracked artists on musicbutler.io |
 |[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft)|[framboise-pi](https://github.com/framboise-pi)| Displays Minecraft server(s) informations.|
