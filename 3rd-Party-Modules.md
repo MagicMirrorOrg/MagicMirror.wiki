@@ -175,6 +175,7 @@ The following modules are created by their respective authors.
 |[MMM-Autobahn](https://github.com/JockeyDoe/MMM-Autobahn)|JockeyDoe|*BETA* Traffic warnings for the german Autobahn|
 |[MMM-Avinor](https://github.com/kagjerde/MMM-Avinor)| KAG |Avinor flight schedule for airports in Norway|
 |[MMM-BartTimes](https://github.com/falafel2222/MMM-BartTimes)| Alex Goldstein |Bay Area Rapid Transit (BART) departure times|
+|[MMM-BCFerries](https://github.com/stonecrown/MMM-BCFerries)| stonecrown |Displays the current info for scheduled sailings of specified BC Ferries route|
 |[MMM-BdxBus](https://github.com/kuitin/MMM-BdxBus)| [kuitin](https://github.com/kuitin) |Hour bus station of Bordeaux|
 |[MMM-Bixi](https://github.com/nictruong/MMM-Bixi)| [Nicolas Truong](https://github.com/nictruong) | Displays the number of available bikes and electric bikes on any Bixi stations in Montreal
 |[MMM-Bluebikes](https://github.com/jschless/MMM-Bluebikes)| [jschless](https://github.com/jschless) | Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes). 
