@@ -519,6 +519,7 @@ The following modules are created by their respective authors.
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) | Ulrich Wisser | Birthday calendar from your CardDav contacts|
 |[MMM-Chart](https://github.com/MarinescuEvghenii/MMM-Chart) |MarinescuEvghenii |Chart module. This is a simple wrapper for [Chart.js](http://www.chartjs.org/)|
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |A module to directly cast from the MagicMirror² server to a chromecast.|
+|[MMM-CommandToNotification](https://github.com/Tom-Hirschberger/MMM-CommandToNotification) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | Calls configurable scripts periodically and send the output as notifications(s).
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing|
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event.|
 |[MMM-CountDown2](https://github.com/BKeyport/MMM-CountDown2) |BKeyport |Display a count down to a date/event - Improved.|
@@ -770,6 +771,7 @@ The following modules are created by their respective authors.
 |[MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) |mrVragec |Display monitor data (online/offline detection) from https://uptimerobot.com/.|
 |[MMM-UserPresenceToMQTT](https://github.com/olexs/MMM-UserPresenceToMQTT) | olexs | Publish USER_PRESENCE from PIR or motion detector modules to MQTT, allowing to use the mirror as a smart home presence sensor.|
 |[MMM-VartaESS](https://github.com/deg0nz/MMM-VartaESS) | deg0nz | Displays data from Varta Energy Storage Systems and can be used as data source for [MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor). |
+|[MMM-ValuesByNotification](https://github.com/Tom-Hirschberger/MMM-ValuesByNotification) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | Display the values of messages of notifications. Titles, icons, reformatting and parsing are supported. |
 |[MMM-vCard2Calendar](https://github.com/n-gao/MMM-vCard2Calendar) | [n-gao](https://github.com/n-gao) | Enables you to display birthdays from a contacts via a vCard. |
 |[MMM-VietNamEventsCalendar](https://github.com/phungorquan/MMM-VietNamEventsCalendar) | [phungorquan](https://github.com/phungorquan) | Display your google calendar, VietNam or your country events and your personal events. |
 |[MMM-VUB-Resto](https://github.com/OscarVsp/MMM-VUB-Resto) |Oscar Vsp |Get the menu of day of the VUB restaurant (Vrije Universiteit Brussel). Based on MMM-json.|
