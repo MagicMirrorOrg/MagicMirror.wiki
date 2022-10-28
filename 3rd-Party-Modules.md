@@ -301,7 +301,7 @@ The following modules are created by their respective authors.
 |[MMM-TrainConnections](https://github.com/Bangee44/MMM-TrainConnections) |Bangee44 |Display trains from your favorite departure station to any destination in Europe.|
 |[MMM-Trains-Trafikverket](https://github.com/per-garden/MMM-Trains-Trafikverket) |per-garden | Module to display train departure times for railway stations within Sweden, as supplied by the Swedish Transport Administration (Trafikverket).|
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App|
-|[MMM-TransporteCABA](https://github.com/Lenox548/MMM-TransporteCABA)|[Lenox548](https://github.com/Lenox548) / [Satoshiwoniisama](https://github.com/Satoshiwoniisama)|Module that displays real time information of the public transportation service in CABA, Buenos Aires, Argentina.|
+|[MMM-TransporteCABA](https://github.com/luccapolastri/MMM-TransporteCABA)|[luccapolastri](https://github.com/luccapolastri) / [Satoshiwoniisama](https://github.com/Satoshiwoniisama)|Module that displays real time information of the public transportation service in CABA, Buenos Aires, Argentina.|
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) | [robotfishe](https://github.com/robotfishe) | Pull charging and range data from your EV via Tronity Platform.|
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status)|[nigel-daniels](https://github.com/nigel-daniels)|Simple at-a-glance display of the London Underground system status.|
 |[MMM-TUZSAZaragoza](https://github.com/rafagale/MMM-TUZSAZaragoza)|[rafagale](https://github.com/rafagale)| Get estimations for bus stops in the city of Zaragoza (Spain) |
