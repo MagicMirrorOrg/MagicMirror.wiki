@@ -538,6 +538,7 @@ The following modules are created by their respective authors.
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer)|aaron64|See your docker swarm running in real time through docker-swarm-visualizer|
 |[MMM-Domoticz-ext](https://github.com/goedh452/MMM-Domoticz-ext)|goedh452|A highly configurable module for displaying domoticz information and performing actions on Domoticz.|
 |[MMM-edgerouter-throughput](https://github.com/mscharl/MMM-edgerouter-throughput) | Michael Scharl |Show the interface throughput of an Ubiquity EdgeRouter|
+|[MMM-EmbedURL](https://github.com/Tom-Hirschberger/MMM-EmbedURL) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | Embed one or multiple websites with there URL. |
 |[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video and playlist.|
 |[MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor) | deg0nz | Visualizes production and consumption of electrical energy in your home. Is meant to be used with solar energy converters and (optional) energy storage systems. |
 |[MMM-FastNotes](https://github.com/polarbearjngl/MMM-FastNotes) |polarbearjngl |Can be used for adding notes using fast and easy web interface.|
