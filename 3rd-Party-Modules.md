@@ -767,6 +767,7 @@ The following modules are created by their respective authors.
 |[MMM-toggle-by-mqtt](https://github.com/moejetz/mmm-toggle-by-mqtt) | moejetz | Shows/hides modules and turns on/off hdmi display based on mqtt command. |
 |[MMM-Toon](https://github.com/MichMich/MMM-Toon) |MichMich |A module for the Toon Thermostat.|
 |[MMM-Touch](https://github.com/eouia/MMM-Touch) |eouia | Module for universal touch gesture commander using touchscreen. |
+|[MMM-TouchButton](https://github.com/Tom-Hirschberger/MMM-TouchButton) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | A module to add clickable buttons to send notifications or run commands. |
 |[MMM-TPLink](https://github.com/slametps/MMM-TPLink) |[Slamet PS](https://github.com/slametps) |Display the status of TPLink lights/plugs in your local network.|
 |[MMM-TranslatedMessages](https://github.com/ahmedwab/MMM-TranslatedMessages) |[ahmedwab](https://github.com/ahmedwab) |The MMM-Display a given list of messages translated to language inputted.|
 |[MMM-Trello](https://github.com/Jopyth/MMM-Trello) |Jopyth |This module can show [Trello](https://trello.com/) cards on your mirror.|
