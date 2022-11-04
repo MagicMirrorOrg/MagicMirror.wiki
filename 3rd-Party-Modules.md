@@ -220,7 +220,7 @@ The following modules are created by their respective authors.
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. Now up to date|
 |[MMM-HK-Transport-ETA](https://github.com/winstonma/MMM-HK-Transport-ETA) |[winstonma](https://github.com/winstonma/) |Display Estimated Time of Arrival (ETA) of Hong Kong public transport.|
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) | ZakarFin | Display departures for public transport in Helsinki region - Finland.|
-|[publika](https://github.com/alonsourbano/publika) | Alonso Urbano | Display local transport in Helsinki Region, Finland|
+|[publika](https://github.com/alonsourbano/publika) | Alonso Urbano | Display local transport for different regions of Finland (Helsinki, Hämeenlinna, Joensuu, Jyväskylä, Kajaani, Kotka, Kouvola, Kuopio, Lahti, Lappeenranta, Mikkeli, Tampere, Oulu, Rovaniemi, Turku, Vaasa)|
 |[MMM-idos](https://github.com/soyrubio/MMM-idos) | [soyrubio](https://github.com/soyrubio) | Display estimated departures for public transport stops in the Czech Republic |
 |[MMM-iHaveBeenThere](https://github.com/basti0001/MMM-iHaveBeenThere) |basti0001 |Visulizes your places where you have been traveled..or intend to go.......or or or.|
 |[MMM-Ilevia-Lille](https://github.com/Jilano5/MMM-Ilevia-Lille) | Jilano5| time to the next buses, tramways from a list of stations / lines for Lille (Ilevia). |
