@@ -315,6 +315,7 @@ The following modules are created by their respective authors.
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |[Klizzy](https://github.com/Klizzy/) |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA).|
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live)|[nigel-daniels](https://github.com/nigel-daniels)|Updated: You can now monitor live arrival times at many CA, Bay Area transit stops.  This covers BART, VTA, etc.|
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
+|[MMM-vvsDeparture](https://github.com/fhinder/MMM-vvsDeparture) |[Fabian Hinder](https://github.com/fhinder) |Display departures for public transport in Stuttgart (Covers VVS Area). Based on MMM-vvsDebarture by Niklas Kappler, changed deprected request dependency|
 |[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) | [Brian Hepler](https://github.com/BrianHepler) | Displays a clock that shows your family's location via OwnTracks. |
 |[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) | ottopaulsen | Show status for your Volkswagen electric car, based on VW We Connect software formerly Car-Net)|
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
