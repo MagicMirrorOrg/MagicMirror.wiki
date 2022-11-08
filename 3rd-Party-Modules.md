@@ -1,4 +1,4 @@
-## Module Authors
+### Module Authors
 There is always a need for more modules. Check out the forums to see what people are requesting. If you have created an module, feel free to edit this page and add your module to the list. 
 
 ### General Advice
@@ -812,6 +812,7 @@ The following modules are created by their respective authors.
 |[MMM-ConcertsCalendar](https://github.com/muilpp/MM-concert-calendar)| [muilpp](https://github.com/muilpp) | Shows concerts around you of the bands you listen to the most|
 |[on-this-day](https://github.com/elliefairholm/on-this-day)|elliefairholm|Make mirrors great again (?): a daily historical fact.|
 |[MMM-PoemOfTheDay](https://github.com/Steven-Gassert/MMM-PoemOfTheDay)|Steven Gassert|Display a poem of the day, in the language(s) of your choice|
+|[MMM-DailyACVillager](https://github.com/Nickiroo/MMM-DailyACVillager)|[Nickiroo](https://github.com/Nickiroo/)|Displays a random AC villager with a picture and some traits. Inspired by below|
 |[MMM-DailyPokemon](https://github.com/NolanKingdon/MMM-DailyPokemon)|Nolan Kingdon|Displays a random Pokemon, it's type, and stats daily.|
 |[MMM-PokemonGOEvents](https://github.com/bigfoott/MMM-PokemonGOEvents)|[bigfoott](https://github.com/bigfoott)|Displays current or upcoming Pokemon GO Events. Event data is scraped from [LeekDuck](https://www.leekduck.com/events/).|
 |[DailyXKCD](https://github.com/Blastitt/DailyXKCD) |Blastitt |Displays the daily XKCD web comic.|
