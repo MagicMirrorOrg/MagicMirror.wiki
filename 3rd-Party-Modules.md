@@ -830,7 +830,7 @@ The following modules are created by their respective authors.
 |[MMM-AvfallshentingOslo](https://github.com/blixhavn/MMM-AvfallshentingOslo) |Blixhavn |A module to show the next waste pickup dates for any address in Oslo, Norway|
 |[MMM-Minigjenbruksstasjon](https://github.com/blixhavn/MMM-Minigjenbruksstasjon) |Blixhavn |A module to show opening hours for mobile recycling stations in Oslo, Norway. API free, so if it looks intresting, check to see if you can use it for your city too!|
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock.|
-|[MMM-BlagueAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Module that shows french jokes from the BlaguesAPI https://www.blagues-api.fr.|
+|[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Module that shows french jokes from the BlaguesAPI https://www.blagues-api.fr.|
 |[MMM-BMI](https://github.com/mykle1/MMM-BMI) |Mykle1 |Body Mass Index Calculator. For those seeking separation or divorce.|
 |[MMM-BMW](https://github.com/mykle1/MMM-BMW) |Mykle1 |Minimalist Weather for the bottom_bar or thirds position of your MagicMirror².|
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame.|
