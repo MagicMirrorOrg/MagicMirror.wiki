@@ -696,6 +696,7 @@ The following modules are created by their respective authors.
 |[MMM-Postnord](https://github.com/bureus/MMM-Postnord) | bureus | Automatically track and trace PostNords letters, parcels and pallets with your phone number or email |
 |[MMM-Powerwall](https://github.com/MikeBishop/MMM-Powerwall) | MikeBishop | Display status of Tesla Powerwall & Tesla vehicle charging|
 |[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep.git) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
+|[MMM-PrometheusAlerts](https://github.com/spyder007/MMM-PrometheusAlerts) | [spyder007](https://github.com/spyder007) | Display Prometheus Alerts in MagicMirror
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions.|
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture)|[Snille](https://github.com/Snille)|A module for adding a background picture to the current profile.|
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) | mboskamp | Module to pull changes from module/MagicMirror repositories and restart your MagicMirror² via Telegram commands. ⚠️ **Module not maintained (GitHub repo has been archived)**|
