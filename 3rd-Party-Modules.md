@@ -964,6 +964,7 @@ The following modules are created by their respective authors.
 |[MMM-PandorasMirror](https://github.com/spelinski/MMM-PandorasMirror) |spelinski |A module for streaming Pandora music.|
 |[MMM-PaprikaMenu](https://github.com/kaelspencer/MMM-PaprikaMenu)|[kaelspencer](https://github.com/kaelspencer)|Displays a weekly meal menu from the Paprika Recipe Manager app.|
 |[MMM-PetFinder](https://github.com/mykle1/MMM-PetFinder) |Mykle1 |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard.|
+|[MMM-piwigo-photo-wheel](https://github.com/nsieg/MMM-piwigo-photo-wheel) |[nsieg](https://github.com/nsieg) |Display photos downloaded from a [Piwigo](https://piwigo.org/) photo library instance|
 |[MMM-PlexNowPlaying](https://github.com/glitch452/MMM-PlexNowPlaying) |glitch452 |Displays the list of playback sessions for a Plex Media Server |
 |[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish Word of the Day with examples and the English translations. |
 |[MMM-Podcast2](https://github.com/Ax-LED/MMM-Podcast2) |Ax-LED |This module can stream the video of 100 Sekunden Tagesschau by using omxplayer. It can be controlled by MM notification system.|
