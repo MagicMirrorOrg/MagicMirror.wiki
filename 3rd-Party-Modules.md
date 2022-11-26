@@ -803,6 +803,8 @@ The following modules are created by their respective authors.
 |[MMM-Zabbix-Alerts](https://github.com/spectroman/mmm-zabbix-alerts) | Spectroman | Show the status of triggers from Zabbix via API calls. |
 |[MMM-Transmission](https://github.com/nikxif/MMM-Transmission) | [nikxif](https://github.com/nikxif) | Connect to the Transmission BitTorrent client and display current torrent list information. |
 |[MMM-SimpleNotifyTrashDay](https://github.com/sabo10o29/MMM-SimpleNotifyTrashDay) |[sabo10o29](https://github.com/sabo10o29)|Shows trash days with simple setup. |
+|[MMM-Timetagger](https://github.com/tderflinger/MMM-Timetagger) |TD| Shows the latest hours tracked by the time tracking application Timetagger.|
+
 
 ### Entertainment / Misc
 
