@@ -729,7 +729,8 @@ The following modules are created by their respective authors.
 |[MMM-ServerStatus](https://github.com/XBCreepinJesus/MMM-ServerStatus)|[CreepinJesus](https://github.com/XBCreepinJesus)|A module to check the up/down status of servers/devices on your network.|
 |[MMM-Serial-Notifications](https://github.com/Tom-Hirschberger/MMM-Serial-Notifications) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | A module to send notifications based on messages received via one/multiple serial devices |
 |[MMM-ServiceViewer](https://github.com/cybex-dev/MMM-ServiceViewer)| [cybex-dev](https://github.com/cybex-dev) | Displays all Bonjour/Avahi services on your local network in a readable format, also allowing some interaction with the services, works well with [XMMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN) |
-|[MMM-ShairportMetadata](https://github.com/surekap/MMM-ShairportMetadata) | surekap | A module to integrate Apple AirTunes/Airplay metadata coming via shairport-sync into the MagicMirror². Does not work with video or mirroring.
+|[MMM-ShairportMetadata](https://github.com/surekap/MMM-ShairportMetadata) | surekap | A module to integrate Apple AirTunes/Airplay metadata coming via shairport-sync into the MagicMirror². Does not work with video or mirroring. |
+|[MMM-ShellyEMMeter](https://github.com/mgarrix/MMM-ShellyEMMeter) | [mgarrix](https://github.com/mgarrix) | Module for displaying data from Shelly EM sensor. |
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status.|
 |[MMM-SimpleLogo](https://github.com/frdteknikelektro/MMM-SimpleLogo) |frdteknikelektro |Simply displays logo with local image file path or url.|
 |[MMM-Skolmaten](https://github.com/retroflex/MMM-Skolmaten) |retroflex|Show school lunch menus in Sweden from skolmaten.se.|
