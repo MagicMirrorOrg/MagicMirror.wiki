@@ -529,6 +529,7 @@ The following modules are created by their respective authors.
 |[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2).|
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay.|
 |[MMM-CzechPost](https://github.com/RichieCZ/MMM-CzechPost) | RichieCZ | Display tracking information for parcels handled by Czech Post|
+|[MMM-D2L](https://github.com/berryerlouis/MMM-D2L)| lberryer |Displays information retreived from a D2L module for Linky|
 |[MMM-Daikin](https://github.com/kymeyer/MMM-daikin)| KyMeyer |Displays information retreived from a Daikin Air Conditioner Unit|
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) | eouia | Module for daily recurrent event alarms |
 |[MMM-DateCounter](https://github.com/alltopafi/MMM-DateCounter) | alltopafi | A module that can show either the time remaining to an event, or the time since an event. This module also supports having a supporting image. |
