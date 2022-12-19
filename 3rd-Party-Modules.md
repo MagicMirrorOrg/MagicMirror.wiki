@@ -664,7 +664,7 @@ The following modules are created by their respective authors.
 |[MMM-NetworkScanner](https://github.com/ianperrin/MMM-NetworkScanner) |ianperrin |Display the status of devices on the network based on their MAC address|
 |[MMM-NetworkScanner](https://github.com/spitzlbergerj/MMM-NetworkScanner) |[spitzlbergerj](https://github.com/spitzlbergerj)|Display the status of devices on the network based on their MAC address with nice columnview|
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels.|
-|[MMM-NextCloud-Tasks](https://github.com/SoulOfNoob/MMM-NextCloud-Tasks) | SoulOfNoob | Displays ToDo list(s) from NextCloud Tasks app |
+|[MMM-NextCloud-Tasks](https://github.com/starlingfire/MMM-NextCloud-Tasks) | Starlingfire | Displays ToDo list(s) from NextCloud Tasks app |
 |[next-train-transilien](https://github.com/trizome/next-train-transilien/) |[trizome](https://github.com/trizome) |  Next trains / RER transilien (SNCF) Ile-de-France from a station |
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).|
 |[octoprint-module](https://github.com/shbatm/octomirror-module/) |DongerZonnie & shbatm|View & Control an OctoPrint 3d Printer Server Instance.|
