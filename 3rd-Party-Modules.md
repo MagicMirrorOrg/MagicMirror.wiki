@@ -173,7 +173,7 @@ The following modules are created by their respective authors.
 |[MMM-AC-aseag](https://github.com/j-hiller/MMM-AC-aseag) | [j-hiller](https://github.com/j-hiller) |Displays departures for ASEAG busses in Aachen, Germany.|
 |[MMM-AtbSanntid](https://github.com/Springvar/MMM-AtbSanntid) | Springvar | Unofficial module showing departure times from given stops for the public transport service in Trøndelag, Norway - AtB |
 |[MMM-AT-Bus](https://github.com/Estanz0/MMM-AT-Bus) | [Estanz0](https://github.com/Estanz0) |Displays arrival time in minutes or scheduled arrival for a selected bus or stop in Auckland, NZ.|
-|[MMM-Autobahn](https://github.com/JockeyDoe/MMM-Autobahn)|JockeyDoe|*BETA* Traffic warnings for the german Autobahn|
+|[MMM-Autobahn](https://github.com/JockeyDoe/MMM-Autobahn)|JockeyDoe|Traffic warnings for the german Autobahn|
 |[MMM-Avinor](https://github.com/kagjerde/MMM-Avinor)| KAG |Avinor flight schedule for airports in Norway|
 |[MMM-BartTimes](https://github.com/falafel2222/MMM-BartTimes)| Alex Goldstein |Bay Area Rapid Transit (BART) departure times|
 |[MMM-BCFerries](https://github.com/stonecrown/MMM-BCFerries)| stonecrown |Displays the current info for scheduled sailings of specified BC Ferries route|
