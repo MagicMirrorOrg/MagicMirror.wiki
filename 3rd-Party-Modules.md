@@ -291,7 +291,7 @@ The following modules are created by their respective authors.
 |[MMM-TeslaLogger](https://github.com/spitzlbergerj/MMM-TeslaLogger) |[spitzlbergerj](https://github.com/spitzlbergerj) |Displays data from [TeslaLogger](https://github.com/bassmaster187/TeslaLogger) or/and [TeslaMate](https://github.com/adriankumpf/teslamate) via MQTT|
 |[MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate) |denverquane |Display live Tesla status using the Teslamate self-hosted monitoring system and MQTT Broker|
 |[MMM-TeslaStatus](https://github.com/aduyng/MMM-TeslaStatus) |aduyng |Display my tesla status using data from firebase realtime database|
-|[MMM-TFL](https://github.com/SilverBirchh/MMM-TFL) | SilverBirchh | Transport For London tube status board |
+|[MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) | [emanuele-albini](https://www.emanuelealbini.com) | Status board for TFL (Transport For London) lines including London Tube, Elizabeth line, Tram, DLR, Bus, River Coach. |
 |[MMM-TMB](https://github.com/jaumebosch/MMM-TMB) | [jaumebosch](https://github.com/jaumebosch) | Display Barcelona's TMB bus times by line and stop |
 |[mm-tkl-timetable](https://github.com/JurnetFIN/mm-tkl-timetable) | JurnetFIN | Display departures for public transport in Tampere region - Finland.|
 |[MMM-TomTomTraffic](https://github.com/bendardenne/MMM-TomTomTraffic) | bendardenne | Show a map of a given area with TomTom traffic information |
@@ -304,7 +304,7 @@ The following modules are created by their respective authors.
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App|
 |[MMM-TransporteCABA](https://github.com/luccapolastri/MMM-TransporteCABA)|[luccapolastri](https://github.com/luccapolastri) / [Satoshiwoniisama](https://github.com/Satoshiwoniisama)|Module that displays real time information of the public transportation service in CABA, Buenos Aires, Argentina.|
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) | [robotfishe](https://github.com/robotfishe) | Pull charging and range data from your EV via Tronity Platform.|
-|[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status)|[nigel-daniels](https://github.com/nigel-daniels)|Simple at-a-glance display of the London Underground system status.|
+|[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status)|[nigel-daniels](https://github.com/nigel-daniels)|Simple at-a-glance display of the London Underground system status. See [MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) for more modes (e.g., Elizabeth line, DLR, Buses, Tram, etc.)|
 |[MMM-TUZSAZaragoza](https://github.com/rafagale/MMM-TUZSAZaragoza)|[rafagale](https://github.com/rafagale)| Get estimations for bus stops in the city of Zaragoza (Spain) |
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) | kyle-kelly | Estimated arrival times for UBER |
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it.|
