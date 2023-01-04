@@ -43,7 +43,7 @@ The following modules are created by their respective authors.
 |[MMM-AutoDimmer](https://github.com/Fifteen15Studios/MMM-AutoDimmer) |[Fifteen15Studios](https://github.com/Fifteen15Studios) |Set 1 or more schedules to dim and brighten your screen at specific times.|
 |[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) | [werthdavid](https://github.com/werthdavid) | A module that flickers the whole screen to prevent a burn-in effect on your display. |
 |[MMM-Button](https://github.com/ptrbld/MMM-Button) |[PtrBld](https://github.com/ptrbld) |Use a button to hide or show different modules via a broadcast message.|
-|[MMM-Buttons](https://github.com/Jopyth/MMM-Buttons) |[Jopyth](https://github.com/Jopyth) |More complicated, but also more powerful: multiple buttons, configurable notifications, different actions on short and long press.|
+|[MMM-Buttons](https://github.com/MarcLandis/MMM-Buttons) |[MarcLandis](https://github.com/MarcLandis) |More complicated, but also more powerful: multiple buttons, configurable notifications, different actions on short and long press.|
 |[MMM-Carousel](https://github.com/shbatm/MMM-Carousel) |[shbatm](https://github.com/shbatm) |Rotate modules, to save space on screen.|
 |[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status.|
 |[MMM-CustomElementTime](https://github.com/MMRIZE/MMM-CustomElementTime)|MMRIZE |Custom element `mm-time` launcher |
@@ -686,7 +686,7 @@ The following modules are created by their respective authors.
 |[phone-notification-mirror](https://github.com/ronny3050/phone-notification-mirror) |ronny3050 |Displays and alerts mirror users on new phone notifications.|
 |[MMM-Pins](https://github.com/ptrbld/mmm-pins) | PtrBld | Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled. |
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |A module managing monitor with PIR motion sensor (automatic standby when presence isn't detected).|
-|[MMM-PIR-Sensor](https://github.com/paviro/MMM-PIR-Sensor) |PaViRo |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it.<br>⚠️ **Module not maintained (GitHub repo has been archived)**|
+|[MMM-PIR-Sensor](https://github.com/MarcLandis/MMM-PIR-Sensor) |MarcLandis |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it.|
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. ⚠️ **Module not maintained (GitHub repo has been archived)**|
 |[MMM-pihole-stats](https://github.com/sheyabernstein/MMM-pihole-stats) |SheyaBernstein |Display stats from Pi-Hole DNS ad blocking.|
 |[MMM-PimaticFloorplan](https://github.com/marcelwinh/MMM-PimaticFloorplan) |marcelwinh|Show lights and window states on a floorplan given from a pimatic server.|
