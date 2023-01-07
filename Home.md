@@ -18,7 +18,7 @@ The following modules are installed by default.
 
 ### Windows
 
-- [Download](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) modules
+- [Download](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip) modules
 
 - Manually start modules by running installer
 
