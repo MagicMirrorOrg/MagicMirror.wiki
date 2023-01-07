@@ -68,7 +68,7 @@ The following modules are created by their respective authors.
 |[MMM-NotificationTrigger](https://github.com/MMRIZE/MMM-NotificationTrigger) |MMRIZE |MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION|
 |[MMM-OnScreenMenu](https://github.com/shbatm/MMM-OnScreenMenu) |shbatm |Simple On-Screen Menu for controlling the MagicMirror²|
 |[MMM-pages](https://github.com/edward-shen/MMM-pages) |edward-shen |An maintained module that allows you to rotate out pages of modules!|
-|[MMM-Pages-Screencast](https://github.com/jboucly/MMM-Pages-Screencast) | jboucly | Interface module between [MMM-pages](https://github.com/edward-shen/MMM-pages) and [MMM-Screencast](https://github.com/kevinatown/MMM-Screencast). Module to automatically change page when a video is cast on the magic mirror |
+|[MMM-Pages-Screencast](https://github.com/jboucly/MMM-Pages-Screencast) | jboucly | Interface module between [MMM-pages](https://github.com/edward-shen/MMM-pages) and [MMM-Screencast](https://github.com/kevinatown/MMM-Screencast). Module to automatically change page when a video is cast on the MagicMirror |
 |[MMM-page-indicator](https://github.com/edward-shen/MMM-page-indicator) |edward-shen |A helper module to display what page you're on. Intended to be used with other modules that rotate out modules.|
 |[MMM-Page-Pusher](https://github.com/zerosamski/MMM-Page-Pusher) |zerosamski |A module that uses 2 HCSR04 sensors to enable switching between pages by making a push gesture.|
 |[MMM-Page-Selector](https://github.com/Veldrovive/MMM-Page-Selector) |Veldrovive |Configure location and visibity of modules on defined pages.|
@@ -103,7 +103,7 @@ The following modules are created by their respective authors.
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg.git) |consus2903 |Display the dollar price in real time.|
 |[MMM-ethereum](https://github.com/Deathrid3r747/MMM-ethereum) |Deathrid3r747 |Display ticker with ethereum USD price|
 |[MMM-Ethermine](https://github.com/AjaxCarroway/MMM-ethermine) |AjaxCarroway |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool|
-|[MMM-Helium-Wallet](https://github.com/hayseedbyte/mmm-helium-wallet) |[hayseedbyte](https://github.com/hayseedbyte) |Display your helium wallet balance and value (in your chosen currency) on your Magic Mirror. |
+|[MMM-Helium-Wallet](https://github.com/hayseedbyte/mmm-helium-wallet) |[hayseedbyte](https://github.com/hayseedbyte) |Display your helium wallet balance and value (in your chosen currency) on your MagicMirror. |
 |[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu)| A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API.<br />- Supports international stocks, crypto currencies and index symbols<br />- Option for depot summary.<br />- No API key required.<br />- Very customizable.|
 |[MMM-LICE](https://github.com/mykle1/MMM-LICE) |Mykle1 |Live International Currency Exchange|
 |[MMM-NiceHash](https://github.com/mlbonniec/MMM-NiceHash) |[mlbonniec](https://github.com/mlbonniec) |Display your NiceHash projected income and rigs highest temperature|
@@ -1074,4 +1074,4 @@ The following modules are created by their respective authors.
 |[MMM-Skola24](https://github.com/retroflex/MMM-Skola24)|retroflex|Shows this week's school timetable from the Swedish school system Skola24.|
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occassionally, it's origin.|
 |[facts](https://github.com/alanshen111/facts)|[Alan Shen](https://github.com/alanshen111)|Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
-|[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi)| TD | Learn Chinese Hanzi characters directly on your Magic Mirror². This modules rotates between a configurable number of characters. |
+|[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi)| TD | Learn Chinese Hanzi characters directly on your MagicMirror². This modules rotates between a configurable number of characters. |
