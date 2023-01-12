@@ -988,6 +988,7 @@ The following modules are created by their respective authors.
 |[MMM-Recipe](https://github.com/cowboysdude/MMM-Recipe) |Cowboysdude |Displays a new recipe everyday on your MM2.|
 |[MMM-Reddit](https://github.com/kjb085/MMM-Reddit) |kjb085 |Displays top level content from Reddit in either headlines or image based display types.|
 |[MMM-Reddito](https://github.com/bittiez/MMM-Reddito) |bittiez |Shows specified subreddits(Text only), can have multiple instances. |
+|[MMM-RedditKarma](https://github.com/rcberg3/MMM-RedditKarma) |rcberg3 | A simple MagicMirror² module to display user karma from Reddit.com|
 |[MMM-Rijks](https://github.com/eouia/MMM-Rijks) | eouia | Module for Rijks Museum. This was developed using the Rijksmuseum API.|
 |[MMM-RottenTomatoes](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes) |AdamMoses-GitHub |Displays the Rotten Tomatoes meter score for the current box office and movies coming soon.|
 |[MMM-RocketLeagueZ](https://github.com/Zeprakadebra/MMM-RocketLeagueZ) |Zeprakadebra-GitHub |Displays Rocket League Stats.|
