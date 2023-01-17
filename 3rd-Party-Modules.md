@@ -600,6 +600,7 @@ The following modules are created by their respective authors.
 |[MMM-Hue-Controller](https://github.com/gueguet/MMM-Hue-Controller) |[gueguet](https://github.com/gueguet) |This module allows you to control your Philips Hue lights with simple buttons.
 |[MMM-iCal-ToDo](https://github.com/nixnuex/MMM-iCal-ToDo) | nixnuex | Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud |
 |[MMM-iCloud-Client](https://github.com/bitte-ein-bit/MMM-iCloud-Client) |Bitte-ein-Bit |Load iCloud addressbook and provide birthday iCal feed for calendar module and addressbook for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor).|
+|[MMM-IconDisplayer](https://github.com/wiedsee/MMM-IconDisplayer)|wiedsee|A MagicMirror module that shows a icon according to a magicmirror notification.|
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. Seem to be abandoned.|
 |[MMM-iFrame](https://github.com/alberttwong/MMM-iFrame) |alberttwong |A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more.|
 |[MMM-iFrame-GSlides](https://github.com/jharttech/MMM-iFrame-GSlides) |jharttech | Module to add an iFrame of a published Google Slides Presentation.|
