@@ -325,6 +325,7 @@ The following modules are created by their respective authors.
 |[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) | ottopaulsen | Show status for your Volkswagen electric car, based on VW We Connect software formerly Car-Net)|
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) | DimmanT | Displays car routes on the map, using Yandex.Maps API |
+|[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) | [NikolasRupp](https://github.com/NikolasRupp) | Shows Status of your VW ID Car based on We Connect |
 
 ### Voice Control
 
