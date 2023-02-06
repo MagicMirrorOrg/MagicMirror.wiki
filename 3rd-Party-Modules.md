@@ -99,6 +99,7 @@ The following modules are created by their respective authors.
 |[MMM-AVStock](https://github.com/eouia/MMM-AVStock) |eouia |Module for displaying stock price with Alphavantage API.|
 |[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price.|
 |[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio|
+|[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections.git) |TemianMihai |Module for displaying details about a NFT collection.|
 |[MMM-bunq](https://github.com/choffmann/MMM-bunq) |[choffmann](https://github.com/choffmann) | Display your bunq account balance.|
 |[MMM-Coinbase](https://github.com/mlbonniec/MMM-Coinbase)|[mlbonniec](https://github.com/mlbonniec/)|Display your Bitcoin Coinbase balance.|
 |[MMM-CoinMarketCap](https://github.com/glitch452/MMM-CoinMarketCap)|glitch452|Display cryptocurrency information from the Coin Market Cap website.  Ticker Price, Logos, Sparkline Graphs, etc... |
