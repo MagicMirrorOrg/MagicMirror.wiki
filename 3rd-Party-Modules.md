@@ -1037,7 +1037,7 @@ The following modules are created by their respective authors.
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example.|
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY | Enables easy integration of YouTube videos.|
 |[MMM-YT-SubCount](https://github.com/choffmann/MMM-YT-SubCount) |[choffmann](https://github.com/choffmann) | Show the subscription from Youtube Channel.|
-|[MMM-YouTube-Live-Stream](https://github.com/ngnijland/MMM-YouTube-Live-Stream) |[ngnijland](https://github.com/ngnijland) | A module that checks if a YouTube channel if streaming. It it is, it plays the live stream.|
+|[MMM-YouTube-Live-Stream](https://github.com/ngnijland/MMM-YouTube-Live-Stream) |[ngnijland](https://github.com/ngnijland) | A module that checks if a YouTube channel if streaming. If it is, it plays the live stream.|
 |[MMM-moon-phases](https://github.com/spectroman/mmm-moon-phases) |Spectroman |Show an image of the current moon phase|
 |[MMM-mumble](https://github.com/ThePirateWhoSmellsOfSunflowers/MMM-mumble) |TPWSOS | Display users currently connected on the mumble server (murmur).|
 |[MMM-quote-of-the-day](https://github.com/Sispheor/MMM-quote-of-the-day)| Sispheor|Show a random quote from an online collection of quotations by authors, celebrities, and newsmakers. Multi language supported |
