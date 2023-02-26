@@ -222,6 +222,7 @@ The following modules are created by their respective authors.
 |[MMM-GoogleMapsTraffic](https://github.com/vicmora/MMM-GoogleMapsTraffic)|vicmora |Displays a Google map, centered at provided coordinates, with traffic information.|
 |[MMM-google-route](https://github.com/mrdis/MMM-google-route)|mrdis |Displays the two best routes from an origin to a destination, using Google Directions API.|
 |[MMM-GoogleTrafficTimes](https://github.com/pjestico/MMM-GoogleTrafficTimes)|pjestico |Lists travel times to requested locations taking into account Google traffic information.|
+|[MMM-GoogleTrafficTimes](https://github.com/Jacopo1891/MMM-GoogleTrafficTimes)|[Jacopo1891](https://github.com/jacopo1891/)|Lists travel times to requested locations taking into account Google traffic information with "classic view".|
 |[MMM-GyeonggiBus](https://github.com/iceship/MMM-GyeonggiBus)|iceship|Gyeonggi-Do, South Korea Bus Location ETA Time, Remaining Seat information.|
 |[MMM-HH-LocalTransport](https://github.com/georg90/MMM-HH-LocalTransport) |georg90 |Display local transport in Hamburg/Germany.|
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. Now up to date|
@@ -1051,6 +1052,7 @@ The following modules are created by their respective authors.
 |[mm-music-player](https://github.com/masters1222/mm-music-player) |masters1222 |Simple player to play your music.|
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets.|
 |[random_quotes](https://github.com/KirAsh4/random_quotes/) |KirAsh4 |Display random quotes from brainyquote.|
+|[MMM-RandomQuotes](https://github.com/Jacopo1891/MMM-RandomQuotes)|[Jacopo1891](https://github.com/jacopo1891/)|A module for the MagicMirror that displays random quote from various authorship using Paperquote's api.|
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed.|
 |[worldclock](https://github.com/eouia/worldclock) |eouia |Display local time of several locations.|
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny"holidays around world (datasource www.webcal.fi). |
