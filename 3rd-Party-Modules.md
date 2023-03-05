@@ -64,6 +64,7 @@ The following modules are created by their respective authors.
 |[MMM-HTMLSnippet](https://github.com/ulrichwisser/MMM-HTMLSnippet)|ulrichwisser|Module to include arbitrary HTML snippets in an iframe (script tags work).|
 |[MMM-JokeAPI](https://github.com/Kreshnik/MMM-JokeAPI) |[Kreshnik](https://github.com/Kreshnik) | Module that shows jokes from the JokeAPI.|
 |[MMM-Logging](https://github.com/shbatm/MMM-Logging) |shbatm |More details and customization for MM's Node.js console logs. |
+|[MMM-Markdown](https://github.com/wmawhinney1990/MMM-Markdown) | [wmawhinney1990](https://github.com/wmawhinney1990) | Render markdown files on your MagicMirror |
 |[MMM-ModuleScheduler](https://github.com/ianperrin/MMM-ModuleScheduler) |ianperrin |Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules.|
 |[MMM-ModuleToggleButton](https://github.com/balassy/MMM-ModuleToggleButton) |[balassy](https://github.com/balassy)|Shows or hides other modules when a momentary push button is pressed. Useful for development and maintenance after the module is deployed.|
 |[MMM-Navigate](https://github.com/Ax-LED/MMM-Navigate)|AxLED|A module to connect a rotary encoder to MagicMirror² and use it for navigation inside of MagicMirror².|
