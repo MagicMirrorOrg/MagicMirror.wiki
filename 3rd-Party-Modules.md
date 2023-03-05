@@ -22,7 +22,7 @@ If you want to build your own modules, check out the [MagicMirror² Module Devel
 
 ## 3rd party modules
 
-The following modules are created by their respective authors. 
+The following modules are created by their respective authors.
 
 ## Categories
 
@@ -501,6 +501,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-mmpm](https://github.com/bee-mar/MMM-mmpm) | bee-mar | Companion module for MMPM to enable hiding/showing of MagicMirror modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) | rubinho101 | Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle).|
 |[MMM-AfterShip](https://github.com/mykle1/MMM-AfterShip) |Mykle1 |Track all your deliveries in one module. Supports 428 couriers worldwide!|
@@ -600,7 +601,7 @@ The following modules are created by their respective authors.
 |[MMM-Homematic](https://github.com/Sickboy78/MMM-Homematic)|[Sickboy78](https://github.com/Sickboy78/)|Shows values and warnings from HomeMatic smart home components and system variables as text and/or icons. Highly flexible and customizable design.|
 |[MMM-Homematic-Rooms](https://github.com/JFWenisch/MMM-Homematic-Rooms)|[JFWenisch](https://github.com/JFWenisch/)|Requests device information from the HomeMatic CCU and displays them grouped by the assigned room.|
 |[MMM-Homematic-Thermostats](https://github.com/spitzlbergerj/MMM-Homematic-Thermostats)|[spitzlbergerj](https://github.com/spitzlbergerj)|Shows values from HomeMatic smart home radiator and wall thermostats.|
-|[MMM-Home-Presence](https://github.com/tomgroenwoldt/MMM-home-presence)|[tomgroenwoldt](https://github.com/tomgroenwoldt)|Monitors reachability of local IP addresses.| 
+|[MMM-Home-Presence](https://github.com/tomgroenwoldt/MMM-home-presence)|[tomgroenwoldt](https://github.com/tomgroenwoldt)|Monitors reachability of local IP addresses.|
 |[MMM-Hover](https://github.com/dancj/MMM-Hover) |dancj |Connects to HoverLabs hover gesture detector and can raise notifications on swipes and taps|
 |[MMM-HRS-PickupPlan](https://github.com/maan75/MMM-HRS-PickupPlan)|[Martin Andreassen](https://github.com/maan75)|Module to display upcoming pickup dates for garbage in the Norwegian municipalities of Harstad, Narvik, Evenes, Gratangen, Ibestad, Kvæfjord, Lavangen and Tjeldsund.|
 |[MMM-Hue-Lights](https://github.com/michael5r/mmm-hue-lights) |[michael5r](https://github.com/michael5r) |Display the status of your Philips Hue lights and light groups. Supports multiple view types and modes.|
@@ -1093,3 +1094,4 @@ The following modules are created by their respective authors.
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occassionally, it's origin.|
 |[facts](https://github.com/alanshen111/facts)|[Alan Shen](https://github.com/alanshen111)|Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
 |[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi)| TD | Learn Chinese Hanzi characters directly on your MagicMirror². This modules rotates between a configurable number of characters. |
+
