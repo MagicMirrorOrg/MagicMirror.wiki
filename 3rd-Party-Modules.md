@@ -330,6 +330,7 @@ The following modules are created by their respective authors.
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) | DimmanT | Displays car routes on the map, using Yandex.Maps API |
 |[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) | [NikolasRupp](https://github.com/NikolasRupp) | Shows Status of your VW ID Car based on We Connect |
+|[MMM-TranslinkBrisbane](https://github.com/dekinet/MMM-TranslinkBrisbane) | dekinet | Simple display of train departure times for Brisbane (Australia) |
 
 ### Voice Control
 
@@ -824,6 +825,7 @@ The following modules are created by their respective authors.
 |[MMM-Transmission](https://github.com/nikxif/MMM-Transmission) | [nikxif](https://github.com/nikxif) | Connect to the Transmission BitTorrent client and display current torrent list information. |
 |[MMM-SimpleNotifyTrashDay](https://github.com/sabo10o29/MMM-SimpleNotifyTrashDay) |[sabo10o29](https://github.com/sabo10o29)|Shows trash days with simple setup. |
 |[MMM-Timetagger](https://github.com/tderflinger/MMM-Timetagger) |TD| Shows the latest hours tracked by the time tracking application Timetagger.|
+|[MMM-Growatt](https://github.com/dekinet/MMM-Growatt) | dekinet | Simple display for data from a Growatt solar panel inverter. |
 
 ### Entertainment / Misc
 
