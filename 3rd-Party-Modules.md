@@ -687,6 +687,7 @@ The following modules are created by their respective authors.
 |[MMM-NextCloud-Tasks](https://github.com/starlingfire/MMM-NextCloud-Tasks) | Starlingfire | Displays ToDo list(s) from NextCloud Tasks app |
 |[next-train-transilien](https://github.com/trizome/next-train-transilien/) |[trizome](https://github.com/trizome) |  Next trains / RER transilien (SNCF) Ile-de-France from a station |
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).|
+|[MMM-Notion](https://github.com/choffmann/MMM-Notion) |[choffmann](https://github.com/choffmann) |Display your Notion database on the MagicMirror.|
 |[octoprint-module](https://github.com/shbatm/octomirror-module/) |DongerZonnie & shbatm|View & Control an OctoPrint 3d Printer Server Instance.|
 |[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries/packages by forwarding from any email address! |
 |[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) | [Legion2](https://github.com/Legion2) | Displays the network connection availability of the browser. |
