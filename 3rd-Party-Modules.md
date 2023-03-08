@@ -609,6 +609,7 @@ The following modules are created by their respective authors.
 |[MMM-Hue-Lights](https://github.com/michael5r/mmm-hue-lights) |[michael5r](https://github.com/michael5r) |Display the status of your Philips Hue lights and light groups. Supports multiple view types and modes.|
 |[MMM-Hue](https://github.com/MitchSS/MMM-Hue) |MitchSS |Display the status of groups or lights in your Philips Hue setup.|
 |[MMM-Hue-Controller](https://github.com/gueguet/MMM-Hue-Controller) |[gueguet](https://github.com/gueguet) |This module allows you to control your Philips Hue lights with simple buttons.
+|[MMM-HVIEW-Snapshot](https://github.com/coderpussy/MMM-HVIEW-Snapshot) |[c0d3rpu55y](https://github.com/coderpussy) |Display a snapshot from your H.View security camera.
 |[MMM-iCal-ToDo](https://github.com/nixnuex/MMM-iCal-ToDo) | nixnuex | Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud |
 |[MMM-iCloud-Client](https://github.com/bitte-ein-bit/MMM-iCloud-Client) |Bitte-ein-Bit |Load iCloud addressbook and provide birthday iCal feed for calendar module and addressbook for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor).|
 |[MMM-IconDisplayer](https://github.com/wiedsee/MMM-IconDisplayer)|wiedsee|A MagicMirror module that shows a icon according to a magicmirror notification.|
