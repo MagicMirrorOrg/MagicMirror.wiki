@@ -959,7 +959,7 @@ The following modules are created by their respective authors.
 |[MMM-lichess-daily](https://github.com/tonymorris/MMM-lichess-daily) |tonymorris |The lichess.org daily puzzle|
 |[MMM-Lottery](https://github.com/mykle1/MMM-Lottery) |Mykle1 |A module that gives you truly random lottery numbers, coinciding with many International lotteries.|
 |[MMM-LunarDate](https://github.com/eouia/MMM-LunarDate) |eouia | Module - Lunar date of today (Chinese Zodiac) |
-|[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot!|
+|[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! **Doesn't work anymore (API is down).**|
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero)|Lavve|Shows super heroes on your MagicMirror²!|
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions.|
 |[MMM-Mopidy-MPD](https://github.com/coderpussy/MMM-Mopidy-MPD) |c0d3rpu55y |Same like MMM-MPD but restyled and additional with volume level and played time.|
