@@ -1099,4 +1099,4 @@ The following modules are created by their respective authors.
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occassionally, it's origin.|
 |[facts](https://github.com/alanshen111/facts)|[Alan Shen](https://github.com/alanshen111)|Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
 |[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi)| TD | Learn Chinese Hanzi characters directly on your MagicMirror². This modules rotates between a configurable number of characters. |
-
+|[MMM-Bengali](https://github.com/ethanwang4/MMM-Bengali)| Ethaan Wang | Cyclically displays Bengali Words and Bengali Pronunciations with English Translations. |
