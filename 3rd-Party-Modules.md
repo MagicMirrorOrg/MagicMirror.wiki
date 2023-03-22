@@ -331,6 +331,7 @@ The following modules are created by their respective authors.
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) | DimmanT | Displays car routes on the map, using Yandex.Maps API |
 |[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) | [NikolasRupp](https://github.com/NikolasRupp) | Shows Status of your VW ID Car based on We Connect |
 |[MMM-TranslinkBrisbane](https://github.com/dekinet/MMM-TranslinkBrisbane) | dekinet | Simple display of train departure times for Brisbane (Australia) |
+|[MMM-NextTrains](https://github.com/CptMeetKat/MMM-NextTrains) | [CptMeetKat](https://github.com/CptMeetKat) | Display departures from Sydney train stations in NSW, Australia |
 
 ### Voice Control
 
