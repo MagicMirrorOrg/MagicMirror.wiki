@@ -1094,11 +1094,12 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-Bengali](https://github.com/ethanwang4/MMM-Bengali)| ethanwang4 | Cyclically displays Bengali Words and Bengali Pronunciations with English Translations. |
 |[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell)|Module to display upcoming assignments from Canvas LMS platform.|
 |[MMM-eswordoftheday](https://github.com/daniel-windsor/MMM-eswordoftheday)|[Dan Windsor](https://github.com/daniel-windsor)|Display a Spanish word of the day along with translations and example sentences.|
-|[MMM-FF-cht-sh](https://github.com/shin10/MMM-FF-cht-sh)| shin10 | Display random or your most treasured [cheat sheets](https://cht.sh/) and learn something new while you have your cup of coffee.|
-|[MMM-Skola24](https://github.com/retroflex/MMM-Skola24)|retroflex|Shows this week's school timetable from the Swedish school system Skola24.|
-|[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occassionally, it's origin.|
 |[facts](https://github.com/alanshen111/facts)|[Alan Shen](https://github.com/alanshen111)|Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
+|[MMM-FF-cht-sh](https://github.com/shin10/MMM-FF-cht-sh)| shin10 | Display random or your most treasured [cheat sheets](https://cht.sh/) and learn something new while you have your cup of coffee.|
 |[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi)| TD | Learn Chinese Hanzi characters directly on your MagicMirror². This modules rotates between a configurable number of characters. |
-|[MMM-Bengali](https://github.com/ethanwang4/MMM-Bengali)| ethanwang4 | Cyclically displays Bengali Words and Bengali Pronunciations with English Translations. |
+|[MMM-Skola24](https://github.com/retroflex/MMM-Skola24)|retroflex|Shows this week's school timetable from the Swedish school system Skola24.|
+|[MMM-Webuntis](https://github.com/thyed/MMM-Webuntis)| thyed | It allows to display your kids' cancelled and irregular lessons for schools using [Untis](https://www.untis.at/) software to organize school's timetables. |
+|[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occassionally, it's origin.|
