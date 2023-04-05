@@ -439,6 +439,7 @@ The following modules are created by their respective authors.
 |[MMM-VigilanceMeteoFrance](https://github.com/grenagit/MMM-VigilanceMeteoFrance) |Grena |A module displaying the current level of vigilance of weather phenomena and associated risks for France.|
 |[MMM-VigiCrues](https://github.com/grenagit/MMM-VigiCrues) |Grena |A module displaying the last value of water level at a station in the Vigicrues network in France.|
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state|
+|[MMM-Regenradar](https://github.com/Linas1234/MMM-Regenradar) |Linas1234 | Rain radar for locations in Germany. The weather dates were provided by [Morgenwirdes](https://morgenwirdes.de/). |
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature)| [balassy](https://github.com/balassy) | Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON.
 |[MMM-NestRemoteThermostat](https://github.com/sisimomo/MMM-NestRemoteThermostat)| [sisimomo](https://github.com/sisimomo) | Display a Nest Like thermostat from a remote sensor that is capable to POST values through HTTP protocol. It is designed to be generic. Useful when having Home Assistant and MagicMirror².
 |[MMM-SmokedMirror](https://github.com/Santanachia/MMM-SmokedMirror) |Santanachia |Air pollution in Polish cities.|
