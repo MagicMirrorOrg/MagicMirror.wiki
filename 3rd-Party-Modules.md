@@ -175,7 +175,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[MMM-ZAPTEC](https://github.com/PierreGode/MMM-ZAPTEC) |[pierre Gode](https://github.com/PierreGode) |Module for displaying ZAPTEC charging API.|
+|[MMM-ZAPTEC](https://github.com/PierreGode/MMM-ZAPTEC) |[Pierre Gode](https://github.com/PierreGode) |Module for displaying ZAPTEC charging API.|
 |[DWD-RealtimeIrishRail](https://github.com/archerydwd/DWD-RealtimeIrishRail) |archerydwd |Display Realtime Irish Rail data for a targeted station.|
 |[JIR-EMT](https://github.com/jirsis/emt) | [jirsis](https://github.com/jirsis/) | Estimated arrival time and distance Madrid Buses |
 |[MMM-AC-aseag](https://github.com/j-hiller/MMM-AC-aseag) | [j-hiller](https://github.com/j-hiller) |Displays departures for ASEAG busses in Aachen, Germany.|
