@@ -170,6 +170,7 @@ The following modules are created by their respective authors.
 |[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MMM-air-raid-monitor-ua) | [PavlenkoM](https://github.com/PavlenkoM) | This module shows the current status of air raid sirens in Ukraine. |
 |[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) | [uncleLem](https://github.com/uncleLem) | The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) | [Qunu](https://github.com/qunu) | This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
+[MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) | [Qunu](https://github.com/qunu) | Display the expected power cut periods throughout the day. |
 
 ### Transport / Travel
 
