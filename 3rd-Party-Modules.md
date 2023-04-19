@@ -508,7 +508,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[MMM-ICA](https://github.com/PierreGode/MMM-ICA) | Pierre Gode | MMM-ICA is a Module for connecting to the Swedish grocery store ICA API and get information. |
+|[MMM-ICA](https://github.com/PierreGode/MMM-ICA) | [Pierre Gode](https://github.com/PierreGode) | MMM-ICA is a Module for connecting to the Swedish grocery store ICA API and get information. |
 |[MMM-mmpm](https://github.com/bee-mar/MMM-mmpm) | bee-mar | Companion module for MMPM to enable hiding/showing of MagicMirror modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) | rubinho101 | Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle).|
