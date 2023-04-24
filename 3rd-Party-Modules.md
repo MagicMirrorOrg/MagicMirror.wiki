@@ -772,6 +772,7 @@ The following modules are created by their respective authors.
 |[MMM-SolarEdge](https://github.com/bertieuk/MMM-SolarEdge) |bertieuk |Display statistics from your SolarEdge PV inverter system.|
 |[MMM-SolarEdge](https://github.com/pizidavi/MMM-SolarEdge) | pizidavi | Displays, updated every minute, the energy produced, used and received/released to the grid by your SolarEdge System. |
 |[MMM-SolarEdgeLite](https://github.com/jeroenpeters1986/MMM-SolarEdgeLite) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display simple statistics from your SolarEdge (based on bertieuk).|
+|[MMM-Solarman](https://github.com/utzl/MMM-Solarman) |utzl |Display statistics from the Solarman API, e.g. from Bosswerk PV inverter.|
 |[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep | Uses SNMP to display bandwidth usage from a network device interface. |
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system.|
 |[MMM-Sonos](https://github.com/tbouron/MMM-Sonos) |[tbouron](https://github.com/tbouron) |Module that displays playing tracks on your Sonos network.|
