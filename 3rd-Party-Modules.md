@@ -387,6 +387,7 @@ The following modules are created by their respective authors.
 |[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's|
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API.|
 |[MMM-Buienradar](https://github.com/StefanNienhuis/MMM-Buienradar)|[StefanNienhuis](https://github.com/StefanNienhuis)|This module will show a map with the weather forecast provided by Buienradar.|
+|[MMM-DHT](https://github.com/ckoutavas/MMM-DHT) | ckoutavas | Reads the temperature and humidity from a DHT22 sensor and displays one or both  on your MM2 with custom coloring based on a temperature/humidity range you specify.|
 |[MMM-DHT-Sensor](https://github.com/grenagit/MMM-DHT-Sensor) |Grena |A module displaying the current temperature and humidity from DHT11, DHT22 and AM2302 sensors.|
 |[MMM-DWD-WarnWeather](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather) |LukeSkywalker92 |Displays weather warnings for Germany.|
 |[MMM-DWD-Pollen](https://github.com/carstendirks/MMM-DWD-Pollen) |carstendirks |Displays Pollen data from DWD for Germany.|
