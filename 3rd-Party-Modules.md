@@ -670,7 +670,7 @@ The following modules are created by their respective authors.
 |[MMM-MQTTfloorplan](https://github.com/DMailMan/MMM-MQTTfloorplan) |DMailMan |A module that subscribes to topics from MQTT message queues, and displays the sensor results on a floor plan of your house.|
 |[MMM-Memo](https://github.com/schnibel/MMM-Memo) |schnibel |Add one to many memo notes ("post-it look & feel"). Content is manageable through HTTP get requests.|
 |[MMM-MotionDetector](https://github.com/rejas/MMM-MotionDetector) |rejas |Camera based motion detector that turns of your display after a while, updated fork of alexyaks version.|
-|[MMM-Multimonth](https://github.com/BKeyport/MMM-Multimonth)|[BKeyport](https://github.com/BKeyport)|Calendar module for displaying multiple mini-calendars at the same time|
+|[MMM-Multimonth](https://github.com/BKeyport/MMM-Multimonth)|[BKeyport](https://github.com/BKeyport)|Calendar module for displaying multiple mini-calendars at the same time (actively maintained)|
 |[MMM-MusicOnDemand](https://github.com/ptrk95/MMM-MusicOnDemand) | Ptrk95 | Play music with deezer on a browser in the background.
 |[MMM-MyCalendar](https://github.com/jclarke0000/MMM-MyCalendar) |Jeff Clarke |Same functionality as the default Calendar app but different display formatting.|
 |[MMM-mycroft-wakeword](https://github.com/smartgic/MMM-mycroft-wakeword) | [Smart'Gic](https://github.com/smartgic) | When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears.|
