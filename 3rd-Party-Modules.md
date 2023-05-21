@@ -130,6 +130,7 @@ The following modules are created by their respective authors.
 |:-|:-|:-|
 |[MMM-CrisisInformationSweden](https://github.com/boghammar/MMM-CrisisInformationSweden) |boghammar |News feed from the **Swedish** Government Crisis Information (Krisinformation.se).|
 |[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse.git) |Arthur Garza |A module that displays the verse of the day from www.biblegateway.com.|
+|[MMM-DagelijksWoord](https://github.com/wctimmer/MMM-DagelijksWoord) |Wim Timmer |A module that displays the **dutch** verse of the day from www.dagelijkswoord.nl.|
 |[MMM-DailyBuddismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham|A module that displays a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home".|
 |[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |A module that displays the verse of the day from [DailyPower](https://dailypower.oemel09.de)|
 |[MMM-DailyUnreachedPeopleGroup](https://github.com/MStoltzfus/MMM-DailyUnreachedPeopleGroup) |[MStoltzfus](https://github.com/MStoltzfus) |A module that displays the "Unreached of the Day" data from [Joshua Project](www.joshuaproject.net/pray/unreachedoftheday/today)|
