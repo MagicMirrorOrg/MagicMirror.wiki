@@ -510,6 +510,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-neoomAPI](https://github.com/MartinLoidolt/MMM-neoomAPI) | [Martin Loidolt](https://github.com/MartinLoidolt) | Module for displaying your photovoltaic statistics from neoom. |
 |[MMM-ICA](https://github.com/PierreGode/MMM-ICA) | [Pierre Gode](https://github.com/PierreGode) | MMM-ICA is a Module for connecting to the Swedish grocery store ICA API and get information. |
 |[MMM-mmpm](https://github.com/bee-mar/MMM-mmpm) | bee-mar | Companion module for MMPM to enable hiding/showing of MagicMirror modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) | rubinho101 | Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
