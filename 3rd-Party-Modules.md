@@ -510,7 +510,6 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
-|[MMM-neoomAPI](https://github.com/MartinLoidolt/MMM-neoomAPI) | [Martin Loidolt](https://github.com/MartinLoidolt) | Module for displaying your photovoltaic statistics from neoom. |
 |[MMM-ICA](https://github.com/PierreGode/MMM-ICA) | [Pierre Gode](https://github.com/PierreGode) | MMM-ICA is a Module for connecting to the Swedish grocery store ICA API and get information. |
 |[MMM-mmpm](https://github.com/bee-mar/MMM-mmpm) | bee-mar | Companion module for MMPM to enable hiding/showing of MagicMirror modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) | rubinho101 | Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
@@ -689,6 +688,7 @@ The following modules are created by their respective authors.
 |[MMM-NatureRemo](https://github.com/mtatsuma/MMM-NatureRemo) | [mtatsuma](https://github.com/mtatsuma) | Displays sensor data collected by [Nature Remo](https://en.nature.global/) devices. |
 |[MMM-NearCompliments](https://github.com/semox/MMM-NearCompliments) |semox |Uses HC-SR04 sensors to measure distance and display compliments if USER_PRESENCE is detected by MMM-PIR-Sensor and user is near the MagicMirror².|
 |[MMM-ncdeck](https://github.com/motey/MMM_ncdeck) | motey | Viewer for Nextcloud Deck app decks |
+|[MMM-neoomAPI](https://github.com/MartinLoidolt/MMM-neoomAPI) | [Martin Loidolt](https://github.com/MartinLoidolt) | Module for displaying your photovoltaic statistics from neoom. |
 |[MMM-Nest-Cameras](https://github.com/michael5r/mmm-nest-cameras) |[michael5r](https://github.com/michael5r) |Displays your [Nest](https://www.nest.com) cameras on your MagicMirror² and gives you the option to show either live streams or constantly-updated snapshots.|
 |[MMM-Nest-Status](https://github.com/michael5r/mmm-nest-status) |[michael5r](https://github.com/michael5r) |Displays both your [Nest](https://www.nest.com) thermostats and protect smoke detectors. Supports multiple designs & sizes.|
 |[MMM-Netatmo-Presence](https://github.com/AgP42/MMM-Netatmo-Presence) |[AgP42](https://github.com/AgP42)|Display live snapshot of Netatmo Presence and Welcome cameras and an events timeline of all your Netatmo Presence cameras.|
