@@ -567,6 +567,7 @@ The following modules are created by their respective authors.
 |[MMM-EmbedURL](https://github.com/Tom-Hirschberger/MMM-EmbedURL) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | Embed one or multiple websites with there URL. |
 |[MMM-EmbedYoutube](https://github.com/nitpum/MMM-EmbedYoutube) |nitpum |Embed youtube video and playlist.|
 |[MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor) | deg0nz | Visualizes production and consumption of electrical energy in your home. Is meant to be used with solar energy converters and (optional) energy storage systems. |
+|[MMM-EnphaseSolar](https://github.com/matt-thurling/MMM-EnphaseSolar) | matt-thurling | Display live data and cumulative daily totals of energy produced from an Enphase Solar system by reading data from the local Enphase gateway (firmware 7.0+) |
 |[MMM-FastNotes](https://github.com/polarbearjngl/MMM-FastNotes) |polarbearjngl |Can be used for adding notes using fast and easy web interface.|
 |[MMM-fbPageCounter](https://github.com/eouia/MMM-fbPageCounter) |eouia | `Likes` counter of FACEBOOK page. |
 |[MMM-FF-process-stats](https://github.com/shin10/MMM-FF-process-stats)| shin10 | Display electron process information. |
