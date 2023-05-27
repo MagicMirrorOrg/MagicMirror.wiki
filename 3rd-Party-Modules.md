@@ -361,7 +361,7 @@ The following modules are created by their respective authors.
 |[MMM-Voice-Control](https://github.com/dr4ke616/MMM-Voice-Control) |dr4ke616 |Voice control based on annyang.|
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Voice control based on snowboy.|
 |[MMM-OTIS](https://github.com/Gomez0015/MMM-OTIS) |Gomez0015 | Machine learning AI to take input and pass it through the AI to get an answer, best use is when combined with other modules to have full control over MagicMirror² with voice|
-
+|[MMM-WhisperGPT](https://github.com/Nikro/MMM-WhisperGPT) | [Nikro](https://nikro.me/) | Adds a personal ChatGPT (3.5) voice-controlled (through PicoVoice, Whisper, Mimic3) assistant.
 ### Weather
 
 |Title|Author|Description|
