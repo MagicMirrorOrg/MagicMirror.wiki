@@ -662,6 +662,7 @@ The following modules are created by their respective authors.
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar/)|[Snille](https://github.com/Snille)|A module that adds touch buttons for showing/hiding other modules.|
 |[MMM-ModuleHandler](https://github.com/ahmedwab/MMM-ModuleHandler)|[ahmedwab](https://github.com/ahmedwab)|An application that adds and removes any desired modules found on this website.|
 |[motiondetector](https://github.com/alexyak/motiondetector) |alexyak |Camera based motion detector.|
+|[MMM-moonraker](https://github.com/btastic/MMM-moonraker)|[btastic](https://github.com/btastic)|Moonraker API integration for Klipper powered 3D printers.
 |[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay/)|[PJestico](https://github.com/pjestico)|A module that displays motion detected by your security camera.|
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons)|
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS.|
