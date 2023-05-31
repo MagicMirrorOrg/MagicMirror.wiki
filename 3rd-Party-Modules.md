@@ -558,6 +558,7 @@ The following modules are created by their respective authors.
 |[MMM-CzechPost](https://github.com/RichieCZ/MMM-CzechPost) | RichieCZ | Display tracking information for parcels handled by Czech Post|
 |[MMM-D2L](https://github.com/berryerlouis/MMM-D2L)| lberryer |Displays information retreived from a D2L module for Linky|
 |[MMM-Daikin](https://github.com/kymeyer/MMM-daikin)| KyMeyer |Displays information retreived from a Daikin Air Conditioner Unit|
+|[MMM-DaikinAirbase](https://github.com/matt-thurling/MMM-DaikinAirbase)| matt-thurling | Forked from MMM-Daikin to work with Daikin Airbase controllers (wifi air conditioner controllers used in Australia/New Zealand regions) |
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) | eouia | Module for daily recurrent event alarms |
 |[MMM-DateCounter](https://github.com/alltopafi/MMM-DateCounter) | alltopafi | A module that can show either the time remaining to an event, or the time since an event. This module also supports having a supporting image. |
 |[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs)|mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com/) music collection. ⚠️ **Module not maintained (GitHub repo has been archived)**|
