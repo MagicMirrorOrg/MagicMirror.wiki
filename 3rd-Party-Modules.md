@@ -797,6 +797,7 @@ The following modules are created by their respective authors.
 |[MMM-synology-ds](https://github.com/Thlb/MMM-synology-ds) |Thlb |Display Synology Download Station tasks.|
 |[MMM-SynologySurveillance](https://github.com/Tom-Hirschberger/MMM-SynologySurveillance) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | A module to display the Video Streams of cameras connected to your Synology Disc Stations and control their positions |
 |[MMM-syslog](https://github.com/paviro/MMM-syslog) |paviro |API for sending notifications to your mirror.|
+|[MMM-SystemMonitor](https://github.com/btastic/MMM-SystemMonitor) | [btastic](https://github.com/btastic)|Shows system stats similar to MMM-SystemStats|
 |[MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats) |BenRoe |Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime.|
 |[MMM-SystemTemperature](https://github.com/MichMich/mmm-systemtemperature) |MichMich |Display your Raspberry Pi's processor temperature.|
 |[MMM-Tado](https://github.com/WouterEekhout/MMM-Tado)|[WouterEekhout](https://github.com/WouterEekhout)| Module for your Tado Smart Thermostat.|
