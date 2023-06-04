@@ -725,6 +725,7 @@ The following modules are created by their respective authors.
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |A module managing monitor with PIR motion sensor (automatic standby when presence isn't detected).|
 |[MMM-PIR-Sensor](https://github.com/MarcLandis/MMM-PIR-Sensor) |MarcLandis |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it.|
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. ⚠️ **Module not maintained (GitHub repo has been archived)**|
+|[MMM-Pir](https://github.com/bugsounet/MMM-Pir) |bugsounet|After a configurated time without any user interaction the display will turn off and hide all modules for economy mode.It will wake up with a Pir sensor [Maintained]|
 |[MMM-pihole-stats](https://github.com/sheyabernstein/MMM-pihole-stats) |SheyaBernstein |Display stats from Pi-Hole DNS ad blocking.|
 |[MMM-PimaticFloorplan](https://github.com/marcelwinh/MMM-PimaticFloorplan) |marcelwinh|Show lights and window states on a floorplan given from a pimatic server.|
 |[MMM-Pinfo](https://github.com/SalekurPolas/MMM-Pinfo)|[Salekur Rahaman](https://github.com/SalekurPolas)|Informational module to display mirror information like Raspberry Pi model, unique serial number, network information, IPv4, IPv6, MAC address, OS information, CPU information, and more.|
