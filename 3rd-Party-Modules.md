@@ -348,6 +348,7 @@ The following modules are created by their respective authors.
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff)|shbatm| Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io)
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa".|
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'|
+|[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |[bugsounet](https://wiki.bugsounet.fr)|MMM-GoogleAssistant is an real embedded Google assistant on MagicMirror. [Maintained] |
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE | Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create.|
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection.|
