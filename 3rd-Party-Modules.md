@@ -252,7 +252,7 @@ The following modules are created by their respective authors.
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) | bibaldo | Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI) |
 |[MMM-MTA-NextBus](https://github.com/tie624/MMM-MTA-NextBus) |Tie |Displays the arrival time of the next few buses for a particular bus stop. This is for the Metropolitan Transit Authority (MTA) in New York City.|
 |[MMM-mvgmunich](https://github.com/mrVragec/MMM-mvgmunich) |mrVragec |Displays the public transport information for Munich - Germany.|
-|[MMM-MVGWiesty](https://github.com/wiesty/MMM-MVGWiesty) |wiesty | MagicMirror² Module to display public transport from Munich in Germany.|
+|[MMM-MVVWiesty](https://github.com/wiesty/MMM-MVVWiesty) |wiesty | MagicMirror² Module to display public transport from Munich in Germany.|
 |[MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute) |Jeff Clarke |Displays your commute times to several destinations. Highly configurable.|
 |[MMM-MyTraffic](https://github.com/htilburgs/MMM-MyTraffic) | HTilburgs | Module is dead for now... Real Time Dutch traffic information from the ANWB|
 |[MMM-MyTTC](https://github.com/jclarke0000/MMM-MyTTC) |Jeff Clarke |Displays Toronto Transit schedule for your selected routes and stops.|
