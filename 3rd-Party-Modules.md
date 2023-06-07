@@ -252,7 +252,7 @@ The following modules are created by their respective authors.
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) | bibaldo | Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI) |
 |[MMM-MTA-NextBus](https://github.com/tie624/MMM-MTA-NextBus) |Tie |Displays the arrival time of the next few buses for a particular bus stop. This is for the Metropolitan Transit Authority (MTA) in New York City.|
 |[MMM-mvgmunich](https://github.com/mrVragec/MMM-mvgmunich) |mrVragec |Displays the public transport information for Munich - Germany.|
-|[MMM-MVVWiesty](https://github.com/wiesty/MMM-MVVWiesty) |wiesty | MagicMirror² Module to display public transport from Munich in Germany.|
+|[MMM-MVVWiesty](https://github.com/wiesty/MMM-MVVWiesty) |wiesty | MagicMirror² Module to display public transport 🚐 from Munich in Germany.|
 |[MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute) |Jeff Clarke |Displays your commute times to several destinations. Highly configurable.|
 |[MMM-MyTraffic](https://github.com/htilburgs/MMM-MyTraffic) | HTilburgs | Module is dead for now... Real Time Dutch traffic information from the ANWB|
 |[MMM-MyTTC](https://github.com/jclarke0000/MMM-MyTTC) |Jeff Clarke |Displays Toronto Transit schedule for your selected routes and stops.|
@@ -981,8 +981,8 @@ The following modules are created by their respective authors.
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! **Doesn't work anymore (API is down).**|
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero)|Lavve|Shows super heroes on your MagicMirror²!|
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions.|
-|[MMM-Mensamuc ](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions.|
-|[MMM-Mopidy-MPD](https://github.com/wiesty/MMM-Mensamuc) |wiesty |MagicMirror² Module to display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens.|
+|[MMM-Mensamuc](https://github.com/wiesty/MMM-Mensamuc) |wiesty |MagicMirror² Module to display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens.|
+|[MMM-Mopidy-MPD](https://github.com/coderpussy/MMM-Mopidy-MPD) |c0d3rpu55y |Same like MMM-MPD but restyled and additional with volume level and played time.|
 |[MMM-MP3Player](https://github.com/asimhsidd/MMM-MP3Player) |Asimsidd |A module for playing music from USB pen drive as soon as it is inserted.|
 |[MMM-MP3Player](https://github.com/x3mEr/MMM-MP3Player) |x3mEr |A module for playing music from folder. It's a remade asimhsidd's MMM-MP3Player module.|
 |[MMM-MPD](https://github.com/timjong93/MMM-MPD) |timjong93 |Uses MPD to show the state and playlist of your music player. |
