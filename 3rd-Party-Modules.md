@@ -854,6 +854,7 @@ The following modules are created by their respective authors.
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-next-episode](https://github.com/PierreGode/MMM-next-episode) |[Pierre Gode](https://github.com/PierreGode) |A module to display your upcomming show's and movies from your next-episode account.|
 | [MMM-PenPlotter](https://github.com/jbamford/MMM-PenPlotter) | [jbamford](https://github.com/jbamford) | Render mesmerizing line animations on your mirror! |
 | [MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) | [AndreaGrandieri](https://github.com/AndreaGrandieri) | Write MD. Render it on the MagicMirror²! |
 |[MMM-1-Second-A-Day](https://github.com/GaryLChew/MMM-1-Second-A-Day)| [GaryLChew](https://github.com/GaryLChew) and [Kyle-Stadelmann](https://github.com/Kyle-Stadelmann) | Record daily 1-second-clips and automatically generate a 1-second-a-day video of your life. |
