@@ -233,6 +233,7 @@ The following modules are created by their respective authors.
 |[MMM-HH-LocalTransport](https://github.com/georg90/MMM-HH-LocalTransport) |georg90 |Display local transport in Hamburg/Germany.|
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. Now up to date|
 |[MMM-HK-Transport-ETA](https://github.com/winstonma/MMM-HK-Transport-ETA) |[winstonma](https://github.com/winstonma/) |Display Estimated Time of Arrival (ETA) of Hong Kong public transport.|
+|[MMM-transitfeed](https://github.com/bnitkin/MMM-transitfeed) |[bnitkin](https://github.com/bnitkin/) | Upcoming departures for any transit agencies that publishes GTFS|
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) | ZakarFin | Display departures for public transport in Helsinki region - Finland.|
 |[publika](https://github.com/alonsourbano/publika) | Alonso Urbano | Display local transport for different regions of Finland (Helsinki, Hämeenlinna, Joensuu, Jyväskylä, Kajaani, Kotka, Kouvola, Kuopio, Lahti, Lappeenranta, Mikkeli, Tampere, Oulu, Rovaniemi, Turku, Vaasa)|
 |[MMM-idos](https://github.com/soyrubio/MMM-idos) | [soyrubio](https://github.com/soyrubio) | Display estimated departures for public transport stops in the Czech Republic |
