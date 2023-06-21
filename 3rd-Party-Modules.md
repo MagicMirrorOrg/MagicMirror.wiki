@@ -262,6 +262,7 @@ The following modules are created by their respective authors.
 |[MMM-NCTtimes](https://github.com/dnmmrdr/MMM-NCTtimes) | dnmmrdr | Displays bus information for the Nottingham bus company, NCT.|
 |[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB) |ottopaulsen |A module that shows how many minutes until the next bus(es) goes from given bus stops.|
 |[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network.|
+|[MMM-NextTrains](https://github.com/CptMeetKat/MMM-NextTrains) | [CptMeetKat](https://github.com/CptMeetKat) | Display departures from Sydney train stations in NSW, Australia |
 |[MMM-NJTransit](https://github.com/dimitrystd/MMM-NJTransit) |Dmitry Studynskyi |Real-time bus tracking for NJ Transit.|
 |[MMM-NLDepartureTimes](https://github.com/Travelbacon/MMM-NLDepartureTimes)| [travelbacon](https://github.com/Travelbacon) | Shows departure times of Dutch public transport. Where you can sort on destination and group stops in one stop. Good for hubs where multiple lines and authorities merge, so yo have one stop instead of multiple.|
 |[MMM-NMBS-Connection](https://github.com/Jan-Bart/MMM-NMBS-Connection) |Jan-Bart |Display upcoming trains between 2 NMBS/SNCB stations. (Belgium)|
@@ -316,6 +317,7 @@ The following modules are created by their respective authors.
 |[MMM-Traffic](https://github.com/SamLewis0602/MMM-Traffic) |[SamLewis0602](https://github.com/samlewis0602/) |Display commute travel time with current traffic conditions factored in. Can be used for driving, biking, walking, and public transit.|
 |[MMM-TrainConnections](https://github.com/Bangee44/MMM-TrainConnections) |Bangee44 |Display trains from your favorite departure station to any destination in Europe.|
 |[MMM-Trains-Trafikverket](https://github.com/per-garden/MMM-Trains-Trafikverket) |per-garden | Module to display train departure times for railway stations within Sweden, as supplied by the Swedish Transport Administration (Trafikverket).|
+|[MMM-TranslinkBrisbane](https://github.com/dekinet/MMM-TranslinkBrisbane) | dekinet | Simple display of train departure times for Brisbane (Australia) |
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App|
 |[MMM-TransporteCABA](https://github.com/luccapolastri/MMM-TransporteCABA)|[luccapolastri](https://github.com/luccapolastri) / [Satoshiwoniisama](https://github.com/Satoshiwoniisama)|Module that displays real time information of the public transportation service in CABA, Buenos Aires, Argentina.|
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) | [robotfishe](https://github.com/robotfishe) | Pull charging and range data from your EV via Tronity Platform.|
@@ -332,12 +334,9 @@ The following modules are created by their respective authors.
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
 |[MMM-vvsDeparture](https://github.com/fhinder/MMM-vvsDeparture) |[Fabian Hinder](https://github.com/fhinder) |Display departures for public transport in Stuttgart (Covers VVS Area). Based on MMM-vvsDebarture by Niklas Kappler, changed deprected request dependency|
 |[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) | [Brian Hepler](https://github.com/BrianHepler) | Displays a clock that shows your family's location via OwnTracks. |
-|[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) | ottopaulsen | Show status for your Volkswagen electric car, based on VW We Connect software formerly Car-Net)|
+|[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) | [NikolasRupp](https://github.com/NikolasRupp) | Shows Status of your VW ID Car based on We Connect |
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) | DimmanT | Displays car routes on the map, using Yandex.Maps API |
-|[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) | [NikolasRupp](https://github.com/NikolasRupp) | Shows Status of your VW ID Car based on We Connect |
-|[MMM-TranslinkBrisbane](https://github.com/dekinet/MMM-TranslinkBrisbane) | dekinet | Simple display of train departure times for Brisbane (Australia) |
-|[MMM-NextTrains](https://github.com/CptMeetKat/MMM-NextTrains) | [CptMeetKat](https://github.com/CptMeetKat) | Display departures from Sydney train stations in NSW, Australia |
 
 ### Voice Control
 
