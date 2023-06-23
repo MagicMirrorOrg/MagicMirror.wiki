@@ -337,6 +337,7 @@ The following modules are created by their respective authors.
 |[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) | [NikolasRupp](https://github.com/NikolasRupp) | Shows Status of your VW ID Car based on We Connect |
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria.|
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) | DimmanT | Displays car routes on the map, using Yandex.Maps API |
+|[MMM-TrainTimesRTT](https://github.com/tticehurst/MMM-TrainTimesRTT)|[tticehurst](https://github.com/tticehurst)|Displays live train times making use of the [RTT.io](https://api.rtt.io/) api.|
 
 ### Voice Control
 
