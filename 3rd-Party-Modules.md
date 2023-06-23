@@ -10,7 +10,7 @@ Therefore, **we highly recommend you to include the following information in you
 
 - **A high quality screenshot** of your working module
 - A short, one sentence, clear description what it does (duh!)
-- What external API's it depend on, including web links to those
+- What external APIs it depend on, including web links to those
 - Whether the API/request require a key and the user limitations of those. (Is it free?)
 - What is the current development status (WIP, completed, maintained or abandoned)
 
