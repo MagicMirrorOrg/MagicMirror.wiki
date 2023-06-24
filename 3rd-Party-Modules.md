@@ -50,6 +50,7 @@ The following modules are created by their respective authors.
 |[MMM-Buttons](https://github.com/MarcLandis/MMM-Buttons) |[MarcLandis](https://github.com/MarcLandis) |More complicated, but also more powerful: multiple buttons, configurable notifications, different actions on short and long press.|
 |[MMM-Carousel](https://github.com/shbatm/MMM-Carousel) |[shbatm](https://github.com/shbatm) |Rotate modules, to save space on screen.|
 |[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status.|
+|[cookiecutter-magic-mirror-module](https://github.com/xadamxk/cookiecutter-magic-mirror-module)|xadamxk|CookieCutter template for generating MagicMirror modules.|
 |[MMM-CustomElementTime](https://github.com/MMRIZE/MMM-CustomElementTime)|MMRIZE |Custom element `mm-time` launcher |
 |[MMM-Dynamic-Modules](https://github.com/Toreke/MMM-Dynamic-Modules.git)|Toreke|Change positions of modules.|
 |[MMM-FF-code-injector](https://github.com/shin10/MMM-FF-code-injector)| shin10 | Multi purpose module to inject code and mess around with your mirror without developing a complete new module. |
