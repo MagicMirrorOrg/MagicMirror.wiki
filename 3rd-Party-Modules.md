@@ -1,4 +1,4 @@
-### Module Authors
+### ### Module Authors
 
 There is always a need for more modules. Check out the forums to see what people are requesting. If you have created an module, feel free to edit this page and add your module to the list.
 
@@ -649,6 +649,7 @@ The following modules are created by their respective authors.
 |[MMM-JsonGraph](https://github.com/timdows/MMM-JsonGraph) |Timdows |Creates a SVG bar chart based on a list gathered from a json request|
 |[MMM-JsonTable](https://github.com/timdows/MMM-JsonTable) |Timdows |Creates a table filled by a list gathered from a json request, and puts all variables of the object in its own table column|
 |[MMM-KeyBindings](https://github.com/shbatm/MMM-KeyBindings) |shbatm |A module for getting bluetooth remote control and keyboard inputs|
+|[MMM-Keypress](https://github.com/ItsMeBrille/MMM-Keypress) |ItsMeBrille |A module for sending notifications to other modules based on keys pressed|
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) | MJØD | Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the "q" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content|
 |[MMM-Koket-by-Sodexo](https://github.com/Alvinger/MMM-Koket-by-Sodexo) |Alvinger|Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus)|
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
