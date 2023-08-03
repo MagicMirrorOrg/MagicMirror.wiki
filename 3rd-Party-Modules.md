@@ -328,7 +328,8 @@ The following modules are created by their respective authors.
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it.|
 |[MMM-UKLiveTrainDepartures](https://github.com/XBCreepinJesus/MMM-UKLiveTrainDepartures)|[CreepinJesus](https://github.com/XBCreepinJesus)|A module showing live train departure/arrival times for the UK's National Rail network.|
 |[MMM-UKNationalRail](https://github.com/nwootton/MMM-UKNationalRail) |nwootton |This module displays LIVE UK National Rail train arrivals & departures from a specified station.|
-|[MMM-Vasttrafik-PublicTransport](https://github.com/bureus/MMM-Vasttrafik-PublicTransport) |bureus |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg.|
+|[MMM-Vasttrafik-PublicTransport v2](https://github.com/Xkhi/MMM-Vasttrafik-PublicTransport) | Xkhi | Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. This version is updated to support multi-filtering and Vasttrafik's API version 4. |
+|[MMM-Vasttrafik-PublicTransport](https://github.com/bureus/MMM-Vasttrafik-PublicTransport) |bureus |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. Uses Vasttrafik's API version 2. |
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia | Display Volvo car status and trip information by VolvoOnCall |
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |[Klizzy](https://github.com/Klizzy/) |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA).|
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live)|[nigel-daniels](https://github.com/nigel-daniels)|Updated: You can now monitor live arrival times at many CA, Bay Area transit stops.  This covers BART, VTA, etc.|
