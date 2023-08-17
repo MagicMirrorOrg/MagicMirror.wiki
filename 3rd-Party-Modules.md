@@ -727,6 +727,7 @@ The following modules are created by their respective authors.
 |[MMM-PC-Stats](https://github.com/mykle1/MMM-PC-Stats) |mykle1 |A module to get system stats from a PC board. Supports multiple core CPU's.|
 |[MMM-Peloton](https://github.com/chicohernando/MMM-Peloton) |[chicohernando](https://github.com/chicohernando)|This will show you your Peloton information to keep you motivated to achieve your goals.|
 |[MMM-PhilipsHue](https://github.com/mumblebaj/MMM-PhilipsHue)|[mumblebaj](https://github.com/mumblebaj)|Module to grab the status of your lights from your Hue Bridge with some updated features to display status of lights or groups.|
+|[MMM-Plenticore](https://github.com/eckonator/MMM-Plenticore)|[eckonator](https://github.com/eckonator)|The module connects to the API of the KOSTAL Plenticore inverter and reads the current data and brings it to the output.|
 |[phone-notification-mirror](https://github.com/ronny3050/phone-notification-mirror) |ronny3050 |Displays and alerts mirror users on new phone notifications.|
 |[MMM-Pins](https://github.com/ptrbld/mmm-pins) | PtrBld | Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled. |
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |A module managing monitor with PIR motion sensor (automatic standby when presence isn't detected).|
