@@ -38,6 +38,8 @@ The following modules are created by their respective authors.
 - [Health](#health)
 - [Education](#education)
 
+At the bottom there is a list of [outdated modules](#outdated-modules)
+
 ### Development / Core MagicMirror²
 
 |Title|Author|Description|
@@ -142,8 +144,8 @@ The following modules are created by their respective authors.
 |[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual informations from [Ecowatt](https://www.monecowatt.fr/).|
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London.|
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos)|Helpi90|Displays the rig infos from [Ethos API](http://ethosdistro.com/)|
+|[MMM-FlagRise](https://github.com/ItsMeBrille/MMM-FlagRise)|[ItsMeBrille](https://github.com/ItsMeBrille)| A module to raise an image of a flag according to national flag rules. (Norwegian rules) Fetches sunrise and sunset times using [Steder-API](https://steder-api.no/)|
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic)|joschi27|Displays information from the [flatastic](https://www.flatastic-app.com/) commune management app|
-|[MMM-GoogleFit](https://github.com/amcolash/MMM-GoogleFit) |amcolash |Display google fit daily step count and weights.|
 |[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV)|Helpi90|Module which will show CS:GO matches provided by HLTV|
 |[MMM-JustForTodayMeditation](https://github.com/LeftBrainCreated/MMM-JustForTodayMeditation) | LeftBrainCreated | Displays today's NA "Just For Today" Header |
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version).|
@@ -192,10 +194,11 @@ The following modules are created by their respective authors.
 |[MMM-BartTimes](https://github.com/falafel2222/MMM-BartTimes)| Alex Goldstein |Bay Area Rapid Transit (BART) departure times|
 |[MMM-BCFerries](https://github.com/stonecrown/MMM-BCFerries)| stonecrown |Displays the current info for scheduled sailings of specified BC Ferries route|
 |[MMM-BdxBus](https://github.com/kuitin/MMM-BdxBus)| [kuitin](https://github.com/kuitin) |Hour bus station of Bordeaux|
-|[MMM-Bixi](https://github.com/nictruong/MMM-Bixi)| [Nicolas Truong](https://github.com/nictruong) | Displays the number of available bikes and electric bikes on any Bixi stations in Montreal
-|[MMM-Bluebikes](https://github.com/jschless/MMM-Bluebikes)| [jschless](https://github.com/jschless) | Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes).
+|[MMM-Bensinpriser](https://github.com/ItsMeBrille/MMM-Bensinpriser) | [ItsMeBrille](https://github.com/ItsMeBrille) |A module to display current fuel prices at your nearest gas station in Norway |
+|[MMM-Bixi](https://github.com/nictruong/MMM-Bixi)| [Nicolas Truong](https://github.com/nictruong) | Displays the number of available bikes and electric bikes on any Bixi stations in Montreal |
+|[MMM-Bluebikes](https://github.com/jschless/MMM-Bluebikes)| [jschless](https://github.com/jschless) | Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes). |
 |[MMM-Bluelinky](https://github.com/Cyw00d/MMM-Bluelinky) | [Cyw00d](https://github.com/Cyw00d") | Displays some of your Hyundai's data on your Mirror, the code is based on [MMM-Tesla2](https://github.com/martinburheimtingstad/MMM-Tesla2)|
-|[MMM-BMWConnected](https://github.com/hdurdle/MMM-BMWConnected)| [hdurdle](https://github.com/hdurdle) | Displays information about your BMW from the BMW Connected Drive API.
+|[MMM-BMWConnected](https://github.com/hdurdle/MMM-BMWConnected)| [hdurdle](https://github.com/hdurdle) | Displays information about your BMW from the BMW Connected Drive API. |
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi)| [balassy](https://github.com/balassy) | Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi).
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes)|cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops.|
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel)| [JonasTriki](https://github.com/JonasTriki) | Display the availability of the city bikes around in Norway from A to B. |
@@ -289,7 +292,6 @@ The following modules are created by their respective authors.
 |[MMM-RNV](https://github.com/jalibu/MMM-RNV) | [jalibu](https://github.com/jalibu) | A departure monitor for stations within the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
 |[MMM-RNV](https://github.com/jupadin/MMM-RNV) | [jupadin](https://github.com/jupadin) | Departure Monitor for stations in the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
 |[MMM-RNV](https://github.com/yawnsde/MMM-RNV) | yawns |Monitor a given station in the RNV traffic network|
-|[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway. Abandoned - see [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead.|
 |[MMM-RVV](https://github.com/sebikolon/MMM-RVV) |[sebikolon](https://github.com/sebikolon/MMM-RVV "github.com/sebikolon") |Departure monitor for the RVV (Regensburger Verkehrsverbund) public transport (bus) system (Bavaria/Germany)|
 |[MMM-SeawayLockTraffic](https://github.com/ProfKP/MMM-SeawayLockTraffic)|ProfKP|Display order of turn information for ships transiting the St Lawrence Seaway Locks.|
 |[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes)|[vikramraja1995](https://github.com/vikramraja1995/)| Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. |
@@ -634,7 +636,6 @@ The following modules are created by their respective authors.
 |[MMM-iCal-ToDo](https://github.com/nixnuex/MMM-iCal-ToDo) | nixnuex | Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud |
 |[MMM-iCloud-Client](https://github.com/bitte-ein-bit/MMM-iCloud-Client) |Bitte-ein-Bit |Load iCloud addressbook and provide birthday iCal feed for calendar module and addressbook for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor).|
 |[MMM-IconDisplayer](https://github.com/wiedsee/MMM-IconDisplayer)|wiedsee|A MagicMirror module that shows a icon according to a magicmirror notification.|
-|[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. Seem to be abandoned.|
 |[MMM-iFrame](https://github.com/alberttwong/MMM-iFrame) |alberttwong |A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more.|
 |[MMM-iFrame-GSlides](https://github.com/jharttech/MMM-iFrame-GSlides) |jharttech | Module to add an iFrame of a published Google Slides Presentation.|
 |[MMM-iFrame-Ping](https://github.com/AgP42/MMM-iFrame-Ping) |[AgP42](https://github.com/AgP42) |An iFrame module to display any web content to your MagicMirror² (including YouTube, IP Cameras, ...). Several functionalities like auto-refresh, Ping the Url before to display it and last update time display. See also [MMM-SmartWebDisplay](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm)|
@@ -645,7 +646,6 @@ The following modules are created by their respective authors.
 |[MMM-ip](https://github.com/fewieden/MMM-ip) |fewieden |Display IPv4/IPv6 Network Address.|
 |[MMM-IPCam](https://github.com/RedNax67/MMM-IPCam) |RedNax67 |Display ipcam feed.|
 |[MMM-ISY](https://github.com/shbatm/MMM-ISY) |shbatm |Display status of lights and variables on a floor plan connected to an ISY-994i Device.|
-|[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |(Deprecated) Display data from any JSON source.|
 |[MMM-json](https://github.com/DanielHabenicht/MMM-json) |danielhabenicht|Display data from any JSON source.|
 |[MMM-JsonValue](https://github.com/c-klinger/MMM-JsonValue) |c-klinger|Display data from any Web/REST API that return JSON.|
 |[MMM-JSONStatusChecker](https://github.com/shbatm/MMM-JSONStatusChecker) |shbatm |Display a True/False status from any JSON source (e.g. VPN Connected/Disconnected).|
@@ -654,7 +654,7 @@ The following modules are created by their respective authors.
 |[MMM-JsonGraph](https://github.com/timdows/MMM-JsonGraph) |Timdows |Creates a SVG bar chart based on a list gathered from a json request|
 |[MMM-JsonTable](https://github.com/timdows/MMM-JsonTable) |Timdows |Creates a table filled by a list gathered from a json request, and puts all variables of the object in its own table column|
 |[MMM-KeyBindings](https://github.com/shbatm/MMM-KeyBindings) |shbatm |A module for getting bluetooth remote control and keyboard inputs|
-|[MMM-Keypress](https://github.com/ItsMeBrille/MMM-Keypress) |ItsMeBrille |A module for sending notifications to other modules based on keys pressed|
+|[MMM-Keypress](https://github.com/ItsMeBrille/MMM-Keypress) |[ItsMeBrille](https://github.com/ItsMeBrille) |A module for sending notifications to other modules based on keys pressed|
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) | MJØD | Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the "q" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content|
 |[MMM-Koket-by-Sodexo](https://github.com/Alvinger/MMM-Koket-by-Sodexo) |Alvinger|Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus)|
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
@@ -1054,7 +1054,7 @@ The following modules are created by their respective authors.
 |[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information.|
 |[MMM-Spotify](https://github.com/skuethe/MMM-Spotify)| skuethe | Spotify Controller - originally by eouia now with device and account switch buttons, easier volume change via touch and much more |
 |[MMM-SpotifyHelper](https://github.com/victor-paumier/MMM-SpotifyHelper)|victor-paumier |Add events to MMM-Spotify to manage volume and playlists|
-|[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime)| buxxi | Displays time spent on games on steam for a specific user.|
+|[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime)| buxxi | Displays time spent on games on Steam for a specific user.|
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun.|
 |[MMM-TautulliActivity](https://github.com/derekn/MMM-TautulliActivity) |derekn |Displays the currently playing Plex stream activity from [Tautulli](https://tautulli.com).|
 |[MMM-TextPerWeek](https://github.com/retroflex/MMM-TextPerWeek) |retroflex|Shows a different text each week.|
@@ -1069,7 +1069,7 @@ The following modules are created by their respective authors.
 |[MMM-Udvaronc](https://github.com/balassy/MMM-Udvaronc) |[balassy](https://github.com/balassy) |Displays Hungarian compliments from [Uvaronc](https://udvaronc.hu).|
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash)|Parnic|Display a random image from Unsplash categories.|
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |A module for playing video from any device on the same network.|
-|[MMM-Videoplayer](https://github.com/Snille/MMM-Videoplayer)|[Snille](https://github.com/Snille)|Play a videofile (from local folder or internet) in any region. The module will pause the video when hidden and resume when shown. You can also pause and play by using notifications.|
+|[MMM-Videoplayer](https://github.com/Snille/MMM-Videoplayer)|[Snille](https://github.com/Snille)|Play a video file (from local folder or internet) in any region. The module will pause the video when hidden and resume when shown. You can also pause and play by using notifications.|
 |[MMM-VocabularyTrainer](https://github.com/fewieden/MMM-VocabularyTrainer) | [fewieden](https://github.com/fewieden) | Learn new languages on your MagicMirror². |
 |[MMM-Volume](https://github.com/eouia/MMM-Volume) |eouia | Control volume of MagicMirror |
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit.|
@@ -1091,12 +1091,12 @@ The following modules are created by their respective authors.
 |[mm-music-player](https://github.com/masters1222/mm-music-player) |masters1222 |Simple player to play your music.|
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets.|
 |[random_quotes](https://github.com/KirAsh4/random_quotes/) |KirAsh4 |Display random quotes from brainyquote.|
-|[MMM-RandomQuotes](https://github.com/Jacopo1891/MMM-RandomQuotes)|[Jacopo1891](https://github.com/jacopo1891/)|A module for the MagicMirror that displays random quote from various authorship using Paperquote's api.|
+|[MMM-RandomQuotes](https://github.com/Jacopo1891/MMM-RandomQuotes)|[Jacopo1891](https://github.com/jacopo1891/)|A module for the MagicMirror that displays a random quote from various authorship using Paperquote's API.|
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed.|
 |[worldclock](https://github.com/eouia/worldclock) |eouia |Display local time of several locations.|
-|[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny"holidays around world (datasource www.webcal.fi). |
-|[MMM-yijv](https://github.com/jdonge/MMM-yijv)|jdonge|Instead of default compliments with classical poems,just supports Chinese.随机产生一句古诗词。|
-|[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, lights based on an individual's face profile being recognised.|
+|[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny" holidays around world (datasource www.webcal.fi). |
+|[MMM-yijv](https://github.com/jdonge/MMM-yijv)|jdonge|Instead of default compliments with classical poems, just supports Chinese.随机产生一句古诗词。|
+|[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI)|[EbenKouao](https://github.com/EbenKouao)|This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, or lights based on an individual's face profile being recognized.|
 |[MMM-Face-Multi-User-Recognition-SMAI](https://github.com/jimbydude/MMM-Face-Multi-User-Recognition-SMAI)|[jimbydude](https://github.com/jimbydude)|This is a fork of Ebens module above. This version can handle multi-user and uses MMM-Face-Reco-DNN to hide/show modules based on user logged in.|
 |[MMM-nixie-clock](https://github.com/Isaac-the-Man/MMM-nixie-clock)|[Isaac-the-Man](https://github.com/Isaac-the-Man)|Retro nixie clock display.|
 |[MMM-BoredDaily](https://github.com/CptMeetKat/MMM-BoredDaily)|[CptMeetKat](https://github.com/CptMeetKat)|Display ideas for when you're bored to keep your boring life fresh.|
@@ -1109,16 +1109,14 @@ The following modules are created by their respective authors.
 |[MMM-COVID19](https://github.com/bibaldo/MMM-COVID19) |bibaldo| Keep track of Corona Virus (COVID-19) cases via rapidapi API |
 |[MMM-COVID19-AMPEL](https://github.com/magic21nrw/MMM-COVID19-AMPEL) |magic21nrw| German Ampel for Incidence Value for your City |
 |[MMM-covid19](https://github.com/0m4r/MMM-covid19) |0m4r| Live covid19 numbers provided via <https://covid19api.com/>  |
-|[MMM-Covid19-Vaccination](https://github.com/fhinder/MMM-Covid19-Vaccination) |fhinder| Keep track of the covid19 vaccination progress for Germany/German states|
-|[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder| RKI-Covid19 data for German Counties |
+|[MMM-GoogleFit](https://github.com/amcolash/MMM-GoogleFit) |amcolash |Display google fit daily step count and weights.|
 |[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus| Keep track of blood glucose levels with ease thru your MagicMirror². |
 |[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip| Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter |
 |[MMM-Pregnancy](https://github.com/bibaldo/MMM-Pregnancy) |bibaldo| Allows you to get instant info of your developing pregnancy |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie| Displays last reading from your Dexcom G6 via the share API |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides| A simple Water Reminder Module |
 |[MMM-Oura](https://github.com/erchenger/MMM-Oura) |[erchenger](https://github.com/erchenger)| Allows you to see last night's sleep data from your Oura sleep tracker. WIP|
-|[MMM-Oura2](https://github.com/themox/MMM-Oura2) |[themox](https://github.com/themox)| A more detailed Oura data display including readiness scores and heartrate data. |
-|[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |[blighter](https://github.com/blighter)| This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government.|
+|[MMM-Oura2](https://github.com/themox/MMM-Oura2) |[themox](https://github.com/themox)| A more detailed Oura data display including readiness scores and heart rate data. |
 
 ### Education
 
@@ -1129,8 +1127,20 @@ The following modules are created by their respective authors.
 |[MMM-eswordoftheday](https://github.com/daniel-windsor/MMM-eswordoftheday)|[Dan Windsor](https://github.com/daniel-windsor)|Display a Spanish word of the day along with translations and example sentences.|
 |[facts](https://github.com/alanshen111/facts)|[Alan Shen](https://github.com/alanshen111)|Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
 |[MMM-FF-cht-sh](https://github.com/shin10/MMM-FF-cht-sh)| shin10 | Display random or your most treasured [cheat sheets](https://cht.sh/) and learn something new while you have your cup of coffee.|
-|[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi)| TD | Learn Chinese Hanzi characters directly on your MagicMirror². This modules rotates between a configurable number of characters. |
+|[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi)| TD | Learn Chinese Hanzi characters directly on your MagicMirror². This module rotates between a configurable number of characters. |
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium)|MMRIZE|Make your mirror to a Planetarium!|
 |[MMM-Skola24](https://github.com/retroflex/MMM-Skola24)|retroflex|Shows this week's school timetable from the Swedish school system Skola24.|
-|[MMM-Webuntis](https://github.com/thyed/MMM-Webuntis)| thyed | It allows to display your kids' cancelled and irregular lessons for schools using [Untis](https://www.untis.at/) software to organize school's timetables. |
-|[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occassionally, it's origin.|
+|[MMM-Webuntis](https://github.com/thyed/MMM-Webuntis)| thyed | It allows you to display your kids' canceled and irregular lessons for schools using [Untis](https://www.untis.at/) software to organize school's timetables. |
+|[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occasionally, its origin.|
+
+
+### Outdated modules
+List of modules that are abandoned, deprecated, not working, or that are obsolete.
+|Title|Author|Description|
+|:-|:-|:-|
+|[MMM-Covid19-Vaccination](https://github.com/fhinder/MMM-Covid19-Vaccination) |fhinder| Keep track of the covid19 vaccination progress for Germany/German states|
+|[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder| RKI-Covid19 data for German Counties |
+|[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |[blighter](https://github.com/blighter)| This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government.|
+|[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway. Abandoned - see [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead.|
+|[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. Abandoned.|
+|[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |(Deprecated) Display data from any JSON source.|
