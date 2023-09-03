@@ -686,6 +686,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more.|
 |[MMM-MyWastePickup](https://github.com/jclarke0000/MMM-MyWastePickup) |Jeff Clarke |Displays your schedule for Toronto curb-side waste collection.|
 |[MMM-MysqlQuery](https://github.com/ralberth/MMM-MysqlQuery) |ralberth |Run a SQL SELECT against a MySQL database and display the results in an HTML table.|
+|[MMM-MyQ](https://github.com/parnic/MMM-MyQ) | Parnic | Display status and allow control of MyQ garage door opener devices. |
 |[MMM-ObjectBlocks](https://github.com/jimmykh/MMM-ObjectBlocks) |jimmykh |Module to talk to Arduino two-way via web-socket and ObjectBlocks platform.|
 |[MMM-RecyclingCalendar](https://gitlab.com/FatTony404/MMM-RecyclingCalendar) |[FatTony404](https://gitlab.com/FatTony404) |Displays recycling calendar data from Stadt Zürich, Switzerland.|
 |[MMM-MyStudyLife](https://github.com/ethanpartida/MMM-MyStudyLife) |Ethan Partida |Displays upcoming classes, tasks and exams from the [My Study Life](https://www.mystudylife.com/) app and website.|
