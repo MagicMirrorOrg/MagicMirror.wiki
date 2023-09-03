@@ -755,6 +755,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-RepRapFirmware](https://github.com/arirobinson/MMM-RepRapFirmware/) |[arirobinson](https://github.com/arirobinson/)|Display live info from your 3D printer running [RepRapFirmware](https://github.com/dc42/RepRapFirmware). This firmware is mainly used on [Duet3D control boards (Duet Wifi & Ethernet)](https://www.duet3d.com/).|
 |[MMM-RescueTime](https://github.com/Duske/MMM-RescueTime) | Duske | Show your daily time spent using your digital devices with [RescueTime](https://www.rescuetime.com/)|
 |[MMM-Rest](https://github.com/Tuxdiver/MMM-Rest) |Tuxdiver |Fetching REST data and display them on the mirror.|
+|[MMM-Ring](https://github.com/parnic/MMM-Ring) | Parnic | Display status and allow arming/disarming of a Ring alarm system. |
 |[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) | relm923 |Display status of local Roomba.|
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) | [jeroenpeters1986](https://github.com/jeroenpeters1986) | Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
 |[Rubbish Collection](https://github.com/nikobix/MMM-RubbishCollection) | [nikobix] (https://github.com/nikobix)  | Module to skim council website and extract rubish collection times|
