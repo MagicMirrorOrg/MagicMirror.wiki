@@ -178,7 +178,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) | [uncleLem](https://github.com/uncleLem) | The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) | [Qunu](https://github.com/qunu) | This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
 [MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) | [Qunu](https://github.com/qunu) | Display the expected power cut periods throughout the day. |
-[MMM-TiHimawari8Earth](https://github.com/zhouxichun/MMM-TiHimawari8Earth) | [Qunu](https://github.com/zhouxichun) | This is a MagicMirror module that fetch earth live image form Himawari #8 geostationary satellite and display images on screen. |
+[MMM-TiHimawari8Earth](https://github.com/zhouxichun/MMM-TiHimawari8Earth) | [Zhouxichun](https://github.com/zhouxichun) | This is a MagicMirror module that fetch earth live image form Himawari #8 geostationary satellite and display images on screen. |
 ### Transport / Travel
 
 |Title|Author|Description|
