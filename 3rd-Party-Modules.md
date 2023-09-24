@@ -1118,6 +1118,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |Title|Author|Description|
 |:-|:-|:-|
 |[MMM-Bengali](https://github.com/ethanwang4/MMM-Bengali)| ethanwang4 | Cyclically displays Bengali Words and Bengali Pronunciations with English Translations. |
+|[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET/tree/popup_reposition)| [Brian Hepler](https://github.com/BrianHepler)| Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song.|
 |[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell)|Module to display upcoming assignments from Canvas LMS platform.|
 |[MMM-eswordoftheday](https://github.com/daniel-windsor/MMM-eswordoftheday)|[Dan Windsor](https://github.com/daniel-windsor)|Display a Spanish word of the day along with translations and example sentences.|
 |[facts](https://github.com/alanshen111/facts)|[Alan Shen](https://github.com/alanshen111)|Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
