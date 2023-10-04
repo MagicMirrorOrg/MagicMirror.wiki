@@ -830,6 +830,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-UniFi-Voucher](https://github.com/bacherd/MMM-UniFi-Voucher.git) | bacherd | Displays UniFi hotspot vouchers. |
 |[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).|
 |[MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) |mrVragec |Display monitor data (online/offline detection) from <https://uptimerobot.com/>.|
+|[MMM-uptimekuma](https://github.com/MikeBishop/MMM-uptimekuma) |MikeBishop |Display monitor data (online/offline detection) from selfhosted <https://github.com/louislam/uptime-kuma>. (Fork of MMM-uptimerobot.)|
 |[MMM-UserPresenceToMQTT](https://github.com/olexs/MMM-UserPresenceToMQTT) | olexs | Publish USER_PRESENCE from PIR or motion detector modules to MQTT, allowing to use the mirror as a smart home presence sensor.|
 |[MMM-VartaESS](https://github.com/deg0nz/MMM-VartaESS) | deg0nz | Displays data from Varta Energy Storage Systems and can be used as data source for [MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor). |
 |[MMM-ValuesByNotification](https://github.com/Tom-Hirschberger/MMM-ValuesByNotification) | [Tom-Hirschberger](https://github.com/Tom-Hirschberger) | Display the values of messages of notifications. Titles, icons, reformatting and parsing are supported. |
