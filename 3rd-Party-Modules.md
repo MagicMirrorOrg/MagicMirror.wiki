@@ -974,7 +974,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Instagram](https://github.com/kapsolas/MMM-Instagram) |kapsolas |A module load the images from a users Instagram feed. The images are displayed on the mirror and animated; it requires an API_KEY|
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020)|[AlexanderSalter](https://github.com/AlexanderSalter/)|A module for displaying your Instagram photos and comments. It makes use of the new Facebook Instagram Graph API.|
 |[MMM-InstagramView](https://gitlab.com/doctorfree/MMM-InstagramView)|[doctorfree](https://github.com/doctorfree/)|Display your Instagram photos, videos, multiple media postings, and post description. Makes use of the Facebook Instagram Graph API.|
-|[MMM-Jeopardy](https://github.com/f00d4tehg0dz/MMM-Jeopardy) |f00d4tehg0dz |Discover a treasure trove of over 156,800 meticulously crafted clues and answers from the show, ensuring endless entertainment and excitement!|
+|[MMM-JEOPARDY-Enhanced](https://github.com/fering3/MMM-JEOPARDY-Enhanced) |fering3 |Discover a treasure trove of over 156,800 meticulously crafted clues and answers from the show, ensuring endless entertainment and excitement!|
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn | This module displays the current Jewish date. |
 |[MMM-jokes](https://github.com/pvyParts/MMM-jokes) |pvyParts |A module to load random jokes from the web.|
 |[MMM-Kanji-Random](https://github.com/njwilliams/MMM-Kanji-Random)| njwilliams|Show a random Kanji|
