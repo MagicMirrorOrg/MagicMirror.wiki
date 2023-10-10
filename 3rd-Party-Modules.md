@@ -323,6 +323,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-TrainConnections](https://github.com/Bangee44/MMM-TrainConnections) |Bangee44 |Display trains from your favorite departure station to any destination in Europe.|
 |[MMM-Trains-Trafikverket](https://github.com/per-garden/MMM-Trains-Trafikverket) |per-garden | Module to display train departure times for railway stations within Sweden, as supplied by the Swedish Transport Administration (Trafikverket).|
 |[MMM-TranslinkBrisbane](https://github.com/dekinet/MMM-TranslinkBrisbane) | dekinet | Simple display of train departure times for Brisbane (Australia) |
+|[MMM-MyTransitTime](https://github.com/SageBrushes/MMM-MyTransitTime) | SageBrushes | Display step by step directions to a location and provide an estimated time of arrival using Google Maps API |
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App|
 |[MMM-TransporteCABA](https://github.com/luccapolastri/MMM-TransporteCABA)|[luccapolastri](https://github.com/luccapolastri) / [Satoshiwoniisama](https://github.com/Satoshiwoniisama)|Module that displays real time information of the public transportation service in CABA, Buenos Aires, Argentina.|
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) | [robotfishe](https://github.com/robotfishe) | Pull charging and range data from your EV via Tronity Platform.|
