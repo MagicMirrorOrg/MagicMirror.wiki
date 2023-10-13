@@ -346,7 +346,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) | DimmanT | Displays car routes on the map, using Yandex.Maps API |
 |[MMM-TrainTimesRTT](https://github.com/tticehurst/MMM-TrainTimesRTT)|[tticehurst](https://github.com/tticehurst)|Displays live train times making use of the [RTT.io](https://api.rtt.io/) api.|
 |[MMM-IdF-Transport](https://github.com/FalseIlyu/MMM-IdF-Transport)|[FalseIlyu](https://github.com/FalseIlyu)|Display next bus/tramway/metro/train in the Paris/Ile-de-France région in France using IDFM API|
-|[MMM-IDF-LOCALTRANSPORT](https://github.com/djey47/MMM-IDF-LOCALTRANSPORT)]|[djey47](https://github.com/djey47)|Local transport in IDF (STIF) module for MagicMirror² based on [MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG) |
+|[MMM-IDF-LOCALTRANSPORT](https://github.com/djey47/MMM-IDF-LOCALTRANSPORT)|[djey47](https://github.com/djey47)|Local transport in IDF (STIF) module for MagicMirror² based on [MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG) |
 
 ### Voice Control
 
