@@ -378,6 +378,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 
 |Title|Author|Description|
 |:-|:-|:-|
+|[MMM-2Day-NOAA-Forecast](https://github.com/jinserk/MMM-2Day-NOAA-Forecast) |[Jinserk Baik](https://github.com/jinserk) |Show 4 consecutive 12-hr forecast, provided by [NOAA National Weather Service](https://www.weather.gov/). No user registration nor API-key required. |
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses Open Weather as WeatherBit reduced the free service to an unusable level :( If you installed an older version ( < 18 Oct 2022 ), please update and get a new api key!|
 |[MMM-AareGuru](https://github.com/buge/MMM-AareGuru) |[buge](https://github.com/buge) |Displays the temperature from [aare.guru](https://aare.guru/) for the river Aare in Switzerland (in Brienz, Interlaken, Thun, Bern, Hagneck, Biel or Brugg).|
 |[MMM-AirNow](https://github.com/nigel-daniels/MMM-AirNow) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of air quality based on the US AirNow API.|
