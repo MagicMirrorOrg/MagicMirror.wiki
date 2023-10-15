@@ -1,4 +1,4 @@
-### ### Module Authors
+### Module Authors
 
 There is always a need for more modules. Check out the forums to see what people are requesting. If you have created an module, feel free to edit this page and add your module to the list.
 
