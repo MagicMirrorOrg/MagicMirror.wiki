@@ -26,12 +26,13 @@ The following modules are created by their respective authors.
 
 ## Categories
 
-- [Development / Core MagicMirror²](#development--core-magicmirror)
+- [Development / Core MagicMirror²](#development--core-magicmirror²)
 - [Finance](#finance)
-- [News / Religion / Information](#news--religion--information)
+- [News / Information](#news--information)
 - [Transport / Travel](#transport--travel)
 - [Voice Control](#voice-control)
 - [Weather](#weather)
+- [Religion](#religion)
 - [Sports](#sports)
 - [Utility / IOT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
 - [Entertainment / Misc](#entertainment--misc)
@@ -116,7 +117,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-ethereum](https://github.com/hansman84/MMM-ethereum) |hansman84 |Display ethereum ticker.|
 |[MMM-Ethermine](https://github.com/AjaxCarroway/MMM-ethermine) |AjaxCarroway |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool|
 |[MMM-Helium-Wallet](https://github.com/hayseedbyte/mmm-helium-wallet) |[hayseedbyte](https://github.com/hayseedbyte) |Display your helium wallet balance and value (in your chosen currency) on your MagicMirror. |
-|[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu) | A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API.<br />- Supports international stocks, crypto currencies and index symbols<br />- Option for depot summary.<br />- No API key required.<br />- Very customizable.|
+|[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu) | A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API. Supports international stocks, crypto currencies and index symbols. No API key required. |
 |[MMM-LICE](https://github.com/mykle1/MMM-LICE) |Mykle1 |Live International Currency Exchange|
 |[MMM-NiceHash](https://github.com/mlbonniec/MMM-NiceHash) |[mlbonniec](https://github.com/mlbonniec) |Display your NiceHash projected income and rigs highest temperature|
 |[MMM-Nordic-Electrical-Spot-Prices](https://github.com/cSharpBastard/mmm-nordic-electrical-spot-prices) |[cSharpBastard](https://github.com/cSharpBastard) |Display current electrical spot prices in northen europe (also works in Germany) |
@@ -130,56 +131,41 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Sbanken](https://github.com/reidarw/MMM-Sbanken) |[reidarw](https://github.com/reidarw) |Displaying transactions and account balance from Sbanken (Norway).|
 |[MMM-Binance](https://github.com/brssaricicek/MMM-Binance) |[brssaricicek](https://github.com/brssaricicek) |Display cryptocurrency information from the Binance website. |
 
-### News / Religion / Information
+### News / Information
 
 |Title|Author|Description|
 |:-|:-:|:-|
+|[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MMM-air-raid-monitor-ua) |[PavlenkoM](https://github.com/PavlenkoM) |This module shows the current status of air raid sirens in Ukraine. |
+|[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |[Qunu](https://github.com/qunu) |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
 |[MMM-CrisisInformationSweden](https://github.com/boghammar/MMM-CrisisInformationSweden) |boghammar |News feed from the **Swedish** Government Crisis Information (Krisinformation.se).|
-|[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse.git) |Arthur Garza |A module that displays the verse of the day from www.biblegateway.com.|
-|[MMM-DagelijksWoord](https://github.com/wctimmer/MMM-DagelijksWoord) |Wim Timmer |A module that displays the **dutch** verse of the day from www.dagelijkswoord.nl.|
-|[MMM-DailyBuddismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham|A module that displays a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home".|
-|[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |A module that displays the verse of the day from [DailyPower](https://dailypower.oemel09.de) |
-|[MMM-DailyUnreachedPeopleGroup](https://github.com/MStoltzfus/MMM-DailyUnreachedPeopleGroup) |[MStoltzfus](https://github.com/MStoltzfus) |A module that displays the "Unreached of the Day" data from [Joshua Project](www.joshuaproject.net/pray/unreachedoftheday/today) |
+|[MMM-CyberSecurityNews](https://github.com/gueguet/MMM-CyberSecurityNews) |[gueguet](https://github.com/gueguet) |This module allows you to display the last news about CyberSecurity.
 |[MMM-Dorba-Trails](https://github.com/drventure/MMM-Dorba-Trails) |[drventure](https://github.com/drventure) |Display status of mountain bike trails via the trailforks.com website|
-|[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne|Displays the tree counter from [Ecosia](https://ecosia.org/) |
+|[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne |Displays the tree counter from [Ecosia](https://ecosia.org/) |
 |[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual informations from [Ecowatt](https://www.monecowatt.fr/).|
-|[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London.|
-|[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90|Displays the rig infos from [Ethos API](http://ethosdistro.com/) |
+|[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com/) |
 |[MMM-FlagRise](https://github.com/ItsMeBrille/MMM-FlagRise) |[ItsMeBrille](https://github.com/ItsMeBrille) | A module to raise an image of a flag according to national flag rules. (Norwegian rules) Fetches sunrise and sunset times using [Steder-API](https://steder-api.no/) |
-|[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27|Displays information from the [flatastic](https://www.flatastic-app.com/) commune management app|
-|[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV) |Helpi90|Module which will show CS:GO matches provided by HLTV|
-|[MMM-JustForTodayMeditation](https://github.com/LeftBrainCreated/MMM-JustForTodayMeditation) |LeftBrainCreated |Displays today's NA "Just For Today" Header |
+|[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27 |Displays information from the [flatastic](https://www.flatastic-app.com/) commune management app|
+|[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror. Currently only in French.|
+|[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar. |
+|[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV) |Helpi90 |Module which will show CS:GO matches provided by HLTV|
+|[JIR-Tarifa-luz](https://github.com/jirsis/JIR-tarifa-luz) |[jirsis](https://github.com/jirsis) |This module shows the different ranges of electricity prices in Spain during the day.|
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version).|
 |[MMM-LeagueOfLegends](https://github.com/JulianEgbert/MMM-LeagueOfLegends) |Julian |Displays your rank in League Of Legends, as well as a match history of your recent games. |
-|[MMM-Losung](https://github.com/Dobherrmann/MMM-Losung) |Dobherrmann |Displays the daily bible verse from ther german “Losungstext” and the additional teaching text.|
-|[MMM-MataChuan](https://github.com/Hcreak/MMM-MataChuan) |Hcreak |Chinese online godfather NM$L Sun Xiaochuan |
-|[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |HTilburgs |MyPrayerTimes is a simple Module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API |
+|[MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) |[Qunu](https://github.com/qunu) |Display the expected power cut periods throughout the day. |
+|[MMM-NewsAPI](https://github.com/mumblebaj/MMM-NewsAPI) |[mumblebaj](https://github.com/mumblebaj) |Module to to get news from [NewsAPi.org](https://newsapi.org/)|
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module) |
 |[MMM-NINA](https://github.com/jalibu/MMM-NINA) |[Jalibu](https://github.com/Jalibu) |Client implementation for German NINA Warn API. Supports alerts of KatWarn, Biwapp and Mowas.|
 |[MMM-Oelpreise](https://github.com/eckonator/MMM-Oelpreise) |[Eckonator](https://github.com/eckonator) |The module displays oil prices for the current year based on Chart.js and the API of heizoel24.de.|
 |[MMM-OpeningHours](https://github.com/Menturan/MMM-OpeningHours) |[Menturan](https://github.com/Menturan) |Module that displays places opening hours.|
 |[MMM-OnThisDay](https://github.com/nkl-kst/MMM-OnThisDay) |[nkl-kst](https://github.com/nkl-kst) |Display historical events from Wikipedia based on the current date.|
-|[MMM-PlaceInfo](https://github.com/njwilliams/MMM-PlaceInfo) |njwilliams|Displays brief information (flag, weather, exchange rate) about multiple locations at once|
-|[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |[Slamet PS](https://github.com/slametps) |Displays moslem praying time with Adhan recital.|
+|[MMM-PlaceInfo](https://github.com/njwilliams/MMM-PlaceInfo) |njwilliams |Displays brief information (flag, weather, exchange rate) about multiple locations at once|
 |[MMM-Pelletpreise](https://github.com/eckonator/MMM-Pelletpreise) |[Eckonator](https://github.com/eckonator) |The module displays pellet prices for the current year based on Chart.js and the API of heizpellets24.de.|
-|[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |[Slamet PS](https://github.com/slametps) |Display ayah/verse of Qur'an randomly.|
 |[MMM-Reddit-News-Ticker](https://github.com/hayseedbyte/MMM-Reddit-News-Ticker) |[hayseedbyte](https://github.com/hayseedbyte) |Horizontal scrolling news ticker using reddit r/news titles to avoid clickbait.|
-|[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules.|
+|[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) |[uncleLem](https://github.com/uncleLem) |The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
+|[MMM-TiHimawari8Earth](https://github.com/zhouxichun/MMM-TiHimawari8Earth) |[Zhouxichun](https://github.com/zhouxichun) |This is a module that fetch earth live image form Himawari #8 geostationary satellite and display images on screen. |
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules.|
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets.|
-|[MMM-IPT](https://github.com/uok825/MMM-IPT) |uok825 |Displays Islamic Prayer Times for the place you want.|
-|[MMM-Zmanim](https://github.com/shmulyeng/MMM-Zmanim) |shmulyeng |Displays daily Jewish calendar information.|
-|[MMM-CyberSecurityNews](https://github.com/gueguet/MMM-CyberSecurityNews) |[gueguet](https://github.com/gueguet) |This module allows you to display the last news about CyberSecurity.
-|[JIR-Tarifa-luz](https://github.com/jirsis/JIR-tarifa-luz) |[jirsis](https://github.com/jirsis) |This module shows the different ranges of electricity prices in Spain during the day.
-|[MMM-NewsAPI](https://github.com/mumblebaj/MMM-NewsAPI) |[mumblebaj](https://github.com/mumblebaj) |Module to to get news from [NewsAPi.org](https://newsapi.org/)
-|[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar|
-|[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror. Currently only in French.|
-|[MMM-hukamnama](https://github.com/harv-singh/MMM-hukamnama) |[harv-singh](https://github.com/harv-singh) |This module loads the latest Hukamnama from Sri Harmandir Sahib powered by the GurbaniNow API: <https://github.com/GurbaniNow/api> |
-|[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MMM-air-raid-monitor-ua) |[PavlenkoM](https://github.com/PavlenkoM) |This module shows the current status of air raid sirens in Ukraine. |
-|[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) |[uncleLem](https://github.com/uncleLem) |The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
-|[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |[Qunu](https://github.com/qunu) |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
-[MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) |[Qunu](https://github.com/qunu) |Display the expected power cut periods throughout the day. |
-[MMM-TiHimawari8Earth](https://github.com/zhouxichun/MMM-TiHimawari8Earth) |[Zhouxichun](https://github.com/zhouxichun) |This is a module that fetch earth live image form Himawari #8 geostationary satellite and display images on screen. |
+
 ### Transport / Travel
 
 |Title|Author|Description|
@@ -374,6 +360,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Voice control based on snowboy.|
 |[MMM-OTIS](https://github.com/Gomez0015/MMM-OTIS) |Gomez0015 |Machine learning AI to take input and pass it through the AI to get an answer, best use is when combined with other modules to have full control over MagicMirror² with voice|
 |[MMM-WhisperGPT](https://github.com/Nikro/MMM-WhisperGPT) |[Nikro](https://nikro.me/) |Adds a personal ChatGPT (3.5) voice-controlled (through PicoVoice, Whisper, Mimic3) assistant.
+
 ### Weather
 
 |Title|Author|Description|
@@ -482,6 +469,26 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](https://www.yr.no/). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute.|
 |[MMM-DefaultWeatherAnimated](https://github.com/MatthiPi/MMM-DefaultWeatherAnimated) |MatthiPi |Adds animated icons and changes layout of default weather plugin |
 
+### Religion
+
+|Title|Author|Description|
+|:-|:-:|:-|
+|[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse.git) |Arthur Garza |A module that displays the verse of the day from <www.biblegateway.com>.|
+|[MMM-DailyBuddismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham|A module that displays a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home".|
+|[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |A module that displays the bible verse of the day from [DailyPower](https://dailypower.oemel09.de) |
+|[MMM-DailyUnreachedPeopleGroup](https://github.com/MStoltzfus/MMM-DailyUnreachedPeopleGroup) |[MStoltzfus](https://github.com/MStoltzfus) |A module that displays the "Unreached of the Day" data from [Joshua Project](www.joshuaproject.net/pray/unreachedoftheday/today) |
+|[MMM-DagelijksWoord](https://github.com/wctimmer/MMM-DagelijksWoord) |Wim Timmer |A module that displays the **dutch** verse of the day from <www.dagelijkswoord.nl>.|
+|[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London.|
+|[MMM-hukamnama](https://github.com/harv-singh/MMM-hukamnama) |[harv-singh](https://github.com/harv-singh) |This module loads the latest Hukamnama from Sri Harmandir Sahib powered by the GurbaniNow API: <https://github.com/GurbaniNow/api> |
+|[MMM-IPT](https://github.com/uok825/MMM-IPT) |uok825 |Displays Islamic Prayer Times for the place you want.|
+|[MMM-Losung](https://github.com/Dobherrmann/MMM-Losung) |Dobherrmann |Displays the daily bible verse from ther german “Losungstext” and the additional teaching text.|
+|[MMM-MataChuan](https://github.com/Hcreak/MMM-MataChuan) |Hcreak |Chinese online godfather NM$L Sun Xiaochuan |
+|[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |HTilburgs |MyPrayerTimes is a simple Module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API |
+|[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |[Slamet PS](https://github.com/slametps) |Displays moslem praying time with Adhan recital.|
+|[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |[Slamet PS](https://github.com/slametps) |Display ayah/verse of Qur'an randomly.|
+|[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules.|
+|[MMM-Zmanim](https://github.com/shmulyeng/MMM-Zmanim) |shmulyeng |Displays daily Jewish calendar information.|
+
 ### Sports
 
 |Title|Author|Description|
@@ -589,7 +596,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-flicio](https://github.com/nomis6432/MMM-flicio) |[nomis6432](https://github.com/nomis6432) |send notifications to other modules with flic.io buttons. |
 |[MMM-FortniteStats](https://github.com/yourdawi/MMM-FortniteStats) |Dawi |Module to display Fortnite Stats. |
 |[MMM-AOE2-STATS](https://github.com/FabianNiehaus89/MMM-AOE2-STATS) |Fabian Niehaus |Module to display Age of Empire stats by player ID |
-|[MMM-FrameLight](https://github.com/RaspiManu/MMM-FrameLight) |RaspiManu |This is a module for controlling an RGB-LED strip mounted onto or embedded into a smart mirror's frame. It provides features for static background lighting, highly customizable effects on notifications and party lighting and can be used with the following input methods:<br />- touch control (via IR touch frame or similar)<br />- MagicMirror² system notifications<br />- separate voice control module of choice|
+|[MMM-FrameLight](https://github.com/RaspiManu/MMM-FrameLight) |RaspiManu |This is a module for controlling an RGB-LED strip mounted onto or embedded into a smart mirror's frame. It provides features for static background lighting, highly customizable effects on notifications and party lighting.|
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free.|
 |[MMM-FRITZ-Box-Callmonitor-py3](https://github.com/drtorchwood/MMM-FRITZ-Box-Callmonitor-py3) |drtorchwood |FRITZ!Box Callmonitor (Display an alert when someone is calling and offers a call history...) |
 |[MMM-FroelingConnect](https://github.com/eckonator/MMM-FroelingConnect) |[Eckonator](https://github.com/eckonator) |The module builds charts to your FRÖLING pellet boiler based on data from the FRÖLING Connect API. Inspiration and code base comes from [TA2k/ioBroker.froeling](https://github.com/TA2k/ioBroker.froeling).|
@@ -766,7 +773,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-RingAlarm](https://github.com/parnic/MMM-RingAlarm) |Parnic |Display status and allow arming/disarming of a Ring alarm system. |
 |[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) |relm923 |Display status of local Roomba.|
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
-|[Rubbish Collection](https://github.com/nikobix/MMM-RubbishCollection) |[nikobix] (https://github.com/nikobix)  |Module to skim council website and extract rubish collection times|
+|[Rubbish Collection](https://github.com/nikobix/MMM-RubbishCollection) |[nikobix] (<https://github.com/nikobix>)  |Module to skim council website and extract rubish collection times|
 |[Shelly-HT](https://github.com/Medve01/Shelly-HT) |[Medve](https://github.com/Medve01) | Module for displaying data from 1 Shelly HT sensor.|
 |[Shelly-PM](https://github.com/stefanjacobs/MMM-Shelly-PM) |[stefanjacobs](https://github.com/stefanjacobs/) | Module for displaying data from 1 Shelly PM sensor, forked and modified by [Shelly-HT](https://github.com/Medve01/Shelly-HT) |
 |[MMM-TRV-WastePlan](https://github.com/reidarw/MMM-TRV-WastePlan) |[reidarw](https://github.com/reidarw) |Module for showing the waste plan for your destination in Trondheim, Norway|
@@ -1097,7 +1104,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-RandomQuotes](https://github.com/Jacopo1891/MMM-RandomQuotes) |[Jacopo1891](https://github.com/jacopo1891/) |A module that displays a random quote from various authorship using Paperquote's API.|
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed.|
 |[worldclock](https://github.com/ulrichwisser/worldclock) |ulrichwisser |Display local time of several locations.|
-|[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny" holidays around world (datasource www.webcal.fi). |
+|[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge|Instead of default compliments with classical poems, just supports Chinese.随机产生一句古诗词。|
 |[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI) |[EbenKouao](https://github.com/EbenKouao) |This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, or lights based on an individual's face profile being recognized.|
 |[MMM-Face-Multi-User-Recognition-SMAI](https://github.com/jimbydude/MMM-Face-Multi-User-Recognition-SMAI) |[jimbydude](https://github.com/jimbydude) |This is a fork of Ebens module above. This version can handle multi-user and uses MMM-Face-Reco-DNN to hide/show modules based on user logged in.|
@@ -1113,13 +1120,14 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-COVID19-AMPEL](https://github.com/magic21nrw/MMM-COVID19-AMPEL) |magic21nrw | German Ampel for Incidence Value for your City |
 |[MMM-covid19](https://github.com/0m4r/MMM-covid19) |0m4r | Live covid19 numbers provided via <https://covid19api.com/>  |
 |[MMM-GoogleFit](https://github.com/fry0815/MMM-GoogleFit) |fry0815 |Display google fit daily step count and weights.|
+|[MMM-JustForTodayMeditation](https://github.com/LeftBrainCreated/MMM-JustForTodayMeditation) |LeftBrainCreated |Displays today's NA "Just For Today" Header |
 |[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus | Keep track of blood glucose levels with ease thru your MagicMirror². |
 |[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip | Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter |
+|[MMM-Oura](https://github.com/erchenger/MMM-Oura) |[erchenger](https://github.com/erchenger) | Allows you to see last night's sleep data from your Oura sleep tracker. WIP|
+|[MMM-Oura2](https://github.com/themox/MMM-Oura2) |[themox](https://github.com/themox) | A more detailed Oura data display including readiness scores and heart rate data. |
 |[MMM-Pregnancy](https://github.com/bibaldo/MMM-Pregnancy) |bibaldo | Allows you to get instant info of your developing pregnancy |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie | Displays last reading from your Dexcom G6 via the share API |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides | A simple Water Reminder Module |
-|[MMM-Oura](https://github.com/erchenger/MMM-Oura) |[erchenger](https://github.com/erchenger) | Allows you to see last night's sleep data from your Oura sleep tracker. WIP|
-|[MMM-Oura2](https://github.com/themox/MMM-Oura2) |[themox](https://github.com/themox) | A more detailed Oura data display including readiness scores and heart rate data. |
 
 ### Education
 
@@ -1137,8 +1145,8 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Webuntis](https://github.com/thyed/MMM-Webuntis) | thyed |It allows you to display your kids' canceled and irregular lessons for schools using [Untis](https://www.untis.at/) software to organize school's timetables. |
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occasionally, its origin.|
 
-
 ### Outdated modules
+
 List of modules that are abandoned, deprecated, not working, or that are obsolete.
 |Title|Author|Description|
 |:-|:-:|:-|
