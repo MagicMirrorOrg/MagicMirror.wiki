@@ -145,7 +145,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com/) |
 |[MMM-FlagRise](https://github.com/ItsMeBrille/MMM-FlagRise) |[ItsMeBrille](https://github.com/ItsMeBrille) | A module to raise an image of a flag according to national flag rules. (Norwegian rules) Fetches sunrise and sunset times using [Steder-API](https://steder-api.no/) |
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27 |Displays information from the [flatastic](https://www.flatastic-app.com/) commune management app|
-|[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror. Currently only in French.|
+|[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror². Currently only in French.|
 |[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar. |
 |[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV) |Helpi90 |Module which will show CS:GO matches provided by HLTV|
 |[JIR-Tarifa-luz](https://github.com/jirsis/JIR-tarifa-luz) |[jirsis](https://github.com/jirsis) |This module shows the different ranges of electricity prices in Spain during the day.|
@@ -245,7 +245,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) |bibaldo |Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI) |
 |[MMM-MTA-NextBus](https://github.com/tie624/MMM-MTA-NextBus) |Tie |Displays the arrival time of the next few buses for a particular bus stop. This is for the Metropolitan Transit Authority (MTA) in New York City.|
 |[MMM-mvgmunich](https://github.com/mrVragec/MMM-mvgmunich) |mrVragec |Displays the public transport information for Munich - Germany.|
-|[MMM-MVVWiesty](https://github.com/wiesty/MMM-MVVWiesty) |wiesty |MagicMirror² Module to display public transport 🚐 from Munich in Germany.|
+|[MMM-MVVWiesty](https://github.com/wiesty/MMM-MVVWiesty) |wiesty |Module to display public transport 🚐 from Munich in Germany.|
 |[MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute) |Jeff Clarke |Displays your commute times to several destinations. Highly configurable.|
 |[MMM-MyTraffic](https://github.com/htilburgs/MMM-MyTraffic) |HTilburgs |Module is dead for now... Real Time Dutch traffic information from the ANWB|
 |[MMM-MyTTC](https://github.com/jclarke0000/MMM-MyTTC) |Jeff Clarke |Displays Toronto Transit schedule for your selected routes and stops.|
@@ -332,7 +332,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) |DimmanT |Displays car routes on the map, using Yandex.Maps API |
 |[MMM-TrainTimesRTT](https://github.com/tticehurst/MMM-TrainTimesRTT) |[tticehurst](https://github.com/tticehurst) |Displays live train times making use of the [RTT.io](https://api.rtt.io/) api.|
 |[MMM-IdF-Transport](https://github.com/FalseIlyu/MMM-IdF-Transport) |[FalseIlyu](https://github.com/FalseIlyu) |Display next bus/tramway/metro/train in the Paris/Ile-de-France région in France using IDFM API|
-|[MMM-IDF-LOCALTRANSPORT](https://github.com/djey47/MMM-IDF-LOCALTRANSPORT) |[djey47](https://github.com/djey47) |Local transport in IDF (STIF) module for MagicMirror² based on [MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG) |
+|[MMM-IDF-LOCALTRANSPORT](https://github.com/djey47/MMM-IDF-LOCALTRANSPORT) |[djey47](https://github.com/djey47) |Local transport in IDF (STIF) module based on [MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG) |
 
 ### Voice Control
 
@@ -344,7 +344,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm| Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io)
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa".|
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'|
-|[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |[bugsounet](https://wiki.bugsounet.fr) |MMM-GoogleAssistant is an real embedded Google assistant on MagicMirror. [Maintained] |
+|[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |[bugsounet](https://wiki.bugsounet.fr) |MMM-GoogleAssistant is an real embedded Google assistant on MagicMirror². [Maintained] |
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE |Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create.|
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection.|
@@ -395,12 +395,12 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-dht22](https://github.com/nebulx29/MMM-dht22) |nebulx29 |displays temperature/humidity readings from DHT22 sensor connected via GPIOs|
 |[MMM-DynamicWeather](https://github.com/scottcl88/MMM-DynamicWeather) |scottcl88|A heavily configurable module to display different animations based on current weather and show customized event effects.|
 |[MMM-Farevarsel](https://github.com/mabahj/MMM-Farevarsel) |mabahj |Shows the text based weather alerts from the Norwegian Meteorological Institute (the Yr weather providers). Norwegian language only. |
-|[MMM-FF-multigeiger](https://github.com/shin10/MMM-FF-multigeiger) |shin10 |A module for [MagicMirror²](https://github.com/MichMich/MagicMirror) showing radiation charts from [https://multigeiger.citysensor.de](https://multigeiger.citysensor.de/). Want to help us? [Join the project and build your own Geiger-Müller counter!](https://ecocurious.de/projekte/multigeiger-2/) |
+|[MMM-FF-multigeiger](https://github.com/shin10/MMM-FF-multigeiger) |shin10 |A module showing radiation charts from [https://multigeiger.citysensor.de](https://multigeiger.citysensor.de/). |
 |[MMM-FHEM](https://github.com/BenRoe/MMM-FHEM) |BenRoe |Display Readings/Values from your FHEM device like temperature or humidity.|
-|[MMM-FloGraph](https://github.com/kagjerde/MMM-FloGraph) |KAG| Displays tide graph for Norway|
-|[MMM-Flo](https://github.com/kagjerde/MMM-Flo) |KAG| Displays tide table for Norway|
+|[MMM-FloGraph](https://github.com/kagjerde/MMM-FloGraph) |KAG | Displays tide graph for Norway|
+|[MMM-Flo](https://github.com/kagjerde/MMM-Flo) |KAG | Displays tide table for Norway|
 |[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API.|
-|[MMM-forecast-io](https://github.com/idoodler/MMM-forecast-io) |idoodler|Fork of [MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) Display weather based on forecast API. Uses the `INDOOR_TEMPERATURE` notification to display the indoor temperature emmited by some modules|
+|[MMM-forecast-io](https://github.com/idoodler/MMM-forecast-io) |idoodler |Fork of [MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) Display weather based on forecast API. Uses the `INDOOR_TEMPERATURE` notification to display the indoor temperature emmited by some modules|
 |[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location.|
 |[MMM-GameOfLife](https://github.com/raywo/MMM-GameOfLife) | raywo |Displays a grid simulating the [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). |
 |[MMM-HDC1080](https://github.com/MichaelF1/MMM-HDC1080) |MichaelF1|Display the temperature and humidity of the I2C-based HDC1080-sensor.|
@@ -641,7 +641,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-HVIEW-Snapshot](https://github.com/coderpussy/MMM-HVIEW-Snapshot) |[c0d3rpu55y](https://github.com/coderpussy) |Display a snapshot from your H.View security camera.
 |[MMM-iCal-ToDo](https://github.com/nixnuex/MMM-iCal-ToDo) |nixnuex |Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud |
 |[MMM-iCloud-Client](https://github.com/bitte-ein-bit/MMM-iCloud-Client) |Bitte-ein-Bit |Load iCloud addressbook and provide birthday iCal feed for calendar module and addressbook for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor).|
-|[MMM-IconDisplayer](https://github.com/wiedsee/MMM-IconDisplayer) |wiedsee|A MagicMirror module that shows a icon according to a MagicMirror² notification.|
+|[MMM-IconDisplayer](https://github.com/wiedsee/MMM-IconDisplayer) |wiedsee|A module that shows a icon according to a MagicMirror² notification.|
 |[MMM-iFrame](https://github.com/alberttwong/MMM-iFrame) |alberttwong |A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more.|
 |[MMM-iFrame-GSlides](https://github.com/jharttech/MMM-iFrame-GSlides) |jharttech |Module to add an iFrame of a published Google Slides Presentation.|
 |[MMM-iFrame-Ping](https://github.com/AgP42/MMM-iFrame-Ping) |[AgP42](https://github.com/AgP42) |An iFrame module to display any web content to your MagicMirror² (including YouTube, IP Cameras, ...). Several functionalities like auto-refresh, Ping the Url before to display it and last update time display. See also [MMM-SmartWebDisplay](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm) |
@@ -666,7 +666,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
 |[MMM-LEDStripControl](https://github.com/Tom-Hirschberger/MMM-LEDStripControl) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |A module to control the color (and pong game parameters) of led strips via MQTT |
 |[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh/) |Display HLS live feeds with Arduino powered channel changing!
-|[MMM-LKY-TIC](https://github.com/djey47/MMM-LKY-TIC) |[djey47](https://github.com/djey47) |MagicMirror2 module to display info about home power supply - FRANCE TELEINFO ENEDIS |
+|[MMM-LKY-TIC](https://github.com/djey47/MMM-LKY-TIC) |[djey47](https://github.com/djey47) |Module to display info about home power supply - FRANCE TELEINFO ENEDIS |
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer) |RayTCosgrove|A lightweight local video player.|
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) |idoodler| MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
 |[MMM-MacAddressScan](https://github.com/doctorfree/MMM-MacAddressScan) |[doctorfree](https://github.com/doctorfree) |A module which determines the status of devices on the network based on their MAC address. It can also look up devices by IP addresses or hostnames. This module is an enhanced clone of the excellent MMM-NetworkScanner module by [Ian Perrin](https://github.com/ianperrin) |
@@ -719,7 +719,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-NextCloud-Tasks](https://github.com/starlingfire/MMM-NextCloud-Tasks) |Starlingfire |Displays ToDo list(s) from NextCloud Tasks app |
 |[next-train-transilien](https://github.com/trizome/next-train-transilien/) |[trizome](https://github.com/trizome) | Next trains / RER transilien (SNCF) Ile-de-France from a station |
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker).|
-|[MMM-Notion](https://github.com/choffmann/MMM-Notion) |[choffmann](https://github.com/choffmann) |Display your Notion database on the MagicMirror.|
+|[MMM-Notion](https://github.com/choffmann/MMM-Notion) |[choffmann](https://github.com/choffmann) |Display your Notion database.|
 |[octoprint-module](https://github.com/shbatm/octomirror-module/) |DongerZonnie & shbatm|View & Control an OctoPrint 3d Printer Server Instance.|
 |[MMM-octoprint](https://github.com/btastic/MMM-octoprint) |[btastic](https://github.com/btastic) |Octoprint API integration.
 |[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries/packages by forwarding from any email address! |
@@ -755,10 +755,9 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Postnord](https://github.com/bureus/MMM-Postnord) |bureus |Automatically track and trace PostNords letters, parcels and pallets with your phone number or email |
 |[MMM-Powerwall](https://github.com/MikeBishop/MMM-Powerwall) |MikeBishop |Display status of Tesla Powerwall & Tesla vehicle charging|
 |[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep.git) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
-|[MMM-PrometheusAlerts](https://github.com/spyder007/MMM-PrometheusAlerts) |[spyder007](https://github.com/spyder007) |Display Prometheus Alerts in MagicMirror
+|[MMM-PrometheusAlerts](https://github.com/spyder007/MMM-PrometheusAlerts) |[spyder007](https://github.com/spyder007) |Display Prometheus Alerts. |
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions.|
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |[Snille](https://github.com/Snille) |A module for adding a background picture to the current profile.|
-|[MMM-Pull](https://github.com/mboskamp/MMM-Pull) |mboskamp |Module to pull changes from module/MagicMirror repositories and restart your MagicMirror² via Telegram commands. ⚠️ **Module not maintained (GitHub repo has been archived)**|
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API) |
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text.|
 |[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) |Dustin Bryant |Displays a video stream of your Ring doorbell when someone rings your doorbell. |
@@ -784,7 +783,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Selfie](https://github.com/Txukie/MMM-Selfie) |Txukie |Takes a Selfie with an official Raspberry Pi Cam and can publish it to Facebook or Twitter. Needs API keys. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control).|
 |[MMM-Selfieshot](https://github.com/BrianHepler/MMM-Selfieshot) |[Brian Hepler](https://github.com/BrianHepler) |Taking a Selfie with USB cam. |
 |[MMM-Seneye](https://github.com/Si-Hill/MMM-Seneye) |Si-Hill|Connects to the Seneye Aquarium Monitor API and displays water parameters from the most recent test data|
-|[MMM-SensorGateway](https://github.com/mattileh/MMM-SensorGateway) |Mattileh |This module enables having live sensor data without touching the Pi hardware by utilizing the BLE advertisment beacons from sensors and routing that live info into MagicMirror² platform |
+|[MMM-SensorGateway](https://github.com/mattileh/MMM-SensorGateway) |Mattileh |This module enables having live sensor data without touching the Pi hardware by utilizing the BLE advertisment beacons from sensors and routing that live info into MagicMirror² platform. |
 |[MMM-ServerStatus](https://github.com/XBCreepinJesus/MMM-ServerStatus) |[CreepinJesus](https://github.com/XBCreepinJesus) |A module to check the up/down status of servers/devices on your network.|
 |[MMM-Serial-Notifications](https://github.com/Tom-Hirschberger/MMM-Serial-Notifications) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |A module to send notifications based on messages received via one/multiple serial devices |
 |[MMM-ServiceViewer](https://github.com/cybex-dev/MMM-ServiceViewer) | [cybex-dev](https://github.com/cybex-dev) |Displays all Bonjour/Avahi services on your local network in a readable format, also allowing some interaction with the services, works well with [XMMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN) |
@@ -797,7 +796,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Slack2](https://github.com/Jupter1/MMM-Slack2) |Jupter1 |Cycles through the newest messages of a Slack channel. |
 |[MMM-SlackAnnouncements](https://github.com/Monkeyanator/MMM-SlackAnnouncements) |Hacker Home MTV |Post announcements to your mirror from a designated Slack channel! |
 |[MMM-Smappee](https://github.com/CFenner/MMM-Smappee) |CFenner |Module to integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor. |
-|[MMM-SmartWebDisplay](https://github.com/AgP42/MMM-SmartWebDisplay) |[AgP42](https://github.com/AgP42) |An iFrame module to display web content to your MagicMirror² (including YouTube, IP Cameras, ...). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm) |
+|[MMM-SmartWebDisplay](https://github.com/AgP42/MMM-SmartWebDisplay) |[AgP42](https://github.com/AgP42) |An iFrame module to display web content (including YouTube, IP Cameras, ...). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm) |
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system.|
 |[MMM-SolarEdge](https://github.com/st3v0rr/MMM-SolarEdge) |[st3v0rr](https://github.com/st3v0rr) |Display live data and statistics from your SolarEdge inverter system. PV and optional battery support.|
 |[MMM-SolarEdge](https://github.com/bertieuk/MMM-SolarEdge) |bertieuk |Display statistics from your SolarEdge PV inverter system.|
@@ -874,7 +873,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 
 |Title|Author|Description|
 |:-|:-:|:-|
-|[MMM-CoupleDays](https://github.com/wiesty/MMM-CoupleDays) |[wiesty](https://github.com/wiesty) |MagicMirror² Module that displays the number of days, weeks, months, and years since a specified date, serving as a romantic reminder for couples. 💌 Can also be used for Birthdays! 📆|
+|[MMM-CoupleDays](https://github.com/wiesty/MMM-CoupleDays) |[wiesty](https://github.com/wiesty) |Module that displays the number of days, weeks, months, and years since a specified date, serving as a romantic reminder for couples. 💌 Can also be used for Birthdays! 📆|
 |[MMM-next-episode](https://github.com/PierreGode/MMM-next-episode) |[Pierre Gode](https://github.com/PierreGode) |A module to display your upcomming show's and movies from your next-episode account.|
 | [MMM-PenPlotter](https://github.com/jbamford/MMM-PenPlotter) |[jbamford](https://github.com/jbamford) |Render mesmerizing line animations on your mirror! |
 | [MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) |[AndreaGrandieri](https://github.com/AndreaGrandieri) |Write MD. Render it on the MagicMirror²! |
@@ -1003,7 +1002,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! **Doesn't work anymore (API is down).**|
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero) |Lavve |Shows super heroes on your MagicMirror²!|
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions.|
-|[MMM-Mensamuc](https://github.com/wiesty/MMM-Mensamuc) |wiesty |MagicMirror² Module to display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens.|
+|[MMM-Mensamuc](https://github.com/wiesty/MMM-Mensamuc) |wiesty |Module to display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens.|
 |[MMM-Mopidy-MPD](https://github.com/coderpussy/MMM-Mopidy-MPD) |c0d3rpu55y |Same like MMM-MPD but restyled and additional with volume level and played time.|
 |[MMM-MP3Player](https://github.com/asimhsidd/MMM-MP3Player) |Asimsidd |A module for playing music from USB pen drive as soon as it is inserted.|
 |[MMM-MP3Player](https://github.com/x3mEr/MMM-MP3Player) |x3mEr |A module for playing music from folder. It's a remade asimhsidd's MMM-MP3Player module.|
@@ -1047,7 +1046,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Recipe](https://github.com/cowboysdude/MMM-Recipe) |Cowboysdude |Displays a new recipe everyday on your MM2.|
 |[MMM-Reddit](https://github.com/kjb085/MMM-Reddit) |kjb085 |Displays top level content from Reddit in either headlines or image based display types.|
 |[MMM-Reddito](https://github.com/bittiez/MMM-Reddito) |bittiez |Shows specified subreddits(Text only), can have multiple instances. |
-|[MMM-RedditKarma](https://github.com/rcberg3/MMM-RedditKarma) |rcberg3 |A simple MagicMirror² module to display user karma from Reddit.com|
+|[MMM-RedditKarma](https://github.com/rcberg3/MMM-RedditKarma) |rcberg3 |A simple module to display user karma from Reddit.com|
 |[MMM-Rijks](https://github.com/73cirdan/MMM-Rijks) |73cirdan |Module for Rijks Museum. This was developed using the Rijksmuseum API.|
 |[MMM-RottenTomatoes](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes) |AdamMoses-GitHub |Displays the Rotten Tomatoes meter score for the current box office and movies coming soon.|
 |[MMM-RocketLeagueZ](https://github.com/Zeprakadebra/MMM-RocketLeagueZ) |Zeprakadebra |Displays Rocket League Stats.|
@@ -1163,4 +1162,5 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-DarkSkyRadar](https://github.com/vincep5/MMM-DarkSkyRadar) |vincep5 |Display a radar map from DarkSky **°DarkSky API no longer works since 2023-Mar-31**|
 |[MMM-DarkSkyForecast](https://github.com/jclarke0000/MMM-DarkSkyForecast) |jclarke0000 |A weather module that displays current, hourly and daily forecast information using data from the Dark Sky API. **°DarkSky API no longer works since 2023-Mar-31**|
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API. **°DarkSky API no longer works since 2023-Mar-31**|
+|[MMM-Pull](https://github.com/mboskamp/MMM-Pull) |mboskamp |This module enables the user to pull updates for modules and/or MagicMirror² itself via Telegram commands. ⚠️ **Module not maintained (GitHub repo has been archived)** |
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area).|
