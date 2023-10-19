@@ -320,7 +320,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it.|
 |[MMM-UKLiveTrainDepartures](https://github.com/XBCreepinJesus/MMM-UKLiveTrainDepartures) |[CreepinJesus](https://github.com/XBCreepinJesus) |A module showing live train departure/arrival times for the UK's National Rail network.|
 |[MMM-UKNationalRail](https://github.com/nwootton/MMM-UKNationalRail) |nwootton |This module displays LIVE UK National Rail train arrivals & departures from a specified station.|
-|[MMM-Vasttrafik-PublicTransport v2](https://github.com/Xkhi/MMM-Vasttrafik-PublicTransport) |Xkhi |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. This version is updated to support multi-filtering and Vasttrafik's API version 4. |
+|[MMM-Vasttrafik-PublicTransport](https://github.com/Xkhi/MMM-Vasttrafik-PublicTransport) |Xkhi |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. This version is updated to support multi-filtering and Vasttrafik's API version 4. |
 |[MMM-Vasttrafik-PublicTransport](https://github.com/bureus/MMM-Vasttrafik-PublicTransport) |bureus |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. Uses Vasttrafik's API version 2. |
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia |Display Volvo car status and trip information by VolvoOnCall |
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |[Klizzy](https://github.com/Klizzy/) |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA).|
@@ -772,7 +772,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-RingAlarm](https://github.com/parnic/MMM-RingAlarm) |Parnic |Display status and allow arming/disarming of a Ring alarm system. |
 |[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) |relm923 |Display status of local Roomba.|
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
-|[Rubbish Collection](https://github.com/nikobix/MMM-RubbishCollection) |[nikobix] (<https://github.com/nikobix>)  |Module to skim council website and extract rubish collection times|
+|[MMM-RubbishCollection](https://github.com/nikobix/MMM-RubbishCollection) |[nikobix] (<https://github.com/nikobix>)  |Module to skim council website and extract rubish collection times|
 |[Shelly-HT](https://github.com/Medve01/Shelly-HT) |[Medve](https://github.com/Medve01) | Module for displaying data from 1 Shelly HT sensor.|
 |[Shelly-PM](https://github.com/stefanjacobs/MMM-Shelly-PM) |[stefanjacobs](https://github.com/stefanjacobs/) | Module for displaying data from 1 Shelly PM sensor, forked and modified by [Shelly-HT](https://github.com/Medve01/Shelly-HT) |
 |[MMM-TRV-WastePlan](https://github.com/reidarw/MMM-TRV-WastePlan) |[reidarw](https://github.com/reidarw) |Module for showing the waste plan for your destination in Trondheim, Norway|
@@ -887,8 +887,8 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-PokemonGOEvents](https://github.com/bigfoott/MMM-PokemonGOEvents) |[bigfoott](https://github.com/bigfoott) |Displays current or upcoming Pokemon GO Events. Event data is scraped from [LeekDuck](https://www.leekduck.com/events/).|
 |[DailyXKCD](https://github.com/Blastitt/DailyXKCD) |Blastitt |Displays the daily XKCD web comic.|
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic.|
-|[German Word Clock](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth |Displays a Word Clock written in German.|
-|[Text Clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text.|
+|[MMM-germanwordclock](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth |Displays a Word Clock written in German.|
+|[MMM-text-clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text.|
 |[mmm-amazon-photos](https://github.com/sthuber90/mmm-amazon-photos) |sthuber90 |Amazon Photos as background images |
 |[MMM-AmLich](https://github.com/diyeverythingvn/MMM-AmLich) |CuongNV |Am Lich - Lunar Date - Vietnamese Language.|
 |[MMM-ATM](https://github.com/mykle1/MMM-ATM) |Mykle1 |Another Trivia Module? Really?.|
@@ -1094,8 +1094,8 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-volumio-playing](https://github.com/mrdis/MMM-volumio-playing) |mrdis |Displays what a Volumio device is currently playing |
 |[PlutoTime](https://github.com/croxis/PlutoTime) |croxis |Display the next time on a clear morning or evening that you can go outside and experience the brightness of high noon on Pluto.|
 |[Snow](https://github.com/nhubbard/MagicPlugins/tree/master/snow) |nhubbard |Get your festive on. Put snow in the background for winter or anti burn-in purposes... your family won't know the difference.|
-|[Swiss, Bern dialect Word Clock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern.|
-|[The Quote Catalog](https://github.com/salpar/MagicMirror-QuoteCatalog/) |salpar |Displays a random quote from various movies, books, and people.|
+|[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern.|
+|[MagicMirror-QuoteCatalog](https://github.com/salpar/MagicMirror-QuoteCatalog/) |salpar |Displays a random quote from various movies, books, and people.|
 |[WallberryTheme](https://github.com/delightedCrow/WallberryTheme) |delightedCrow|Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from Unsplash.com|
 |[mm-music-player](https://github.com/masters1222/mm-music-player) |masters1222 |Simple player to play your music.|
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets.|
