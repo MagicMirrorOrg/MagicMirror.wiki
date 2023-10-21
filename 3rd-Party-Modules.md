@@ -55,7 +55,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status.|
 |[cookiecutter-magic-mirror-module](https://github.com/xadamxk/cookiecutter-magic-mirror-module) |[xadamxk](https://github.com/xadamxk) |CookieCutter template for generating MagicMirror² modules.|
 |[MMM-CustomElementTime](https://github.com/MMRIZE/MMM-CustomElementTime) |MMRIZE |Custom element `mm-time` launcher |
-|[MMM-Dynamic-Modules](https://github.com/Toreke/MMM-Dynamic-Modules.git) |Toreke |Change positions of modules.|
+|[MMM-Dynamic-Modules](https://github.com/Toreke/MMM-Dynamic-Modules) |Toreke |Change positions of modules.|
 |[MMM-FF-code-injector](https://github.com/shin10/MMM-FF-code-injector) |shin10 |Multi purpose module to inject code and mess around with your mirror without developing a complete new module. |
 |[MMM-Flick-Gestures](https://github.com/jancalve/MMM-flick-gestures) |jancalve |detecting 3D gesture with GestIC Sensor(MGC3130) |
 |[MMM-Gestures](https://github.com/thobach/MMM-Gestures) |thobach |allows gesture control of compliments (only show when stepping in front of mirror), newsfeed (wave left / right, up for full-screen) and pages with two types of infrared sensors. Gestures can be up, down, left, right, far and close movements of the hand in front of a gesture sensor (APDS-9960) and present and away gestures in front of an IR distance sensor (GP2Y0A21YK) |
@@ -107,13 +107,13 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-AVStock](https://github.com/lavolp3/MMM-AVStock) |lavolp3 |Module for displaying stock price with Alphavantage API.|
 |[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price.|
 |[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio|
-|[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections.git) |TemianMihai |Module for displaying details about a NFT collection.|
+|[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections) |TemianMihai |Module for displaying details about a NFT collection.|
 |[MMM-bunq](https://github.com/choffmann/MMM-bunq) |[choffmann](https://github.com/choffmann) |Display your bunq account balance.|
 |[MMM-Coinbase](https://github.com/mlbonniec/MMM-Coinbase) |[mlbonniec](https://github.com/mlbonniec/) |Display your Bitcoin Coinbase balance.|
 |[MMM-CoinMarketCap](https://github.com/glitch452/MMM-CoinMarketCap) |glitch452|Display cryptocurrency information from the Coin Market Cap website.  Ticker Price, Logos, Sparkline Graphs, etc... |
 |[COINSQUARE](https://github.com/marcomerens/coinsquaremodule) |marcomerens |Displays cryptocurreency values and trends in different currencies based of COINSQUARE.|
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time.|
-|[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg.git) |consus2903 |Display the dollar price in real time.|
+|[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg) |consus2903 |Display the dollar price in real time.|
 |[MMM-ethereum](https://github.com/hansman84/MMM-ethereum) |hansman84 |Display ethereum ticker.|
 |[MMM-Ethermine](https://github.com/AjaxCarroway/MMM-ethermine) |AjaxCarroway |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool|
 |[MMM-Helium-Wallet](https://github.com/hayseedbyte/mmm-helium-wallet) |[hayseedbyte](https://github.com/hayseedbyte) |Display your helium wallet balance and value (in your chosen currency) on your MagicMirror. |
@@ -473,7 +473,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 
 |Title|Author|Description|
 |:-|:-:|:-|
-|[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse.git) |Arthur Garza |A module that displays the verse of the day from <www.biblegateway.com>.|
+|[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse) |Arthur Garza |A module that displays the verse of the day from <www.biblegateway.com>.|
 |[MMM-DailyBuddismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham|A module that displays a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home".|
 |[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |A module that displays the bible verse of the day from [DailyPower](https://dailypower.oemel09.de) |
 |[MMM-DailyUnreachedPeopleGroup](https://github.com/MStoltzfus/MMM-DailyUnreachedPeopleGroup) |[MStoltzfus](https://github.com/MStoltzfus) |A module that displays the "Unreached of the Day" data from [Joshua Project](www.joshuaproject.net/pray/unreachedoftheday/today) |
@@ -754,7 +754,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of your services with opened/closed ports|
 |[MMM-Postnord](https://github.com/bureus/MMM-Postnord) |bureus |Automatically track and trace PostNords letters, parcels and pallets with your phone number or email |
 |[MMM-Powerwall](https://github.com/MikeBishop/MMM-Powerwall) |MikeBishop |Display status of Tesla Powerwall & Tesla vehicle charging|
-|[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep.git) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
+|[PresenceMonitor-WiFi](https://github.com/RpDp-git/PiDisplaySleep) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network !|
 |[MMM-PrometheusAlerts](https://github.com/spyder007/MMM-PrometheusAlerts) |[spyder007](https://github.com/spyder007) |Display Prometheus Alerts. |
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions.|
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |[Snille](https://github.com/Snille) |A module for adding a background picture to the current profile.|
@@ -812,7 +812,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app.|
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |A module that displays your activity data from [Strava.com](https://www.strava.com).|
 |[MMM-SunnyPortal](https://github.com/linuxtuxie/MMM-SunnyPortal) |linuxtuxie |A module for displaying the current, monthly and yearly power output of your SunnyPortal Solar Panels.(<https://www.sunnyportal.com>).|
-|[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock.git) |[mumblebaj](https://github.com/mumblebaj/) |A Module to display a clasic Railway Clock|
+|[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock) |[mumblebaj](https://github.com/mumblebaj/) |A Module to display a clasic Railway Clock|
 |[MMM-Swipe](https://github.com/mochman/MMM-Swipe) |mochman |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press".|
 |[MMM-synology-ds](https://github.com/Thlb/MMM-synology-ds) |Thlb |Display Synology Download Station tasks.|
 |[MMM-SynologySurveillance](https://github.com/Tom-Hirschberger/MMM-SynologySurveillance) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |A module to display the Video Streams of cameras connected to your Synology Disc Stations and control their positions |
@@ -838,7 +838,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Trello](https://github.com/Jopyth/MMM-Trello) |Jopyth |This module can show [Trello](https://trello.com/) cards on your mirror.|
 |[MMM-TuyaSL](https://github.com/slametps/MMM-TuyaSL) |[Slamet PS](https://github.com/slametps) |Display the status of smarthome devices based on Tuya IoT-Platform (managed by SmartLife app).|
 |[MMM-UDR](https://github.com/crimsonclyde/mmm-udr) |CrimsonClyde |Display own events in default compliments module style|
-|[MMM-UniFi-Voucher](https://github.com/bacherd/MMM-UniFi-Voucher.git) |bacherd |Displays UniFi hotspot vouchers. |
+|[MMM-UniFi-Voucher](https://github.com/bacherd/MMM-UniFi-Voucher) |bacherd |Displays UniFi hotspot vouchers. |
 |[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01).|
 |[MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) |mrVragec |Display monitor data (online/offline detection) from <https://uptimerobot.com/>.|
 |[MMM-uptimekuma](https://github.com/MikeBishop/MMM-uptimekuma) |MikeBishop |Display monitor data (online/offline detection) from selfhosted <https://github.com/louislam/uptime-kuma>. (Fork of MMM-uptimerobot.) |
