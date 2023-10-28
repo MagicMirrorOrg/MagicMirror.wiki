@@ -216,7 +216,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display Gas Station prices.|
 |[MMM-Futar](https://github.com/balassy/MMM-Futar) | [balassy](https://github.com/balassy) |Displays Budapest public transport information directly from the Futár webservice. |
 |[MMM-GeoTracking](https://github.com/asimhsidd/MMM-GeoTracking) |[asimhsidd](https://github.com/asimhsidd/) |Geo-track a moving object on the map by continuously listening to a pubnub channel where the publisher (example file attached) has to publish the new location (lat, lon) as and when moves|
-|[MMM-GoogleMaps-Tracking](https://github.com/MartinGris/MMM-GoogleMaps-Tracking) |[MartinGris](https://github.com/MartinGris/)  |Tracking of multiple objects on a google map. Position can be updated by a notification.|
+|[MMM-GoogleMaps-Tracking](https://github.com/MartinGris/MMM-GoogleMaps-Tracking) |[MartinGris](https://github.com/MartinGris/) |Tracking of multiple objects on a google map. Position can be updated by a notification.|
 |[MMM-GoogleMapsTraffic](https://github.com/vicmora/MMM-GoogleMapsTraffic) |vicmora |Displays a Google map, centered at provided coordinates, with traffic information.|
 |[MMM-google-route](https://github.com/mrdis/MMM-google-route) |mrdis |Displays the two best routes from an origin to a destination, using Google Directions API.|
 |[MMM-GoogleTrafficTimes](https://github.com/pjestico/MMM-GoogleTrafficTimes) |pjestico |Lists travel times to requested locations taking into account Google traffic information.|
@@ -772,7 +772,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-RingAlarm](https://github.com/parnic/MMM-RingAlarm) |Parnic |Display status and allow arming/disarming of a Ring alarm system. |
 |[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) |relm923 |Display status of local Roomba.|
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Module which shows when and which type of trash will be collected by Dutch garbage service ROVA|
-|[MMM-RubbishCollection](https://github.com/nikobix/MMM-RubbishCollection) |[nikobix] (<https://github.com/nikobix>)  |Module to skim council website and extract rubish collection times|
+|[MMM-RubbishCollection](https://github.com/nikobix/MMM-RubbishCollection) |[nikobix](https://github.com/nikobix) |Module to skim council website and extract rubish collection times|
 |[Shelly-HT](https://github.com/Medve01/Shelly-HT) |[Medve](https://github.com/Medve01) | Module for displaying data from 1 Shelly HT sensor.|
 |[Shelly-PM](https://github.com/stefanjacobs/MMM-Shelly-PM) |[stefanjacobs](https://github.com/stefanjacobs/) | Module for displaying data from 1 Shelly PM sensor, forked and modified by [Shelly-HT](https://github.com/Medve01/Shelly-HT) |
 |[MMM-TRV-WastePlan](https://github.com/reidarw/MMM-TRV-WastePlan) |[reidarw](https://github.com/reidarw) |Module for showing the waste plan for your destination in Trondheim, Norway|
