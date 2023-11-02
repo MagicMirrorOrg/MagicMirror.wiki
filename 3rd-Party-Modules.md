@@ -209,7 +209,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) |Arve |Display public transport information/departure boards for any public transport in Norway|
 |[MMM-FAA-Delay](https://github.com/nigel-daniels/MMM-FAA-Delay) |[nigel-daniels](https://github.com/nigel-daniels) |Display information published by the FAA on delays and weather conditions at some US airports. Note: this has been updated following a change by the FAA to the API. |
 |[MMM-FlightRadarTracker](https://github.com/jesmak/MMM-FlightRadarTracker) |[jesmak](https://github.com/jesmak) |Module that tracks nearby planes based on Flightradar24 data. |
-|[MMM-Flights](https://gitlab.com/khassel/MMM-Flights) |[karsten13](https://gitlab.com/karsten13) |Displays current flights in a defined area with a map containing the plane positions. |
+|[MMM-Flights](https://gitlab.com/khassel/MMM-Flights.git) |[karsten13](https://gitlab.com/karsten13) |Displays current flights in a defined area with a map containing the plane positions. |
 |[MMM-FlightsAbove](https://github.com/E3V3A/MMM-FlightsAbove) |[E:V:A](https://github.com/E3V3A) |A flight radar that display airplane/flight details of what is currently flying in the airspace above some location. |
 |[MMM-FlightTracker](https://github.com/tbouron/MMM-FlightTracker) |[tbouron](https://github.com/tbouron) |Module that uses ADS-B systems to track and display nearby planes. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display Gas Station prices. |
