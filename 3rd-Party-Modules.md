@@ -293,7 +293,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-SwissStationboard](https://github.com/vanhoekd/MMM-SwissStationboard) |vanhoekd |Display the next departures in every direction for your favorite trainstation in Switzerland with delay information|
 |[MMM-swisstransport](https://github.com/Bangee44/MMM-swisstransport) |Bangee44 |Display train departures from your favourite train station. |
 |[MMM-TakeAndDrive](https://github.com/sejka/MMM-TakeAndDrive) |sejka |Shows nearest scooters/cars/mopeds/bikes to rent in your area. Comes with direction and distance info. |
-|[MMM-Tankerkoenig](https://github.com/wiesty/MMM-Tankerkoenig) |[wiesty](https://github.com/wiesty)|MagicMirror² Module to display the local gas prices in Germany. (Tankstellen Preise) |
+|[MMM-Tankerkoenig](https://github.com/wiesty/MMM-Tankerkoenig) |[wiesty](https://github.com/wiesty)|Module to display the local gas prices in Germany. (Tankstellen Preise) |
 |[MMM-Tesla](https://github.com/mattdy/MMM-Tesla) |mattdy |Display Tesla data from either [TeslaFi](https://teslafi.com) or [Tessie](https://www.tessie.com) |
 |[MMM-Tesla3](https://github.com/usncahill/MMM-Tesla3) |usncahill |Display Tesla data directly from Tesla API. Customizable GUI based on [MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate). |
 |[MMM-TeslaLogger](https://github.com/spitzlbergerj/MMM-TeslaLogger) |[spitzlbergerj](https://github.com/spitzlbergerj) |Displays data from [TeslaLogger](https://github.com/bassmaster187/TeslaLogger) or/and [TeslaMate](https://github.com/adriankumpf/teslamate) via MQTT|
@@ -576,7 +576,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-DaikinAirbase](https://github.com/matt-thurling/MMM-DaikinAirbase) | matt-thurling |Forked from MMM-Daikin to work with Daikin Airbase controllers (wifi air conditioner controllers used in Australia/New Zealand regions) |
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) |eouia |Module for daily recurrent event alarms |
 |[MMM-DateCounter](https://github.com/alltopafi/MMM-DateCounter) |alltopafi |A module that can show either the time remaining to an event, or the time since an event. This module also supports having a supporting image. |
-|[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs) |mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com) music collection. ⚠️ **Module not maintained (GitHub repo has been archived)**|
 |[MMM-DiscordWatch](https://github.com/Smiche/MMM-DiscordWatch) | smiche |A module to display messages from discord channels. |
 |[MMM-Discourse-notifications](https://github.com/jordy-u/MMM-Discourse-notifications) |jordy-u & OsinixXx |Show user notifications of a site that runs on [Discourse](https://www.discourse.org). |
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer) | aaron64 |See your docker swarm running in real time through docker-swarm-visualizer|
@@ -715,7 +714,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[mmm-nest-status](https://github.com/michael5r/mmm-nest-status) |[michael5r](https://github.com/michael5r) |Displays both your [Nest](https://www.nest.com) thermostats and protect smoke detectors. Supports multiple designs & sizes. |
 |[MMM-Netatmo-Presence](https://github.com/AgP42/MMM-Netatmo-Presence) |[AgP42](https://github.com/AgP42) |Display live snapshot of Netatmo Presence and Welcome cameras and an events timeline of all your Netatmo Presence cameras. |
 |[MMM-Netatmo-Thermostat](https://github.com/overflOw11/MMM-Netatmo-Thermostat) |overflOw11 |Netatmo thermostat module. |
-|[MMM-NetworkScanner](https://github.com/spitzlbergerj/MMM-NetworkScanner) |[spitzlbergerj](https://github.com/spitzlbergerj) |Display the status of devices on the network based on their MAC address with nice columnview|
+|[MMM-NetworkScanner](https://github.com/spitzlbergerj/MMM-NetworkScanner) |[spitzlbergerj](https://github.com/spitzlbergerj) |Display the status of devices on the network based on their MAC address with nice columnview. |
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels. |
 |[MMM-NextCloud-Tasks](https://github.com/starlingfire/MMM-NextCloud-Tasks) |Starlingfire |Displays ToDo list(s) from NextCloud Tasks app |
 |[next-train-transilien](https://github.com/trizome/next-train-transilien) |[trizome](https://github.com/trizome) | Next trains / RER transilien (SNCF) Ile-de-France from a station |
@@ -725,7 +724,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-octoprint](https://github.com/btastic/MMM-octoprint) |[btastic](https://github.com/btastic) |Octoprint API integration. |
 |[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries/packages by forwarding from any email address! |
 |[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) |[Legion2](https://github.com/Legion2) |Displays the network connection availability of the browser. |
-|[MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify) |[Fabrizz](https://github.com/Fabrizz) |Highly customizable module that displays what you are listening to in Spotify. Compatible with MMM-LiveLyrics and DynamicTheming |
+|[MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify) |[Fabrizz](https://github.com/Fabrizz) |Highly customizable module that displays what you are listening to in Spotify. Compatible with MMM-LiveLyrics and DynamicTheming. |
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server. |
 |[MMM-OpenHAB-Items](https://github.com/hggh/MMM-OpenHAB-Items) |hggh |Show OpenHAB Items (label, values) in a list. Also supports touchscreen to toggle Switches or use RollerShutter items. |
 |[MMM-openhabQuickWatch](https://github.com/steve415/MMM-openhabQuickWatch) |steve415 |Display item states from openhab. |
@@ -743,7 +742,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Pins](https://github.com/ptrbld/mmm-pins) |PtrBld |Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled. |
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |A module managing monitor with PIR motion sensor (automatic standby when presence isn't detected). |
 |[MMM-PIR-Sensor](https://github.com/MarcLandis/MMM-PIR-Sensor) |MarcLandis |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it. |
-|[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. ⚠️ **Module not maintained (GitHub repo has been archived)**|
 |[MMM-Pir](https://github.com/bugsounet/MMM-Pir) |bugsounet|After a configurated time without any user interaction the display will turn off and hide all modules for economy mode.It will wake up with a Pir sensor [Maintained]|
 |[MMM-pihole-stats](https://github.com/sheyabernstein/MMM-pihole-stats) |SheyaBernstein |Display stats from Pi-Hole DNS ad blocking. |
 |[MMM-PimaticFloorplan](https://github.com/marcelwinh/MMM-PimaticFloorplan) |marcelwinh|Show lights and window states on a floorplan given from a pimatic server. |
@@ -1152,17 +1150,19 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-Covid19-Vaccination](https://github.com/fhinder/MMM-Covid19-Vaccination) |fhinder| Keep track of the covid19 vaccination progress for Germany/German states. |
-|[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder| RKI-Covid19 data for German Counties |
 |[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |[blighter](https://github.com/blighter) | This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government. |
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway. Abandoned - see [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead. |
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. Abandoned. |
 |[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |(Deprecated) Display data from any JSON source. |
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position, now using the DarkSky API **°DarkSky API no longer works since 2023-Mar-31** |
-|[MMM-WeatherOrNot](https://github.com/mykle1/MMM-WeatherOrNot) |Mykle1 |Squeeze or stretch it. Watch it respond by reformatting itself. Fully customizable. Also driven by Darksky API (**°DarkSky API no longer works since 2023-Mar-31**) |
 |[MMM-DarkSky24Hours](https://github.com/thobach/MMM-DarkSky24Hours) |thobach |shows weather information for the next 24 hours using the Dark Sky API. The idea of this module is to give you confidence on what to wear when you go outside / to work, or what transport mode you should take (in case you are a good weather-only biker). The hourly forecast gives you a good decision basis based on the weather condition at the times you go to work and return home. **°DarkSky API no longer works since 2023-Mar-31** |
 |[MMM-darksky-hourly](https://github.com/jacquesCedric/MMM-darksky-hourly) |JacquesCedric |Hourly weather and precipitation pulled from DarkSky **°DarkSky API no longer works since 2023-Mar-31** |
 |[MMM-DarkSkyRadar](https://github.com/vincep5/MMM-DarkSkyRadar) |vincep5 |Display a radar map from DarkSky **°DarkSky API no longer works since 2023-Mar-31** |
 |[MMM-DarkSkyForecast](https://github.com/jclarke0000/MMM-DarkSkyForecast) |jclarke0000 |A weather module that displays current, hourly and daily forecast information using data from the Dark Sky API. **°DarkSky API no longer works since 2023-Mar-31**|
+|[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs) |mboskamp|A module to display a random release from your [discogs.com](https://www.discogs.com) music collection. ⚠️ **Module not maintained (GitHub repo has been archived)** |
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API. **°DarkSky API no longer works since 2023-Mar-31** |
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) |mboskamp |This module enables the user to pull updates for modules and/or MagicMirror² itself via Telegram commands. ⚠️ **Module not maintained (GitHub repo has been archived)** |
+|[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. ⚠️ **Module not maintained (GitHub repo has been archived)**|
+|[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder| RKI-Covid19 data for German Counties. |
 |[MMM-vvsDeparture](https://github.com/niklaskappler/MMM-vvsDeparture) |niklaskappler |Display departures for public transport in Stuttgart (Covers VVS Area). |
+|[MMM-WeatherOrNot](https://github.com/mykle1/MMM-WeatherOrNot) |Mykle1 |Squeeze or stretch it. Watch it respond by reformatting itself. Fully customizable. Also driven by Darksky API (**°DarkSky API no longer works since 2023-Mar-31**) |
