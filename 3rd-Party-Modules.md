@@ -759,6 +759,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |[Snille](https://github.com/Snille) |A module for adding a background picture to the current profile. |
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API) |
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text. |
+|[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link.git) |Roger Poore |A Magic Mirror module that will display a QR code with a link to a local module. |
 |[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) |Dustin Bryant |Displays a video stream of your Ring doorbell when someone rings your doorbell. |
 |[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) |idoodler| Control the built in LEDs of your Raspberry Pi. |
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed|
