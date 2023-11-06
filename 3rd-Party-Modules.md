@@ -811,6 +811,9 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |A module that displays your activity data from [Strava.com](https://www.strava.com). |
 |[MMM-SunnyPortal](https://github.com/linuxtuxie/MMM-SunnyPortal) |linuxtuxie |A module for displaying the current, monthly and yearly power output of your SunnyPortal Solar Panels.(<https://www.sunnyportal.com>). |
 |[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock) |[mumblebaj](https://github.com/mumblebaj) |A module to display a classic railway clock. |
+|[MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt.git) |[mumblebaj](https://github.com/mumblebaj) |A module to display data from Growatt Inveter. Support multiple Growatt Inverter types |
+|[MMM-Growatt-Stats](https://github.com/mumblebaj/MMM-Growatt-Stats.git) |[mumblebaj](https://github.com/mumblebaj) |A module to display status data from Growatt Inveter. Support multiple Growatt Inverter types. Made to work in conjunction with [MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt.git) or independently |
+|[MMM-EskomSePush](https://github.com/mumblebaj/MMM-EskomSePush.git) |[mumblebaj](https://github.com/mumblebaj) |A module to display loadshedding schedule data for the South African users. |
 |[MMM-Swipe](https://github.com/mochman/MMM-Swipe) |mochman |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press". |
 |[MMM-synology-ds](https://github.com/Thlb/MMM-synology-ds) |Thlb |Display Synology Download Station tasks. |
 |[MMM-SynologySurveillance](https://github.com/Tom-Hirschberger/MMM-SynologySurveillance) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |A module to display the Video Streams of cameras connected to your Synology Disc Stations and control their positions. |
