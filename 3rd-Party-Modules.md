@@ -103,7 +103,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 
 |Title|Author|Description|
 |:-|:-:|:-|
-|[MMM-AVStock](https://github.com/lavolp3/MMM-AVStock) |lavolp3 |Module for displaying stock price with Alphavantage API. |
+|[MMM-AVStock](https://github.com/lavolp3/MMM-AVStock) |lavolp3 |Module for displaying stock prices and charts using Yahoo FInance API. |
 |[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price. |
 |[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio. |
 |[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections) |TemianMihai |Module for displaying details about a NFT collection. |
