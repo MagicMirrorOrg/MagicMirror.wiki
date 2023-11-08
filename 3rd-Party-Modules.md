@@ -168,7 +168,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-ZAPTEC](https://github.com/PierreGode/MMM-ZAPTEC) |[Pierre Gode](https://github.com/PierreGode) |Display ZAPTEC charging API. |
-|[DWD-RealtimeIrishRail](https://github.com/archerydwd/DWD-RealtimeIrishRail) |archerydwd |Display Realtime Irish Rail data for a targeted station. |
+|[DWD-RealtimeIrishRail](https://github.com/DavidLSmyth/DWD-RealtimeIrishRail) |DavidLSmyth |Display Realtime Irish Rail data for a targeted station. |
 |[emt](https://github.com/jirsis/emt) |[jirsis](https://github.com/jirsis) |Estimated arrival time and distance Madrid buses. |
 |[MMM-AC-aseag](https://github.com/j-hiller/MMM-AC-aseag) |[j-hiller](https://github.com/j-hiller) |Displays departures for ASEAG busses in Aachen, Germany. |
 |[MMM-AtbSanntid](https://github.com/Springvar/MMM-AtbSanntid) |Springvar |Unofficial module showing departure times from given stops for the public transport service in Trøndelag, Norway - AtB. |
