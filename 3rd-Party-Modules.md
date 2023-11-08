@@ -986,7 +986,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-InstagramView](https://gitlab.com/doctorfree/MMM-InstagramView) |[doctorfree](https://github.com/doctorfree) |Display your Instagram photos, videos, multiple media postings, and post description. Makes use of the Facebook Instagram Graph API. |
 |[MMM-JEOPARDY-Enhanced](https://github.com/fering3/MMM-JEOPARDY-Enhanced) |fering3 |Discover a treasure trove of over 156,800 meticulously crafted clues and answers from the show, ensuring endless entertainment and excitement. |
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn |This module displays the current Jewish date. |
-|[MMM-jokes](https://github.com/pvyParts/MMM-jokes) |pvyParts |Load random jokes from the web. |
+|[MMM-jokes](https://github.com/aegis1980/MMM-jokes) |aegis1980 |Load random jokes from the web. |
 |[MMM-Kanji-Random](https://github.com/njwilliams/MMM-Kanji-Random) | njwilliams|Show a random Kanji. |
 |[MMM-KudaGo](https://github.com/polarbearjngl/MMM-KudaGo) |polarbearjngl |Can show upcoming events (concerts, theater plays, exhibitions and etc.), that collected from [KudaGo](https://kudago.com). |
 |[MMM-kudos](https://github.com/thomo/MMM-kudos) |thomo |Compliment clone - allows to define when (at which hour) the used kudo(compliment) subset will change and you can define further subsets - up to one for each hour. |
