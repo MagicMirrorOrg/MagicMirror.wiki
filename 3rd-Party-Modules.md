@@ -316,9 +316,9 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status) |[nigel-daniels](https://github.com/nigel-daniels) |Simple at-a-glance display of the London Underground system status. See [MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) for more modes (e.g., Elizabeth line, DLR, Buses, Tram, etc.). |
 |[MMM-TUZSAZaragoza](https://github.com/rafagale/MMM-TUZSAZaragoza) |[rafagale](https://github.com/rafagale) | Get estimations for bus stops in the city of Zaragoza (Spain). |
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) |kyle-kelly |Estimated arrival times for UBER. |
-|[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |This module displays LIVE UK information about a specific bus stop and the routes that serve it. |
+|[MMM-UKLiveBusStopInfo](https://github.com/AndyHazz/MMM-UKLiveBusStopInfo) |AndyHazz |This module displays LIVE UK information about a specific bus stop and the routes that serve it. |
 |[MMM-UKLiveTrainDepartures](https://github.com/XBCreepinJesus/MMM-UKLiveTrainDepartures) |[CreepinJesus](https://github.com/XBCreepinJesus) |Show live train departure/arrival times for the UK's National Rail network. |
-|[MMM-UKNationalRail](https://github.com/nwootton/MMM-UKNationalRail) |nwootton |This module displays LIVE UK National Rail train arrivals & departures from a specified station. |
+|[MMM-UKNationalRail](https://github.com/mattdy/MMM-UKNationalRail) |mattdy |This module displays LIVE UK National Rail train arrivals & departures from a specified station. |
 |[MMM-Vasttrafik-PublicTransport](https://github.com/Xkhi/MMM-Vasttrafik-PublicTransport) |Xkhi |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. This version is updated to support multi-filtering and Vasttrafik's API version 4. |
 |[MMM-Vasttrafik-PublicTransport](https://github.com/bureus/MMM-Vasttrafik-PublicTransport) |bureus |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. Uses Vasttrafik's API version 2. |
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia |Display Volvo car status and trip information by VolvoOnCall. |
