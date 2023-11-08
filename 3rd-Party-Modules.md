@@ -504,7 +504,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control). |
 |[MMM-NHL](https://github.com/fewieden/MMM-NHL) |fewieden |Display scores of National Hockey League. |
 |[MMM-NBA](https://github.com/jupadin/MMM-NBA) |[jupadin](https://github.com/jupadin) |Display scores of National Basketball Association. |
-|[MagicMirror-Olympia-Module](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |Display the medals for the summer olympics 2016. |
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic games. |
 |[MMM-PGA](https://github.com/mcl8on/MMM-PGA) |[mcl8on](https://github.com/mcl8on) |Displays PGA tournaments scores. |
 |[MMM-SHL](https://github.com/bureus/MMM-SHL) |bureus |Display stands of Svenska Hockey Ligan (SHL). |
@@ -1160,6 +1159,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-DarkSkyForecast](https://github.com/jclarke0000/MMM-DarkSkyForecast) |jclarke0000 |A weather module that displays current, hourly and daily forecast information using data from the Dark Sky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs) |mboskamp |Display a random release from your [discogs.com](https://www.discogs.com) music collection. | Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! | Deprecated. Doesn't work anymore (API is down). |
+|[MagicMirror-Olympia-Module](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |Display the medals for the summer olympics 2016. | Outdated: Only works for Rio 2016 Summer Olympics. |
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) |mboskamp |This module enables the user to pull updates for modules and/or MagicMirror² itself via Telegram commands. | Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. | Abandoned. Repo has been archived at 2022-08-26. |
