@@ -674,7 +674,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-MieleAtHome](https://github.com/SAR71/MMM-MieleAtHome) |ViDiBi |Displays the status of you Miele@Home Devices. |
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar) |[Snille](https://github.com/Snille) |Add touch buttons for showing/hiding other modules. |
 |[MMM-ModuleHandler](https://github.com/ahmedwab/MMM-ModuleHandler) |[ahmedwab](https://github.com/ahmedwab) |An application that adds and removes any desired modules found on this website. |
-|[motiondetector](https://github.com/alexyak/motiondetector) |alexyak |Camera based motion detector. |
 |[MMM-moonraker](https://github.com/btastic/MMM-moonraker) |[btastic](https://github.com/btastic) |Moonraker API integration for Klipper powered 3D printers. |
 |[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay) |[PJestico](https://github.com/pjestico) |Display motion detected by your security camera. |
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons). |
@@ -1160,6 +1159,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location. | Abandoned. Repo has been archived at 2022-02-27. |
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! | Deprecated. Doesn't work anymore (API is down). |
 |[MagicMirror-Olympia-Module](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |Display the medals for the summer olympics 2016. | Outdated: Only works for Rio 2016 Summer Olympics. |
+|[motiondetector](https://github.com/alexyak/motiondetector) |alexyak |Camera based motion detector. | Abandoned. No reactions to issues since years. No installation instructions. |
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) |mboskamp |This module enables the user to pull updates for modules and/or MagicMirror² itself via Telegram commands. | Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. | Abandoned. Repo has been archived at 2022-08-26. |
