@@ -399,7 +399,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Flo](https://github.com/kagjerde/MMM-Flo) |KAG | Displays tide table for Norway. |
 |[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API. |
 |[MMM-forecast-io](https://github.com/idoodler/MMM-forecast-io) |idoodler |Fork of [MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) Display weather based on forecast API. Uses the `INDOOR_TEMPERATURE` notification to display the indoor temperature emitted by some modules. |
-|[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location. |
 |[MMM-GameOfLife](https://github.com/raywo/MMM-GameOfLife) |raywo |Displays a grid simulating the [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). |
 |[MMM-HDC1080](https://github.com/MichaelF1/MMM-HDC1080) |MichaelF1|Display the temperature and humidity of the I2C-based HDC1080-sensor. |
 |[MMM-IndoorTemp](https://github.com/sebastianhodapp/MMM-IndoorTemp) |sebastianhodapp |The module emits the notification "INDOOR_TEMPERATURE" to display the indoor temperature received via a subscribed MQTT topic in the default [Current Weather module](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/currentweather). |
@@ -1158,6 +1157,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-DarkSkyRadar](https://github.com/vincep5/MMM-DarkSkyRadar) |vincep5 |Display a radar map from DarkSky. | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-DarkSkyForecast](https://github.com/jclarke0000/MMM-DarkSkyForecast) |jclarke0000 |A weather module that displays current, hourly and daily forecast information using data from the Dark Sky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs) |mboskamp |Display a random release from your [discogs.com](https://www.discogs.com) music collection. | Abandoned. Repo has been archived at 2022-08-26. |
+|[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location. | Abandoned. Repo has been archived at 2022-02-27. |
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! | Deprecated. Doesn't work anymore (API is down). |
 |[MagicMirror-Olympia-Module](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |Display the medals for the summer olympics 2016. | Outdated: Only works for Rio 2016 Summer Olympics. |
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
