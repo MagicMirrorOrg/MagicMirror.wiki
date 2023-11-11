@@ -336,7 +336,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 
 |Title|Author|Description|
 |:-|:-:|:-|
-|[MMM-Hive](https://github.com/NateBrownProjects/MMM-Hive) |NateBrownProjects |Implements H.I.V.E AI into your mirror. |
+|[MMM-alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using JavaScript only. |
 |[MMM-AlexaControl](https://github.com/JoChef2/MMM-AlexaControl) |JoChef2 |The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules. |
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm| Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa". |
@@ -345,6 +345,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE |Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create. |
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |
+|[MMM-Hive](https://github.com/NateBrownProjects/MMM-Hive) |NateBrownProjects |Implements H.I.V.E AI into your mirror. |
 |[MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope) |sispheor |Control MM from Kalliope assistant. |
 |[magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice) |whyjustin |Voice control based on based on Sphinx and Alexa. |
 |[MMM-MirrorMirrorOnTheWall](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall) |joanaz |Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror. |
