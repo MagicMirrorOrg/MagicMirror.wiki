@@ -789,6 +789,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Skolmaten](https://github.com/retroflex/MMM-Skolmaten) |retroflex|Show school lunch menus in Sweden from skolmaten.se. |
 |[MMM-Slack2](https://github.com/Jupter1/MMM-Slack2) |Jupter1 |Cycles through the newest messages of a Slack channel. |
 |[MMM-SlackAnnouncements](https://github.com/Monkeyanator/MMM-SlackAnnouncements) |Hacker Home MTV |Post announcements to your mirror from a designated Slack channel. |
+|[MMM-SleepWake](https://github.com/sdetweil/MMM-SleepWake) |sdetweil |Module that uses an external source for motion detection, like a web camera . |
 |[MMM-Smappee](https://github.com/CFenner/MMM-Smappee) |CFenner |Module to integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor. |
 |[MMM-SmartWebDisplay](https://github.com/AgP42/MMM-SmartWebDisplay) |[AgP42](https://github.com/AgP42) |An iFrame module to display web content (including YouTube, IP cameras, etc.). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm). |
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system. |
