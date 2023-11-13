@@ -758,6 +758,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) |idoodler| Control the built in LEDs of your Raspberry Pi. |
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed. |
 |[MMM-RTSPStream](https://github.com/shbatm/MMM-RTSPStream) |shbatm |Show RTSP video stream(s) from one or more security cameras. |
+|[MMM-RTSPtoWeb](https://github.com/shbatm/MMM-RTSPtoWeb) |shbatm |Viewing IP cameras RTSP stream in real time using WebRTC technology. |
 |[MMM-RemoteCompliments](https://github.com/mitchelltmarino/MMM-RemoteCompliments) |mitchelltmarino |Provides seamless integration with Google Drive™ to display compliments and images from Drive. |
 |[MMM-RepoStats](https://gitlab.com/khassel/MMM-RepoStats) |[karsten13](https://gitlab.com/karsten13) |Shows repository statistics for DockerHub, GitHub and GitLab. |
 |[MMM-RepRapFirmware](https://github.com/arirobinson/MMM-RepRapFirmware) |[arirobinson](https://github.com/arirobinson) |Display live info from your 3D printer running [RepRapFirmware](https://github.com/dc42/RepRapFirmware). This firmware is mainly used on [Duet3D control boards (Duet Wifi & Ethernet)](https://www.duet3d.com). |
