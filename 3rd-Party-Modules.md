@@ -505,7 +505,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-NHL](https://github.com/fewieden/MMM-NHL) |fewieden |Display scores of National Hockey League. |
 |[MMM-NBA](https://github.com/jupadin/MMM-NBA) |[jupadin](https://github.com/jupadin) |Display scores of National Basketball Association. |
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic games. |
-|[MMM-PGA](https://github.com/mcl8on/MMM-PGA) |[mcl8on](https://github.com/mcl8on) |Displays PGA tournaments scores. |
+|[MMM-PGA](https://github.com/mumblebaj/MMM-PGA) |[mumblebaj](https://github.com/mcl8on) |Displays PGA tournaments scores. |
 |[MMM-SHL](https://github.com/bureus/MMM-SHL) |bureus |Display stands of Svenska Hockey Ligan (SHL). |
 |[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings. |
 |[MMM-SleeperNFL](https://github.com/jackmeyer/MMM-SleeperNFL) |jackmeyer |Displays your [Sleeper](https://sleeper.com) fantasy football matchup with live updating scores. |
