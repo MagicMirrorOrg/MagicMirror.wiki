@@ -1170,5 +1170,4 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder| RKI-Covid19 data for German counties. | Obsolete, no new data. |
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway. | Abandoned. Repo has been archived at 2019-03-14. See [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead. |
 |[MMM-Scenes](https://github.com/MMRIZE/MMM-Scenes) |MMRIZE |Module to change screen scenes by time and order with ANIMATION EFFECT. |Deprecated. The successor is MMM-Scenes2. |
-|[Snow](https://github.com/nhubbard/MagicPlugins/tree/master/snow) |nhubbard |Get your festive on. Put snow in the background for winter or anti burn-in purposes. Your family won't know the difference. | Deprecated. The successor is MMM-Snow. |
 |[MMM-WeatherOrNot](https://github.com/mykle1/MMM-WeatherOrNot) |Mykle1 |Squeeze or stretch it. Watch it respond by reformatting itself. Fully customizable. Also driven by Darksky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
