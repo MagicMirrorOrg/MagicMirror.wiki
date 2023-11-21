@@ -553,7 +553,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-CalendarExtTimeline](https://github.com/MMM-CalendarExt2/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtMinimonth](https://github.com/MMM-CalendarExt2/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtPlan](https://github.com/MMM-CalendarExt2/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
-|[calendar_monthly](https://github.com/KirAsh4/calendar_monthly) |KirAsh4 |Display a compact monthly calendar view. |
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) |heskja |Display a weekly (n days) calendar view. |
 |[MMM-HebrewCalendar](https://github.com/neshkoli/MMM-HebrewCalendar) |[neshkoli](https://github.com/neshkoli) |Hebrew calendar in monthly view. |
 |[MMM-Callmonitor-Current-Call](https://github.com/armybean/MMM-Callmonitor-Current-Call) |armybean |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor). Displays the currently active call. |
@@ -692,6 +691,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-MyCalendar](https://github.com/jclarke0000/MMM-MyCalendar) |Jeff Clarke |Same functionality as the default Calendar app but different display formatting. |
 |[MMM-mycroft-wakeword](https://github.com/smartgic/MMM-mycroft-wakeword) |[Smart'Gic](https://github.com/smartgic) |When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears. |
 |[MMM-MyGarbage](https://github.com/htilburgs/MMM-MyGarbage) |HTilburgs |Displays your Custom Garbage Calendar. |
+|[MMM-MyMonthlyCalendar](https://github.com/htilburgs/MMM-MyMonthlyCalendar) |htilburgs |Display a compact monthly calendar view. |
 |[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more. |
 |[MMM-MyWastePickup](https://github.com/jclarke0000/MMM-MyWastePickup) |Jeff Clarke |Displays your schedule for Toronto curb-side waste collection. |
 |[MMM-MysqlQuery](https://github.com/ralberth/MMM-MysqlQuery) |ralberth |Run a SQL SELECT against a MySQL database and display the results in an HTML table. |
