@@ -549,6 +549,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2) |klaernie |Extended calendar and event view. |
 |[MMM-CalendarExt3](https://github.com/MMRIZE/MMM-CalendarExt3) |MMRIZE |Extended calendar and event view. |
 |[MMM-CalendarExt3Agenda](https://github.com/MMRIZE/MMM-CalendarExt3Agenda) |MMRIZE |Extended calendar and event view. Show calendar as agenda. |
+|[MMM-CalendarExt3Journal](https://github.com/MMRIZE/MMM-CalendarExt3Journal) |MMRIZE |Presenting events as daily/weekly journal style. |
 |[MMM-CalendarExt3Timeline](https://github.com/MMRIZE/MMM-CalendarExt3Timeline) |MMRIZE |Extended calendar and event view. Show calendar timeline. |
 |[MMM-CalendarExtTimeline](https://github.com/MMM-CalendarExt2/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtMinimonth](https://github.com/MMM-CalendarExt2/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
