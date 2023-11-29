@@ -607,6 +607,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a google shoppinglist items. |
 |[MMM-GoogleTasks](https://github.com/jayked/MMM-GoogleTasks) |jayked |Display Google Tasks. |
 |[MMM-GoogleTasks](https://github.com/themox/MMM-GoogleTasks) |themox |Updated Google Tasks display module. |
+|[MMM-GoogleTasks](https://github.com/spydersoft-consulting/MMM-GoogleTasks) | [Spydersoft Consulting](https://github.com/spydersoft-consulting/) | Google Tasks with Planned View |
 |[MMM-GoogleSheets](https://github.com/ryan-d-williams/MMM-GoogleSheets) |ryan-d-williams |Display Google Sheets data. Highly customizable. |
 |[MMM-gpsd](https://github.com/brentpabst/MMM-gpsd) |[brentpabst](https://github.com/brentpabst) |Display real-time GPS data from GPSD. |
 |[MMM-GPIO-Notifications](https://github.com/Tom-Hirschberger/MMM-GPIO-Notifications) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Send notifications based on GPIO events. Can be used as PIR module and with rotary encoders. |
@@ -751,7 +752,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Postnord](https://github.com/bureus/MMM-Postnord) |bureus |Automatically track and trace PostNords letters, parcels and pallets with your phone number or email. |
 |[MMM-Powerwall](https://github.com/MikeBishop/MMM-Powerwall) |MikeBishop |Display status of Tesla Powerwall & Tesla vehicle charging. |
 |[PiDisplaySleep](https://github.com/RpDp-git/PiDisplaySleep) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network. |
-|[MMM-PrometheusAlerts](https://github.com/spyder007/MMM-PrometheusAlerts) |[spyder007](https://github.com/spyder007) |Display Prometheus Alerts. |
+|[MMM-PrometheusAlerts](https://github.com/spydersoft-consulting/MMM-PrometheusAlerts) |[SpyderSoft Consulting](https://github.com/spydersoft-consulting) |Display Prometheus Alerts. |
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions. |
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |[Snille](https://github.com/Snille) |A module for adding a background picture to the current profile. |
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
@@ -806,7 +807,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system. |
 |[MMM-Sonos](https://github.com/tbouron/MMM-Sonos) |[tbouron](https://github.com/tbouron) |Module that displays playing tracks on your Sonos network. |
 |[MMM-Sonos](https://github.com/Snille/MMM-Sonos) |[Snille](https://github.com/Snille) |A fork of CFenners module with new features. It's used to display informations about the currently playing songs on your Sonos system. |
-|[MMM-StatusPageIo](https://github.com/spyder007/MMM-StatusPageIo) |[spyder007](https://github.com/spyder007) |Display incidents and component status from a StatusPage.io site. |
+|[MMM-StatusPageIo](https://github.com/spydersoft-consulting/MMM-StatusPageIo) |[Spydersoft Consulting](https://github.com/spydersoft-consulting) |Display incidents and component status from a StatusPage.io site. |
 |[MMM-StopwatchTimer](https://github.com/Klettner/MMM-StopwatchTimer) |[Klettner](https://github.com/Klettner) |Display an alert-style timer or stopwatch. Controllable via notifications or the [MM-Remote](https://github.com/Klettner/MM-Remote) android app. |
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app. |
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |Display your activity data from [Strava.com](https://www.strava.com). |
