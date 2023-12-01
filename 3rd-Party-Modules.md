@@ -607,7 +607,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a google shoppinglist items. |
 |[MMM-GoogleTasks](https://github.com/jayked/MMM-GoogleTasks) |jayked |Display Google Tasks. |
 |[MMM-GoogleTasks](https://github.com/themox/MMM-GoogleTasks) |themox |Updated Google Tasks display module. |
-|[MMM-GoogleTasks](https://github.com/spydersoft-consulting/MMM-GoogleTasks) | [Spydersoft Consulting](https://github.com/spydersoft-consulting/) | Google Tasks with Planned View |
+|[MMM-GoogleTasks](https://github.com/spydersoft-consulting/MMM-GoogleTasks) | [Spydersoft Consulting](https://github.com/spydersoft-consulting/) | Google Tasks with Planned View. |
 |[MMM-GoogleSheets](https://github.com/ryan-d-williams/MMM-GoogleSheets) |ryan-d-williams |Display Google Sheets data. Highly customizable. |
 |[MMM-gpsd](https://github.com/brentpabst/MMM-gpsd) |[brentpabst](https://github.com/brentpabst) |Display real-time GPS data from GPSD. |
 |[MMM-GPIO-Notifications](https://github.com/Tom-Hirschberger/MMM-GPIO-Notifications) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Send notifications based on GPIO events. Can be used as PIR module and with rotary encoders. |
