@@ -182,7 +182,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Bixi](https://github.com/nictruong/MMM-Bixi) | [Nicolas Truong](https://github.com/nictruong) |Displays the number of available bikes and electric bikes on any Bixi stations in Montreal. |
 |[MMM-Bluebikes](https://github.com/jschless/MMM-Bluebikes) | [jschless](https://github.com/jschless) |Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes). |
 |[MMM-Bluelinky](https://github.com/Cyw00d/MMM-Bluelinky) |[Cyw00d](https://github.com/Cyw00d") |Displays some of your Hyundai's data on your Mirror, the code is based on [MMM-Tesla2](https://github.com/martinburheimtingstad/MMM-Tesla2). |
-|[MMM-BMWConnected](https://github.com/hdurdle/MMM-BMWConnected) | [hdurdle](https://github.com/hdurdle) |Displays information about your BMW from the BMW Connected Drive API. |
+|[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) | [jannekalliola](https://github.com/jannekalliola) |Displays information about your BMW from the BMW Connected Drive API. |
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi) | [balassy](https://github.com/balassy) |Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi). |
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes) |cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops. |
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel) | [JonasTriki](https://github.com/JonasTriki) |Display the availability of the city bikes around in Norway from A to B. |
