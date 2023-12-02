@@ -115,7 +115,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg) |consus2903 |Display the dollar price in real time. |
 |[MMM-ethereum](https://github.com/hansman84/MMM-ethereum) |hansman84 |Display ethereum ticker. |
 |[MMM-Ethermine](https://github.com/AjaxCarroway/MMM-ethermine) |AjaxCarroway |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool. |
-|[MMM-FearAndGreedIndex](https://github.com/Pip1405/MMM-FearAndGreedIndex) |Pip1405 |Displays color-coded Fear & Greed Index Values from CNBC for Stocks and from Alternative.me for Crypto.|
+|[MMM-FearAndGreedIndex](https://github.com/Pip1405/MMM-FearAndGreedIndex) |Pip1405 |Displays color-coded Fear & Greed Index Values from CNBC for Stocks and from Alternative.me for Crypto. |
 |[mmm-helium-wallet](https://github.com/hayseedbyte/mmm-helium-wallet) |[hayseedbyte](https://github.com/hayseedbyte) |Display your helium wallet balance and value (in your chosen currency) on your mirror. |
 |[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu) | A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API. Supports international stocks, crypto currencies and index symbols. No API key required. |
 |[MMM-NiceHash](https://github.com/mlbonniec/MMM-NiceHash) |[mlbonniec](https://github.com/mlbonniec) |Display your NiceHash projected income and rigs highest temperature. |
@@ -378,7 +378,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-aviationwx](https://github.com/stuloh/MMM-aviationwx) |stuloh |Display aviation weather (METAR) and FAA delay data for continental U.S. airports. |
 |[MMM-bergfex](https://github.com/nebulx29/MMM-bergfex) |nebulx |Displays snow reports from bergfex.at. |
 |[MMM-bergfex](https://gitlab.com/FatTony404/MMM-bergfex) |FatTony404 |Displays snow reports from bergfex.at, forked version. Countries provided by bergfex.at can be configured and set. |
-|[MMM-BMW-CC](https://github.com/mykle1/MMM-BMW-CC) |Mykle1 |Weather designed for bottom bar position, now using the ClimaCell API. |
 |[MMM-BMW-OW](https://github.com/mykle1/MMM-BMW-OW) |Mykle1 |Weather designed for bottom bar position, now using the OpenWeather API. |
 |[MMM-CanadianPublicWeatherAlerts](https://github.com/aSouchereau/MMM-CanadianPublicWeatherAlerts) |aSouchereau |Gets weather watches, warnings, and advisories for user specified regions. Using alert data published by Environment Canada. |
 |[MMM-Climacell-Hourly](https://github.com/mykle1/MMM-Climacell-Hourly) |Mykle1 |Hourly weather designed for bottom bar position using the Climacell API. |
@@ -523,8 +522,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-mmpm](https://github.com/bee-mar/MMM-mmpm) |bee-mar |Companion module for MMPM to enable hiding/showing of MagicMirror² modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) |rubinho101 |Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle). |
-|[MMM-AfterShip](https://github.com/mykle1/MMM-AfterShip) |Mykle1 |Track all your deliveries in one module. Supports 428 couriers worldwide. |
-|[MMM-AfterShip](https://github.com/vanhoekd/MMM-AfterShip) |vanhoekd |Displays all your tracked parcels from AfterShip. |
 |[MMM-AirbarHelper](https://github.com/ryanzor/MMM-AirbarHelper) |Ryan Cooke |Module to add touch input to your mirror using a ~$50 usb plug and play sensor. |
 |[MMM-Airtable](https://github.com/yashatgit/MMM-Airtable) |Yash |Module to display tables from Airtable. |
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock) |fewieden |Alarm Clock Module (touch and non-touch). |
@@ -564,8 +561,8 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-CommandToNotification](https://github.com/Tom-Hirschberger/MMM-CommandToNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Calls configurable scripts periodically and send the output as notification(s). |
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing. |
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event. |
-|[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2). |
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay. |
+|[MMM-CustomMessage](https://github.com/jpcaldwell30/MMM-CustomMessage) |jpcaldwell30 |Post a message to your mirror either by MagicMirror API post or manual update (entering text onscreen). |
 |[MMM-CzechPost](https://github.com/RichieCZ/MMM-CzechPost) |RichieCZ |Display tracking information for parcels handled by Czech Post. |
 |[MMM-D2L](https://github.com/berryerlouis/MMM-D2L) | lberryer |Displays information retreived from a D2L module for Linky. |
 |[MMM-Daikin](https://github.com/kymeyer/MMM-daikin) | KyMeyer |Displays information retreived from a Daikin Air Conditioner Unit. |
@@ -715,6 +712,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-NetworkScanner](https://github.com/spitzlbergerj/MMM-NetworkScanner) |[spitzlbergerj](https://github.com/spitzlbergerj) |Display the status of devices on the network based on their MAC address with nice columnview. |
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels. |
 |[MMM-NextCloud-Tasks](https://github.com/starlingfire/MMM-NextCloud-Tasks) |Starlingfire |Displays ToDo list(s) from NextCloud Tasks app. |
+|[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2). |
 |[next-train-transilien](https://github.com/trizome/next-train-transilien) |[trizome](https://github.com/trizome) | Next trains / RER transilien (SNCF) Ile-de-France from a station. |
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker). |
 |[MMM-Notion](https://github.com/choffmann/MMM-Notion) |[choffmann](https://github.com/choffmann) |Display your Notion database. |
@@ -730,7 +728,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway. |
 |[MMM-OctoMon](https://github.com/christopherpthomas/MMM-OctoMon) |ChrisThomas |Displays energy usage history for your Octopus Energy account. |
 |[MMM-PageReader](https://github.com/dgburr/MMM-PageReader) |dgburr |Loads a website and highlights each sentence in turn (timer or event-driven). |
-|[MMM-Parcel](https://github.com/martinkooij/MMM-Parcel) |martinkooij |*RENEWED 2021* Glance over your parcel deliveries on your Mirror, track your shipments. >700 couriers supported (Integrating via Tracktry.com (free) or AfterShip.com (paid & legacy free)). Various layout options depending on your need. With auto translate feature to your language. |
+|[MMM-Parcel](https://github.com/martinkooij/MMM-Parcel) |martinkooij |Glance over your parcel deliveries on your mirror, track your shipments. >700 couriers supported (Integrating via Tracktry.com (free) or AfterShip.com (paid & legacy free)). Various layout options depending on your need. With auto translate feature to your language. |
 |[MMM-ParticleStatus](https://github.com/NickEngmann/MMM-ParticleStatus) |[NickEngmann & yummypasta](https://github.com/NickEngmann) |Display Particle.io device data. |
 |[MMM-PC-Stats](https://github.com/mykle1/MMM-PC-Stats) |mykle1 |A module to get system stats from a PC board. Supports multiple core CPU's. |
 |[MMM-Peloton](https://github.com/chicohernando/MMM-Peloton) |[chicohernando](https://github.com/chicohernando) |This will show you your Peloton information to keep you motivated to achieve your goals. |
@@ -831,7 +829,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Thingiverse](https://github.com/appdevelopmentandsuch/MMM-Thingiverse) |appdevelopmentandsuch |View the latest popular things on Thingiverse. |
 |[MMM-Tibber](https://github.com/ottopaulsen/MMM-Tibber) |ottopaulsen |Show electricity related data for Tibber customers. Shows power, prices, consumption, voltage, current and more. |
 |[MMM-TitanSchoolMealMenu](https://github.com/evanhsu/MMM-TitanSchoolMealMenu) |evanhsu |Retrieves school meal menus from the Titan Schools API (family.titank12.com). |
-|[MMM-ToDoLive](https://github.com/mykle1/MMM-ToDoLive) |mykle1 |Edit ToDo's, lists, reminders, messages etc. without quitting or restarting your mirror. |
 |[MMM-Todoist](https://github.com/cbrooker/MMM-Todoist) |CBrooker |Displays your todos from Todoist. |
 |[MMM-toggle-by-mqtt](https://github.com/moejetz/mmm-toggle-by-mqtt) |moejetz |Shows/hides modules and turns on/off hdmi display based on mqtt command. |
 |[MMM-Toon](https://github.com/MichMich/MMM-Toon) |MichMich |A module for the Toon Thermostat. |
@@ -907,7 +904,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
 |[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Module that shows french jokes from the BlaguesAPI <https://www.blagues-api.fr>. |
 |[MMM-BMI](https://github.com/mykle1/MMM-BMI) |Mykle1 |Body Mass Index Calculator. For those seeking separation or divorce. |
-|[MMM-BMW](https://github.com/mykle1/MMM-BMW) |Mykle1 |Minimalist Weather for the bottom_bar or thirds position of your MagicMirror². |
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex|Shows stats (level, trophies and victories) for players of mobile game Brawl Stars. |
 |[MMM-Brewdog](https://github.com/jsteel715/MMM-Brewdog) |jsteel715 |Displays information about beers available from Brewdog. |
@@ -915,7 +911,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Canteen](https://github.com/KristjanESPERANTO/MMM-Canteen) |KristjanESPERANTO |Show meals from canteens (Germany and Switzerland). |
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror. |
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) |Nischi |Send Notification to this module to turn TV over HDMI on or off. |
-|[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100. |
 |[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef) |Display your chess.com games on your mirror (chess skills optional!). |
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris) |[Todd Santoro](https://toddsantoro.com) |Displays a random Chuck Norris fact using a free public API. |
 |[MMM-ClashofClans-Player](https://github.com/AdmiralMurtho/MMM-ClashofClans-Player) |[AdmiralMurtho](https://github.com/AdmiralMurtho) |This module show you the name, trophies and clan of an player. |
@@ -937,10 +932,8 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Dribbble](https://github.com/marcobiedermann/MMM-dribbble) |marcobiedermann |Module which shows the latest popular [dribbble](https://dribbble.com) shots. |
 |[mmm-dropbox](https://github.com/michael5r/mmm-dropbox) |michael5r |Takes images from a Dropbox folder, scales & formats them nicely, and then displays them in organized rows. |
 |[MMM-DropboxPictures](https://github.com/MMRIZE/MMM-DropboxPictures) |MMRIZE |Presenting Pictures from Dropbox (Successor of MMM-DropboxWallpaper). |
-|[MMM-EARTH-Live](https://github.com/mykle1/MMM-EARTH-Live) |Mykle1 |Live video of the Earth from the International Space Station. |
 |[MMM-EARTH](https://github.com/mykle1/MMM-EARTH) |Mykle1 |Watch the sunlit side of Earth as it rotates. |
 |[MMM-EOL](https://github.com/mykle1/MMM-EOL) |Mykle1 |The Encyclopedia of Life. |
-|[MMM-Earthquake](https://github.com/mykle1/MMM-Earthquake) |Mykle1 |The probability of an earthquake in your city. You'll be surprised! |
 |[MMM-EasyPix](https://github.com/mykle1/MMM-EasyPix) |Mykle1 |The easiest way to show pictures on your mirror. |
 |[MMM-EventHorizon](https://github.com/mykle1/MMM-EventHorizon) |Mykle1 |Simple countdown timer for events. Birthdays, weddings, anniversaries, vacations, etc. |
 |[MMM-EveryNews](https://github.com/mykle1/MMM-EveryNews) |Mykle1 |Over 30,000 News sources! Up to 10 at once. Simplified addition to your config entry. |
@@ -1087,6 +1080,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit. |
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
+|[MMM-wundergroundBar](https://github.com/Fifteen15Studios/MMM-wundergroundBar) |Fifteen15Studios |Minimalist Weather for the bottom_bar or thirds position of your mirror. |
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY |Enables easy integration of YouTube videos. |
 |[MMM-YT-SubCount](https://github.com/choffmann/MMM-YT-SubCount) |[choffmann](https://github.com/choffmann) |Show the subscription from Youtube Channel. |
 |[MMM-YouTube-Live-Stream](https://github.com/ngnijland/MMM-YouTube-Live-Stream) |[ngnijland](https://github.com/ngnijland) |A module that checks if a YouTube channel if streaming. If it is, it plays the live stream. |
@@ -1150,8 +1144,11 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 List of modules that are abandoned, deprecated, not working, or that are obsolete.
 |Title|Author|Description|State|
 |:-|:-:|:-|:-|
-|[MMM-Covid19-Vaccination](https://github.com/fhinder/MMM-Covid19-Vaccination) |fhinder| Keep track of the covid19 vaccination progress for Germany/German states. | Obsolete, no new data since 2022-04-27. |
+|[MMM-BMW-CC](https://github.com/mykle1/MMM-BMW-CC) |Mykle1 |Weather designed for bottom bar position, now using the ClimaCell API. | Abandoned. The API endpoint changed. This module needs updated, but the author is inactive. |
+|[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100. | Abandoned. The API endpoint changed. There is a PR to fix that, but the author is inactive. |
+|[MMM-Covid19-Vaccination](https://github.com/fhinder/MMM-Covid19-Vaccination) |fhinder |Keep track of the covid19 vaccination progress for Germany/German states. | Obsolete, no new data since 2022-04-27. |
 |[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |[blighter](https://github.com/blighter) | This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government. | Obsolete, no new data since 2022-05-20. |
+|[MMM-Earthquake](https://github.com/mykle1/MMM-Earthquake) |Mykle1 |The probability of an earthquake in your city. You'll be surprised! | Deprecated. API is disabled. |
 |[MMM-Events](https://github.com/mykle1/MMM-Events) |Mykle1 |Upcoming events in your city. Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more. | Deprecated. Eventful API discontinued. This module needs updated. |
 |[mmm-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu. | Deprecated. food2fork API isn't reachable anymore. |
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. | Abandoned. Repo has been archived at 2019-03-08. |
@@ -1163,6 +1160,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-DarkSkyForecast](https://github.com/jclarke0000/MMM-DarkSkyForecast) |jclarke0000 |A weather module that displays current, hourly and daily forecast information using data from the Dark Sky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-Discogs](https://github.com/mboskamp/MMM-Discogs) |mboskamp |Display a random release from your [discogs.com](https://www.discogs.com) music collection. | Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-DropboxWallpaper](https://github.com/Mong-ni/MMM-DropboxWallpaper) |Mong-ni |Show photos from `Dropbox` as wallpaper. | Successor is MMM-DropboxPictures. |
+|[MMM-EARTH-Live](https://github.com/mykle1/MMM-EARTH-Live) |Mykle1 |Live video of the Earth from the International Space Station. | Abandoned. The URL to fetch the video dooesn't work anymore. The author is inactive. |
 |[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location. | Abandoned. Repo has been archived at 2022-02-27. |
 |[MMM-LICE](https://github.com/mykle1/MMM-LICE) |Mykle1 |Live International Currency Exchange. | Abandoned. No reactions to issues since years. Missing instructions to install 'request'. |
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! | Deprecated. Doesn't work anymore (API is down). |
