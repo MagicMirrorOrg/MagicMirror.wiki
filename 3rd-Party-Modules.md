@@ -912,6 +912,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) |Nischi |Send Notification to this module to turn TV over HDMI on or off. |
 |[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef) |Display your chess.com games on your mirror (chess skills optional!). |
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris) |[Todd Santoro](https://toddsantoro.com) |Displays a random Chuck Norris fact using a free public API. |
+|[MMM-CivitAI](https://github.com/Andoramb/MMM-CivitAI) |andoramb|Display AI generated images from CivitAI. |
 |[MMM-ClashofClans-Player](https://github.com/AdmiralMurtho/MMM-ClashofClans-Player) |[AdmiralMurtho](https://github.com/AdmiralMurtho) |This module show you the name, trophies and clan of an player. |
 |[MMM-Clash-Royale](https://github.com/ianperrin/MMM-Clash-Royale) |ian |Display random Clash Royale decks. |
 |[MMM-ClashRoyaleChests](https://github.com/chicohernando/MMM-ClashRoyaleChests) |[chicohernando](https://github.com/chicohernando) |This will show you your upcoming chests to open in ClashRoyale. |
