@@ -672,7 +672,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-MHZ19](https://github.com/awitwicki/MMM-MHZ19) |[awitwicki](https://github.com/awitwicki) |Display CO2 readings from MH-Z19 sensor. |
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo) |thobach |Displays your Microsoft To Do tasks on your mirror. |
 |[MMM-MieleAtHome](https://github.com/SAR71/MMM-MieleAtHome) |ViDiBi |Displays the status of you Miele@Home Devices. |
-|[MMM-MinecraftServer](https://github.com/ItsMeBrille/MMm-MinecraftServer) |ItsMeBrille |Display Minecraft server status and shows list of active players. |
+|[MMM-MinecraftServer](https://github.com/ItsMeBrille/MMm-MinecraftServer) |[ItsMeBrille](https://github.com/ItsMeBrille) |Display Minecraft server status and shows list of active players. |
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar) |[Snille](https://github.com/Snille) |Add touch buttons for showing/hiding other modules. |
 |[MMM-ModuleHandler](https://github.com/ahmedwab/MMM-ModuleHandler) |[ahmedwab](https://github.com/ahmedwab) |An application that adds and removes any desired modules found on this website. |
 |[MMM-MonthlyCalendar](https://github.com/kolbyjack/MMM-MonthlyCalendar) |kolbyjack |Display your calendar events in a monthly calendar view. |
