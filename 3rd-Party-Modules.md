@@ -691,6 +691,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Multimonth](https://github.com/BKeyport/MMM-Multimonth) |[BKeyport](https://github.com/BKeyport) |Display multiple mini-calendars at the same time (actively maintained). |
 |[MMM-MusicOnDemand](https://github.com/ptrk95/MMM-MusicOnDemand) |Ptrk95 |Play music with deezer on a browser in the background. |
 |[MMM-MyCalendar](https://github.com/jclarke0000/MMM-MyCalendar) |Jeff Clarke |Same functionality as the default Calendar app but different display formatting. |
+|[MMM-mycroft-bridge](https://github.com/oenstrom/MMM-mycroft-bridge) |oenstrom |A module that connects to the Mycroft messagebus. |
 |[MMM-mycroft-wakeword](https://github.com/smartgic/MMM-mycroft-wakeword) |[Smart'Gic](https://github.com/smartgic) |When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears. |
 |[MMM-MyGarbage](https://github.com/htilburgs/MMM-MyGarbage) |HTilburgs |Displays your Custom Garbage Calendar. |
 |[MMM-MyMonthlyCalendar](https://github.com/htilburgs/MMM-MyMonthlyCalendar) |htilburgs |Display a compact monthly calendar view. |
