@@ -1106,6 +1106,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Face-Multi-User-Recognition-SMAI](https://github.com/jimbydude/MMM-Face-Multi-User-Recognition-SMAI) |[jimbydude](https://github.com/jimbydude) |This is a fork of Ebens module above. This version can handle multi-user and uses MMM-Face-Reco-DNN to hide/show modules based on user logged in. |
 |[MMM-nixie-clock](https://github.com/Isaac-the-Man/MMM-nixie-clock) |[Isaac-the-Man](https://github.com/Isaac-the-Man) |Retro nixie clock display. |
 |[MMM-BoredDaily](https://github.com/CptMeetKat/MMM-BoredDaily) |[CptMeetKat](https://github.com/CptMeetKat) |Display ideas for when you're bored to keep your boring life fresh. |
+|[MMM-Pure-Snow](https://github.com/ptornhult/MMM-Pure-Snow) |ptornhult|Another snow plugin to improve your winter experience. |
 
 ### Health
 
