@@ -155,6 +155,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Oelpreise](https://github.com/eckonator/MMM-Oelpreise) |[Eckonator](https://github.com/eckonator) |The module displays oil prices for the current year based on Chart.js and the API of heizoel24.de. |
 |[MMM-OpeningHours](https://github.com/Menturan/MMM-OpeningHours) |[Menturan](https://github.com/Menturan) |Module that displays places opening hours. |
 |[MMM-OnThisDay](https://github.com/nkl-kst/MMM-OnThisDay) |[nkl-kst](https://github.com/nkl-kst) |Display historical events from Wikipedia based on the current date. |
+|[MMM-OnThisDayWikiApi](https://github.com/slugmuffin/MMM-OnThisDayWikiApi) |[slugmuffin](https://github.com/slugmuffin) |Display historical events from Wikipedia based on the current date using the Wikimedia API. Can display as list or newsfeed style. |
 |[MMM-PlaceInfo](https://github.com/njwilliams/MMM-PlaceInfo) |njwilliams |Displays brief information (flag, weather, exchange rate) about multiple locations at once. |
 |[MMM-Pelletpreise](https://github.com/eckonator/MMM-Pelletpreise) |[Eckonator](https://github.com/eckonator) |The module displays pellet prices for the current year based on Chart.js and the API of heizpellets24.de. |
 |[MMM-Reddit-News-Ticker](https://github.com/hayseedbyte/MMM-Reddit-News-Ticker) |[hayseedbyte](https://github.com/hayseedbyte) |Horizontal scrolling news ticker using reddit r/news titles to avoid clickbait. |
