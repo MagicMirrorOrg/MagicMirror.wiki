@@ -300,6 +300,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) |[emanuele-albini](https://www.emanuelealbini.com) |Status board for TFL (Transport For London) lines including London Tube, Elizabeth line, Tram, DLR, Bus, River Coach. |
 |[MMM-TMB](https://github.com/jaumebosch/MMM-TMB) |[jaumebosch](https://github.com/jaumebosch) |Display Barcelona's TMB bus times by line and stop. |
 |[mm-tkl-timetable](https://github.com/JurnetFIN/mm-tkl-timetable) |JurnetFIN |Display departures for public transport in Tampere region - Finland. |
+|[MMM-TomTomCalculateRouteTraffic](https://github.com/teemoo7/MMM-TomTomCalculateRouteTraffic) |[teemoo7](https://github.com/teemoo7) |Calculate routes with TomTom API (free), and display travel time with traffic delays. |
 |[MMM-TomTomTraffic](https://github.com/bendardenne/MMM-TomTomTraffic) |bendardenne |Show a map of a given area with TomTom traffic information. |
 |[MMM-TomTomTrafficIncidents](https://github.com/Travelbacon/MMM-TomTomTrafficIncidents) |[travelbacon](https://github.com/Travelbacon) |Shows on a TomTom map of your location the current traffic and actual traffic incidents like crashes and road construction. You can choose if you want traffic delay/jam or traffic speed/flow to be displayed. |
 |[MMM-Toulouse-Transports](https://github.com/LoneWanderer-GH/MMM-Toulouse-Transports) |[LoneWanderer-GH](https://github.com/LoneWanderer-GH) |time to the next buses lines for Toulouse (Tisseo). |
