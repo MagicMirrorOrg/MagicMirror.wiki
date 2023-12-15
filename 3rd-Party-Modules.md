@@ -137,6 +137,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |[Qunu](https://github.com/qunu) |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
 |[MMM-CrisisInformationSweden](https://github.com/boghammar/MMM-CrisisInformationSweden) |boghammar |News feed from the **Swedish** Government Crisis Information (Krisinformation.se). |
 |[MMM-CyberSecurityNews](https://github.com/gueguet/MMM-CyberSecurityNews) |[gueguet](https://github.com/gueguet) |This module allows you to display the last news about CyberSecurity. |
+|[MMM-EarthquakeMonitor] (https://github.com/rcollie/MMM-EarthquakeMonitor/) |[rcollie] Shows the current global earthquake data from the USGS
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne |Displays the tree counter from [Ecosia](https://ecosia.org). |
 |[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual informations from [Ecowatt](https://www.monecowatt.fr). |
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com). |
