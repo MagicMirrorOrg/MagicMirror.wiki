@@ -929,7 +929,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-CountUP](https://github.com/bibaldo/MMM-CountUP) |bibaldo |Shows a progressive counter from a specific date. |
 |[MMM-Cronixie](https://github.com/timophey/MMM-Cronixie) |[timophey](https://github.com/timophey) |Virtual model of physical Cronixie (Led Nixie) clock. |
 |[MMM-CyanideHappiness](https://github.com/werthdavid/MMM-CyanideHappiness) |werthdavid| Displays the daily Cyanide&Happiness Comic. |
-|[MMM-Dad-Jokes](https://github.com/echang15/MMM-Dad-Jokes) |Echang15 |Simple display of dad jokes from icanhazdadjoke.com. |
+|[MMM-Dad-Jokes](https://github.com/brucetony/MMM-Dad-Jokes) |brucetony |Simple display of dad jokes from icanhazdadjoke.com. |
 |[MMM-DailyDilbert](https://github.com/andrecarlucci/MMM-DailyDilbert) |andrecarlucci |Displays the daily Dilbert strip. |
 |[MMM-DateOnly](https://github.com/grabenhenrich/MMM-DateOnly) |grabenhenrich |Shows the date without a clock (if you have one in another place). |
 |[MMM-DigClock](https://github.com/justjim1220/MMM-DigClock) |justjim1220 |modified defult clock showing only the digital part. |
