@@ -890,7 +890,6 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Astrology](https://github.com/cowboysdude/MMM-Astrology) |Cowboysdude |Displays daily, weekly or monthly horoscopes for MM2. |
 |[MMM-Astronauts](https://github.com/mykle1/MMM-Astronauts) |Mykle1 |A rotation of astronauts that are currently in space and the spacecraft they are on. |
 |[MMM-AvfallshentingOslo](https://github.com/blixhavn/MMM-AvfallshentingOslo) |Blixhavn |A module to show the next waste pickup dates for any address in Oslo, Norway. |
-|[MMM-Minigjenbruksstasjon](https://github.com/blixhavn/MMM-Minigjenbruksstasjon) |Blixhavn |Show opening hours for mobile recycling stations in Oslo, Norway. API free, so if it looks intresting, check to see if you can use it for your city too! |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
 |[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Module that shows french jokes from the BlaguesAPI <https://www.blagues-api.fr>. |
 |[MMM-BMI](https://github.com/mykle1/MMM-BMI) |Mykle1 |Body Mass Index Calculator. For those seeking separation or divorce. |
@@ -976,6 +975,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-ImageSlideshow](https://github.com/AdamMoses-GitHub/MMM-ImageSlideshow) |AdamMoses-GitHub |Displays images one-at-a-time from local folders. |
 |[MMM-WebHookAlerts](https://github.com/PjTewkesbury/MMM-WebHookAlerts) |PJTewkesbury-GitHub |Displays HTTP POST webhook notifications on screen and supports templates for alert message formatting. |
 |[MMM-PlexSlideshow](https://github.com/PjTewkesbury/MMM-PlexSlideshow) |PJTewkesbury-GitHub |Displays images in the background one at a time, pulling the images from a PLEX Media Server. |
+|[MMM-ImagesPhotos](https://github.com/sdetweil/MMM-ImagesPhotos) |sdetweil |Show images and photos. |
 |[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.me. |
 |[MMM-Instagram](https://github.com/kapsolas/MMM-Instagram) |kapsolas |Load the images from a users Instagram feed. The images are displayed on the mirror and animated. API key required. |
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020) |[AlexanderSalter](https://github.com/AlexanderSalter) |Display your Instagram photos and comments. It makes use of the new Facebook Instagram Graph API. |
@@ -999,6 +999,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions. |
 |[MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) |[AndreaGrandieri](https://github.com/AndreaGrandieri) |Write Markdown. Render it on the MagicMirror². |
 |[MMM-Mensamuc](https://github.com/wiesty/MMM-Mensamuc) |wiesty |Module to display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens. |
+|[MMM-Minigjenbruksstasjon](https://github.com/blixhavn/MMM-Minigjenbruksstasjon) |Blixhavn |Show opening hours for mobile recycling stations in Oslo, Norway. API free, so if it looks intresting, check to see if you can use it for your city too! |
 |[MMM-Mopidy-MPD](https://github.com/coderpussy/MMM-Mopidy-MPD) |c0d3rpu55y |Same like MMM-MPD but restyled and additional with volume level and played time. |
 |[MMM-MP3Player](https://github.com/asimhsidd/MMM-MP3Player) |Asimsidd |Play music from USB pen drive as soon as it is inserted. |
 |[MMM-MP3Player](https://github.com/x3mEr/MMM-MP3Player) |x3mEr |Play music from folder. It's a remade asimhsidd's MMM-MP3Player module. |
