@@ -497,7 +497,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-CollegeFootballTop25](https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25) |AdamMoses-GitHub |Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling. |
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |Display the driver standings from the current Formula 1 season. |
 |[MMM-F1](https://github.com/jupadin/MMM-F1) |[jupadin](https://github.com/jupadin) |Displays the current driver standings of the current Formula 1 season. |
-|[MMM-Liquipedia-Dota2](https://github.com/buxxi/MMM-Liquipedia-Dota2) |buxxi |Displays current and upcoming pro matches in Dota2. |
+|[MMM-Liquipedia-Matches](https://github.com/buxxi/MMM-Liquipedia-Matches) |buxxi |Displays current and upcoming pro matches in different e-sport games from Liquipedia (dota2, cs, lol etc). |
 |[MMM-LOLESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-LOLESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league schedules. |
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings. |
 |[MMM-MyScoreboard](https://github.com/jclarke0000/MMM-MyScoreboard) |jclarke000 |Module to display today's scores for your favourite teams across multiple sports. |
