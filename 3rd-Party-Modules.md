@@ -1,24 +1,6 @@
-- [Notes for Module Creators](#module-creators)
-- [Module List](#module-list) organized into categories
-  - [Development / Core MagicMirror²](#development--core-magicmirror²)
-  - [Finance](#finance)
-  - [News / Information](#news--information)
-  - [Transport / Travel](#transport--travel)
-  - [Voice Control](#voice-control)
-  - [Weather](#weather)
-  - [Religion](#religion)
-  - [Sports](#sports)
-  - [Utility / IOT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
-  - [Entertainment / Misc](#entertainment--misc)
-  - [Health](#health)
-  - [Education](#education)
-- [Outdated Modules](#outdated-modules)
+### Module Authors
 
-## Module Creators
-
-There is always a need for more modules. Check out the [forum](https://forum.magicmirror.builders/category/9/requests) to see what people are requesting.
-
-If you have created an module, feel free to edit this page and add your module to the list.
+There is always a need for more modules. Check out the forums to see what people are requesting. If you have created an module, feel free to edit this page and add your module to the list.
 
 ### General Advice
 
@@ -26,29 +8,42 @@ As **MagicMirror² is a fantastic project that is highly connected with aestheti
 
 Therefore, **we highly recommend you to include the following information in your README file.**
 
-- A high quality screenshot of your working module.
-- A short, one sentence, clear description what it does.
-- What external APIs it depend on, including web links to those.
+- **A high quality screenshot** of your working module
+- A short, one sentence, clear description what it does (duh!)
+- What external APIs it depend on, including web links to those
 - Whether the API/request require a key and the user limitations of those. (Is it free?)
-- What is the current development status (WIP, completed, maintained or abandoned).
+- What is the current development status (WIP, completed, maintained or abandoned)
 
 Surely this also help you get better recognition and feedback for your work.
 
-### Create your own module
+## Create your own module
 
 If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://docs.magicmirror.builders/development/introduction.html). When you're done, just edit this page and add your module to the list!
 
-Don't forget to present your module in the [forum](https://forum.magicmirror.builders/category/5/modules).
+## 3rd party modules
 
-## Module List
+The following modules are created by their respective authors.
 
-The following modules are maintained by their respective authors.
+## Categories
 
-[Here](https://kristjanesperanto.github.io/MagicMirror-3rd-Party-Modules/) you can find an unofficial list based on this official list, but supplemented with screenshots and a search function. 
+- [Development / Core MagicMirror²](#development--core-magicmirror²)
+- [Finance](#finance)
+- [News / Information](#news--information)
+- [Transport / Travel](#transport--travel)
+- [Voice Control](#voice-control)
+- [Weather](#weather)
+- [Religion](#religion)
+- [Sports](#sports)
+- [Utility / IOT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
+- [Entertainment / Misc](#entertainment--misc)
+- [Health](#health)
+- [Education](#education)
 
-## Development / Core MagicMirror²
+At the bottom there is a list of [outdated modules](#outdated-modules)
 
-|Title|Maintainer|Description|
+### Development / Core MagicMirror²
+
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template) |roramirez |Module to help developers to start building their own modules for the MagicMirror². |
 |[mmpm](https://github.com/Bee-Mar/mmpm) |[Bee-Mar](https://github.com/Bee-Mar) |An unofficial MagicMirror² 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror² modules. |
@@ -103,9 +98,9 @@ The following modules are maintained by their respective authors.
 |[MMM-ProxyImage](https://github.com/daxiang28/MMM-ProxyImage) |[daxiang28](https://github.com/daxiang28) |Display basic auth images through a simple Express proxy. |
 |[MMM-PersonalConfig-Template](https://github.com/CFenner/MMM-PersonalConfig-Template) |CFenner |Module to version your personal config in a separate repository. |
 
-## Finance
+### Finance
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-AVStock](https://github.com/lavolp3/MMM-AVStock) |lavolp3 |Display stock prices and charts using Yahoo Finance API. |
 |[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price. |
@@ -134,9 +129,9 @@ The following modules are maintained by their respective authors.
 |[MMM-Sbanken](https://github.com/reidarw/MMM-Sbanken) |[reidarw](https://github.com/reidarw) |Displaying transactions and account balance from Sbanken (Norway). |
 |[MMM-Binance](https://github.com/brssaricicek/MMM-Binance) |[brssaricicek](https://github.com/brssaricicek) |Display cryptocurrency information from the Binance website. |
 
-## News / Information
+### News / Information
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MMM-air-raid-monitor-ua) |[PavlenkoM](https://github.com/PavlenkoM) |This module shows the current status of air raid sirens in Ukraine. |
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |[Qunu](https://github.com/qunu) |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
@@ -170,9 +165,9 @@ The following modules are maintained by their respective authors.
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 
-## Transport / Travel
+### Transport / Travel
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-ZAPTEC](https://github.com/PierreGode/MMM-ZAPTEC) |[Pierre Gode](https://github.com/PierreGode) |Display ZAPTEC charging API. |
 |[DWD-RealtimeIrishRail](https://github.com/DavidLSmyth/DWD-RealtimeIrishRail) |DavidLSmyth |Display Realtime Irish Rail data for a targeted station. |
@@ -338,9 +333,9 @@ The following modules are maintained by their respective authors.
 |[MMM-IdF-Transport](https://github.com/FalseIlyu/MMM-IdF-Transport) |[FalseIlyu](https://github.com/FalseIlyu) |Display next bus/tramway/metro/train in the Paris/Ile-de-France région in France using IDFM API. |
 |[MMM-IDF-LOCALTRANSPORT](https://github.com/djey47/MMM-IDF-LOCALTRANSPORT) |[djey47](https://github.com/djey47) |Local transport in IDF (STIF) module based on [MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG). |
 
-## Voice Control
+### Voice Control
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using JavaScript only. |
 |[MMM-AlexaControl](https://github.com/JoChef2/MMM-AlexaControl) |JoChef2 |The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules. |
@@ -366,9 +361,9 @@ The following modules are maintained by their respective authors.
 |[MMM-WhisperGPT](https://github.com/Nikro/MMM-WhisperGPT) |[Nikro](https://nikro.me) |Adds a personal ChatGPT (3.5) voice-controlled (through PicoVoice, Whisper, Mimic3) assistant. |
 |[MMM-WebSpeechTTS](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS) |KristjanESPERANTO |A Text-To-Speech module which uses the Web Speech API of the browser. It is in an early stage of development. So far only German is supported. |
 
-## Weather
+### Weather
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-2Day-NOAA-Forecast](https://github.com/jinserk/MMM-2Day-NOAA-Forecast) |[Jinserk Baik](https://github.com/jinserk) |Show 4 consecutive 12-hr forecast, provided by [NOAA National Weather Service API](https://www.weather.gov/documentation/services-web-api). No user registration nor API-key required. |
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses Open Weather as WeatherBit reduced the free service to an unusable level :( If you installed an older version ( < 18 Oct 2022 ), please update and get a new api key! |
@@ -472,9 +467,9 @@ The following modules are maintained by their respective authors.
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](https://www.yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](https://www.yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 
-## Religion
+### Religion
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse) |Arthur Garza |Display the verse of the day from <www.biblegateway.com>. |
 |[MMM-DailyBuddhismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham |Display a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home". |
@@ -492,9 +487,9 @@ The following modules are maintained by their respective authors.
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules. |
 |[MMM-Zmanim](https://github.com/shmulyeng/MMM-Zmanim) |shmulyeng |Displays daily Jewish calendar information. |
 
-## Sports
+### Sports
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings) |retroflex|Shows the current standings of Allsvenskan (the top Swedish football league). |
 |[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |Display the current biathlon results (World Cup and IBU Cup). |
@@ -522,9 +517,9 @@ The following modules are maintained by their respective authors.
 |[MMM-CricketScores](https://github.com/dsouzadrian/MMM-CricketScores) |[dsouzadrian](https://github.com/dsouzadrian) |Display cicket scores for ongoing live cricket matches. |
 |[MMM-GConnect](https://github.com/tderflinger/MMM-GConnect) |[td](https://github.com/tderflinger) |Display sports data from your Garmin Connect(tm) account. |
 
-## Utility / IOT / 3rd Party / Integration
+### Utility / IOT / 3rd Party / Integration
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-ICA](https://github.com/PierreGode/MMM-ICA) |[Pierre Gode](https://github.com/PierreGode) |MMM-ICA is a module for connecting to the Swedish grocery store ICA API and get information. |
 |[MMM-mmpm](https://github.com/bee-mar/MMM-mmpm) |bee-mar |Companion module for MMPM to enable hiding/showing of MagicMirror² modules. |
@@ -880,7 +875,7 @@ The following modules are maintained by their respective authors.
 
 ### Entertainment / Misc
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-1-Second-A-Day](https://github.com/GaryLChew/MMM-1-Second-A-Day) | [GaryLChew](https://github.com/GaryLChew) and [Kyle-Stadelmann](https://github.com/Kyle-Stadelmann) |Record daily 1-second-clips and automatically generate a 1-second-a-day video of your life. |
 |[mmm-amazon-photos](https://github.com/sthuber90/mmm-amazon-photos) |sthuber90 |Amazon Photos as background images. |
@@ -1117,7 +1112,7 @@ The following modules are maintained by their respective authors.
 
 ### Health
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-Breathwork](https://github.com/yashatgit/MMM-Breathwork) |Yash | Quick Breathing Exercise to calm you down. |
 |[MMM-COVID19](https://github.com/bibaldo/MMM-COVID19) |bibaldo| Keep track of Corona Virus (COVID-19) cases via rapidapi API. |
@@ -1135,7 +1130,7 @@ The following modules are maintained by their respective authors.
 
 ### Education
 
-|Title|Maintainer|Description|
+|Title|Author|Description|
 |:-|:-:|:-|
 |[MMM-Bengali](https://github.com/ethanwang4/MMM-Bengali) | ethanwang4 |Cyclically displays Bengali Words and Bengali Pronunciations with English Translations. |
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) | [Brian Hepler](https://github.com/BrianHepler) | Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
@@ -1149,11 +1144,10 @@ The following modules are maintained by their respective authors.
 |[MMM-Webuntis](https://github.com/thyed/MMM-Webuntis) | thyed |It allows you to display your kids' canceled and irregular lessons for schools using [Untis](https://www.untis.at) software to organize school's timetables. |
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occasionally, its origin. |
 
-## Outdated Modules
+### Outdated modules
 
 List of modules that are abandoned, deprecated, not working, or that are obsolete.
-
-|Title|Maintainer|Description|State|
+|Title|Author|Description|State|
 |:-|:-:|:-|:-|
 |[MMM-BMW-CC](https://github.com/mykle1/MMM-BMW-CC) |Mykle1 |Weather designed for bottom bar position, now using the ClimaCell API. | Abandoned. The API endpoint changed. This module needs updated, but the author is inactive. |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100. | Abandoned. The API endpoint changed. There is a PR to fix that, but the author is inactive. |
