@@ -45,6 +45,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 
 |Title|Author|Description|
 |:-|:-:|:-|
+|[MMM-PhoneDetect](https://github.com/PierreGode/MMM-PhoneDetect) |[Pierre Gode](https://github.com/PierreGode) |Automatically controls the screen's power. |
 |[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template) |roramirez |Module to help developers to start building their own modules for the MagicMirror². |
 |[mmpm](https://github.com/Bee-Mar/mmpm) |[Bee-Mar](https://github.com/Bee-Mar) |An unofficial MagicMirror² 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror² modules. |
 |[MMM-AutoDimmer](https://github.com/Fifteen15Studios/MMM-AutoDimmer) |[Fifteen15Studios](https://github.com/Fifteen15Studios) |Set 1 or more schedules to dim and brighten your screen at specific times. |
