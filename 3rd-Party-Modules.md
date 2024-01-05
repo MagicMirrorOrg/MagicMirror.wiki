@@ -1146,6 +1146,44 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-Webuntis](https://github.com/thyed/MMM-Webuntis) | thyed |It allows you to display your kids' canceled and irregular lessons for schools using [Untis](https://www.untis.at) software to organize school's timetables. |
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occasionally, its origin. |
 
+### Extended plugins for [MMM-GoogleAssistant](https://wiki.bugsounet.fr/en/MMM-GoogleAssistant) by [bugsounet](https://github.com/bugsounet)
+
+These plugins (EXT) have been defined to work only with MMM-GoogleAssistant
+
+|Plugin|Description|
+|:-|:-|
+|[EXT-Alert](https://wiki.bugsounet.fr/en/EXT-Alert)|Display any warning, information or error on your screen about Assistant.|
+|[EXT-Background](https://wiki.bugsounet.fr/en/EXT-Background)|Change the default Google Assistant background to your own or with animated gifs for each status of the assistant.|
+|[EXT-Bring](https://wiki.bugsounet.fr/en/EXT-Bring)|Show your current shopping list of Bring!|
+|[EXT-Browser](https://wiki.bugsounet.fr/en/EXT-Browser)|Display any internet web page like a real browser in fullscreen|
+|[EXT-Detector](https://wiki.bugsounet.fr/en/EXT-Detector)|Multi-keyword listener for MMM-GoogleAssistant|
+|[EXT-FreeboxTV](https://wiki.bugsounet.fr/en/EXT-FreeboxTV)|Display Channel from French Internet Provider: Free|
+|[EXT-GooglePhotos](https://wiki.bugsounet.fr/en/EXT-GooglePhotos)|Display your album directory with Google photos API in background or in MagicMirror² position|
+|[EXT-Governor](https://wiki.bugsounet.fr/en/EXT-Governor)|CPU governor enables the operating system to scale the CPU frequency up or down in order to save power or improve performance.|
+|[EXT-Internet](https://wiki.bugsounet.fr/en/EXT-Internet)|Check your internet connexion, display ping.|
+|[EXT-Keyboard](https://wiki.bugsounet.fr/en/EXT-Keyboard)|Control your mirror with a keyboard|
+|[EXT-Librespot](https://wiki.bugsounet.fr/en/EXT-Librespot)|Allow to play Spotify music on your mirror with Librespot.|
+|[EXT-Motion](https://wiki.bugsounet.fr/en/EXT-Motion)|Control your screen with a webcam (as motion detector)|
+|[EXT-MusicPlayer](https://wiki.bugsounet.fr/en/EXT-MusicPlayer)|Play any music found on a USB Key or in defined local directory.|
+|[EXT-Pages](https://wiki.bugsounet.fr/en/EXT-Pages)|This plugin allows you to have animated pages|
+|[EXT-Photos](https://wiki.bugsounet.fr/en/EXT-Photos)|Displaying any photos discover by assistant in fullscreen|
+|[EXT-Pir](https://wiki.bugsounet.fr/en/EXT-Pir)|Control your screen with a PIR Sensor.|
+|[EXT-RadioPlayer](https://wiki.bugsounet.fr/en/EXT-RadioPlayer)|Play radio station on MagicMirror².|
+|[EXT-Screen](https://wiki.bugsounet.fr/en/EXT-Screen)|After a configurated time without any user interaction the display will turn off and hide all modules for economy mode.|
+|[EXT-Selfies](https://wiki.bugsounet.fr/en/EXT-Selfies)|Take selfies from webcam.|
+|[EXT-SelfiesFlash](https://wiki.bugsounet.fr/en/EXT-SelfiesFlash)|Need a flash to take selfies?|
+|[EXT-SelfiesSender](https://wiki.bugsounet.fr/en/EXT-SelfiesSender)|Send your selfies to Telegram, google photos or by mail.|
+|[EXT-SelfiesViewer](https://wiki.bugsounet.fr/en/EXT-SelfiesViewer)|Slideshow of your best selfies.|
+|[EXT-Spotify](https://wiki.bugsounet.fr/en/EXT-Spotify)|This plugin show current spotify playback of any devices.|
+|[EXT-SpotifyCanvasLyrics](https://wiki.bugsounet.fr/en/EXT-SpotifyCanvasLyrics)|Create a server for displaying any Lyrics and Canvas from Spotify|
+|[EXT-StreamDeck](https://wiki.bugsounet.fr/en/EXT-StreamDeck)|Control your mirror with a StreamDeck by elgato©|
+|[EXT-TelegramBot](https://wiki.bugsounet.fr/en/EXT-TelegramBot)|You can remote-control plugins within Telegram.|
+|[EXT-Updates](https://wiki.bugsounet.fr/en/EXT-Updates)|This plugin allow to auto-update if an update is detected.|
+|[EXT-Volume](https://wiki.bugsounet.fr/en/EXT-Volume)|Control the sound volume level of your mirror.|
+|[EXT-Welcome](https://wiki.bugsounet.fr/en/EXT-Welcome)|Allow to send a welcome on start of MagicMirror².|
+|[EXT-YouTube](https://wiki.bugsounet.fr/en/EXT-YouTube)|This plugins allows to play YouTube video.|
+|[EXT-YouTubeCast](https://wiki.bugsounet.fr/en/EXT-YouTubeCast)|Allow to cast a YouTube video on MagicMirror².|
+
 ### Outdated modules
 
 List of modules that are abandoned, deprecated, not working, or that are obsolete.
