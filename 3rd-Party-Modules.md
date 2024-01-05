@@ -1152,8 +1152,8 @@ These plugins (EXT) have been defined to work only with MMM-GoogleAssistant
 
 |Plugin|Author|Description|
 |:-|:-:|:-|
-|[EXT-Alert](https://wiki.bugsounet.fr/en/EXT-Alert)|[bugsounet](https://wiki.bugsounet.fr)|Display any warning, information or error on your screen about Assistant.|
-|[EXT-Background](https://wiki.bugsounet.fr/en/EXT-Background)|[bugsounet](https://wiki.bugsounet.fr)|Change the default Google Assistant background to your own or with animated gifs for each status of the assistant.|
+|[EXT-Alert](https://github.com/bugsounet/EXT-Alert)|[bugsounet](https://wiki.bugsounet.fr)|Display any warning, information or error on your screen about Assistant.|
+|[EXT-Background](https://github.com/bugsounet/EXT-Background)|[bugsounet](https://wiki.bugsounet.fr)|Change the default Google Assistant background to your own or with animated gifs for each status of the assistant.|
 |[EXT-Bring](https://github.com/bugsounet/EXT-Bring)|[bugsounet](https://wiki.bugsounet.fr)|Show your current shopping list of Bring!|
 |[EXT-Browser](https://github.com/bugsounet/EXT-Browser)|[bugsounet](https://wiki.bugsounet.fr)|Display any internet web page like a real browser in fullscreen|
 |[EXT-Detector](https://github.com/bugsounet/EXT-Detector)|[bugsounet](https://wiki.bugsounet.fr)|Multi-keyword listener for MMM-GoogleAssistant|
