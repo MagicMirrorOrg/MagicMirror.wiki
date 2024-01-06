@@ -1,6 +1,28 @@
-### Module Authors
+- [Notes for Module Creators](#module-creators)
+- [Module List](#module-list) organized into categories
+  - [Development / Core MagicMirror²](#development--core-magicmirror²)
+  - [Finance](#finance)
+  - [News / Information](#news--information)
+  - [Transport / Travel](#transport--travel)
+  - [Voice Control](#voice-control)
+  - [Weather](#weather)
+  - [Religion](#religion)
+  - [Sports](#sports)
+  - [Utility / IOT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
+  - [Entertainment / Misc](#entertainment--misc)
+  - [Health](#health)
+  - [Education](#education)
+- [Outdated Modules](#outdated-modules)
 
-There is always a need for more modules. Check out the forums to see what people are requesting. If you have created an module, feel free to edit this page and add your module to the list.
+## Module Creators
+
+There is always a need for more modules. Check out the [forum](https://forum.magicmirror.builders/category/9/requests) to see what people are requesting.
+
+### Create your own module
+
+If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://docs.magicmirror.builders/development/introduction.html). When you're done, just edit this page and add your module to the list!
+
+Don't forget to present your module in the [forum](https://forum.magicmirror.builders/category/5/modules).
 
 ### General Advice
 
@@ -8,38 +30,19 @@ As **MagicMirror² is a fantastic project that is highly connected with aestheti
 
 Therefore, **we highly recommend you to include the following information in your README file.**
 
-- **A high quality screenshot** of your working module
-- A short, one sentence, clear description what it does (duh!)
+- A high quality screenshot of your working module.
+- A short, one sentence, clear description what it does.
 - What external APIs it depend on, including web links to those
 - Whether the API/request require a key and the user limitations of those. (Is it free?)
-- What is the current development status (WIP, completed, maintained or abandoned)
+- What is the current development status (WIP, completed, maintained or abandoned).
 
 Surely this also help you get better recognition and feedback for your work.
 
-## Create your own module
+## Module List
 
-If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://docs.magicmirror.builders/development/introduction.html). When you're done, just edit this page and add your module to the list!
+The following modules are maintained by their respective authors.
 
-## 3rd party modules
-
-The following modules are created by their respective authors.
-
-## Categories
-
-- [Development / Core MagicMirror²](#development--core-magicmirror²)
-- [Finance](#finance)
-- [News / Information](#news--information)
-- [Transport / Travel](#transport--travel)
-- [Voice Control](#voice-control)
-- [Weather](#weather)
-- [Religion](#religion)
-- [Sports](#sports)
-- [Utility / IOT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
-- [Entertainment / Misc](#entertainment--misc)
-- [Health](#health)
-- [Education](#education)
-
-At the bottom there is a list of [outdated modules](#outdated-modules)
+[Here](https://kristjanesperanto.github.io/MagicMirror-3rd-Party-Modules/) you can find an unofficial list based on this official list, but supplemented with screenshots and a search function.
 
 ### Development / Core MagicMirror²
 
@@ -460,7 +463,7 @@ At the bottom there is a list of [outdated modules](#outdated-modules)
 |[MMM-WeatherDependentClothes](https://github.com/fruestueck/MMM-WeatherDependentClothes) | [fruestueck](https://github.com/fruestueck) |Display clothing depending on the weather forecast and your personal preferences. |
 |[MMM-weatherforecast](https://github.com/jharttech/MMM-weatherforecast) |jharttech |This is a new version of the weather forecast module. This one does not come as a default module. This version has been edited to allow the days of the week to span left to right, each with its own weather icon and details. Uses openweathermap.org API Key. |
 |[MMM-WeatherHourlyByDay](https://github.com/dWoolridge/MMM-WeatherHourlyByDay) |[dWoolridge](https://github.com/dWoolridge) |Displays an hourly forecast table for multiple days. Allows you to specify what hours of the day to include and which forecast components will be displayed. |
-|[MMM-WetterOnline ](https://github.com/bogenpirat/MMM-WetterOnline) |bogenpirat |Display weather data from WetterOnline. |
+|[MMM-WetterOnline](https://github.com/bogenpirat/MMM-WetterOnline) |bogenpirat |Display weather data from WetterOnline. |
 |[MMM-WH2600](https://github.com/st3v0rr/MMM-WH2600) |[st3v0rr](https://github.com/st3v0rr) |This module integrates a WH2600 System to display several statistics like temperature and humidity for all registered sensors, wind data, UV index and rain data. |
 |[MMM-Windy](https://github.com/santi4488/MMM-windy) |santi4488 |Adds the windy weather map which covers the whole screen. |
 |[MMM-WorldTides](https://github.com/yawnsde/MMM-WorldTides) |yawns |Displays low and high water time predictions for a given tide station, derived from worldtides.info. |
@@ -1184,7 +1187,7 @@ These plugins (EXT) have been defined to work only with MMM-GoogleAssistant
 |[EXT-YouTube](https://github.com/bugsounet/EXT-YouTube)|[bugsounet](https://wiki.bugsounet.fr)|This plugins allows to play YouTube video.|
 |[EXT-YouTubeCast](https://github.com/bugsounet/EXT-YouTubeCast)|[bugsounet](https://wiki.bugsounet.fr)|Allow to cast a YouTube video on MagicMirror².|
 
-### Outdated modules
+### Outdated Modules
 
 List of modules that are abandoned, deprecated, not working, or that are obsolete.
 |Title|Author|Description|State|
