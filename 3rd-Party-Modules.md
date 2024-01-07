@@ -1149,9 +1149,7 @@ The following modules are maintained by their respective authors.
 |[MMM-Webuntis](https://github.com/thyed/MMM-Webuntis) | thyed |It allows you to display your kids' canceled and irregular lessons for schools using [Untis](https://www.untis.at) software to organize school's timetables. |
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occasionally, its origin. |
 
-### Extended plugins for [MMM-GoogleAssistant](https://wiki.bugsounet.fr/en/MMM-GoogleAssistant) by [bugsounet](https://github.com/bugsounet)
-
-These plugins (EXT) have been defined to work only with MMM-GoogleAssistant
+### Extended plugins for MMM-GoogleAssistant
 
 |Plugin|Author|Description|
 |:-|:-:|:-|
