@@ -40,7 +40,7 @@ Surely this also help you get better recognition and feedback for your work.
 
 ## Module List
 
-The following modules are maintained by their respective authors.
+The following modules are maintained by their respective authors. If you have a GitHub account, don't forget to star ⭐ the modules you like! 
 
 [Here](https://kristjanesperanto.github.io/MagicMirror-3rd-Party-Modules/) you can find an unofficial list based on this official list, but supplemented with screenshots and a search function.
 
