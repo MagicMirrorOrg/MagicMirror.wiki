@@ -147,7 +147,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com). |
 |[MMM-FlagRise](https://github.com/ItsMeBrille/MMM-FlagRise) |[ItsMeBrille](https://github.com/ItsMeBrille) | A module to raise an image of a flag according to national flag rules. (Norwegian rules) Fetches sunrise and sunset times using [Steder-API](https://steder-api.no). |
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27 |Displays information from the [flatastic](https://www.flatastic-app.com) commune management app. |
-|[MMM-FranceInfo](https://github.com/bugsounet/MMM-FranceInfo) | bugsounet | [FR] Affiche les flux rss de `franceinfo:` sur MagicMirror² |
+|[MMM-FranceInfo](https://github.com/bugsounet/MMM-FranceInfo) | bugsounet | [FR] Affiche les flux rss de [franceinfo](https://www.francetvinfo.fr/) sur MagicMirror². |
 |[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror². Currently only in French. |
 |[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar. |
 |[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV) |Helpi90 |Module which will show CS:GO matches provided by HLTV. |
