@@ -960,7 +960,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-germanwordclock](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth |Displays a Word Clock written in German. |
 |[MMM-Globe](https://github.com/LukeSkywalker92/MMM-Globe) |LukeSkywalker92 |Displays live image of our planet. |
 |[MMM-GoogleDriveSlideShow](https://github.com/clegallic/MMM-GoogleDriveSlideShow) |clegallic |Slideshow of photos stored in Google Drive. |
-|[MMM-GooglePhotos](https://github.com/hermanho/MMM-GooglePhotos) |hermanho |Image gallery or wallpaper with your Google Photos account. |
+|[MMM-GooglePhotos](https://github.com/hermanho/MMM-GooglePhotos) |[hermanho](https://github.com/hermanho) |Image gallery or wallpaper with your Google Photos account. |
 |[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga |See what's playing in your Google Cast device. |
 |[MMM-HappyHours](https://github.com/aleckeller/MMM-HappyHours) |aleckeller |A module that finds and displays local happy hours. |
 |[MMM-History](https://github.com/cowboysdude/MMM-History) |Cowboysdude |Displays History that happened on today's date. |
@@ -1033,6 +1033,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SpotifyReleases](https://github.com/Ruud14/MMM-SpotifyReleases) |[Ruud14](https://github.com/Ruud14) | Displays the latest releases from your favorite spotify artists. |
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) |raywo |Display the song you are currently listening to on Spotify. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock) |eouia |O-clock inspired by PolarClock Screensaver. |
+|[MMM-OneDrive](https://github.com/hermanho/MMM-OneDrive) |[hermanho](https://github.com/hermanho) |Display your photos from Microsoft OneDrive. |
 |[MMM-OnlineImagesViewer](https://github.com/NicholasRasi/MMM-OnlineImagesViewer) | [NicholasRasi](https://github.com/NicholasRasi) |Displays images from online URLs, useful for showing images from webcams. |
 |[on-this-day](https://github.com/elliefairholm/on-this-day) |elliefairholm|Make mirrors great again (?): a daily historical fact. |
 |[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex|Shows stats for Overwatch players. |
