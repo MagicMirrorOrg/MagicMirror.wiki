@@ -317,7 +317,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TranslinkBrisbane](https://github.com/dekinet/MMM-TranslinkBrisbane) |dekinet |Simple display of train departure times for Brisbane (Australia). |
 |[MMM-MyTransitTime](https://github.com/SageBrushes/MMM-MyTransitTime) |SageBrushes |Display step by step directions to a location and provide an estimated time of arrival using Google Maps API. |
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App. |
-|[MMM-TransporteCABA](https://github.com/luccapolastri/MMM-TransporteCABA) |[luccapolastri](https://github.com/luccapolastri) / [satoshiW](https://github.com/satoshiw) |Module that displays real time information of the public transportation service in CABA, Buenos Aires, Argentina. |
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) |[robotfishe](https://github.com/robotfishe) |Pull charging and range data from your EV via Tronity Platform. |
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status) |[nigel-daniels](https://github.com/nigel-daniels) |Simple at-a-glance display of the London Underground system status. See [MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) for more modes (e.g., Elizabeth line, DLR, Buses, Tram, etc.). |
 |[MMM-TUZSAZaragoza](https://github.com/rafagale/MMM-TUZSAZaragoza) |[rafagale](https://github.com/rafagale) | Get estimations for bus stops in the city of Zaragoza (Spain). |
