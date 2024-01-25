@@ -609,6 +609,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GmailFeed](https://github.com/shaneapowell/MMM-GmailFeed) |shaneapowell|Show a list of unread gmails. |
 |[MMM-GoogleBirthdaysProvider](https://github.com/PalatinCoder/MMM-GoogleBirthdaysProvider) |PalatinCoder |Integrate your Google Contact's birthdays in the MagicMirror² calendar. |
 |[MMM-GoogleDocs-Notes](https://github.com/No3x/MMM-GoogleDocs-Notes) |[No3x](https://github.com/No3x) |Display notes from a Google Doc. |
+|[MMM-GoogleKeep](https://github.com/taxilof/MMM-GoogleKeep) |taxilof |Displays one list from Google Keep. |
 |[MMM-googlemaps](https://github.com/sp4ceman/MMM-googlemaps) |sp4ceman |Displays a google map of an origin and destination. |
 |[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a google shoppinglist items. |
 |[MMM-GoogleTasks](https://github.com/jayked/MMM-GoogleTasks) |jayked |Display Google Tasks. |
