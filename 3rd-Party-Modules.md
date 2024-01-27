@@ -1000,7 +1000,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero) |Lavve |Shows super heroes on your mirror. |
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions. |
 |[MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) |[AndreaGrandieri](https://github.com/AndreaGrandieri) |Write Markdown. Render it on the MagicMirror². |
-|[MMM-MTG](https://github.com/crisvdn/MMM-MTG.git) |[crisvdn](https://github.com/crisvdn) |Fetches a random MTG card on a configured interval and displays this. |
+|[MMM-MTG](https://github.com/crisvdn/MMM-MTG) |[crisvdn](https://github.com/crisvdn) |Fetches a random MTG card on a configured interval and displays this. |
 |[MMM-Mensamuc](https://github.com/wiesty/MMM-Mensamuc) |wiesty |Display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens. |
 |[MMM-Minigjenbruksstasjon](https://github.com/blixhavn/MMM-Minigjenbruksstasjon) |Blixhavn |Show opening hours for mobile recycling stations in Oslo, Norway. API free, so if it looks intresting, check to see if you can use it for your city too! |
 |[MMM-Mopidy-MPD](https://github.com/coderpussy/MMM-Mopidy-MPD) |c0d3rpu55y |Same like MMM-MPD but restyled and additional with volume level and played time. |
