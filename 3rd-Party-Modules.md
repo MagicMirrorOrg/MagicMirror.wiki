@@ -398,8 +398,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FHEM](https://github.com/BenRoe/MMM-FHEM) |BenRoe |Display Readings/Values from your FHEM device like temperature or humidity. |
 |[MMM-FloGraph](https://github.com/kagjerde/MMM-FloGraph) |KAG | Displays tide graph for Norway. |
 |[MMM-Flo](https://github.com/kagjerde/MMM-Flo) |KAG | Displays tide table for Norway. |
-|[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API. |
-|[MMM-forecast-io](https://github.com/idoodler/MMM-forecast-io) |idoodler |Fork of [MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) Display weather based on forecast API. Uses the `INDOOR_TEMPERATURE` notification to display the indoor temperature emitted by some modules. |
 |[MMM-GameOfLife](https://github.com/raywo/MMM-GameOfLife) |raywo |Displays a grid simulating the [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). |
 |[MMM-HDC1080](https://github.com/MichaelF1/MMM-HDC1080) |MichaelF1|Display the temperature and humidity of the I2C-based HDC1080-sensor. |
 |[MMM-IndoorTemp](https://github.com/sebastianhodapp/MMM-IndoorTemp) |sebastianhodapp |The module emits the notification "INDOOR_TEMPERATURE" to display the indoor temperature received via a subscribed MQTT topic in the default [Current Weather module](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/currentweather). |
@@ -1206,6 +1204,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-DropboxWallpaper](https://github.com/Mong-ni/MMM-DropboxWallpaper) |Mong-ni |Show photos from `Dropbox` as wallpaper. | Successor is MMM-DropboxPictures. |
 |[MMM-EARTH-Live](https://github.com/mykle1/MMM-EARTH-Live) |Mykle1 |Live video of the Earth from the International Space Station. | Abandoned. The URL to fetch the video doesn't work anymore. The author is inactive. |
 |[MMM-Facial-Recognition-OCV3](https://github.com/normyx/MMM-Facial-Recognition-OCV3) |normyx |Modified version of MMM-Facial-Recognition that works with OpenCV 3.3+, where training tools is merge in one project and code simplifications. | Abandoned. No reactions to issues since years. Seems not to work anymore. |
+|[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API (DarkSky). | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'. | Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-Glance](https://github.com/eouia/MMM-Glance) |[eouia](https://github.com/eouia)  |Show specific module(s) and hide others for a some time by notification or command. | Archived. Repo has been archived at 2020-06-10. |
 |[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location. | Abandoned. Repo has been archived at 2022-02-27. |
