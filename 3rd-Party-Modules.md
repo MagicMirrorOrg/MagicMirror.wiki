@@ -94,7 +94,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MM-Remote](https://github.com/Klettner/MM-Remote) |[Klettner](https://github.com/Klettner) |Android 📱 and Windows-desktop 💻 app to control your MagicMirror² remotely. (Shutdown, reboot, toggle monitor on/off, change brightness of monitor, custom-commands, etc.). |
 |[MMM-Scenes2](https://github.com/MMRIZE/MMM-Scenes2) |MMRIZE |Module to change screen scenes by time and order with ANIMATION EFFECT. Successor of MMM-Scenes since MM 2.25 (AnimateCSS is introduced). |
 |[MMM-SendNotificationButton](https://github.com/ralberth/MMM-SendNotificationButton) |ralberth |Web form to send arbitrary messages via `this.sendNotification()`. |
-|[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar; OttoJuba |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages. |
 |[MMM-SmartTouch](https://github.com/EbenKouao/MMM-SmartTouch) |[EbenKouao](https://github.com/EbenKouao) |This module allows you to transform your MagicMirror² into a touchscreen interactive experience. This includes hiding all modules (Standby Mode) and Side Menu Option to shutdown your mirror via MagicMirror² UI. |
 |[MMM-Tabulator](https://github.com/E3V3A/MMM-Tabulator) |[E:V:A](https://github.com/E3V3A) |A Demo module for using [Tabulator](https://tabulator.info) to directly parse JSON/XML into MM DHTML tables. |
 |[MMM-ViewNotifications](https://github.com/glitch452/MMM-ViewNotifications) |glitch452|Display a list of notifications that have been broadcast to all the modules. |
@@ -504,7 +503,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic games. |
 |[MMM-PGA](https://github.com/mumblebaj/MMM-PGA) |[mumblebaj](https://github.com/mcl8on) |Displays PGA tournaments scores. |
 |[MMM-SHL](https://github.com/bureus/MMM-SHL) |bureus |Display stands of Svenska Hockey Ligan (SHL). |
-|[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings. |
 |[MMM-SleeperNFL](https://github.com/jackmeyer/MMM-SleeperNFL) |jackmeyer |Displays your [Sleeper](https://sleeper.com) fantasy football matchup with live updating scores. |
 |[MMM-SoccerLiveScore](https://github.com/0m4r/MMM-SoccerLiveScore) |0m4r |Display live scores of your favorite soccer leagues/competitions. |
 |[MMM-soccer](https://github.com/fewieden/MMM-soccer) |fewieden |Display standings from European Soccer (Football) leagues (optional voice-control). |
@@ -749,7 +747,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text. |
 |[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link) |Roger Poore |Display a QR code with a link to a local module. |
-|[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) |Dustin Bryant |Displays a video stream of your Ring doorbell when someone rings your doorbell. |
 |[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) |idoodler| Control the built in LEDs of your Raspberry Pi. |
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed. |
 |[MMM-RTSPStream](https://github.com/shbatm/MMM-RTSPStream) |shbatm |Show RTSP video stream(s) from one or more security cameras. |
@@ -1220,10 +1217,13 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) |mboskamp |This module enables the user to pull updates for modules and/or MagicMirror² itself via Telegram commands. | Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. | Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |A module managing monitor with PIR motion sensor (automatic standby when presence isn't detected). | Abandoned. Repo has been archived at 2024-01-10. There seems to be [an active fork](https://github.com/hervidero/MMM-PIR-Sensor-Lite), but the clone command has not yet been adapted. |
+|[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) |Dustin Bryant |Displays a video stream of your Ring doorbell when someone rings your doorbell. | Abandoned. Repo has been archived at 2022-08-25. |
 |[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder| RKI-Covid19 data for German counties. | Obsolete, no new data. |
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway. | Abandoned. Repo has been archived at 2019-03-14. See [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead. |
 |[MMM-Scenes](https://github.com/MMRIZE/MMM-Scenes) |MMRIZE |Module to change screen scenes by time and order with ANIMATION EFFECT. |Deprecated. The successor is MMM-Scenes2. |
+|[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings. | Abandoned. Repo has been archived at 2020-05-09. |
 |[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes) |[vikramraja1995](https://github.com/vikramraja1995) | Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. | Abandoned. The API used no longer works, there is a new API but the developer no longer seems to be active. |
+|[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar; OttoJuba |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages. | Abandoned. Repo has been archived at 2022-05-22. |
 |[MMM-SORT](https://github.com/mykle1/MMM-SORT) |Mykle1 |Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides. | Abandoned. No reactions to issues since years. Missing instructions to install 'request'. |
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun. | Abandoned. No reactions to issues since years. Missing instructions to install 'request'. |
 |[MMM-WeatherOrNot](https://github.com/mykle1/MMM-WeatherOrNot) |Mykle1 |Squeeze or stretch it. Watch it respond by reformatting itself. Fully customizable. Also driven by Darksky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
