@@ -320,7 +320,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-UKNationalRail](https://github.com/mattdy/MMM-UKNationalRail) |mattdy |This module displays LIVE UK National Rail train arrivals & departures from a specified station. |
 |[MMM-Vasttrafik-PublicTransport](https://github.com/Xkhi/MMM-Vasttrafik-PublicTransport) |Xkhi |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. This version is updated to support multi-filtering and Vasttrafik's API version 4. |
 |[MMM-Vasttrafik-PublicTransport](https://github.com/bureus/MMM-Vasttrafik-PublicTransport) |bureus |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. Uses Vasttrafik's API version 2. |
-|[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia |Display Volvo car status and trip information by VolvoOnCall. |
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |[Klizzy](https://github.com/Klizzy) |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA). |
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live) |[nigel-daniels](https://github.com/nigel-daniels) |Updated: You can now monitor live arrival times at many CA, Bay Area transit stops. This covers BART, VTA, etc. |
 |[MMM-vvsDeparture](https://github.com/fhinder/MMM-vvsDeparture) |[Fabian Hinder](https://github.com/fhinder) |Display departures for public transport in Stuttgart (Covers VVS Area). |
@@ -788,7 +787,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system. |
 |[MMM-SolarEdge](https://github.com/st3v0rr/MMM-SolarEdge) |[st3v0rr](https://github.com/st3v0rr) |Display live data and statistics from your SolarEdge inverter system. PV and optional battery support. |
 |[MMM-SolarEdge](https://github.com/bertieuk/MMM-SolarEdge) |bertieuk |Display statistics from your SolarEdge PV inverter system. |
-|[MMM-SolarEdge](https://github.com/pizidavi/MMM-SolarEdge) |pizidavi |Displays, updated every minute, the energy produced, used and received/released to the grid by your SolarEdge System. |
 |[MMM-SolarEdgeLite](https://github.com/jeroenpeters1986/MMM-SolarEdgeLite) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display simple statistics from your SolarEdge (based on bertieuk). |
 |[MMM-Solarman](https://github.com/utzl/MMM-Solarman) |utzl |Display statistics from the Solarman API, e.g. from Bosswerk PV inverter. |
 |[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep |Uses SNMP to display bandwidth usage from a network device interface. |
@@ -805,12 +803,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Growatt-Stats](https://github.com/mumblebaj/MMM-Growatt-Stats) |[mumblebaj](https://github.com/mumblebaj) |Display status data from Growatt Inveter. Support multiple Growatt Inverter types. Made to work in conjunction with [MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt) or independently. |
 |[MMM-EskomSePush](https://github.com/mumblebaj/MMM-EskomSePush) |[mumblebaj](https://github.com/mumblebaj) |Display loadshedding schedule data for the South African users. |
 |[MMM-GasMonitor](https://github.com/mumblebaj/MMM-GasMonitor) |[mumblebaj](https://github.com/mumblebaj) |Monitor your gas tank level on your mirror. |
-|[MMM-Swipe](https://github.com/mochman/MMM-Swipe) |mochman |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press". |
+|[MMM-Swipe](https://github.com/Simon089/MMM-Swipe) |Simon089 |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press". |
 |[MMM-synology-ds](https://github.com/Thlb/MMM-synology-ds) |Thlb |Display Synology Download Station tasks. |
 |[MMM-SynologySurveillance](https://github.com/Tom-Hirschberger/MMM-SynologySurveillance) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display the video streams of cameras connected to your Synology Disc Stations and control their positions. |
-|[MMM-syslog](https://github.com/paviro/MMM-syslog) |paviro |API for sending notifications to your mirror. |
+|[MMM-syslog](https://github.com/marcinomen/MMM-syslog) |marcinomen |API for sending notifications to your mirror. |
 |[MMM-SystemMonitor](https://github.com/btastic/MMM-SystemMonitor) |[btastic](https://github.com/btastic) |Shows system stats similar to MMM-SystemStats. |
-|[MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats) |BenRoe |Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime. |
 |[MMM-SystemTemperature](https://github.com/MichMich/mmm-systemtemperature) |MichMich |Display your Raspberry Pi's processor temperature. |
 |[MMM-Tado](https://github.com/WouterEekhout/MMM-Tado) |[WouterEekhout](https://github.com/WouterEekhout) | Module for your Tado Smart Thermostat. |
 |[MMM-TelegramCommands](https://github.com/doctorfree/MMM-TelegramCommands) |[doctorfree](https://github.com/doctorfree) |Creates and manages Telegram commands to control a MagicMirror² via the MirrorCommandLine tools. MMM-TelegramCommands requires the installation and configuration of the [MMM-TelegramBot](https://github.com/bugsounet/MMM-TelegramBot) module and the [MirrorCommandLine](https://gitlab.com/doctorfree/MirrorCommandLine) suite of command line utilites for the MagicMirror². |
@@ -838,7 +835,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ValuesByNotification](https://github.com/Tom-Hirschberger/MMM-ValuesByNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display the values of messages of notifications. Titles, icons, reformatting and parsing are supported. |
 |[MMM-vCard2Calendar](https://github.com/n-gao/MMM-vCard2Calendar) |[n-gao](https://github.com/n-gao) |Enables you to display birthdays from a contacts via a vCard. |
 |[MMM-VietNamEventsCalendar](https://github.com/phungorquan/MMM-VietNamEventsCalendar) |[phungorquan](https://github.com/phungorquan) |Display your google calendar, VietNam or your country events and your personal events. |
-|[MMM-VUB-Resto](https://github.com/OscarVsp/MMM-VUB-Resto) |Oscar Vsp |Get the menu of day of the VUB restaurant (Vrije Universiteit Brussel). Based on MMM-json. |
 |[MMM-WatchDog](https://github.com/MichMich/MMM-WatchDog) |MichMich |Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure. |
 |[MMM-Wattvision](https://github.com/vincep5/MMM-Wattvision) |vincep5 |Displays energy consumption from Wattvision. |
 |[MMM-WestBerksBinDay](https://github.com/hdurdle/MMM-WestBerksBinDay) |hdurdle|Displays next refuse and recycling collections for West Berkshire (UK) houses based on Unique Property Reference Number. |
@@ -1226,6 +1222,9 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar; OttoJuba |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages. | Abandoned. Repo has been archived at 2022-05-22. |
 |[MMM-SORT](https://github.com/mykle1/MMM-SORT) |Mykle1 |Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides. | Abandoned. No reactions to issues since years. Missing instructions to install 'request'. |
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun. | Abandoned. No reactions to issues since years. Missing instructions to install 'request'. |
+|[MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats) |BenRoe |Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime. | Abandoned. Repo has been archived at 2022-09-05. |
+|[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia |Display Volvo car status and trip information by VolvoOnCall. | Abandoned. Repo has been archived at 2022-03-28. |
+|[MMM-VUB-Resto](https://github.com/OscarVsp/MMM-VUB-Resto) |Oscar Vsp |Get the menu of day of the VUB restaurant (Vrije Universiteit Brussel). Based on MMM-json. | Abandoned. Repo has been archived at 2023-09-20. |
 |[MMM-WeatherOrNot](https://github.com/mykle1/MMM-WeatherOrNot) |Mykle1 |Squeeze or stretch it. Watch it respond by reformatting itself. Fully customizable. Also driven by Darksky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[wuforecast](https://github.com/MattLugar/wuforecast) |MattLugar |Weather Underground Forecast Module Retrieves forecast from Weather Underground. Also adds a percentage probability of precipitation to forecast display. | Deprecated. Wunderground API isn't working anymore. |
 |[MMM-WunderGround](https://github.com/RedNax67/MMM-WunderGround) |RedNax67 |Display weather based on wunderground API. | Deprecated. Wunderground API isn't working anymore. Check out MMM-MyWeather which is a fork with another API. |
