@@ -111,7 +111,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio. |
 |[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections) |TemianMihai |Display details about a NFT collection. |
 |[MMM-bunq](https://github.com/choffmann/MMM-bunq) |[choffmann](https://github.com/choffmann) |Display your bunq account balance. |
-|[MMM-Coinbase](https://github.com/mlbonniec/MMM-Coinbase) |[mlbonniec](https://github.com/mlbonniec) |Display your Bitcoin Coinbase balance. |
 |[MMM-CoinMarketCap](https://github.com/glitch452/MMM-CoinMarketCap) |glitch452|Display cryptocurrency information from the Coin Market Cap website. Ticker Price, Logos, Sparkline Graphs, etc. |
 |[coinsquaremodule](https://github.com/marcomerens/coinsquaremodule) |marcomerens |Displays cryptocurreency values and trends in different currencies based of COINSQUARE. |
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time. |
@@ -1185,6 +1184,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |:-|:-:|:-|:-|
 |[MMM-BMW-CC](https://github.com/mykle1/MMM-BMW-CC) |Mykle1 |Weather designed for bottom bar position, now using the ClimaCell API. | Abandoned. The API endpoint changed. This module needs updated, but the author is inactive. |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100. | Abandoned. The API endpoint changed. There is a PR to fix that, but the author is inactive. |
+|[MMM-Coinbase](https://github.com/mlbonniec/MMM-Coinbase) |[mlbonniec](https://github.com/mlbonniec) |Display your Bitcoin Coinbase balance. | Abandoned. Repo has been archived at 2023-07-26. |
 |[MMM-Covid19-Vaccination](https://github.com/fhinder/MMM-Covid19-Vaccination) |fhinder |Keep track of the covid19 vaccination progress for Germany/German states. | Obsolete, no new data since 2022-04-27. |
 |[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |[blighter](https://github.com/blighter) | This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government. | Obsolete, no new data since 2022-05-20. |
 |[MMM-Earthquake](https://github.com/mykle1/MMM-Earthquake) |Mykle1 |The probability of an earthquake in your city. You'll be surprised! | Deprecated. API is disabled. |
