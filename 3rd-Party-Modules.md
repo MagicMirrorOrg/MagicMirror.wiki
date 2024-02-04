@@ -89,6 +89,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ProfileSwitcher](https://github.com/tosti007/MMM-ProfileSwitcher) |toasti007 |This Module adds the ability to have different layouts for different profiles. |
 |[MMM-ProfileControl](https://github.com/Tom-Hirschberger/MMM-ProfileControl) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Indicator module for MMM-ProfileSwitcher. |
 |[MMM-RaiderIO](https://github.com/jwcnewton/MMM-RaiderIO) |jwcnewton |Module that displays Raider IO score for multiple characters over any realms or regions. |
+|[MMM-RelativeTime-i18n](https://github.com/buxxi/MMM-RelativeTime-i18n) | buxxi | Module that makes it possible to customize all the relative times in the default module (and others) that depend on moment.js |
 |[MMM-Remote-Control-Repository](https://github.com/MMRIZE/MMM-Remote-Control-Repository) |MMRIZE |Plugin for `MMM-Remote-Control` to update installable modules automatically. |
 |[MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control) |Jopyth |Cleanly shutdown (or reboot) your mirror, edit which modules are shown on your mirror and turn your monitor off and on from a simple website, i.e. from your smartphone. |
 |[MM-Remote](https://github.com/Klettner/MM-Remote) |[Klettner](https://github.com/Klettner) |Android 📱 and Windows-desktop 💻 app to control your MagicMirror² remotely. (Shutdown, reboot, toggle monitor on/off, change brightness of monitor, custom-commands, etc.). |
