@@ -1065,7 +1065,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[WallberryTheme](https://github.com/delightedCrow/WallberryTheme) |delightedCrow|Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from unsplash.com. |
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets. |
 |[random_quotes](https://github.com/KirAsh4/random_quotes) |KirAsh4 |Display random quotes from brainyquote. |
-|[MMM-RandomQuotes](https://github.com/Jacopo1891/MMM-RandomQuotes) |[Jacopo1891](https://github.com/jacopo1891) |Display a random quote from various authorship using Paperquote's API. |
+|[MMM-RandomQuotes](https://github.com/Jacopo1891/MMM-RandomQuotes) |[Jacopo1891](https://github.com/jacopo1891) |Display a random quote from various authorship using Ninjas API. |
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed. |
 |[worldclock](https://github.com/ulrichwisser/worldclock) |ulrichwisser |Display local time of several locations. |
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
