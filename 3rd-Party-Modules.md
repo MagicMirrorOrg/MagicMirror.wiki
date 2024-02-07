@@ -864,7 +864,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[anniversarymodule](https://github.com/marcomerens/anniversarymodule) |marcomerens |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
 |[MMM-AoC](https://github.com/JonasTriki/MMM-AoC) | [JonasTriki](https://github.com/JonasTriki) |Displays a private leaderboard in Advent of Code. |
 |[MMM-ApexLegends](https://github.com/retroflex/MMM-ApexLegends) |retroflex|Shows stats (level, kills and global rank) for players of Apex Legends. |
-|[MMM-APOD](https://github.com/grenagit/MMM-APOD) |Grena |Display the last Astronomy Picture Of the Day (APOD). This is an evolution of MMM-nasaastropic : supports image and video and display title, description and copyright. |
+|[MMM-APOD](https://github.com/grenagit/MMM-APOD) |Grena |Display the last Astronomy Picture Of the Day (APOD). This is an evolution of MMM-nasaastropic. Supports image and video and display title, description and copyright. |
 |[MMM-Astrology](https://github.com/cowboysdude/MMM-Astrology) |Cowboysdude |Displays daily, weekly or monthly horoscopes for MM2. |
 |[MMM-AvfallshentingOslo](https://github.com/blixhavn/MMM-AvfallshentingOslo) |Blixhavn |A module to show the next waste pickup dates for any address in Oslo, Norway. |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
@@ -981,7 +981,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyVideoPlayer](https://github.com/justjim1220/MMM-MyVideoPlayer) |justjim1220|A video player with buttons to select a video to play. |
 |[MMM-NameDay](https://github.com/RichieCZ/MMM-NameDay) |RichieCZ |Nameday module (multiple countries). |
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag) |[Menturan](https://github.com/Menturan) |Displays Swedish name of the day. |
-|[MMM-nasaastropic](https://github.com/nebulx29/MMM-nasaastropic) |nebulx29 |Display NASA's astronomy picture of the day. |
 |[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar) |Mykle1|Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages. |
 |[MMM-next-episode](https://github.com/PierreGode/MMM-next-episode) |[Pierre Gode](https://github.com/PierreGode) |Display your upcomming show's and movies from your next-episode account. |
 |[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix| Simple virtual Nixie Clock. |
@@ -1201,6 +1200,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[mm-music-player](https://github.com/masters1222/mm-music-player) |masters1222 |Simple player to play your music. | Abandoned. No reactions to issues since years. No installation instructions. It no longer seems to work. |
 |[MMM-nagios](https://github.com/qistoph/MMM-nagios) |qistoph |A MagicMirror² Module for Nagios. | Abandoned. Repo has been archived at 2023-03-09. |
 |[MMM-NASA](https://github.com/mykle1/MMM-NASA) |Mykle1 |Stunning imagery and information about your universe. Choose from a host of categories. Looks amazing on your mirror! | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
+|[MMM-nasaastropic](https://github.com/nebulx29/MMM-nasaastropic) |nebulx29 |Display NASA's astronomy picture of the day. |Abandoned. No reactions to issues and PRs since years. Uses deprecated package 'request'. Use MMM-APOD instead. |
 |[MMM-NEO](https://github.com/mykle1/MMM-NEO) |Mykle1 |Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid! | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Different providers for users to choose from. Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set. | Abandoned. No reactions to issues and PRs since years. |
 |[MMM-NowPlayingOnAIMP](https://github.com/jesmak/MMM-NowPlayingOnAIMP) |[jesmak](https://github.com/jesmak) |Display the song you are currently listening to on AIMP. | Abandoned. Repo has been archived at 2024-01-22. |
