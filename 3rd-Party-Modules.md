@@ -413,7 +413,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data. |
 |[MMM-OneCallWeather](https://github.com/KristjanESPERANTO/MMM-OneCallWeather) |KristjanESPERANTO |Display current and forecast weather based on the Openweathermap OneCall API data with alternative formatting. |
 |[MMM-OpenmapWeather](https://github.com/sathyarajv/MMM-OpenmapWeather) |SathyarajV |Display current weather as image based on the Openmap Weather API data with different formatting. |
-|[MMM-OpenWeatherForecast](https://github.com/jclarke0000/MMM-OpenWeatherForecast) |jclarke0000 |Displays current, hourly and daily forecast information using data from the OpenWeather One Call API. Currently only works with API version 2.5! |
 |[MMM-OpenWeatherMapForecast](https://github.com/MarcLandis/MMM-OpenWeatherMapForecast) |MarcLandis |A weather module that displays current, hourly and daily forecast information using data from the OpenWeatherMap One Call API. This is based on the MMM-DarkSkyForecast module by jclarke0000. |
 |[MMM-PirateSkyForecast](https://github.com/dankerthrone/MMM-PirateSkyForecast) |dankerthrone |A weather module that displays current, hourly and daily forecast information using data from the pirateweather API. |
 |[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode. |
@@ -1210,6 +1209,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-NJTransit](https://github.com/dimitrystd/MMM-NJTransit) |Dmitry Studynskyi |Real-time bus tracking for NJ Transit. | Deprecated. Old API doesn't work anymore. There is a new API, but it's not clear if keys are available. 2023-12-01. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock) |eouia |O-clock inspired by PolarClock Screensaver. | Abandoned. Repo has been archived at 2020-06-10. |
 |[MagicMirror-Olympia-Module](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |Display the medals for the summer olympics 2016. | Outdated: Only works for Rio 2016 Summer Olympics. |
+|[MMM-OpenWeatherForecast](https://github.com/jclarke0000/MMM-OpenWeatherForecast) |jclarke0000 |Displays current, hourly and daily forecast information using data from the OpenWeather One Call API. | Abandoned. No reactions to issues since years. Only works with API version 2.5! |
 |[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) |mboskamp |This module enables the user to pull updates for modules and/or MagicMirror² itself via Telegram commands. | Abandoned. Repo has been archived at 2022-08-26. |
