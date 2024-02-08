@@ -286,7 +286,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SNCF](https://github.com/jvanoost/MMM-SNCF) |jvanoost |Display upcoming trains between 2 SNCF stations (France). |
 |[MMM-socialbicycles](https://github.com/0lek/MMM-socialbicycles) |0lek |Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland. |
 |[MMM-Star-Metro](https://github.com/alexandreLavenant/MMM-Star-Metro) |alexandreLavenant |Display upcoming metros in Rennes (France). |
-|[MMM-stib](https://github.com/danito/MMM-stib) |danito |Display the next transports for any given STIB (Brussel/Belgium) station. |
 |[MMM-stib2](https://github.com/bendardenne/MMM-stib2) |bendardenne |STIB waiting times. Re-write of danito's MMM-stib, using the official STIB API and no XML parsing. |
 |[MMM-SwissCommute](https://github.com/nixnuex/MMM-SwissCommute) |nixnuex |Display the next departures for your favorite (train) connection in Switzerland (SBB). |
 |[MMM-SwissStationboard](https://github.com/vanhoekd/MMM-SwissStationboard) |vanhoekd |Display the next departures in every direction for your favorite trainstation in Switzerland with delay information. |
@@ -1223,6 +1222,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes) |[vikramraja1995](https://github.com/vikramraja1995) | Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. | Abandoned. The API used no longer works, there is a new API but the developer no longer seems to be active. |
 |[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar; OttoJuba |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages. | Abandoned. Repo has been archived at 2022-05-22. |
 |[MMM-SORT](https://github.com/mykle1/MMM-SORT) |Mykle1 |Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
+|[MMM-stib](https://github.com/danito/MMM-stib) |danito |Display the next transports for any given STIB (Brussel/Belgium) station. | Deprecated. API no longer works. Depends on deprecated module. Not recommended installation instaructions (globally). Use module **MMM-stib2** instead. |
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-SystemStats](https://github.com/BenRoe/MMM-SystemStats) |BenRoe |Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime. | Abandoned. Repo has been archived at 2022-09-05. |
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia |Display Volvo car status and trip information by VolvoOnCall. | Abandoned. Repo has been archived at 2022-03-28. |
