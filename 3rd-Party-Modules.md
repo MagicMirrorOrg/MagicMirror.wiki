@@ -298,6 +298,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate) |denverquane |Display live Tesla status using the Teslamate self-hosted monitoring system and MQTT Broker. |
 |[MMM-TeslaStatus](https://github.com/aduyng/MMM-TeslaStatus) |aduyng |Display my tesla status using data from firebase realtime database. |
 |[MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) |[emanuele-albini](https://www.emanuelealbini.com) |Status board for TFL (Transport For London) lines including London Tube, Elizabeth line, Tram, DLR, Bus, River Coach. |
+|[MMM-ThemeParkWaitTimes](https://github.com/vita10gy/MMM-ThemeParkWaitTimes) |[vita10gy](https://github.com/vita10gy) | Display wait times and upcoming park hours from theme parks including Disney Parks, Universal Studios, SeaWorld, Six Flags, and dozens more. |
 |[MMM-TMB](https://github.com/jaumebosch/MMM-TMB) |[jaumebosch](https://github.com/jaumebosch) |Display Barcelona's TMB bus times by line and stop. |
 |[mm-tkl-timetable](https://github.com/JurnetFIN/mm-tkl-timetable) |JurnetFIN |Display departures for public transport in Tampere region - Finland. |
 |[MMM-TomTomCalculateRouteTraffic](https://github.com/teemoo7/MMM-TomTomCalculateRouteTraffic) |[teemoo7](https://github.com/teemoo7) |Calculate routes with TomTom API (free), and display travel time with traffic delays. |
