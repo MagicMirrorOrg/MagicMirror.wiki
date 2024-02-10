@@ -707,7 +707,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-octoprint](https://github.com/btastic/MMM-octoprint) |[btastic](https://github.com/btastic) |Octoprint API integration. |
 |[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) |[Legion2](https://github.com/Legion2) |Displays the network connection availability of the browser. |
 |[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries/packages by forwarding from any email address. |
-|[MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify) |[Fabrizz](https://github.com/Fabrizz) |Highly customizable module that displays what you are listening to in Spotify. Compatible with MMM-LiveLyrics and DynamicTheming. |
+|[MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify) |[Fabrizz](https://github.com/Fabrizz) |Highly customizable module that displays what you are listening to in Spotify. Works with [MMM-LiveLyrics](https://github.com/Fabrizz/MMM-LiveLyrics) and allows theming other modules!. |
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server. |
 |[MMM-OpenHAB-Items](https://github.com/hggh/MMM-OpenHAB-Items) |hggh |Show OpenHAB Items (label, values) in a list. Also supports touchscreen to toggle Switches or use RollerShutter items. |
 |[MMM-openhabQuickWatch](https://github.com/steve415/MMM-openhabQuickWatch) |steve415 |Display item states from openhab. |
@@ -959,6 +959,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LocalEvents](https://github.com/dwoolridge/MMM-LocalEvents) |dwoolridge |Upcoming events in your city from G**gle. Could be an update to the "Eventful API". Modular so additional event providers can be added. |
 |[MMM-lichess-daily](https://github.com/tonymorris/MMM-lichess-daily) |tonymorris |The lichess.org daily puzzle. |
 |[MMM-LunarDate](https://github.com/MMRIZE/MMM-LunarDate) |MMRIZE |Displays the lunar date of today (Chinese Zodiac). |
+|[MMM-LiveLyrics](https://github.com/Fabrizz/MMM-LiveLyrics) |[Fabrizz](https://github.com/Fabrizz) |Show the lyrics of your current Spotify track. Connects to [MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify), customizable everything! |
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero) |Lavve |Shows super heroes on your mirror. |
 |[MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) |[AndreaGrandieri](https://github.com/AndreaGrandieri) |Write Markdown. Render it on the MagicMirror². |
 |[MMM-MTG](https://github.com/crisvdn/MMM-MTG) |[crisvdn](https://github.com/crisvdn) |Fetches a random MTG card on a configured interval and displays this. |
