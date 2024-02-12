@@ -658,6 +658,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo) |thobach |Displays your Microsoft To Do tasks on your mirror. |
 |[MMM-MieleAtHome](https://github.com/SAR71/MMM-MieleAtHome) |ViDiBi |Displays the status of you Miele@Home Devices. |
 |[MMM-MinecraftServer](https://github.com/ItsMeBrille/MMm-MinecraftServer) |[ItsMeBrille](https://github.com/ItsMeBrille) |Display Minecraft server status and shows list of active players. |
+|[MMM-ModInstall](https://gitlab.com/khassel/MMM-ModInstall) |[karsten13](https://gitlab.com/karsten13) |Simplifies module installation in MagicMirror. |
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar) |[Snille](https://github.com/Snille) |Add touch buttons for showing/hiding other modules. |
 |[MMM-ModuleHandler](https://github.com/ahmedwab/MMM-ModuleHandler) |[ahmedwab](https://github.com/ahmedwab) |An application that adds and removes any desired modules found on this website. |
 |[MMM-MonthlyCalendar](https://github.com/kolbyjack/MMM-MonthlyCalendar) |kolbyjack |Display your calendar events in a monthly calendar view. |
@@ -771,6 +772,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Serial-Notifications](https://github.com/Tom-Hirschberger/MMM-Serial-Notifications) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |A module to send notifications based on messages received via one/multiple serial devices. |
 |[MMM-ServiceViewer](https://github.com/cybex-dev/MMM-ServiceViewer) | [cybex-dev](https://github.com/cybex-dev) |Displays all Bonjour/Avahi services on your local network in a readable format, also allowing some interaction with the services, works well with [XMMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN). |
 |[MMM-ShairportMetadata](https://github.com/surekap/MMM-ShairportMetadata) |surekap |Integrate Apple AirTunes/Airplay metadata coming via shairport-sync into the MagicMirror². Does not work with video or mirroring. |
+|[MMM-Shell-Output](https://gitlab.com/khassel/MMM-Shell-Output) |[karsten13](https://gitlab.com/karsten13) |Shows output of commands executed on the host. |
 |[MMM-ShellyEMMeter](https://github.com/mgarrix/MMM-ShellyEMMeter) |[mgarrix](https://github.com/mgarrix) |Display data from Shelly EM sensor. |
 |[MMM-ShellyPlus-HT](https://github.com/IoT-Coder/MMM-ShellyPlus-HT) |[IoT-Coder](https://github.com/IoT-Coder) |Display data from Shelly+ HT sensor. Forked from Shelly-HT for Gen2 device Shelly Plus HT. |
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status. |
@@ -934,6 +936,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Insults](https://github.com/mykle1/MMM-Insults) |Mykle1 |Alternative to the compliments module. |
 |[MMM-IronManGIF](https://github.com/2hdlockness/MMM-IronManGIF) |[2hdlockness](https://github.com/2hdlockness) |Nice gifs on the theme of "IronMan". |
 |[MMM-ISS-Live](https://github.com/KristjanESPERANTO/MMM-ISS-Live) |KristjanESPERANTO |Displays live video from the International Space Station. |
+|[MMM-ISS-Map](https://gitlab.com/khassel/MMM-ISS-Map) |[karsten13](https://gitlab.com/karsten13) |Displays current position of the International Space Station on a map. |
 |[MMM-ISS](https://github.com/daterrell/MMM-ISS) |daterrell |Display International Space Station fly-overs in your area. |
 |[MMM-SpaceX](https://github.com/koxm/MMM-SpaceX) |koxm |Show the previous and upcoming launches of SpaceX rockets. |
 |[MMM-SpaceLaunchNow](https://github.com/koxm/MMM-SpaceLaunchNow) |koxm |Show the previous and upcoming launches of any rocket, bases on SpaceLaunchNow API. |
