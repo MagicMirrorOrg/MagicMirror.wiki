@@ -637,6 +637,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ip](https://github.com/fewieden/MMM-ip) |fewieden |Display IPv4/IPv6 Network Address. |
 |[MMM-IPCam](https://github.com/RedNax67/MMM-IPCam) |RedNax67 |Display ipcam feed. |
 |[MMM-ISY](https://github.com/shbatm/MMM-ISY) |shbatm |Display status of lights and variables on a floor plan connected to an ISY-994i Device. |
+|[MMM-IT8951](https://github.com/seb-ma/MMM-IT8951) |seb-ma |This module communicates with a IT8951 card to display MagicMirror² on a e-ink screen using IT8951 drivers. |
 |[MMM-json](https://github.com/DanielHabenicht/MMM-json) |danielhabenicht|Display data from any JSON source. |
 |[MMM-JsonValue](https://github.com/c-klinger/MMM-JsonValue) |c-klinger|Display data from any Web/REST API that return JSON. |
 |[MMM-JSONStatusChecker](https://github.com/shbatm/MMM-JSONStatusChecker) |shbatm |Display a True/False status from any JSON source (e.g. VPN Connected/Disconnected). |
