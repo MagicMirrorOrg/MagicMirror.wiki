@@ -481,6 +481,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title|Author|Description|
 |:-|:-:|:-|
+|[MMM-Rugby](https://github.com/mumblebaj/MMM-Rugby) |mumblebaj| Module to display Rugby World Rankings and Upcoming Matches and results |
 |[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings) |retroflex|Shows the current standings of Allsvenskan (the top Swedish football league). |
 |[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |Display the current biathlon results (World Cup and IBU Cup). |
 |[MMM-CHAMPIONSQUEUE-LEADERBOARD](https://github.com/xadamxk/MMM-CHAMPIONSQUEUE-LEADERBOARD) |[xadamxk](https://github.com/xadamxk) |Displays LOL Champions Queue standings. |
