@@ -1074,6 +1074,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge|Instead of default compliments with classical poems, just supports Chinese.随机产生一句古诗词。. |
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
+|[MMM-SimpleBackgroundSlideshow](https://github.com/muhammedsaidckr/MMM-SimpleBackgroundSlideshow) |[muhammedsaidckr](https://github.com/muhammedsaidckr) |is a module for MagicMirror² that allows you to display a simple, customizable background slideshow on your MagicMirror². |
 
 ### Health
 
