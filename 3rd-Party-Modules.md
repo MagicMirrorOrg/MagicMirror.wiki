@@ -50,6 +50,7 @@ The following modules are maintained by their respective authors. If you have a 
 |:-|:-:|:-|
 |[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template) |roramirez |Module to help developers to start building their own modules for the MagicMirror². |
 |[mmpm](https://github.com/Bee-Mar/mmpm) |[Bee-Mar](https://github.com/Bee-Mar) |An unofficial MagicMirror² 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror² modules. |
+|[MMM-AlertExt](https://github.com/MMRIZE/MMM-AlertExt) |MMRIZE| Alternative programmable alert/notification presenter |
 |[MMM-AutoDimmer](https://github.com/Fifteen15Studios/MMM-AutoDimmer) |[Fifteen15Studios](https://github.com/Fifteen15Studios) |Set 1 or more schedules to dim and brighten your screen at specific times. |
 |[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) |[werthdavid](https://github.com/werthdavid) |A module that flickers the whole screen to prevent a burn-in effect on your display. |
 |[MMM-Button](https://github.com/ptrbld/MMM-Button) |[PtrBld](https://github.com/ptrbld) |Use a button to hide or show different modules via a broadcast message. |
