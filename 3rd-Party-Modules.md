@@ -975,6 +975,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Mopidy-MPD](https://github.com/coderpussy/MMM-Mopidy-MPD) |c0d3rpu55y |Uses MPD to show the state and playlist of your music player. Fork of MMM-MPD but restyled and additional with volume level and played time. |
 |[MMM-MP3Player](https://github.com/asimhsidd/MMM-MP3Player) |Asimsidd |Play music from USB pen drive as soon as it is inserted. |
 |[MMM-MP3Player](https://github.com/x3mEr/MMM-MP3Player) |x3mEr |Play music from folder. It's a remade asimhsidd's MMM-MP3Player module. |
+|[MMM-MealieMenu](https://github.com/zanix/MMM-MealieMenu) |[zanix](https://github.com/zanix) |Displays a weekly meal menu from the [Mealie](https://mealie.io) recipe management app. |
 |[MMM-Meniny](https://github.com/andersarstrand/MMM-Meniny) |andersarstrand |Display Swedish name of day. |
 |[MMM-MinecraftStatus](https://github.com/ralberth/MMM-MinecraftStatus) |ralberth |Player status of Minecraft server. |
 |[MMM-MotionControl](https://github.com/nischi/MMM-MotionControl) |Nischi |Control HDMI TV if some movement are detected from 3rd Party modules. |
