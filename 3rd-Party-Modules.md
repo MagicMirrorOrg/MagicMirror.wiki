@@ -479,7 +479,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title|Author|Description|
 |:-|:-:|:-|
-|[MMM-Rugby](https://github.com/mumblebaj/MMM-Rugby) |mumblebaj| Module to display Rugby World Rankings and Upcoming Matches and results. |
+|[MMM-Rugby](https://github.com/mumblebaj/MMM-Rugby) |mumblebaj| Display Rugby World Rankings and Upcoming Matches and results. |
 |[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings) |retroflex|Shows the current standings of Allsvenskan (the top Swedish football league). |
 |[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |Display the current biathlon results (World Cup and IBU Cup). |
 |[MMM-CHAMPIONSQUEUE-LEADERBOARD](https://github.com/xadamxk/MMM-CHAMPIONSQUEUE-LEADERBOARD) |[xadamxk](https://github.com/xadamxk) |Displays LOL Champions Queue standings. |
@@ -869,9 +869,10 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-APOD](https://github.com/grenagit/MMM-APOD) |Grena |Display the last Astronomy Picture Of the Day (APOD). This is an evolution of MMM-nasaastropic. Supports image and video and display title, description and copyright. |
 |[MMM-Astrology](https://github.com/cowboysdude/MMM-Astrology) |Cowboysdude |Displays daily, weekly or monthly horoscopes for MM2. |
 |[MMM-AvfallshentingOslo](https://github.com/blixhavn/MMM-AvfallshentingOslo) |Blixhavn |A module to show the next waste pickup dates for any address in Oslo, Norway. |
+|[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
+|[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
 |[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Module that shows french jokes from the BlaguesAPI <https://www.blagues-api.fr>. |
-|[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex|Shows stats (level, trophies and victories) for players of mobile game Brawl Stars. |
 |[MMM-Brewdog](https://github.com/jsteel715/MMM-Brewdog) |jsteel715 |Displays information about beers available from Brewdog. |
 |[MMM-Bob-Ross](https://github.com/Veldrovive/MMM-Bob-Ross) |Veldrovive |Spice up your life with a happy little painting and video of the man himself. |
@@ -923,6 +924,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Fortnite](https://github.com/retroflex/MMM-Fortnite) |retroflex|Shows Fortnite players' stats (score, matches played and kills). |
 |[MMM-Fortune](https://github.com/mykle1/MMM-Fortune) |Mykle1 |A fortune cookie for your MagicMirror². |
 |[MMM-FSAPI](https://github.com/MarcLandis/MMM-FSAPI) |MarcLandis |Show what is playing on your Frontier Silicon powered radio. |
+|[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
 |[MMM-germanwordclock](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth |Displays a Word Clock written in German. |
 |[MMM-Globe](https://github.com/Eunanibus/MMM-Globe) |Eunanibus |Displays a rotating globe constructed of Hexadecimal shapes specifically formatted to look great on a MagicMirror. |
 |[MMM-Globe](https://github.com/LukeSkywalker92/MMM-Globe) |LukeSkywalker92 |Displays live image of our planet. |
@@ -945,8 +947,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ITCH-IO](https://github.com/Xanthus1/MMM-ITCH-IO) |[Xanthus1](https://github.com/Xanthus1) |Displays recently featured and highly rated free games from <https://itch.io>. |
 |[MMM-ImageFileWatcher](https://github.com/basknol/MMM-ImageFileWatcher) |basknol |Displays an image for a period of time when added/uploaded to a directory. |
 |[MMM-ImageSlideshow](https://github.com/AdamMoses-GitHub/MMM-ImageSlideshow) |AdamMoses-GitHub |Displays images one-at-a-time from local folders. |
-|[MMM-WebHookAlerts](https://github.com/PjTewkesbury/MMM-WebHookAlerts) |PJTewkesbury-GitHub |Displays HTTP POST webhook notifications on screen and supports templates for alert message formatting. |
-|[MMM-PlexSlideshow](https://github.com/PjTewkesbury/MMM-PlexSlideshow) |PJTewkesbury-GitHub |Displays images in the background one at a time, pulling the images from a PLEX Media Server. |
 |[MMM-ImagesPhotos](https://github.com/roramirez/MMM-ImagesPhotos) |roramirez |Show images and photos. |
 |[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.me. |
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020) |[AlexanderSalter](https://github.com/AlexanderSalter) |Display your Instagram photos and comments. It makes use of the new Facebook Instagram Graph API. |
@@ -980,6 +980,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MovieListings](https://github.com/Tueti/MMM-MovieListings) |Tueti|Displays the currently airing top movies in theaters around you. |
 |[MMM-MplayerRadio](https://github.com/Tom-Hirschberger/MMM-MplayerRadio) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Play m3u radio streams. Controllable by touch and notification. |
 |[MMM-MPRIS2-WebSocket](https://github.com/buxxi/MMM-MPRIS2-WebSocket) |buxxi |Displays current playing media on a remote machine with a MPRIS2 capable player. |
+|[MMM-mumble](https://github.com/ThePirateWhoSmellsOfSunflowers/MMM-mumble) |TPWSOS |Display users currently connected on the mumble server (murmur). |
 |[MMM-MusicButler](https://github.com/jrettsch/MMM-MusicButler) |jrettsch |Displays new music releases from tracked artists on musicbutler.io. |
 |[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft) |[framboise-pi](https://github.com/framboise-pi) |Displays Minecraft server(s) informations. |
 |[MMM-MyTraktSeries](https://github.com/TheVieiraAkA/MMM-MyTraktSeries) |TheVieiraAkA |Display your show's watch progress in a private list in your [trakt.tv](https://trakt.tv) account. |
@@ -991,7 +992,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix| Simple virtual Nixie Clock. |
 |[MMM-nixie-clock](https://github.com/Isaac-the-Man/MMM-nixie-clock) |[Isaac-the-Man](https://github.com/Isaac-the-Man) |Retro nixie clock display. |
 |[MMM-OddEven](https://github.com/daterrell/MMM-OddEven) |daterrell |Shows something on odd, even, or both, days. |
-|[MMM-SpotifyReleases](https://github.com/Ruud14/MMM-SpotifyReleases) |[Ruud14](https://github.com/Ruud14) | Displays the latest releases from your favorite spotify artists. |
 |[MMM-OneDrive](https://github.com/hermanho/MMM-OneDrive) |[hermanho](https://github.com/hermanho) |Display your photos from Microsoft OneDrive. |
 |[MMM-OnlineImagesViewer](https://github.com/NicholasRasi/MMM-OnlineImagesViewer) | [NicholasRasi](https://github.com/NicholasRasi) |Displays images from online URLs, useful for showing images from webcams. |
 |[on-this-day](https://github.com/elliefairholm/on-this-day) |elliefairholm|Make mirrors great again (?): a daily historical fact. |
@@ -1003,6 +1003,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-piwigo-photo-wheel](https://github.com/nsieg/MMM-piwigo-photo-wheel) |[nsieg](https://github.com/nsieg) |Display photos downloaded from a [Piwigo](https://piwigo.org) photo library instance. |
 |[MMM-PlexNowPlaying](https://github.com/glitch452/MMM-PlexNowPlaying) |glitch452 |Displays the list of playback sessions for a Plex Media Server. |
 |[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish Word of the Day with examples and the English translations. |
+|[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets. |
+|[MMM-PlexSlideshow](https://github.com/PjTewkesbury/MMM-PlexSlideshow) |PJTewkesbury-GitHub |Displays images in the background one at a time, pulling the images from a PLEX Media Server. |
 |[MMM-Podcast2](https://github.com/Ax-LED/MMM-Podcast2) |Ax-LED |This module can stream the video of 100 Sekunden Tagesschau by using omxplayer. It can be controlled by MM notification system. |
 |[MMM-Podcast](https://github.com/ptrbld/MMM-Podcast) |PtrBld |This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module). |
 |[MMM-PoemOfTheDay](https://github.com/Steven-Gassert/MMM-PoemOfTheDay) |Steven Gassert|Display a poem of the day, in the language(s) of your choice. |
@@ -1010,6 +1012,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PokemonGOEvents](https://github.com/bigfoott/MMM-PokemonGOEvents) |[bigfoott](https://github.com/bigfoott) |Displays current or upcoming Pokemon GO Events. Event data is scraped from [LeekDuck](https://www.leekduck.com/events). |
 |[MMM-profile](https://github.com/kurtern84/MMM-profile) |[Kurtern84](https://github.com/kurtern84) |A simple module to show a profilpicture with your name and wheater report for your MagicMirrorDisplays Swedish name of the day. |
 |[MMM-Pure-Snow](https://github.com/ptornhult/MMM-Pure-Snow) |ptornhult |Another snow plugin to improve your winter experience. |
+|[MMM-quote-of-the-day](https://github.com/Sispheor/MMM-quote-of-the-day) | Sispheor|Show a random quote from an online collection of quotations by authors, celebrities, and newsmakers. Multi language supported. |
+|[MMM-Quotable](https://github.com/dfanica/MMM-Quotable) | dfanica|Display random quotes using the [Quotable API](https://github.com/lukePeavey/quotable). Filters quotes by max length and tags. |
+|[MagicMirror-QuoteCatalog](https://github.com/salpar/MagicMirror-QuoteCatalog) |salpar |Displays a random quote from various movies, books, and people. |
 |[MMM-RandomPhoto](https://github.com/skuethe/MMM-RandomPhoto) |skuethe |Load a random photo from picsum. Originally by diego-vieira, now with support for local paths and NextCloud shares. |
 |[MMM-RandomYouTubePlayer](https://github.com/justjim1220/MMM-RandomYouTubePlayer) |justjim1220 |Load a playlist into a YouTube player, AND shuffle the videos in the playlist. |
 |[MMM-rbtv-sendeplan](https://github.com/juliankern/MMM-rbtv-sendeplan) | [juliankern](https://github.com/juliankern) |Displays the live timetable of the German pop culture TV/Streaming channel RocketBeansTV. |
@@ -1030,10 +1035,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Snow](https://github.com/MichMich/MMM-Snow) |MichMich |More realistic snow plugin to improve your winter experience. |
 |[MMM-SolarPicture](https://github.com/grenagit/MMM-SolarPicture) |Grena |Display the last Solar Dynamics Observatory (SDO) picture. |
 |[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules. |
-|[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information. |
 |[MMM-Spotify](https://github.com/skuethe/MMM-Spotify) |skuethe |Spotify Controller - with device and account switch buttons, easy volume change via touch and much more. |
+|[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information. |
 |[MMM-SpotifyHelper](https://github.com/victor-paumier/MMM-SpotifyHelper) |victor-paumier |Add events to MMM-Spotify to manage volume and playlists. |
 |[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime) | buxxi |Displays time spent on games on Steam for a specific user. |
+|[MMM-SpotifyReleases](https://github.com/Ruud14/MMM-SpotifyReleases) |[Ruud14](https://github.com/Ruud14) | Displays the latest releases from your favorite spotify artists. |
 |[MMM-stoic-quotes](https://github.com/pal-thomassen/MMM-stoic-quotes) | pal-thomassen | Display a stoic quote at a given interval or time of day. |
 |[MMM-TautulliActivity](https://github.com/derekn/MMM-TautulliActivity) |derekn |Displays the currently playing Plex stream activity from [Tautulli](https://tautulli.com). |
 |[MMM-text-clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text. |
@@ -1046,36 +1052,30 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TwitchAlert](https://github.com/WilliamFitzjohn/MMM-TwitchAlert) |[WilliamFitzjohn](https://github.com/WilliamFitzjohn) |Get notified when your favourite Twitch streamers go live. |
 |[MMM-TwitterTrendsByPlace](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace) |AdamMoses-GitHub |Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic. |
 |[MMM-social-counter](https://github.com/ngnijland/MMM-social-counter) |[ngnijland](https://github.com/ngnijland) |Displays the follower count of a Twitter user of choice. |
+|[PlutoTime](https://github.com/croxis/PlutoTime) |croxis |Display the next time on a clear morning or evening that you can go outside and experience the brightness of high noon on Pluto. |
+|[random_quotes](https://github.com/KirAsh4/random_quotes) |KirAsh4 |Display random quotes from brainyquote. |
+|[MMM-RandomQuotes](https://github.com/Jacopo1891/MMM-RandomQuotes) |[Jacopo1891](https://github.com/jacopo1891) |Display a random quote from various authorship using Ninjas API. |
+|[MMM-SimpleBackgroundSlideshow](https://github.com/muhammedsaidckr/MMM-SimpleBackgroundSlideshow) |[muhammedsaidckr](https://github.com/muhammedsaidckr) |Display a simple, customizable background slideshow. |
+|[MMM-teamspeak3](https://github.com/Thlb/MMM-teamspeak3) |Thlb |Display client list of a Teamspeak3 server. |
+|[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed. |
 |[MMM-Udvaronc](https://github.com/balassy/MMM-Udvaronc) |[balassy](https://github.com/balassy) |Displays Hungarian compliments from [Uvaronc](https://udvaronc.hu). |
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash) |Parnic|Display a random image from Unsplash categories. |
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |A module for playing video from any device on the same network. |
 |[MMM-Videoplayer](https://github.com/Snille/MMM-Videoplayer) |[Snille](https://github.com/Snille) |Play a video file (from local folder or internet) in any region. The module will pause the video when hidden and resume when shown. You can also pause and play by using notifications. |
 |[MMM-VocabularyTrainer](https://github.com/fewieden/MMM-VocabularyTrainer) |[fewieden](https://github.com/fewieden) |Learn new languages on your MagicMirror². |
 |[MMM-Volume](https://github.com/Anonym-tsk/MMM-Volume) |Anonym-tsk |Control volume of MagicMirror². |
+|[MMM-volumio-playing](https://github.com/mrdis/MMM-volumio-playing) |mrdis |Displays what a Volumio device is currently playing. |
+|[WallberryTheme](https://github.com/delightedCrow/WallberryTheme) |delightedCrow|Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from unsplash.com. |
+|[MMM-WebHookAlerts](https://github.com/PjTewkesbury/MMM-WebHookAlerts) |PJTewkesbury-GitHub |Displays HTTP POST webhook notifications on screen and supports templates for alert message formatting. |
+|[worldclock](https://github.com/ulrichwisser/worldclock) |ulrichwisser |Display local time of several locations. |
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit. |
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
+|[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY |Enables easy integration of YouTube videos. |
 |[MMM-YT-SubCount](https://github.com/choffmann/MMM-YT-SubCount) |[choffmann](https://github.com/choffmann) |Show the subscription from Youtube Channel. |
 |[MMM-YouTube-Live-Stream](https://github.com/ngnijland/MMM-YouTube-Live-Stream) |[ngnijland](https://github.com/ngnijland) |A module that checks if a YouTube channel if streaming. If it is, it plays the live stream. |
-|[MMM-mumble](https://github.com/ThePirateWhoSmellsOfSunflowers/MMM-mumble) |TPWSOS |Display users currently connected on the mumble server (murmur). |
-|[MMM-quote-of-the-day](https://github.com/Sispheor/MMM-quote-of-the-day) | Sispheor|Show a random quote from an online collection of quotations by authors, celebrities, and newsmakers. Multi language supported. |
-|[MMM-Quotable](https://github.com/dfanica/MMM-Quotable) | dfanica|Display random quotes using the [Quotable API](https://github.com/lukePeavey/quotable). Filters quotes by max length and tags. |
-|[MMM-teamspeak3](https://github.com/Thlb/MMM-teamspeak3) |Thlb |Display client list of a Teamspeak3 server. |
-|[MMM-volumio-playing](https://github.com/mrdis/MMM-volumio-playing) |mrdis |Displays what a Volumio device is currently playing. |
-|[PlutoTime](https://github.com/croxis/PlutoTime) |croxis |Display the next time on a clear morning or evening that you can go outside and experience the brightness of high noon on Pluto. |
-|[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
-|[MagicMirror-QuoteCatalog](https://github.com/salpar/MagicMirror-QuoteCatalog) |salpar |Displays a random quote from various movies, books, and people. |
-|[WallberryTheme](https://github.com/delightedCrow/WallberryTheme) |delightedCrow|Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from unsplash.com. |
-|[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets. |
-|[random_quotes](https://github.com/KirAsh4/random_quotes) |KirAsh4 |Display random quotes from brainyquote. |
-|[MMM-RandomQuotes](https://github.com/Jacopo1891/MMM-RandomQuotes) |[Jacopo1891](https://github.com/jacopo1891) |Display a random quote from various authorship using Ninjas API. |
-|[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed. |
-|[worldclock](https://github.com/ulrichwisser/worldclock) |ulrichwisser |Display local time of several locations. |
-|[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh|Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge|Instead of default compliments with classical poems, just supports Chinese.随机产生一句古诗词。. |
-|[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
-|[MMM-SimpleBackgroundSlideshow](https://github.com/muhammedsaidckr/MMM-SimpleBackgroundSlideshow) |[muhammedsaidckr](https://github.com/muhammedsaidckr) |is a module for MagicMirror² that allows you to display a simple, customizable background slideshow on your MagicMirror². |
 
 ### Health
 
