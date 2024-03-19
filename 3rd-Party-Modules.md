@@ -843,7 +843,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Widget](https://github.com/ulrichwisser/MMM-Widget) |ulrichwisser |Inserting, evaluating, excuting external web widgets on MM. |
 |[MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) |TeraTech |Displays WiFi password and QRCode. |
 |[MMM-wordnik](https://github.com/SVendittelli/MMM-wordnik) |Vendittelli |Get the word of the day, its definition, and origin. |
-|[MMM-Worldclock](https://github.com/BKeyport/MMM-Worldclock) |[BKeyport](https://github.com/BKeyport) & eouia |Fully supported version of worldclock. |
 |[MMM-WS281X-Server](https://github.com/coderpussy/MMM-WS281X-Server) |c0d3rpu55y |Have ws2812 LEDs on your mirror with [RPI-WS2812-Server](https://github.com/tom-2015/rpi-ws2812-server). |
 |[MMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN) | [cybex-dev](https://github.com/cybex-dev) |Opens a file, URL, etc using default applications for a particular MIME, all done by using the [Notification Mechanism](https://github.com/MagicMirrorOrg/MagicMirror/wiki/notifications). |
 |[MMM-xiaomi](https://github.com/mirko3000/MMM-xiaomi) |mirko3000 |Integrate temperature and humidity from your xiaomi smarthome system. |
@@ -1067,10 +1066,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-volumio-playing](https://github.com/mrdis/MMM-volumio-playing) |mrdis |Displays what a Volumio device is currently playing. |
 |[WallberryTheme](https://github.com/delightedCrow/WallberryTheme) |delightedCrow|Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from unsplash.com. |
 |[MMM-WebHookAlerts](https://github.com/PjTewkesbury/MMM-WebHookAlerts) |PJTewkesbury-GitHub |Displays HTTP POST webhook notifications on screen and supports templates for alert message formatting. |
-|[worldclock](https://github.com/ulrichwisser/worldclock) |ulrichwisser |Display local time of several locations. |
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit. |
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
+|[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. |
+|[MMM-Worldclock](https://github.com/BKeyport/MMM-Worldclock) |BKeyport |Fully supported version of worldclock. |
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY |Enables easy integration of YouTube videos. |
 |[MMM-YT-SubCount](https://github.com/choffmann/MMM-YT-SubCount) |[choffmann](https://github.com/choffmann) |Show the subscription from Youtube Channel. |
