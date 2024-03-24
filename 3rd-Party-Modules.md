@@ -1070,8 +1070,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit. |
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
-|[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. |
-|[MMM-Worldclock](https://github.com/BKeyport/MMM-Worldclock) |BKeyport |Fully supported version of worldclock. |
+|[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. Fully supported and updated.|
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge |Instead of default compliments with classical poems, just supports Chinese.随机产生一句古诗词。. |
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY |Enables easy integration of YouTube videos. |
