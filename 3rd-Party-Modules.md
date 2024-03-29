@@ -582,7 +582,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-flicio](https://github.com/nomis6432/MMM-flicio) |[nomis6432](https://github.com/nomis6432) |Send notifications to other modules with flic.io buttons. |
 |[MMM-FortniteStats](https://github.com/yourdawi/MMM-FortniteStats) |Dawi |Display Fortnite Stats. |
 |[MMM-FrameLight](https://github.com/RaspiManu/MMM-FrameLight) |RaspiManu |Controlling an RGB-LED strip around a smart mirror with or without touch input. It provides features for static background lighting, highly customizable effects on notifications and party lighting. |
-|[MMM-Freebox](https://github.com/bugsounet/MMM-Freebox) | bugsounet | [FR] Affiche les informations de votre Freebox en temps réél. |
+|[MMM-Freebox](https://github.com/bugsounet/MMM-Freebox) | bugsounet | [FR] Affiche les informations de votre Freebox en temps réél. [EN] Displays information from your Freebox in real time. |
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free. |
 |[MMM-FRITZ-Box-Callmonitor-py3](https://github.com/drtorchwood/MMM-FRITZ-Box-Callmonitor-py3) |drtorchwood |FRITZ!Box Callmonitor. Display an alert when someone is calling and offers a call history. |
 |[MMM-FroelingConnect](https://github.com/eckonator/MMM-FroelingConnect) |[Eckonator](https://github.com/eckonator) |The module builds charts to your FRÖLING pellet boiler based on data from the FRÖLING Connect API. Inspiration and code base comes from [TA2k/ioBroker.froeling](https://github.com/TA2k/ioBroker.froeling). |
