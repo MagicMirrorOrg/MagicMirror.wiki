@@ -34,7 +34,7 @@ Therefore, **we highly recommend you to include the following information in you
 - A short, one sentence, clear description what it does.
 - What external APIs it depend on, including web links to those
 - Whether the API/request require a key and the user limitations of those. (Is it free?)
-- What is the current development status (WIP, completed, maintained or abandoned).
+- What is the current development status (WIP, searching for new maintainer or abandoned).
 
 Surely this also help you get better recognition and feedback for your work.
 
@@ -50,14 +50,14 @@ The following modules are maintained by their respective authors. If you have a 
 |:-|:-:|:-|
 |[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template) |roramirez |Module to help developers to start building their own modules for the MagicMirror². |
 |[mmpm](https://github.com/Bee-Mar/mmpm) |[Bee-Mar](https://github.com/Bee-Mar) |An unofficial MagicMirror² 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror² modules. |
-|[MMM-AlertExt](https://github.com/MMRIZE/MMM-AlertExt) |MMRIZE| Alternative programmable alert/notification presenter. |
+|[MMM-AlertExt](https://github.com/MMRIZE/MMM-AlertExt) |MMRIZE | Alternative programmable alert/notification presenter. |
 |[MMM-AutoDimmer](https://github.com/Fifteen15Studios/MMM-AutoDimmer) |[Fifteen15Studios](https://github.com/Fifteen15Studios) |Set 1 or more schedules to dim and brighten your screen at specific times. |
-|[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) |[werthdavid](https://github.com/werthdavid) |Flicker the whole screen to prevent a burn-in effect on your display. |
+|[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) |werthdavid |Flicker the whole screen to prevent a burn-in effect on your display. |
 |[MMM-Button](https://github.com/ptrbld/MMM-Button) |[PtrBld](https://github.com/ptrbld) |Use a button to hide or show different modules via a broadcast message. |
 |[MMM-Buttons](https://github.com/MarcLandis/MMM-Buttons) |MarcLandis |More complicated, but also more powerful: multiple buttons, configurable notifications, different actions on short and long press. |
 |[MMM-Carousel](https://github.com/shbatm/MMM-Carousel) |[shbatm](https://github.com/shbatm) |Rotate modules, to save space on screen. |
 |[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status. |
-|[cookiecutter-magic-mirror-module](https://github.com/xadamxk/cookiecutter-magic-mirror-module) |[xadamxk](https://github.com/xadamxk) |CookieCutter template for generating MagicMirror² modules. |
+|[cookiecutter-magic-mirror-module](https://github.com/xadamxk/cookiecutter-magic-mirror-module) |xadamxk |CookieCutter template for generating MagicMirror² modules. |
 |[MMM-CustomElementTime](https://github.com/MMRIZE/MMM-CustomElementTime) |MMRIZE |Custom element `mm-time` launcher. |
 |[MMM-Dynamic-Modules](https://github.com/Toreke/MMM-Dynamic-Modules) |Toreke |Change positions of modules. |
 |[MMM-FF-code-injector](https://github.com/shin10/MMM-FF-code-injector) |shin10 |Multi purpose module to inject code and mess around with your mirror without developing a complete new module. |
@@ -149,7 +149,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com). |
 |[MMM-FlagRise](https://github.com/ItsMeBrille/MMM-FlagRise) |[ItsMeBrille](https://github.com/ItsMeBrille) | Raise an image of a flag according to national flag rules (Norwegian rules). Fetches sunrise and sunset times using [Steder-API](https://steder-api.no). |
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27 |Displays information from the [flatastic](https://www.flatastic-app.com) commune management app. |
-|[MMM-FranceInfo](https://github.com/bugsounet/MMM-FranceInfo) | bugsounet | [FR] Affiche les flux rss de [franceinfo](https://www.francetvinfo.fr/). [EN] Displays rss feeds from franceinfo. |
+|[MMM-FranceInfo](https://github.com/bugsounet/MMM-FranceInfo) |bugsounet | [FR] Affiche les flux rss de [franceinfo](https://www.francetvinfo.fr/). <br />[EN] Displays rss feeds from franceinfo. |
 |[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror². Currently only in French. |
 |[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar. |
 |[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV) |Helpi90 |Show CS:GO matches provided by HLTV. |
@@ -340,8 +340,8 @@ The following modules are maintained by their respective authors. If you have a 
 |:-|:-:|:-|
 |[MMM-alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using JavaScript only. |
 |[MMM-AlexaControl](https://github.com/JoChef2/MMM-AlexaControl) |JoChef2 |The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules. |
-|[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm| Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
-|[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |[bugsounet](https://wiki.bugsounet.fr) |MMM-GoogleAssistant is an real embedded Google assistant on MagicMirror² with many [plugins](#extended-plugins-for-mmm-googleassistant). [Maintained]. |
+|[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm | Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
+|[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |[bugsounet](https://wiki.bugsounet.fr) |MMM-GoogleAssistant is an real embedded Google assistant on MagicMirror² with many [plugins](#extended-plugins-for-mmm-googleassistant). |
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE |Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |
 |[MMM-Hive](https://github.com/NateBrownProjects/MMM-Hive) |NateBrownProjects |Implements H.I.V.E AI into your mirror. |
@@ -437,8 +437,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TAF](https://github.com/imperian/MMM-TAF) |imperian |Display METAR and TAF data for airports world-wide. |
 |[MMM-Temperature](https://github.com/Tom-Hirschberger/MMM-Temperature) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display tempature, humdity, and more of DHT11, DHT22, BMT280, HTU21, DS18B20 or other sensors. |
 |[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings) |maloakes |Display weather warnings for the UK issued by UK Met Office. |
-|[MMM-UVIndex](https://bitbucket.org/rsperezn/mmm-uvindex) |[rsperezn](https://bitbucket.org/rsperezn) |Displays the current and forecasted UV Index for a given location given its longitude and latitude. It requires a free API token from <https://www.openuv.io/>. |
-|[mmm-uk-pollen-forecast](https://github.com/szech/mmm-uk-pollen-forecast) | szech |Displays pollen forecast for your area in the UK. |
+|[MMM-UVIndex](https://bitbucket.org/rsperezn/mmm-uvindex) |rsperezn |Displays the current and forecasted UV Index for a given location given its longitude and latitude. It requires a free API token from <https://www.openuv.io/>. |
+|[MMM-uv-index](https://github.com/thariq-shanavas/MMM-uv-index) |thariq-shanavas |Displays UV Index from openweathermap.org OneCall API 3.0. |
+|[mmm-uk-pollen-forecast](https://github.com/szech/mmm-uk-pollen-forecast) |szech |Displays pollen forecast for your area in the UK. |
 |[MMM-UKTide](https://github.com/Captsi/MMM-UKTide) |Captsi |Display tidal data in British Isles with free data from UKHO/Admiralty. |
 |[MMM-Vindsiden](https://github.com/erikmohn/MMM-Vindsiden) |erikmohn |Display weather data from weather stations available at vindsiden.no (Norway). |
 |[MMM-WeatherGraph](https://github.com/FlatPepsi17/MMM-WeatherGraph) |FlatPepsi |Weather forecast with rain & temp graphs. Lots of options to turn on & off. Data from OpenWeatherMap API. |
@@ -476,7 +477,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |HTilburgs |MyPrayerTimes is a simple module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API. |
 |[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |[Slamet PS](https://github.com/slametps) |Displays moslem praying time with Adhan recital. |
 |[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |[Slamet PS](https://github.com/slametps) |Display ayah/verse of Qur'an randomly. |
-|[MMM-Saint](https://github.com/bugsounet/MMM-Saint) | [bugsounet](https://github.com/bugsounet) | [FR] Affiche le saint du jour. [EN] Displays the saint of the day. |
+|[MMM-Saint](https://github.com/bugsounet/MMM-Saint) | [bugsounet](https://github.com/bugsounet) | [FR] Affiche le saint du jour.<br />[EN] Displays the saint of the day. |
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules. |
 |[MMM-Zmanim](https://github.com/shmulyeng/MMM-Zmanim) |shmulyeng |Displays daily Jewish calendar information. |
 
@@ -582,7 +583,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-flicio](https://github.com/nomis6432/MMM-flicio) |[nomis6432](https://github.com/nomis6432) |Send notifications to other modules with flic.io buttons. |
 |[MMM-FortniteStats](https://github.com/yourdawi/MMM-FortniteStats) |Dawi |Display Fortnite Stats. |
 |[MMM-FrameLight](https://github.com/RaspiManu/MMM-FrameLight) |RaspiManu |Controlling an RGB-LED strip around a smart mirror with or without touch input. It provides features for static background lighting, highly customizable effects on notifications and party lighting. |
-|[MMM-Freebox](https://github.com/bugsounet/MMM-Freebox) | bugsounet | [FR] Affiche les informations de votre Freebox en temps réél. [EN] Displays information from your Freebox in real time. |
+|[MMM-Freebox](https://github.com/bugsounet/MMM-Freebox) |bugsounet | [FR] Affiche les informations de votre Freebox en temps réél.<br />[EN] Displays information from your Freebox in real time. |
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free. |
 |[MMM-FRITZ-Box-Callmonitor-py3](https://github.com/drtorchwood/MMM-FRITZ-Box-Callmonitor-py3) |drtorchwood |FRITZ!Box Callmonitor. Display an alert when someone is calling and offers a call history. |
 |[MMM-FroelingConnect](https://github.com/eckonator/MMM-FroelingConnect) |[Eckonator](https://github.com/eckonator) |The module builds charts to your FRÖLING pellet boiler based on data from the FRÖLING Connect API. Inspiration and code base comes from [TA2k/ioBroker.froeling](https://github.com/TA2k/ioBroker.froeling). |
@@ -687,7 +688,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MQTTfloorplan](https://github.com/DMailMan/MMM-MQTTfloorplan) |DMailMan |Subscribe to topics from MQTT message queues, and display the sensor results on a floor plan of your house. |
 |[MMM-Memo](https://github.com/schnibel/MMM-Memo) |schnibel |Add one to many memo notes ("post-it look & feel"). Content is manageable through HTTP get requests. |
 |[MMM-MotionDetector](https://github.com/rejas/MMM-MotionDetector) |rejas |Camera based motion detector that turns of your display after a while, updated fork of alexyaks version. |
-|[MMM-Multimonth](https://github.com/BKeyport/MMM-Multimonth) |[BKeyport](https://github.com/BKeyport) |Display multiple mini-calendars at the same time (actively maintained). |
+|[MMM-Multimonth](https://github.com/BKeyport/MMM-Multimonth) |[BKeyport](https://github.com/BKeyport) |Display multiple mini-calendars at the same time. |
 |[MMM-MusicOnDemand](https://github.com/ptrk95/MMM-MusicOnDemand) |Ptrk95 |Play music with deezer on a browser in the background. |
 |[MMM-MyCalendar](https://github.com/jclarke0000/MMM-MyCalendar) |Jeff Clarke |Same functionality as the default Calendar app but different display formatting. |
 |[MMM-mycroft-bridge](https://github.com/oenstrom/MMM-mycroft-bridge) |oenstrom |Connecting your mirror to the Mycroft messagebus. |
@@ -738,7 +739,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[phone-notification-mirror](https://github.com/ronny3050/phone-notification-mirror) |ronny3050 |Displays and alerts mirror users on new phone notifications. |
 |[MMM-Pins](https://github.com/ptrbld/mmm-pins) |PtrBld |Triggers any specified rpi pins with different trigger notifications. All messages will be registered with the MMM-Remote Module automatically. It can also play sounds using MMM-Sounds module when a pin is toggled. |
 |[MMM-PIR-Sensor](https://github.com/MarcLandis/MMM-PIR-Sensor) |MarcLandis |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it. |
-|[MMM-Pir](https://github.com/bugsounet/MMM-Pir) |bugsounet|After a configurated time without any user interaction the display will turn off and hide all modules for economy mode.It will wake up with a PIR sensor. [Maintained]. |
+|[MMM-Pir](https://github.com/bugsounet/MMM-Pir) |bugsounet |After a configurated time without any user interaction the display will turn off and hide all modules for economy mode. It will wake up with a PIR sensor. |
 |[MMM-pihole-stats](https://github.com/sheyabernstein/MMM-pihole-stats) |SheyaBernstein |Display stats from Pi-Hole DNS ad blocking. |
 |[MMM-PimaticFloorplan](https://github.com/marcelwinh/MMM-PimaticFloorplan) |marcelwinh|Show lights and window states on a floorplan given from a pimatic server. |
 |[MMM-Pinfo](https://github.com/SalekurPolas/MMM-Pinfo) |[Salekur Rahaman](https://github.com/SalekurPolas) |Informational module to display mirror information like Raspberry Pi model, unique serial number, network information, IPv4, IPv6, MAC address, OS information, CPU information, and more. |
@@ -1165,17 +1166,17 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa". | Abandoned. No reactions to issues since years. The documentation currently available does not work any more ([#3398](https://github.com/MagicMirrorOrg/MagicMirror/issues/3398)). |
 |[MMM-BMI](https://github.com/mykle1/MMM-BMI) |Mykle1 |Body Mass Index Calculator. For those seeking separation or divorce. | Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-BMW-CC](https://github.com/mykle1/MMM-BMW-CC) |Mykle1 |Weather designed for bottom bar position, now using the ClimaCell API. | Abandoned. The API endpoint changed. This module needs updated, but the author is inactive. |
-|[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) | [jannekalliola](https://github.com/jannekalliola) |Displays information about your BMW from the BMW Connected Drive API. |No longer works, per README.|
+|[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) |jannekalliola |Displays information about your BMW from the BMW Connected Drive API. |No longer works, per README.|
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position. | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-BMW-OW](https://github.com/mykle1/MMM-BMW-OW) |Mykle1 |Weather designed for bottom bar position, now using the OpenWeather API. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror. | Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100. | Abandoned. The API endpoint changed. There is a PR to fix that, but the author is inactive. |
 |[MMM-Climacell-Hourly](https://github.com/mykle1/MMM-Climacell-Hourly) |Mykle1 |Hourly weather designed for bottom bar position using the Climacell API. | Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Cocktails](https://github.com/mykle1/MMM-Cocktails) |Mykle1 |How to make all kinds of mixed drinks - Instructions, ingredients and images. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
-|[MMM-Coinbase](https://github.com/mlbonniec/MMM-Coinbase) |[mlbonniec](https://github.com/mlbonniec) |Display your Bitcoin Coinbase balance. | Abandoned. Repo has been archived at 2023-07-26. |
+|[MMM-Coinbase](https://github.com/mlbonniec/MMM-Coinbase) |mlbonniec |Display your Bitcoin Coinbase balance. | Abandoned. Repo has been archived at 2023-07-26. |
 |[MMM-CountEvents](https://github.com/MMRIZE/MMM-CountEvents) |MMRIZE |Countdown or countup for events. | Abandoned. Repo has been archived at 2020-06-10. |
 |[MMM-Covid19-Vaccination](https://github.com/fhinder/MMM-Covid19-Vaccination) |fhinder |Keep track of the covid19 vaccination progress for Germany/German states. | Obsolete, no new data since 2022-04-27. |
-|[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |[blighter](https://github.com/blighter) | This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government. | Obsolete, no new data since 2022-05-20. |
+|[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |blighter | This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government. | Obsolete, no new data since 2022-05-20. |
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event. | Abandoned. No reactions to issues since years. Seems not to work anymore. Try MMM-CountDown by daterrell instead. |
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) |eouia |Daily recurrent event alarms. | Abandoned. Repo has been archived at 2020-06-10. |
 |[MMM-DarkSky24Hours](https://github.com/thobach/MMM-DarkSky24Hours) |thobach |Shows weather information for the next 24 hours using the Dark Sky API. The idea of this module is to give you confidence on what to wear when you go outside / to work, or what transport mode you should take (in case you are a good weather-only biker). The hourly forecast gives you a good decision basis based on the weather condition at the times you go to work and return home. | Deprecated. DarkSky API no longer works since 2023-03-31. |
@@ -1191,15 +1192,15 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Earthquake](https://github.com/mykle1/MMM-Earthquake) |Mykle1 |The probability of an earthquake in your city. You'll be surprised! | Deprecated. API is disabled. |
 |[MMM-EOL](https://github.com/mykle1/MMM-EOL) |Mykle1 |The Encyclopedia of Life. | Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Events](https://github.com/mykle1/MMM-Events) |Mykle1 |Upcoming events in your city. Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more. | Deprecated. Eventful API discontinued. This module needs updated. |
-|[MMM-FAA-Delay](https://github.com/nigel-daniels/MMM-FAA-Delay) |[nigel-daniels](https://github.com/nigel-daniels) |Display information published by the FAA on delays and weather conditions at some US airports. | Deprecated. API changed (look at issue 3). |
+|[MMM-FAA-Delay](https://github.com/nigel-daniels/MMM-FAA-Delay) |nigel-daniels |Display information published by the FAA on delays and weather conditions at some US airports. | Deprecated. API changed (look at issue 3). |
 |[MMM-Facial-Recognition-OCV3](https://github.com/normyx/MMM-Facial-Recognition-OCV3) |normyx |Modified version of MMM-Facial-Recognition that works with OpenCV 3.3+, where training tools is merge in one project and code simplifications. | Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-fbPageCounter](https://github.com/eouia/MMM-fbPageCounter) |eouia |'Likes' counter of Facebook page. | Abandoned. Repo has been archived at 2022-06-20. |
 |[MMM-FinParcel](https://github.com/jesmak/MMM-FinParcel) |[jesmak](https://github.com/jesmak) |Track packages from Finnish Posti and/or Matkahuolto. | Abandoned. Repo has been archived at 2024-01-22. |
-|[MMM-FlightRadarTracker](https://github.com/jesmak/MMM-FlightRadarTracker) |[jesmak](https://github.com/jesmak) |Track nearby planes based on Flightradar24 data. | Abandoned. Repo has been archived at 2024-01-22. |
+|[MMM-FlightRadarTracker](https://github.com/jesmak/MMM-FlightRadarTracker) |jesmak |Track nearby planes based on Flightradar24 data. | Abandoned. Repo has been archived at 2024-01-22. |
 |[mmm-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu. | Deprecated. food2fork API isn't reachable anymore. |
 |[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API (DarkSky). | Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'. | Abandoned. No reactions to issues since years. Seems not to work anymore. |
-|[MMM-Glance](https://github.com/eouia/MMM-Glance) |[eouia](https://github.com/eouia)  |Show specific module(s) and hide others for a some time by notification or command. | Archived. Repo has been archived at 2020-06-10. |
+|[MMM-Glance](https://github.com/eouia/MMM-Glance) |eouia |Show specific module(s) and hide others for a some time by notification or command. | Archived. Repo has been archived at 2020-06-10. |
 |[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location. | Abandoned. Repo has been archived at 2022-02-27. |
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create. | Abandoned. No reactions to issues since years. The installation instructions do not work with up-to-date systems. |
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response. | Abandoned. No reactions to issues since years. Seems not to work anymore. |
@@ -1207,14 +1208,14 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-ISS](https://github.com/mykle1/MMM-ISS) |Mykle1 |Know when the International Space Station is visible from your location. Can be seen with the naked eye. | Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |Display data from any JSON source. | Deprecated. Repo has been archived at 2020-08-03. |
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. | Abandoned. Repo has been archived at 2019-03-08. |
-|[MMM-Koket-by-Sodexo](https://github.com/Alvinger/MMM-Koket-by-Sodexo) |Alvinger|Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus). | Abandoned. Repo has been archived at 2020-12-10. |
+|[MMM-Koket-by-Sodexo](https://github.com/Alvinger/MMM-Koket-by-Sodexo) |Alvinger |Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus). | Abandoned. Repo has been archived at 2020-12-10. |
 |[MMM-Launch](https://github.com/mykle1/MMM-Launch) |Mykle1 |Ever wonder just how often mankind is launching things into space? Once a year? Twice? WRONG! On a daily basis. Often, several times a day! Don’t believe it? Neither did I. | Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-LibrespotJava](https://github.com/l3d00m/MMM-LibrespotJava) |l3d00m |Display the song you are currently streaming on your [Librespot Java](https://github.com/librespot-org/librespot-java) Spotify Speaker. | Abandoned. Repo has been archived at 2023-10-01. |
 |[MMM-LICE](https://github.com/mykle1/MMM-LICE) |Mykle1 |Live International Currency Exchange. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-Lottery](https://github.com/mykle1/MMM-Lottery) |Mykle1 |Display truly random lottery numbers, coinciding with many International lotteries. | Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! | Deprecated. Doesn't work anymore (API is down). |
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
-|[mmm-moon-phases](https://github.com/spectroman/mmm-moon-phases) |Spectroman |Show an image of the current moon phase. | Abandoned. Repo has been archived at 2023-10-16. |
+|[mmm-moon-phases](https://github.com/spectroman/mmm-moon-phases) |spectroman |Show an image of the current moon phase. | Abandoned. Repo has been archived at 2023-10-16. |
 |[MMM-MPD](https://github.com/timjong93/MMM-MPD) |timjong93 |Uses MPD to show the state and playlist of your music player. | Abandoned. No reactions to issues since years. Seems not to work anymore. Use MMM-Mopidy-MPD instead. |
 |[motiondetector](https://github.com/alexyak/motiondetector) |alexyak |Camera based motion detector. | Abandoned. No reactions to issues since years. No installation instructions. |
 |[mm-music-player](https://github.com/masters1222/mm-music-player) |masters1222 |Simple player to play your music. | Abandoned. No reactions to issues since years. No installation instructions. It no longer seems to work. |
@@ -1222,27 +1223,27 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-NASA](https://github.com/mykle1/MMM-NASA) |Mykle1 |Stunning imagery and information about your universe. Choose from a host of categories. Looks amazing on your mirror! | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-nasaastropic](https://github.com/nebulx29/MMM-nasaastropic) |nebulx29 |Display NASA's astronomy picture of the day. |Abandoned. No reactions to issues and PRs since years. Uses deprecated package 'request'. Use MMM-APOD instead. |
 |[MMM-NEO](https://github.com/mykle1/MMM-NEO) |Mykle1 |Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid! | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
-|[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |[cowboysdude](https://github.com/cowboysdude) |Different providers for users to choose from. Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set. | Abandoned. No reactions to issues and PRs since years. |
-|[MMM-NowPlayingOnAIMP](https://github.com/jesmak/MMM-NowPlayingOnAIMP) |[jesmak](https://github.com/jesmak) |Display the song you are currently listening to on AIMP. | Abandoned. Repo has been archived at 2024-01-22. |
+|[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |cowboysdude |Different providers for users to choose from. Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set. | Abandoned. No reactions to issues and PRs since years. |
+|[MMM-NowPlayingOnAIMP](https://github.com/jesmak/MMM-NowPlayingOnAIMP) |jesmak |Display the song you are currently listening to on AIMP. | Abandoned. Repo has been archived at 2024-01-22. |
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) |raywo |Display the song you are currently listening to on Spotify. | Abandoned. No reactions to issues since years. Depends on deprecated modules. MMM-OnSpotify is an alternative. |
-|[MMM-NiceHash](https://github.com/mlbonniec/MMM-NiceHash) |[mlbonniec](https://github.com/mlbonniec) |Display your NiceHash projected income and rigs highest temperature. | Abandoned. Repo has been archived at 2023-07-23. |
-|[MMM-NJTransit](https://github.com/dimitrystd/MMM-NJTransit) |Dmitry Studynskyi |Real-time bus tracking for NJ Transit. | Deprecated. Old API doesn't work anymore. There is a new API, but it's not clear if keys are available. 2023-12-01. |
+|[MMM-NiceHash](https://github.com/mlbonniec/MMM-NiceHash) |mlbonniec |Display your NiceHash projected income and rigs highest temperature. | Abandoned. Repo has been archived at 2023-07-23. |
+|[MMM-NJTransit](https://github.com/dimitrystd/MMM-NJTransit) |dimitrystd |Real-time bus tracking for NJ Transit. | Deprecated. Old API doesn't work anymore. There is a new API, but it's not clear if keys are available. 2023-12-01. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock) |eouia |O-clock inspired by PolarClock Screensaver. | Abandoned. Repo has been archived at 2020-06-10. |
 |[MagicMirror-Olympia-Module](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |Display the medals for the summer olympics 2016. | Outdated: Only works for Rio 2016 Summer Olympics. |
 |[MMM-OpenWeatherForecast](https://github.com/jclarke0000/MMM-OpenWeatherForecast) |jclarke0000 |Displays current, hourly and daily forecast information using data from the OpenWeather One Call API. | Abandoned. No reactions to issues since years. Only works with API version 2.5! |
 |[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API. | Deprecated. DarkSky API no longer works since 2023-03-31. |
-|[publika](https://github.com/alonsourbano/publika) |Alonso Urbano |Display local transport for different regions of Finland (Helsinki, Hämeenlinna, Joensuu, Jyväskylä, Kajaani, Kotka, Kouvola, Kuopio, Lahti, Lappeenranta, Mikkeli, Tampere, Oulu, Rovaniemi, Turku, Vaasa) |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'node-fetch'. API not working without API key anymore. |
+|[publika](https://github.com/alonsourbano/publika) |alonsourbano |Display local transport for different regions of Finland (Helsinki, Hämeenlinna, Joensuu, Jyväskylä, Kajaani, Kotka, Kouvola, Kuopio, Lahti, Lappeenranta, Mikkeli, Tampere, Oulu, Rovaniemi, Turku, Vaasa) |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'node-fetch'. API not working without API key anymore. |
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) |mboskamp |This module enables the user to pull updates for modules and/or MagicMirror² itself via Telegram commands. | Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. | Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |Managing monitor with PIR motion sensor (automatic standby when presence isn't detected). | Abandoned. Repo has been archived at 2024-01-10. There seems to be [an active fork](https://github.com/hervidero/MMM-PIR-Sensor-Lite), but the clone command has not yet been adapted. |
-|[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) |Dustin Bryant |Displays a video stream of your Ring doorbell when someone rings your doorbell. | Abandoned. Repo has been archived at 2022-08-25. |
-|[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder| RKI-Covid19 data for German counties. | Obsolete, no new data. |
+|[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) |DustinBryant |Displays a video stream of your Ring doorbell when someone rings your doorbell. | Abandoned. Repo has been archived at 2022-08-25. |
+|[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder | RKI-Covid19 data for German counties. | Obsolete, no new data. |
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway. | Abandoned. Repo has been archived at 2019-03-14. See [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead. |
 |[MMM-Scenes](https://github.com/MMRIZE/MMM-Scenes) |MMRIZE |Change screen scenes by time and order with animation effect. |Deprecated. The successor is MMM-Scenes2. |
 |[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings. | Abandoned. Repo has been archived at 2020-05-09. |
-|[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes) |[vikramraja1995](https://github.com/vikramraja1995) | Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. | Abandoned. The API used no longer works, there is a new API but the developer no longer seems to be active. |
-|[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar; OttoJuba |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages. | Abandoned. Repo has been archived at 2022-05-22. |
+|[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes) |vikramraja1995 | Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. | Abandoned. The API used no longer works, there is a new API but the developer no longer seems to be active. |
+|[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages. | Abandoned. Repo has been archived at 2022-05-22. |
 |[MMM-SORT](https://github.com/mykle1/MMM-SORT) |Mykle1 |Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-stib](https://github.com/danito/MMM-stib) |danito |Display the next transports for any given STIB (Brussel/Belgium) station. | Deprecated. API no longer works. Depends on deprecated module. Not recommended installation instructions (globally). Use module **MMM-stib2** instead. |
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun. | Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. Also, source has altered API. |
