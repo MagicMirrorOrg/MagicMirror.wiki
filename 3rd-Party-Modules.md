@@ -171,6 +171,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TiHimawari8Earth](https://github.com/zhouxichun/MMM-TiHimawari8Earth) |[Zhouxichun](https://github.com/zhouxichun) |Fetch earth live image form Himawari #8 geostationary satellite and display images on screen. |
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
+|[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
 
 ### Transport / Travel
 
