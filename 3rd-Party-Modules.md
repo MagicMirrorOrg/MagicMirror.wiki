@@ -711,6 +711,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2). |
 |[next-train-transilien](https://github.com/trizome/next-train-transilien) |[trizome](https://github.com/trizome) | Next trains / RER transilien (SNCF) Ile-de-France from a station. |
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker). |
+|[MMM-Notification-To-Command](https://github.com/Tom-Hirschberger/MMM-Notification-To-Command) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Run shell commands based on notifications and use the name and/or payload of the notification as arguments (optional). |
 |[MMM-Notion](https://github.com/choffmann/MMM-Notion) |[choffmann](https://github.com/choffmann) |Display your Notion database. |
 |[MMM-ObjectBlocks](https://github.com/jimmykh/MMM-ObjectBlocks) |jimmykh |Talk to Arduino two-way via web-socket and ObjectBlocks platform. |
 |[octomirror-module](https://github.com/shbatm/octomirror-module) |DongerZonnie & shbatm|View & Control an OctoPrint 3d Printer Server Instance. |
