@@ -561,7 +561,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CountDown](https://github.com/daterrell/MMM-CountDown) |daterrell |Count down to or up from a datetime . |
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay. |
 |[MMM-CustomMessage](https://github.com/jpcaldwell30/MMM-CustomMessage) |jpcaldwell30 |Post a message to your mirror either by MagicMirror API post or manual update (entering text onscreen). |
-|[MMM-CustomText](https://github.com/dathbe/MMM-CustomText) |dathbe |Display a custom message on your mirror, updatable via API.  Similar to MMM-CustomMessage, but allows multiple instances. |
+|[MMM-CustomText](https://github.com/dathbe/MMM-CustomText) |dathbe |Display a custom message on your mirror, updatable via notification.  Similar to MMM-CustomMessage, but allows multiple instances. |
 |[MMM-CzechPost](https://github.com/RichieCZ/MMM-CzechPost) |RichieCZ |Display tracking information for parcels handled by Czech Post. |
 |[MMM-D2L](https://github.com/berryerlouis/MMM-D2L) | lberryer |Displays information retreived from a D2L module for Linky. |
 |[MMM-Daikin](https://github.com/kymeyer/MMM-daikin) | KyMeyer |Displays information retreived from a Daikin Air Conditioner Unit. |
