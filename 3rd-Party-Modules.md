@@ -5,7 +5,7 @@
   - [News / Information](#news--information)
   - [Transport / Travel](#transport--travel)
   - [Voice Control](#voice-control)
-  - [Weather](#weather)
+  - [Weather](#weather)st
   - [Religion](#religion)
   - [Sports](#sports)
   - [Utility / IOT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
@@ -814,6 +814,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-StopwatchTimer](https://github.com/Klettner/MMM-StopwatchTimer) |[Klettner](https://github.com/Klettner) |Display an alert-style timer or stopwatch. Controllable via notifications or the [MM-Remote](https://github.com/Klettner/MM-Remote) android app. |
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app. |
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |Display your activity data from [Strava.com](https://www.strava.com). |
+|[MMM-StravaWeekInBike](https://github.com/tylerstambaugh/MMM-StravaWeekInBike) |[tylerstambaugh](https://github.com/tylerstambaugh) |Simple display of basic ride stats from [Strava](https://www.strava.com)for a rolling window of time. |
 |[MMM-SunnyPortal](https://github.com/linuxtuxie/MMM-SunnyPortal) |linuxtuxie |Display the current, monthly and yearly power output of your SunnyPortal Solar Panels.(<https://www.sunnyportal.com>). |
 |[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock) |[mumblebaj](https://github.com/mumblebaj) |Display a classic railway clock. |
 |[MMM-Swipe](https://github.com/Simon089/MMM-Swipe) |Simon089 |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press". |
