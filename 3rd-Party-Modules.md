@@ -266,6 +266,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NMBS-Connection](https://github.com/Jan-Bart/MMM-NMBS-Connection) |Jan-Bart |Display upcoming trains between 2 NMBS/SNCB stations (Belgium). |
 |[MMM-NsInfo](https://github.com/mfurious/MMM-NsInfo) |MFurious |Shows Dutch train departures from the NS (Dutch railways), based on a configurable train station. |
 |[MMM-nstreinen](https://github.com/qistoph/MMM-nstreinen) |qistoph |Shows information on trains departuring a configurable Dutch trainstation. |
+|[MMM-NexusMetroRTI](https://github.com/jcktwd/MMM-NexusMetroRTI) |jcktwd |Shows live estimates of train arrival times at stations along the Nexus Tyne and Wear Metro, located in the North-East of the UK. |
 |[MMM-nyc-transit](https://github.com/elaniobro/MMM-nyc-transit) |elaniobro |Real-time MTA subway countdown clock for stations you choose. Configurable for marquee and or list view. |
 |[MMM-oebb-station-board](https://github.com/mscharl/MMM-oebb-station-board) |Michael Scharl |Shows trains and other public transports for a configured ÖBB-Station. |
 |[MMM-OneBusAway](https://github.com/jugler/MMM-OneBusAway) |Jesus Silva |Shows ETA for buses for a given stop using OneBusAway API. |
