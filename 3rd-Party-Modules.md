@@ -502,7 +502,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Liquipedia-Matches](https://github.com/buxxi/MMM-Liquipedia-Matches) |buxxi |Displays current and upcoming pro matches in different e-sport games from Liquipedia (dota2, cs, lol etc). |
 |[MMM-LOLESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-LOLESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league schedules. |
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings. |
-|[MMM-MLB-Scoreboard](https://github.com/jclarke54/MMM-MLB-Scoreboard) |[jclarke54](https://github.com/jclarke54) |Displays the days MLB games. |
+|[MMM-MLB-Scoreboard](https://github.com/jclarke54/MMM-MLB-Scoreboard) |[jclarke54](https://github.com/jclarke54) |Display the days Major League Baseball games. |
 |[MMM-MyScoreboard](https://github.com/jclarke0000/MMM-MyScoreboard) |jclarke000 |Display today's scores for your favourite teams across multiple sports. |
 |[MMM-MyStandings](https://github.com/vincep5/MMM-MyStandings) |vincep5 |Display ESPN standings for major US Sports and international soccer leagues. |
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control). |
