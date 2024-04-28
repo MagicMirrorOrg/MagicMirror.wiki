@@ -66,7 +66,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Gitlab-MergeRequests](https://github.com/jkschoen/MMM-Gitlab-MergeRequests) |jkschoen |Displays merge requests from gitlab and their status. |
 |[MMM-GitHub-Monitor](https://github.com/fpfuetsch/MMM-GitHub-Monitor) |fpfuetsch |Displays GitHub repository information. |
 |[MMM-GitHub-Notifications](https://github.com/ByteExceptionM/MMM-GitHub-Notifications) |[ByteException_](https://github.com/ByteExceptionM) |Displays clickable GitHub notifications. |
-|[MMM-Glassy](https://github.com/bugsounet/MMM-Glassy) | bugsounet | This module allows to add a glass effect to MagicMirror² modules.|
+|[MMM-Glassy](https://github.com/bugsounet/MMM-Glassy) |bugsounet |This module allows to add a glass effect to MagicMirror² modules. |
 |[MMM-GPIO-HANDLER](https://github.com/Sjohn21/MMM-GPIO-HANDLER) |[Sjohn21](https://github.com/Sjohn21) |Handle GPIO, Inputs (Buttons, PIR, Other) and Outputs (including PWM), with notifications from and to other modules. |
 |[MMM-GroveGestures](https://github.com/MMRIZE/MMM-GroveGestures) |MMRIZE |Detecting 3D gesture with GroveGesture Sensor(PAJ7620u2). |
 |[MMM-HTMLSnippet](https://github.com/ulrichwisser/MMM-HTMLSnippet) |ulrichwisser |Include arbitrary HTML snippets in an iframe (script tags work). |
@@ -290,7 +290,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SeawayLockTraffic](https://github.com/ProfKP/MMM-SeawayLockTraffic) |ProfKP |Display order of turn information for ships transiting the St Lawrence Seaway Locks. |
 |[MMM-SG-Transport-V2](https://github.com/mosesyong/MMM-SG-Transport-V2) |[mosesyong](https://github.com/mosesyong) |Display bus transport info in Singapore. |
 |[MMM-Skyss](https://github.com/PabloDons/MMM-Skyss) |PabloDons |Based on MMM-Ruter, but for the municipality of Hordaland in Norway. |
-|[MMM-SL-PublicTransport](https://github.com/ulrichwisser/MMM-SL-PublicTransport) |ulrichwisser |Display public transport in Stockholm in Sweden. Updates to use latest API (mandatory from April 2024)! Please provide feedback if things don't work as expected. |
+|[MMM-SL-PublicTransport](https://github.com/ulrichwisser/MMM-SL-PublicTransport) |ulrichwisser |Display public transport in Stockholm in Sweden. Updated to use latest API (mandatory from April 2024)! |
 |[MMM-SNCF](https://github.com/jvanoost/MMM-SNCF) |jvanoost |Display upcoming trains between 2 SNCF stations (France). |
 |[MMM-socialbicycles](https://github.com/0lek/MMM-socialbicycles) |0lek |Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland. |
 |[MMM-Star-Metro](https://github.com/alexandreLavenant/MMM-Star-Metro) |alexandreLavenant |Display upcoming metros in Rennes (France). |
@@ -718,7 +718,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[mmm-nest-status](https://github.com/michael5r/mmm-nest-status) |[michael5r](https://github.com/michael5r) |Displays both your [Nest](https://www.nest.com) thermostats and protect smoke detectors. Supports multiple designs & sizes. |
 |[MMM-Netatmo-Presence](https://github.com/AgP42/MMM-Netatmo-Presence) |[AgP42](https://github.com/AgP42) |Display live snapshot of Netatmo Presence and Welcome cameras and an events timeline of all your Netatmo Presence cameras. |
 |[MMM-Netatmo-Thermostat](https://github.com/overflOw11/MMM-Netatmo-Thermostat) |overflOw11 |Netatmo thermostat module. |
-|[MMM-NetatmoThermostat](https://github.com/bugsounet/MMM-NetatmoThermostat) | bugsounet | This module display your Netatmo Thermostat informations. |
+|[MMM-NetatmoThermostat](https://github.com/bugsounet/MMM-NetatmoThermostat) |bugsounet |This module display your Netatmo Thermostat informations. |
 |[MMM-NetworkScanner](https://github.com/spitzlbergerj/MMM-NetworkScanner) |[spitzlbergerj](https://github.com/spitzlbergerj) |Display the status of devices on the network based on their MAC address with nice columnview. |
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels. |
 |[MMM-NextCloud-Tasks](https://github.com/starlingfire/MMM-NextCloud-Tasks) |Starlingfire |Displays ToDo list(s) from NextCloud Tasks app. |
