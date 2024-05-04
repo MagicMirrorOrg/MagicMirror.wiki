@@ -700,7 +700,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MotionDetector](https://github.com/rejas/MMM-MotionDetector) |rejas |Camera based motion detector that turns of your display after a while, updated fork of alexyaks version. |
 |[MMM-Multimonth](https://github.com/BKeyport/MMM-Multimonth) |[BKeyport](https://github.com/BKeyport) |Display multiple mini-calendars at the same time. |
 |[MMM-MusicOnDemand](https://github.com/ptrk95/MMM-MusicOnDemand) |Ptrk95 |Play music with deezer on a browser in the background. |
-|[MMM-MyCalendar](https://github.com/jclarke0000/MMM-MyCalendar) |Jeff Clarke |Same functionality as the default Calendar app but different display formatting. |
+|[MMM-MyCalendar](https://github.com/dbeltjr/MMM-MyCalendar) |dbeltjr |Same functionality as the default Calendar app but different display formatting. |
 |[MMM-mycroft-bridge](https://github.com/oenstrom/MMM-mycroft-bridge) |oenstrom |Connecting your mirror to the Mycroft messagebus. |
 |[MMM-MyGarbage](https://github.com/htilburgs/MMM-MyGarbage) |HTilburgs |Displays your Custom Garbage Calendar. |
 |[MMM-MyMonthlyCalendar](https://github.com/htilburgs/MMM-MyMonthlyCalendar) |htilburgs |Display a compact monthly calendar view. |
