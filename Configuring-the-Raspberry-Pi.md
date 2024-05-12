@@ -22,6 +22,7 @@ And add the following line:
 ````
 @xrandr --output HDMI-1 --rotate right
 ````
+If the above doesn't work after a reboot, run raspi-config. Under Advanced Options go to Wayland and change to X11 and reboot.
 
 ℹ️ _As was mentioned in the [forums](https://forum.magicmirror.builders/topic/4684/electron-cpu-usage/238) you can also use the fake kms driver instead._
 
