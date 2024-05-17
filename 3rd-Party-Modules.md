@@ -371,10 +371,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses WeatherAPI as Open Weather reduced the free service :( If you installed an older version ( < 6 May 2024 ), please update and get a new api key! |
 |[MMM-AareGuru](https://github.com/buge/MMM-AareGuru) |[buge](https://github.com/buge) |Displays the temperature from [aare.guru](https://aare.guru) for the river Aare in Switzerland (in Brienz, Interlaken, Thun, Bern, Hagneck, Biel or Brugg). |
 |[MMM-AccuWeatherForecastDeluxe](https://github.com/maxbethge/MMM-AccuWeatherForecastDeluxe) |maxbethge |Display weather information using the AccuWeather API. |
-|[MMM-AccuWeatherForecastDeluxeV2](https://github.com/BigBot89/MMM-AccuWeatherForecastDeluxe) |BigBot89 |A fork of maxbethge's weather module. This version fixes the hourly forecast and includes a missing icon for "hot" weather. It also disables a few options that break the layout. |
+|[MMM-AccuWeatherForecastDeluxe](https://github.com/BigBot89/MMM-AccuWeatherForecastDeluxe) |BigBot89 |A fork of maxbethge's weather module. This version fixes the hourly forecast and includes a missing icon for "hot" weather. It also disables a few options that break the layout. |
 |[MMM-AirNow](https://github.com/nigel-daniels/MMM-AirNow) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of air quality based on the US AirNow API. |
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location. |
-|[MMM-AirQualityv2](https://github.com/cslev/MMM-AirQuality) |cslev |Fork from CFenner's repo and extended with a new layout setting to print location data as a header. |
 |[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from [airly](https://airly.eu/). |
 |[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |Get the Air Quality Index (AQI) using the World Air Quality Index project API. |
 |[MMM-aqicn](https://github.com/gpailler/MMM-aqicn) |[gpailler](https://github.com/gpailler) |Display the air quality index from [aqicn](https://aqicn.org) project. |
@@ -391,7 +390,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DWD-Pollen](https://github.com/carstendirks/MMM-DWD-Pollen) |carstendirks |Displays Pollen data from DWD for Germany. |
 |[MMM-dht22](https://github.com/nebulx29/MMM-dht22) |nebulx29 |Displays temperature/humidity readings from DHT22 sensor connected via GPIOs. |
 |[MMM-DHT22](https://github.com/J0n4e/MMM-DHT22) |J0n4e |Displays temperature/humidity readings from DHT22 sensor. |
-|[MMM-SwissSmartUrbanHeatMap](https://github.com/git-pesche/MMM-SwissSmartUrbanHeatMap) |git-pesche |Allows you to view climatic data from stations of the measuring network [Smart Urban Heat Map Bern](https://smart-urban-heat-map.ch/) (temperature & humidity)|
 |[MMM-DynamicWeather](https://github.com/scottcl88/MMM-DynamicWeather) |scottcl88|A heavily configurable module to display different animations based on current weather and show customized event effects. |
 |[MMM-EnvCanada](https://github.com/CharlesMorris78/MMM-EnvCanada) |CharlesMorris78 |Display weather forecast information from Environment Canada. |
 |[MMM-Farevarsel](https://github.com/mabahj/MMM-Farevarsel) |mabahj |Shows the text based weather alerts from the Norwegian Meteorological Institute (the Yr weather providers). Norwegian language only. |
@@ -435,6 +433,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RAIN-MAP](https://github.com/jalibu/MMM-RAIN-MAP) |[Jalibu](https://github.com/jalibu) |A rain radar map based on OpenStreetMap. Multiple location markers, option for alternating positions and zoom levels. |
 |[MMM-RainForecast-FR](https://github.com/tttooommm56/MMM-RainForecast-FR) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual rain forecast for France. |
 |[MMM-RAIN-RADAR](https://github.com/jojoduquartier/MMM-RAIN-RADAR) |jojoDuQuartier |Displays a Precipitation Radar for your location. |
+|[MMM-SwissSmartUrbanHeatMap](https://github.com/git-pesche/MMM-SwissSmartUrbanHeatMap) |git-pesche |Allows you to view climatic data from stations of the measuring network [Smart Urban Heat Map Bern](https://smart-urban-heat-map.ch/) (temperature & humidity). |
 |[MMM-VigilanceMeteoFrance](https://github.com/grenagit/MMM-VigilanceMeteoFrance) |Grena |Display the current level of vigilance of weather phenomena and associated risks for France. |
 |[MMM-VigiCrues](https://github.com/grenagit/MMM-VigiCrues) |Grena |Display the last value of water level at a station in the Vigicrues network in France. |
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state. |
