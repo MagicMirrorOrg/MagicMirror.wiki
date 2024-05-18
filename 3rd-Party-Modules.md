@@ -1166,6 +1166,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[EXT-TelegramBot](https://github.com/bugsounet/EXT-TelegramBot)|[bugsounet](https://wiki.bugsounet.fr)|You can remote-control plugins within Telegram.|
 |[EXT-Touch](https://github.com/bugsounet/EXT-Touch)|[bugsounet](https://wiki.bugsounet.fr)|Activate MMM-GoogleAssistant with a Touch Screen by Touching the Google Icon.|
 |[EXT-Updates](https://github.com/bugsounet/EXT-Updates)|[bugsounet](https://wiki.bugsounet.fr)|This plugin allow to auto-update if an update is detected.|
+|[EXT-VLCServer](https://github.com/bugsounet/EXT-VLCServer)|[bugsounet](https://wiki.bugsounet.fr)|This plugin play wanted media on MagicMirror² with VLC.|
 |[EXT-Volume](https://github.com/bugsounet/EXT-Volume)|[bugsounet](https://wiki.bugsounet.fr)|Control the sound volume level of your mirror.|
 |[EXT-Welcome](https://github.com/bugsounet/EXT-Welcome)|[bugsounet](https://wiki.bugsounet.fr)|Allow to send a welcome on start of MagicMirror².|
 |[EXT-YouTube](https://github.com/bugsounet/EXT-YouTube)|[bugsounet](https://wiki.bugsounet.fr)|This plugins allows to play YouTube video.|
