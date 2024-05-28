@@ -888,6 +888,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
+|[MMM-OnSpotifyDude](https://github.com/mezderman/MMM-OnSpotifyDude) |[mezderman](https://github.com/mezderman) |The Dude from The Big Lebowski providing some laid-back commentary on the currently playing song on Spotify. Using OpenAI LLM |
 |[MMM-1-Second-A-Day](https://github.com/GaryLChew/MMM-1-Second-A-Day) |[GaryLChew](https://github.com/GaryLChew) and [Kyle-Stadelmann](https://github.com/Kyle-Stadelmann) |Record daily 1-second-clips and automatically generate a 1-second-a-day video of your life. |
 |[mmm-amazon-photos](https://github.com/sthuber90/mmm-amazon-photos) |sthuber90 |Amazon Photos as background images. |
 |[MMM-AmLich](https://github.com/diyeverythingvn/MMM-AmLich) |CuongNV |Am Lich - Lunar Date - Vietnamese Language. |
