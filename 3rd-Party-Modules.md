@@ -831,6 +831,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app. |
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |Display your activity data from [Strava.com](https://www.strava.com). |
 |[MMM-StravaWeekInBike](https://github.com/tylerstambaugh/MMM-StravaWeekInBike) |[tylerstambaugh](https://github.com/tylerstambaugh) |Simple display of basic ride stats from [Strava](https://www.strava.com) for a rolling window of time. |
+|[MMM-[MMM-Strava-Last-Activity-Map](https://github.com/tylerstambaugh/MMM-Strava-Last-Activity-Map) |[tylerstambaugh](https://github.com/tylerstambaugh) |Shows the map of your last public activity uploaded to [Strava](https://www.strava.com) along with the title, date, distance and time. |
 |[MMM-SunnyPortal](https://github.com/linuxtuxie/MMM-SunnyPortal) |linuxtuxie |Display the current, monthly and yearly power output of your SunnyPortal Solar Panels.(<https://www.sunnyportal.com>). |
 |[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock) |[mumblebaj](https://github.com/mumblebaj) |Display a classic railway clock. |
 |[MMM-Swipe](https://github.com/Simon089/MMM-Swipe) |Simon089 |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press". |
