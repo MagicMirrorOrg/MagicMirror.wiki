@@ -368,7 +368,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
-|[MMM-ProfileAndWeatherAlerts](https://github.com/kurtern84/MMM-ProfileAndWeatherAlerts) |[Kurtern84](https://github.com/kurtern84) |A module  that shows profile picture (optional), name (optional) and shows extream weather warnings from metalerts 2.0 (Yr.no.) |
 |[MMM-2Day-NOAA-Forecast](https://github.com/jinserk/MMM-2Day-NOAA-Forecast) |jinserk |Show 4 consecutive 12-hr forecast, provided by [NOAA National Weather Service API](https://www.weather.gov/documentation/services-web-api). No user registration nor API-key required. |
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses WeatherAPI as Open Weather reduced the free service :( If you installed an older version ( < 6 May 2024 ), please update and get a new api key! |
 |[MMM-AareGuru](https://github.com/buge/MMM-AareGuru) |[buge](https://github.com/buge) |Displays the temperature from [aare.guru](https://aare.guru) for the river Aare in Switzerland (in Brienz, Interlaken, Thun, Bern, Hagneck, Biel or Brugg). |
@@ -428,6 +427,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode. |
 |[MMM-pollen](https://github.com/devduisburg/MMM-pollen) |devduisburg |Display 2 day pollen forecast based on DWD geoserver data. |
 |[MMM-Pollen-FR](https://github.com/lekesako/MMM-Pollen-FR) |[lekesako](https://github.com/lekesako) |Display pollen.fr information for your FR region code. |
+|[MMM-ProfileAndWeatherAlerts](https://github.com/kurtern84/MMM-ProfileAndWeatherAlerts) |[Kurtern84](https://github.com/kurtern84) |A module  that shows profile picture (optional), name (optional) and shows extream weather warnings from metalerts 2.0 (Yr.no.). |
 |[MMM-PurpleAir](https://github.com/ajones/MMM-PurpleAir) |[ajones](https://github.com/ajones) |Display air quality sensor data from [Purple Air](https://www2.purpleair.com). |
 |[MMM-RBB-Weather](https://github.com/nkl-kst/MMM-RBB-Weather) |[nkl-kst](https://github.com/nkl-kst) |Display RBB weather data. |
 |[MMM-rainfc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar. |
@@ -528,8 +528,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
-|[MMM-ModulesGroupsRotation](https://github.com/mezderman/MMM-ModulesGroupsRotation)|[mezderman](https://github.com/mezderman) |MMM-ModulesGroupsRotation is a MagicMirror² module that groups modules and toggles their visibility over time|
-|[MMM-GmailNotifier](https://github.com/kurtern84/MMM-GmailNotifier)|[Kurtern84](https://github.com/kurtern84) |MMM-GmailNotifier is a MagicMirror module that displays the user's Gmail profile picture and name, and checks for unread emails in the inbox.|
 |[MMM-mmpm](https://github.com/Bee-Mar/MMM-mmpm) |Bee-Mar |Companion module for MMPM to enable hiding/showing of MagicMirror² modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) |rubinho101 |Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle). |
@@ -610,6 +608,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GasMonitor](https://github.com/mumblebaj/MMM-GasMonitor) |[mumblebaj](https://github.com/mumblebaj) |Monitor your gas tank level on your mirror. |
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux |Track your GCP (Google Cloud Platform) activity. |
 |[MMM-GmailFeed](https://github.com/shaneapowell/MMM-GmailFeed) |shaneapowell |Show a list of unread gmails. |
+|[MMM-GmailNotifier](https://github.com/kurtern84/MMM-GmailNotifier)|[Kurtern84](https://github.com/kurtern84) |Displays the user's Gmail profile picture and name, and checks for unread emails in the inbox. |
 |[MMM-GoogleBirthdaysProvider](https://github.com/PalatinCoder/MMM-GoogleBirthdaysProvider) |PalatinCoder |Integrate your Google Contact's birthdays in the MagicMirror² calendar. |
 |[MMM-GoogleDocs-Notes](https://github.com/No3x/MMM-GoogleDocs-Notes) |[No3x](https://github.com/No3x) |Display notes from a Google Doc. |
 |[MMM-GoogleKeep](https://github.com/taxilof/MMM-GoogleKeep) |taxilof |Displays one list from Google Keep. |
@@ -691,6 +690,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ModInstall](https://gitlab.com/khassel/MMM-ModInstall) |[karsten13](https://gitlab.com/karsten13) |Simplifies module installation in MagicMirror. |
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar) |[Snille](https://github.com/Snille) |Add touch buttons for showing/hiding other modules. |
 |[MMM-ModuleHandler](https://github.com/ahmedwab/MMM-ModuleHandler) |[ahmedwab](https://github.com/ahmedwab) |An application that adds and removes any desired modules found on this website. |
+|[MMM-ModulesGroupsRotation](https://github.com/mezderman/MMM-ModulesGroupsRotation)|[mezderman](https://github.com/mezderman) |Group modules and toggle their visibility over time. |
 |[MMM-MonthlyCalendar](https://github.com/kolbyjack/MMM-MonthlyCalendar) |kolbyjack |Display your calendar events in a monthly calendar view. |
 |[MMM-moonraker](https://github.com/btastic/MMM-moonraker) |btastic |Moonraker API integration for Klipper powered 3D printers. |
 |[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay) |pjestico |Display motion detected by your security camera. |
@@ -889,7 +889,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
-|[MMM-OnSpotifyDude](https://github.com/mezderman/MMM-OnSpotifyDude) |[mezderman](https://github.com/mezderman) |The Dude from The Big Lebowski providing some laid-back commentary on the currently playing song on Spotify. Using OpenAI LLM |
 |[MMM-1-Second-A-Day](https://github.com/GaryLChew/MMM-1-Second-A-Day) |[GaryLChew](https://github.com/GaryLChew) and [Kyle-Stadelmann](https://github.com/Kyle-Stadelmann) |Record daily 1-second-clips and automatically generate a 1-second-a-day video of your life. |
 |[mmm-amazon-photos](https://github.com/sthuber90/mmm-amazon-photos) |sthuber90 |Amazon Photos as background images. |
 |[MMM-AmLich](https://github.com/diyeverythingvn/MMM-AmLich) |CuongNV |Am Lich - Lunar Date - Vietnamese Language. |
@@ -1024,6 +1023,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-OddEven](https://github.com/daterrell/MMM-OddEven) |daterrell |Shows something on odd, even, or both, days. |
 |[MMM-OneDrive](https://github.com/hermanho/MMM-OneDrive) |[hermanho](https://github.com/hermanho) |Display your photos from Microsoft OneDrive. |
 |[MMM-OnlineImagesViewer](https://github.com/NicholasRasi/MMM-OnlineImagesViewer) |[NicholasRasi](https://github.com/NicholasRasi) |Displays images from online URLs, useful for showing images from webcams. |
+|[MMM-OnSpotifyDude](https://github.com/mezderman/MMM-OnSpotifyDude) |[mezderman](https://github.com/mezderman) |The Dude from The Big Lebowski providing some laid-back commentary on the currently playing song on Spotify. Using OpenAI LLM. |
 |[on-this-day](https://github.com/elliefairholm/on-this-day) |elliefairholm |Make mirrors great again (?): a daily historical fact. |
 |[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex |Shows stats for Overwatch players. |
 |[MMM-PandorasMirror](https://github.com/spelinski/MMM-PandorasMirror) |spelinski |Streaming Pandora music. |
