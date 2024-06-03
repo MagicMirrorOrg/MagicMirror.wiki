@@ -409,6 +409,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Luftdaten](https://github.com/pixxelfriend/MMM-Luftdaten) |[pixxelfriend](https://github.com/pixxelfriend) |Displays data (particulate matter PM2.5/PM10, temperature, pressure) from air quality sensors, connected to [sensor.community](https://sensor.community) or local wifi. |
 |[MMM-MarineWeather](https://github.com/grenagit/MMM-MarineWeather) |Grena |Display the current marine weather (water and air temperatures, wind and wave conditions). |
 |[MMM-MarsWeather](https://github.com/rcollie/MMM-MarsWeather) |rcollie |Display current weather on Mars as provided by The {MAAS} API. |
+|[MMM-Metar](https://github.com/calonmerc/MMM-Metar) |[calonmerc](https://github.com/calonmerc) |Display raw METAR data for airports world-wide. (no formatting) |
 |[MMM-meteoblueCurrent](https://github.com/Bangee44/MMM-meteoblueCurrent) |Bangee44 |Display current weather based on the Meteoblue.com API. |
 |[MMM-MeteoFrance](https://github.com/bugsounet/MMM-MeteoFrance) |bugsounet |[FR] Affiche les informations de prévisions actuelles, horaires et quotidiennes à l'aide des données de l'API MétéoFrance.<br />[EN] Displays current, hourly and daily forecast information using data from MeteoFrance API. |
 |[MMM-Moon](https://github.com/EnderFlop/MMM-Moon) |EnderFlop |Displays moonrise, moonset, and an image of the moon using AstronomyAPI. |
@@ -444,6 +445,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature) |[balassy](https://github.com/balassy) |Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON. |
 |[MMM-NestRemoteThermostat](https://github.com/sisimomo/MMM-NestRemoteThermostat) |[sisimomo](https://github.com/sisimomo) |Display a Nest Like thermostat from a remote sensor that is capable to POST values through HTTP protocol. It is designed to be generic. Useful when having Home Assistant and MagicMirror². |
 |[MMM-SwissLakeTemperature](https://github.com/roufri/MMM-SwissLakeTemperature) |[roufri](https://github.com/roufri) |Display the water temperature of a Swiss lake at a given point. |
+|[MMM-Metar](https://github.com/imperian/MMM-TAF) |imperian |Display METAR and TAF data for airports world-wide. |
 |[MMM-TAF](https://github.com/imperian/MMM-TAF) |imperian |Display METAR and TAF data for airports world-wide. |
 |[MMM-Temperature](https://github.com/Tom-Hirschberger/MMM-Temperature) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display tempature, humdity, and more of DHT11, DHT22, BMT280, HTU21, DS18B20 or other sensors. |
 |[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings) |maloakes |Display weather warnings for the UK issued by UK Met Office. |
