@@ -504,7 +504,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-euro2024](https://github.com/0m4r/MMM-euro2024) |0m4r |Display live scores of Euro 2024 football games. |
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |Display the driver standings from the current Formula 1 season. |
 |[MMM-F1](https://github.com/jupadin/MMM-F1) |[jupadin](https://github.com/jupadin) |Displays the current driver standings of the current Formula 1 season. |
-|[MMM-FieldHockey-FFH](https://github.com/mmourcia/MMM-FieldHockey-FFH) | mmourcia | Display field hockey french rankings |
+|[MMM-FieldHockey-FFH](https://github.com/mmourcia/MMM-FieldHockey-FFH) | [mmourcia](https://github.com/mmourcia) | Display field hockey french rankings |
 |[MMM-GConnect](https://github.com/tderflinger/MMM-GConnect) |[td](https://github.com/tderflinger) |Display sports data from your Garmin Connect(tm) account. |
 |[MMM-GHIN](https://github.com/C-Deck/MMM-GHIN) |[C-Deck](https://github.com/C-Deck) |Display your official USGA Ghin handicap. |
 |[MMM-Liquipedia-Matches](https://github.com/buxxi/MMM-Liquipedia-Matches) |buxxi |Displays current and upcoming pro matches in different e-sport games from Liquipedia (dota2, cs, lol etc). |
