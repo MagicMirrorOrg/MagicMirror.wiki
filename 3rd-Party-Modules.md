@@ -222,6 +222,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FlightTracker](https://github.com/tbouron/MMM-FlightTracker) |[tbouron](https://github.com/tbouron) |Use ADS-B systems to track and display nearby planes. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display Gas Station prices. |
 |[MMM-Futar](https://github.com/balassy/MMM-Futar) |[balassy](https://github.com/balassy) |Displays Budapest public transport information directly from the Futár webservice. |
+|[MMM-GasPricesPT](https://github.com/Fneves7/MMM-GasPricesPT) |[Fneves7](https://github.com/Fneves7/) |Display the cheapest Gas Station prices in Portugal. |
 |[MMM-GeoTracking](https://github.com/asimhsidd/MMM-GeoTracking) |[asimhsidd](https://github.com/asimhsidd) |Geo-track a moving object on the map by continuously listening to a pubnub channel where the publisher (example file attached) has to publish the new location (lat, lon) as and when moves. |
 |[MMM-GoogleMaps-Tracking](https://github.com/MartinGris/MMM-GoogleMaps-Tracking) |[MartinGris](https://github.com/MartinGris) |Tracking of multiple objects on a google map. Position can be updated by a notification. |
 |[MMM-GoogleMapsTraffic](https://github.com/doctorfree/MMM-GoogleMapsTraffic) |doctorfree |Displays a Google map, centered at provided coordinates, with traffic information. |
