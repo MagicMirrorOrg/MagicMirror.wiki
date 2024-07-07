@@ -1174,6 +1174,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[EXT-SelfiesFlash](https://github.com/bugsounet/EXT-SelfiesFlash)|[bugsounet](https://wiki.bugsounet.fr)|Need a flash to take selfies?|
 |[EXT-SelfiesSender](https://github.com/bugsounet/EXT-SelfiesSender)|[bugsounet](https://wiki.bugsounet.fr)|Send your selfies to Telegram, google photos or by mail.|
 |[EXT-SelfiesViewer](https://github.com/bugsounet/EXT-SelfiesViewer)|[bugsounet](https://wiki.bugsounet.fr)|Slideshow of your best selfies.|
+|[EXT-SmartHome](https://github.com/bugsounet/EXT-SmartHome)|[bugsounet](https://wiki.bugsounet.fr)|Control MMM-GoogleAssistant with your smartphone from Google Home app.|
 |[EXT-Spotify](https://github.com/bugsounet/EXT-Spotify)|[bugsounet](https://wiki.bugsounet.fr)|This plugin show current spotify playback of any devices.|
 |[EXT-SpotifyCanvasLyrics](https://github.com/bugsounet/EXT-SpotifyCanvasLyrics)|[bugsounet](https://wiki.bugsounet.fr)|Create a server for displaying any Lyrics and Canvas from Spotify.|
 |[EXT-StreamDeck](https://github.com/bugsounet/EXT-StreamDeck)|[bugsounet](https://wiki.bugsounet.fr)|Control your mirror with a StreamDeck by elgato©.|
