@@ -146,6 +146,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |[Qunu](https://github.com/qunu) |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
 |[MMM-CrisisInformationSweden](https://github.com/boghammar/MMM-CrisisInformationSweden) |boghammar |News feed from the **Swedish** Government Crisis Information (krisinformation.se). |
 |[MMM-CyberSecurityNews](https://github.com/gueguet/MMM-CyberSecurityNews) |[gueguet](https://github.com/gueguet) |This module allows you to display the last news about Cyber Security. |
+|[MMM-DogBrew](https://github.com/phpwun/MMM-Dogbrew) |phpwun |Rewrite of MMM-Brewdog, using new API and more info. |
 |[MMM-EarthquakeMonitor](https://github.com/rcollie/MMM-EarthquakeMonitor) |rcollie |This module allows you to display global earthquake data from the USGS. |
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne |Displays the tree counter from [Ecosia](https://ecosia.org). |
 |[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual informations from [Ecowatt](https://www.monecowatt.fr). |
@@ -163,6 +164,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NewsAPI](https://github.com/mumblebaj/MMM-NewsAPI) |[mumblebaj](https://github.com/mumblebaj) |Get news from [newsapi.org](https://newsapi.org). |
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module). |
 |[MMM-NINA](https://github.com/jalibu/MMM-NINA) |[Jalibu](https://github.com/Jalibu) |Client implementation for German NINA Warn API. Supports alerts of KatWarn, Biwapp and Mowas. |
+|[MMM-NOKElectricityForecast](https://github.com/AndreasHagman/MMM-NOKElectricityForecast) |Andreas Hagman | Norwegian electricity prices forecast. |
 |[MMM-Oelpreise](https://github.com/eckonator/MMM-Oelpreise) |[Eckonator](https://github.com/eckonator) |The module displays oil prices for the current year based on Chart.js and the API of heizoel24.de. |
 |[MMM-OpeningHours](https://github.com/Menturan/MMM-OpeningHours) |[Menturan](https://github.com/Menturan) |Display places opening hours. |
 |[MMM-OnThisDay](https://github.com/nkl-kst/MMM-OnThisDay) |[nkl-kst](https://github.com/nkl-kst) |Display historical events from Wikipedia based on the current date. |
@@ -175,8 +177,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 |[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
-|[MMM-DogBrew](https://github.com/phpwun/MMM-Dogbrew/tree/master) |phpwun |Rewrite of MMM-Brewdog, using new API and more info. |
-|[MMM-NOKElectricityForecast](https://github.com/AndreasHagman/MMM-NOKElectricityForecast) | Andreas Hagman | Norwegian Electricity Prices Forecast |
 
 ### Transport / Travel
 
@@ -505,7 +505,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CHAMPIONSQUEUE-LEADERBOARD](https://github.com/xadamxk/MMM-CHAMPIONSQUEUE-LEADERBOARD) |[xadamxk](https://github.com/xadamxk) |Displays LOL Champions Queue standings. |
 |[MMM-CollegeFootballTop25](https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25) |AdamMoses-GitHub |Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling. |
 |[MMM-CricketScores](https://github.com/dsouzadrian/MMM-CricketScores) |[dsouzadrian](https://github.com/dsouzadrian) |Display cicket scores for ongoing live cricket matches. |
-|[MMM-](https://github.com/0m4r/MMM-) |0m4r |Display live scores of Euro 2024 football games. |
+|[MMM-euro2024](https://github.com/0m4r/MMM-euro2024) |0m4r |Display live scores of Euro 2024 football games. |
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |Display the driver standings from the current Formula 1 season. |
 |[MMM-F1](https://github.com/jupadin/MMM-F1) |[jupadin](https://github.com/jupadin) |Displays the current driver standings of the current Formula 1 season. |
 |[MMM-FieldHockey-FFH](https://github.com/mmourcia/MMM-FieldHockey-FFH) |[mmourcia](https://github.com/mmourcia) |Display field hockey french rankings. |
@@ -577,7 +577,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |Directly cast from the MagicMirror² server to a chromecast. |
 |[MMM-CommandToNotification](https://github.com/Tom-Hirschberger/MMM-CommandToNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Calls configurable scripts periodically and send the output as notification(s). |
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing. |
-|[MMM-ComEdPricing](https://github.com/skruglov2023/MMM-ComEdPricing/) |skruglov2023 |Displays ComEd 5 Minute and Hourly Average, the above repo has not been updated in a while |
+|[MMM-ComEdPricing](https://github.com/skruglov2023/MMM-ComEdPricing/) |skruglov2023 |Displays ComEd 5 Minute and Hourly Average, the above repo (MMM-ComEdPrice) has not been updated in a while. |
 |[MMM-CountDown](https://github.com/daterrell/MMM-CountDown) |daterrell |Count down to or up from a datetime . |
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay. |
 |[MMM-CustomMessage](https://github.com/jpcaldwell30/MMM-CustomMessage) |jpcaldwell30 |Post a message to your mirror either by MagicMirror API post or manual update (entering text onscreen). |
@@ -1253,7 +1253,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-nagios](https://github.com/qistoph/MMM-nagios) |qistoph |A MagicMirror² Module for Nagios. |Abandoned. Repo has been archived at 2023-03-09. |
 |[MMM-NASA](https://github.com/mykle1/MMM-NASA) |Mykle1 |Stunning imagery and information about your universe. Choose from a host of categories. Looks amazing on your mirror! |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-nasaastropic](https://github.com/nebulx29/MMM-nasaastropic) |nebulx29 |Display NASA's astronomy picture of the day. |Abandoned. No reactions to issues and PRs since years. Uses deprecated package 'request'. Use MMM-APOD instead. |
-|[MMM-Netatmo-Thermostat](https://github.com/overflOw11/MMM-Netatmo-Thermostat) |overflOw11 |Netatmo thermostat module. |Abandoned. No reactions to issues since years. API Change and The author no longer has a Netatmo thermostat. |
+|[MMM-Netatmo-Thermostat](https://github.com/overflOw11/MMM-Netatmo-Thermostat) |overflOw11 |Netatmo thermostat module. |Abandoned. No reactions to issues since years. API change and the author no longer has a Netatmo thermostat. |
 |[MMM-NEO](https://github.com/mykle1/MMM-NEO) |Mykle1 |Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid! |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-NOAA3](https://github.com/cowboysdude/MMM-NOAA3) |cowboysdude |Different providers for users to choose from. Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set. |Abandoned. No reactions to issues and PRs since years. |
 |[MMM-NowPlayingOnAIMP](https://github.com/jesmak/MMM-NowPlayingOnAIMP) |jesmak |Display the song you are currently listening to on AIMP. |Abandoned. Repo has been archived at 2024-01-22. |
