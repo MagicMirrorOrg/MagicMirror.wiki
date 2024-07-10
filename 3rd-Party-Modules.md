@@ -352,6 +352,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm |Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
 |[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |[bugsounet](https://wiki.bugsounet.fr) |MMM-GoogleAssistant is an real embedded Google assistant on MagicMirror² with many [plugins](#extended-plugins-for-mmm-googleassistant). |
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE |Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
+|[MMM-Hotword2](https://github.com/MMRIZE/MMM-Hotword2) |MMRIZE | Hotword detector / Voice Commander / Utterance recorder with Picovoice. |
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |
 |[MMM-Hive](https://github.com/NateBrownProjects/MMM-Hive) |NateBrownProjects |Implements H.I.V.E AI into your mirror. |
 |[MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope) |sispheor |Control MM from Kalliope assistant. |
