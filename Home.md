@@ -10,7 +10,7 @@ The following modules are installed by default.
 - [**Current Weather**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/currentweather)
 - [**Hello World**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/helloworld)
 - [**News Feed**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/newsfeed)
-- [**Weather Forecast**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/weatherforecast)
+- [**Weather Forecast**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/weather)
 
 ## Optional Modules
 
