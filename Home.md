@@ -7,7 +7,7 @@ The following modules are installed by default.
 - [**Calendar**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/calendar)
 - [**Clock**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/clock)
 - [**Compliments**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/compliments)
-- [**Current Weather**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/currentweather)
+- [**Current Weather**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/weather)
 - [**Hello World**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/helloworld)
 - [**News Feed**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/newsfeed)
 - [**Weather Forecast**](https://github.com/MichMich/MagicMirror/tree/develop/modules/default/weather)
