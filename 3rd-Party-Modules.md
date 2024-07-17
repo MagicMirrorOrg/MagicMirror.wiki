@@ -771,6 +771,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Pinfo](https://github.com/SalekurPolas/MMM-Pinfo) |[Salekur Rahaman](https://github.com/SalekurPolas) |Informational module to display mirror information like Raspberry Pi model, unique serial number, network information, IPv4, IPv6, MAC address, OS information, CPU information, and more. |
 |[MagicMirror-Ping-Module](https://github.com/CFenner/MagicMirror-Ping-Module) |CFenner |Display the mirrors connection status. |
 |[MMM-ping](https://github.com/fewieden/MMM-ping) |fewieden |Display status from website/ip's. |
+|[MMM-PingTime](https://github.com/Protonosgit/MMM-PingTime) |Protonos |Show the ping time based on a websocket connection|
 |[MMM-PiTemp](https://github.com/ckoutavas/MMM-PiTemp) |ckoutavas |MMM-PiTemp works in conjunction with MagicMirror² and tells you the temperature of your raspberry pi's CPU. If the temperature is ever greater than 85 degrees then the pi shuts down. |
 |[MMM-Plantower](https://github.com/gimdh/MMM-Plantower) |[gimdh](https://github.com/gimdh) |Displays air quality readings from Plantower PMSx003 series sensors. |
 |[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of your services with opened/closed ports. |
