@@ -352,9 +352,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm |Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
 |[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |[bugsounet](https://wiki.bugsounet.fr) |MMM-GoogleAssistant is an real embedded Google assistant on MagicMirror² with many [plugins](#extended-plugins-for-mmm-googleassistant). |
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE |Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
-|[MMM-Hotword2](https://github.com/MMRIZE/MMM-Hotword2) |MMRIZE | Hotword detector / Voice Commander / Utterance recorder with Picovoice. |
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |
 |[MMM-Hive](https://github.com/NateBrownProjects/MMM-Hive) |NateBrownProjects |Implements H.I.V.E AI into your mirror. |
+|[MMM-Hotword2](https://github.com/MMRIZE/MMM-Hotword2) |MMRIZE | Hotword detector / Voice Commander / Utterance recorder with Picovoice. |
 |[MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope) |sispheor |Control MM from Kalliope assistant. |
 |[magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice) |whyjustin |Voice control based on based on Sphinx and Alexa. |
 |[MMM-MirrorMirrorOnTheWall](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall) |joanaz |Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror. |
@@ -522,7 +522,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NHL](https://github.com/fewieden/MMM-NHL) |fewieden |Display scores of National Hockey League. |
 |[MMM-NBA](https://github.com/jupadin/MMM-NBA) |[jupadin](https://github.com/jupadin) |Display scores of National Basketball Association. |
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic games. |
-|[MMM-OLYMPIC-MEDALS](https://github.com/taylornoss/MMM-OLYMPIC-MEDALS) |[taylornoss](https://github.com/taylornoss)|Displays the medals for the Olympic games. Works for both summer and winter Olympics. |
+|[MMM-OLYMPIC-MEDALS](https://github.com/taylornoss/MMM-OLYMPIC-MEDALS) |[taylornoss](https://github.com/taylornoss) |Displays the medals for the Olympic games. Works for both summer and winter Olympics. |
 |[MMM-PGA](https://github.com/mumblebaj/MMM-PGA) |[mumblebaj](https://github.com/mcl8on) |Displays PGA tournaments scores. |
 |[MMM-Rugby](https://github.com/mumblebaj/MMM-Rugby) |mumblebaj | Display Rugby World Rankings and Upcoming Matches and results. |
 |[MMM-SHL](https://github.com/bureus/MMM-SHL) |bureus |Display stands of Svenska Hockey Ligan (SHL). |
@@ -772,7 +772,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Pinfo](https://github.com/SalekurPolas/MMM-Pinfo) |[Salekur Rahaman](https://github.com/SalekurPolas) |Informational module to display mirror information like Raspberry Pi model, unique serial number, network information, IPv4, IPv6, MAC address, OS information, CPU information, and more. |
 |[MagicMirror-Ping-Module](https://github.com/CFenner/MagicMirror-Ping-Module) |CFenner |Display the mirrors connection status. |
 |[MMM-ping](https://github.com/fewieden/MMM-ping) |fewieden |Display status from website/ip's. |
-|[MMM-PingTime](https://github.com/Protonosgit/MMM-PingTime) |Protonos |Show the ping time based on a websocket connection|
+|[MMM-PingTime](https://github.com/Protonosgit/MMM-PingTime) |Protonos |Show the ping time based on a websocket connection. |
 |[MMM-PiTemp](https://github.com/ckoutavas/MMM-PiTemp) |ckoutavas |MMM-PiTemp works in conjunction with MagicMirror² and tells you the temperature of your raspberry pi's CPU. If the temperature is ever greater than 85 degrees then the pi shuts down. |
 |[MMM-Plantower](https://github.com/gimdh/MMM-Plantower) |[gimdh](https://github.com/gimdh) |Displays air quality readings from Plantower PMSx003 series sensors. |
 |[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of your services with opened/closed ports. |
@@ -1084,10 +1084,10 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TautulliActivity](https://github.com/derekn/MMM-TautulliActivity) |derekn |Displays the currently playing Plex stream activity from [Tautulli](https://tautulli.com). |
 |[MMM-text-clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text. |
 |[MMM-TextPerWeek](https://github.com/retroflex/MMM-TextPerWeek) |retroflex |Shows a different text each week. |
+|[MMM-TheSpaceDevs](https://github.com/AlexMNet/MMM-TheSpaceDevs) |[AlexMNet](https://github.com/AlexMNet) |Display upcoming rocket launch data from TheSpaceDevs API in a table or detail view. |
 |[MMM-TimeTreeEvent](https://github.com/sabo10o29/MMM-TimeTreeEvent) |sabo10o29|Shows your TimeTree event. |
 |[MMM-tns](https://github.com/JulienPeloton/MMM-tns) |[JulienPeloton](https://github.com/JulienPeloton) |Display latest new astronomical transients from [TNS](https://wis-tns.weizmann.ac.il) such as supernova candidates. |
 |[MMM-Trakt](https://github.com/Kiina/MMM-trakt) |Kiina |Display your upcoming Shows from your [trakt.tv](https://trakt.tv) account. |
-| [MMM-TheSpaceDevs](https://github.com/AlexMNet/MMM-TheSpaceDevs) | [AlexMNet](https://github.com/AlexMNet) | Display upcoming rocket launch data from TheSpaceDevs API in a table or detail view. |
 |[MMM-TvheadendDVR](https://github.com/XBCreepinJesus/MMM-TvheadendDVR) |[CreepinJesus](https://github.com/XBCreepinJesus) |Show your upcoming Tvheadend recordings. |
 |[MMM-TweetsByTimelineOrList](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList) |AdamMoses-GitHub |Displays tweets a few at a time from a user's home timeline or list. |
 |[MMM-TwitchAlert](https://github.com/WilliamFitzjohn/MMM-TwitchAlert) |[WilliamFitzjohn](https://github.com/WilliamFitzjohn) |Get notified when your favourite Twitch streamers go live. |
