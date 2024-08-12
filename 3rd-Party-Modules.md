@@ -385,7 +385,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-aqicn](https://github.com/gpailler/MMM-aqicn) |[gpailler](https://github.com/gpailler) |Display the air quality index from [aqicn](https://aqicn.org) project. |
 |[MMM-aviationwx](https://github.com/stuloh/MMM-aviationwx) |stuloh |Display aviation weather (METAR) and FAA delay data for continental U.S. airports. |
 |[MMM-bergfex](https://github.com/nebulx29/MMM-bergfex) |nebulx |Displays snow reports from bergfex.at. |
-|[MMM-bergfex](https://gitlab.com/FatTony404/MMM-bergfex) |FatTony404 |Displays snow reports from bergfex.at, forked version. Countries provided by bergfex.at can be configured and set. |
+|[MMM-bergfex](https://gitlab.com/MajorChris1983/MMM-bergfex) |MajorChris1983 |Displays snow reports from bergfex.at, forked version. Countries provided by bergfex.at can be configured and set. |
 |[MMM-CanadianPublicWeatherAlerts](https://github.com/aSouchereau/MMM-CanadianPublicWeatherAlerts) |aSouchereau |Gets weather watches, warnings, and advisories for user specified regions. Using alert data published by Environment Canada. |
 |[MMM-Currentweather-MQTT](https://github.com/spitzlbergerj/MMM-Currentweather-MQTT) |[spitzlbergerj](https://github.com/spitzlbergerj) |Extension of the standard module currentweather by the possibility to process and integrate MQTT telegrams of an own weather station. |
 |[MMM-Buienradar](https://github.com/StefanNienhuis/MMM-Buienradar) |[StefanNienhuis](https://github.com/StefanNienhuis) |This module will show a map with the weather forecast provided by Buienradar. |
@@ -580,8 +580,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CommandToNotification](https://github.com/Tom-Hirschberger/MMM-CommandToNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Calls configurable scripts periodically and send the output as notification(s). |
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing. |
 |[MMM-ComEdPricing](https://github.com/skruglov2023/MMM-ComEdPricing/) |skruglov2023 |Displays ComEd 5 Minute and Hourly Average, the above repo (MMM-ComEdPrice) has not been updated in a while. |
-|[MMM-CountDown](https://github.com/daterrell/MMM-CountDown) |daterrell |Count down to or up from a datetime . |
-|[MMM-CountEvents](https://github.com/MMRIZE/MMM-CountEvents) |MMRIZE |Countdown or countup for events. (Revamped)|
+|[MMM-CountDown](https://github.com/daterrell/MMM-CountDown) |daterrell |Count down to or up from a datetime. |
+|[MMM-CountEvents](https://github.com/MMRIZE/MMM-CountEvents) |MMRIZE |Countdown or countup for events. Revamped 2024. |
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay. |
 |[MMM-CustomMessage](https://github.com/jpcaldwell30/MMM-CustomMessage) |jpcaldwell30 |Post a message to your mirror either by MagicMirror API post or manual update (entering text onscreen). |
 |[MMM-CustomText](https://github.com/dathbe/MMM-CustomText) |dathbe |Display a custom message on your mirror, updatable via notification.  Similar to MMM-CustomMessage, but allows multiple instances. |
@@ -704,7 +704,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MonthlyCalendar](https://github.com/kolbyjack/MMM-MonthlyCalendar) |kolbyjack |Display your calendar events in a monthly calendar view. |
 |[MMM-moonraker](https://github.com/btastic/MMM-moonraker) |btastic |Moonraker API integration for Klipper powered 3D printers. |
 |[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay) |pjestico |Display motion detected by your security camera. |
-|[MMM-Motion-Camera](https://github.com/yusinv/MMM-Motion-Camera) |yusinv |Show video from motion camera feed . |
+|[MMM-Motion-Camera](https://github.com/yusinv/MMM-Motion-Camera) |yusinv |Show video from motion camera feed. |
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons). |
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS. |
 |[MMM-MQTTbridge](https://github.com/Tom-Hirschberger/MMM-MQTTbridge) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |A powerful module that subscribes to MQTT broker and read/send MQTT messages and MM Notifications with a lot of individual setup/rules. Allows you to integrate MM into smart home like Home Assistant. Powerful automation with structured Noti and MQTT dictionaries rules (e.g. one mqtt message could trigger many predefined noti, and one mm-noti could trigger different predefined mqtt messages). |
@@ -825,7 +825,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Skolmaten](https://github.com/retroflex/MMM-Skolmaten) |retroflex |Show school lunch menus in Sweden from skolmaten.se. |
 |[MMM-Slack2](https://github.com/Jupter1/MMM-Slack2) |Jupter1 |Cycles through the newest messages of a Slack channel. |
 |[MMM-SlackAnnouncements](https://github.com/Monkeyanator/MMM-SlackAnnouncements) |Hacker Home MTV |Post announcements to your mirror from a designated Slack channel. |
-|[MMM-SleepWake](https://github.com/sdetweil/MMM-SleepWake) |sdetweil |Use an external source for motion detection, like a web camera . |
+|[MMM-SleepWake](https://github.com/sdetweil/MMM-SleepWake) |sdetweil |Use an external source for motion detection, like a web camera. |
 |[MMM-Smappee](https://github.com/CFenner/MMM-Smappee) |CFenner |Integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor. |
 |[MMM-SmartWebDisplay](https://github.com/AgP42/MMM-SmartWebDisplay) |[AgP42](https://github.com/AgP42) |An iFrame module to display web content (including YouTube, IP cameras, etc.). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm). |
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system. |
@@ -851,7 +851,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SystemMonitor](https://github.com/btastic/MMM-SystemMonitor) |[btastic](https://github.com/btastic) |Shows system stats similar to MMM-SystemStats. |
 |[MMM-SystemTemperature](https://github.com/MichMich/mmm-systemtemperature) |MichMich |Display your Raspberry Pi's processor temperature. |
 |[MMM-Tado](https://github.com/WouterEekhout/MMM-Tado) |[WouterEekhout](https://github.com/WouterEekhout) |Display information from your Tado Smart Thermostat. |
-|[MMM-TelegramBot](https://github.com/MMRIZE/MMM-TelegramBot) |MMRIZE |Interact with your mirror via Telegram. (Revamped)|
+|[MMM-TelegramBot](https://github.com/MMRIZE/MMM-TelegramBot) |MMRIZE |Interact with your mirror via Telegram. Revamped 2024. |
 |[MMM-TelegramCommands](https://github.com/doctorfree/MMM-TelegramCommands) |[doctorfree](https://github.com/doctorfree) |Creates and manages Telegram commands to control a MagicMirror² via the MirrorCommandLine tools. MMM-TelegramCommands requires the installation and configuration of the [MMM-TelegramBot](https://github.com/MMRIZE/MMM-TelegramBot) module and the [MirrorCommandLine](https://gitlab.com/doctorfree/MirrorCommandLine) suite of command line utilites for the MagicMirror². |
 |[MMM-temp-ds18b20](https://github.com/Thlb/MMM-temp-ds18b20) |Thlb |Display DS18B20 sensor's temperature. |
 |[MMM-TFL-Arrivals](https://github.com/ryck/MMM-TFL-Arrivals) |MMM-TFL-Arrivals |This module gets real time arrival predictions for specifc stops using the TfL API. |
