@@ -787,7 +787,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text. |
 |[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link) |Roger Poore |Display a QR code with a link to a local module. |
-|[MMM-RecyclingCalendar](https://gitlab.com/FatTony404/MMM-RecyclingCalendar) |[FatTony404](https://gitlab.com/FatTony404) |Displays recycling calendar data from Stadt Zürich, Switzerland. |
 |[MMM-RouterClients](https://github.com/buxxi/MMM-RouterClients) |buxxi |Displays a list of clients connected to your router. |
 |[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) |idoodler |Control the built in LEDs of your Raspberry Pi. |
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed. |
