@@ -1140,6 +1140,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
+|[MMM-WOTD](https://github.com/mumblebaj/MMM-WOTD) |mumblebaj |Yet another Word of the Day module for [MagicMirror²](https://magicmirror.builders/). Difference with this one is that you can select multiple languages and it will display as a carousel. |
 |[MMM-Bengali](https://github.com/ethanwang4/MMM-Bengali) |ethanwang4 |Cyclically displays Bengali Words and Bengali Pronunciations with English Translations. |
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell) |Display upcoming assignments from Canvas LMS platform. |
