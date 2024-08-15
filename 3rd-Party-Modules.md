@@ -885,7 +885,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WebView](https://github.com/Iketaki/MMM-WebView) |[Iketaki](https://github.com/Iketaki) |Embed any web pages by using a webview instead of an iframe. |
 |[MMM-Widget](https://github.com/ulrichwisser/MMM-Widget) |ulrichwisser |Inserting, evaluating, excuting external web widgets on MM. |
 |[MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) |TeraTech |Displays WiFi password and QRCode. |
-|[MMM-wordnik](https://github.com/SVendittelli/MMM-wordnik) |Vendittelli |Get the word of the day, its definition, and origin. |
 |[MMM-WS281X-Server](https://github.com/coderpussy/MMM-WS281X-Server) |c0d3rpu55y |Have ws2812 LEDs on your mirror with [RPI-WS2812-Server](https://github.com/tom-2015/rpi-ws2812-server). |
 |[MMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN) |[cybex-dev](https://github.com/cybex-dev) |Opens a file, URL, etc using default applications for a particular MIME, all done by using the [Notification Mechanism](https://github.com/MagicMirrorOrg/MagicMirror/wiki/notifications). |
 |[MMM-xiaomi](https://github.com/mirko3000/MMM-xiaomi) |mirko3000 |Integrate temperature and humidity from your xiaomi smarthome system. |
@@ -1042,7 +1041,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PetFinder](https://github.com/PhantomOffKanagawa/MMM-PetFinder) |PhantomOffKanagawa |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard. |
 |[MMM-piwigo-photo-wheel](https://github.com/nsieg/MMM-piwigo-photo-wheel) |[nsieg](https://github.com/nsieg) |Display photos downloaded from a [Piwigo](https://piwigo.org) photo library instance. |
 |[MMM-PlexNowPlaying](https://github.com/glitch452/MMM-PlexNowPlaying) |glitch452 |Displays the list of playback sessions for a Plex Media Server. |
-|[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish Word of the Day with examples and the English translations. |
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets. |
 |[MMM-PlexSlideshow](https://github.com/PjTewkesbury/MMM-PlexSlideshow) |PJTewkesbury-GitHub |Displays images in the background one at a time, pulling the images from a PLEX Media Server. |
 |[MMM-Podcast2](https://github.com/Ax-LED/MMM-Podcast2) |Ax-LED |This module can stream the video of 100 Sekunden Tagesschau by using omxplayer. It can be controlled by MM notification system. |
@@ -1110,7 +1108,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WebHookAlerts](https://github.com/PjTewkesbury/MMM-WebHookAlerts) |PJTewkesbury-GitHub |Displays HTTP POST webhook notifications on screen and supports templates for alert message formatting. |
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit. |
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
-|[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
 |[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. Fully supported and updated.|
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge |Instead of default compliments with classical poems, just supports Chinese.随机产生一句古诗词。. |
@@ -1140,7 +1137,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
-|[MMM-WOTD](https://github.com/mumblebaj/MMM-WOTD) |mumblebaj |Yet another Word of the Day module for [MagicMirror²](https://magicmirror.builders/). Difference with this one is that you can select multiple languages and it will display as a carousel. |
 |[MMM-Bengali](https://github.com/ethanwang4/MMM-Bengali) |ethanwang4 |Cyclically displays Bengali Words and Bengali Pronunciations with English Translations. |
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell) |Display upcoming assignments from Canvas LMS platform. |
@@ -1149,9 +1145,13 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FF-cht-sh](https://github.com/shin10/MMM-FF-cht-sh) |shin10 |Display random or your most treasured [cheat sheets](https://cht.sh) and learn something new while you have your cup of coffee. |
 |[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi) |TD |Learn Chinese Hanzi characters directly on your MagicMirror². This module rotates between a configurable number of characters. |
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium) |MMRIZE |Make your mirror to a Planetarium. |
+|[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish word of the day with examples and the English translations. |
 |[MMM-Skola24](https://github.com/retroflex/MMM-Skola24) |retroflex |Shows this week's school timetable from the Swedish school system Skola24. |
 |[MMM-Webuntis](https://github.com/thyed/MMM-Webuntis) |thyed |It allows you to display your kids' canceled and irregular lessons for schools using [Untis](https://www.untis.at) software to organize school's timetables. |
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occasionally, its origin. |
+|[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
+|[MMM-wordnik](https://github.com/SVendittelli/MMM-wordnik) |Vendittelli |Get the word of the day, its definition, and origin. |
+|[MMM-WOTD](https://github.com/mumblebaj/MMM-WOTD) |mumblebaj |Yet another word of the day module. The special feature of this module is that you can select multiple languages and it will display as a carousel. |
 
 ### Extended plugins for MMM-GoogleAssistant
 
