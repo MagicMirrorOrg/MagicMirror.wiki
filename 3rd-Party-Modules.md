@@ -757,6 +757,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-OpenSprinkler](https://github.com/johnny-co/MMM-OpenSprinkler) |[johnny-co](https://github.com/johnny-co) |Display OpenSprinkler lawn care station and programs. |
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway. |
 |[MMM-OctoMon](https://github.com/christopherpthomas/MMM-OctoMon) |ChrisThomas |Displays energy usage history for your Octopus Energy account. |
+|[MMM-OctopusAgileChart](https://github.com/pants99/MMM-OctopusAgileChart) |pants99 |Display chart for Octopus Energy Agile tariff |
 |[MMM-ovos-wakeword](https://github.com/smartgic/MMM-ovos-wakeword) |[Smart'Gic](https://github.com/smartgic) |When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears. |
 |[MMM-PageReader](https://github.com/dgburr/MMM-PageReader) |dgburr |Loads a website and highlights each sentence in turn (timer or event-driven). |
 |[MMM-Parcel](https://github.com/martinkooij/MMM-Parcel) |martinkooij |Glance over your parcel deliveries on your mirror, track your shipments. >700 couriers supported (Integrating via Tracktry.com (free) or AfterShip.com (paid & legacy free)). Various layout options depending on your need. With auto translate feature to your language. |
