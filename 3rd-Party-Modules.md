@@ -42,7 +42,7 @@ Surely this also help you get better recognition and feedback for your work.
 
 The following modules are maintained by their respective authors. If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars#starring-a-repository) the modules you like! 
 
-[Here](https://kristjanesperanto.github.io/MagicMirror-3rd-Party-Modules/) you can find an unofficial list based on this official list, but supplemented with screenshots and a search function.
+[Here](https://kristjanesperanto.github.io/MagicMirror-3rd-Party-Modules) you can find an unofficial list based on this official list, but supplemented with screenshots and a search function.
 
 ### Development / Core MagicMirror²
 
@@ -153,7 +153,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com). |
 |[MMM-FlagRise](https://github.com/ItsMeBrille/MMM-FlagRise) |[ItsMeBrille](https://github.com/ItsMeBrille) |Raise an image of a flag according to national flag rules (Norwegian rules). Fetches sunrise and sunset times using [Steder-API](https://steder-api.no). |
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27 |Displays information from the [flatastic](https://www.flatastic-app.com) commune management app. |
-|[MMM-FranceInfo](https://github.com/bugsounet/MMM-FranceInfo) |bugsounet |[FR] Affiche les flux rss de [franceinfo](https://www.francetvinfo.fr/). <br />[EN] Displays rss feeds from franceinfo. |
+|[MMM-FranceInfo](https://github.com/bugsounet/MMM-FranceInfo) |bugsounet |[FR] Affiche les flux rss de [franceinfo](https://www.francetvinfo.fr). <br />[EN] Displays rss feeds from franceinfo. |
 |[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror². Currently only in French. |
 |[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar. |
 |[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV) |Helpi90 |Show CS:GO matches provided by HLTV. |
@@ -224,7 +224,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FlightTracker](https://github.com/tbouron/MMM-FlightTracker) |[tbouron](https://github.com/tbouron) |Use ADS-B systems to track and display nearby planes. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display Gas Station prices. |
 |[MMM-Futar](https://github.com/balassy/MMM-Futar) |[balassy](https://github.com/balassy) |Displays Budapest public transport information directly from the Futár webservice. |
-|[MMM-GasPricesPT](https://github.com/Fneves7/MMM-GasPricesPT) |[Fneves7](https://github.com/Fneves7/) |Display the cheapest Gas Station prices in Portugal. |
+|[MMM-GasPricesPT](https://github.com/Fneves7/MMM-GasPricesPT) |[Fneves7](https://github.com/Fneves7) |Display the cheapest Gas Station prices in Portugal. |
 |[MMM-GeoTracking](https://github.com/asimhsidd/MMM-GeoTracking) |[asimhsidd](https://github.com/asimhsidd) |Geo-track a moving object on the map by continuously listening to a pubnub channel where the publisher (example file attached) has to publish the new location (lat, lon) as and when moves. |
 |[MMM-GoogleMaps-Tracking](https://github.com/MartinGris/MMM-GoogleMaps-Tracking) |[MartinGris](https://github.com/MartinGris) |Tracking of multiple objects on a google map. Position can be updated by a notification. |
 |[MMM-GoogleMapsTraffic](https://github.com/doctorfree/MMM-GoogleMapsTraffic) |doctorfree |Displays a Google map, centered at provided coordinates, with traffic information. |
@@ -381,7 +381,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AccuWeatherForecastDeluxe](https://github.com/BigBot89/MMM-AccuWeatherForecastDeluxe) |BigBot89 |A fork of maxbethge's weather module. This version fixes the hourly forecast and includes a missing icon for "hot" weather. It also disables a few options that break the layout. |
 |[MMM-AirNow](https://github.com/nigel-daniels/MMM-AirNow) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of air quality based on the US AirNow API. |
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location. |
-|[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from [airly](https://airly.eu/). |
+|[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from [airly](https://airly.eu). |
 |[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |Get the Air Quality Index (AQI) using the World Air Quality Index project API. |
 |[MMM-aqicn](https://github.com/gpailler/MMM-aqicn) |[gpailler](https://github.com/gpailler) |Display the air quality index from [aqicn](https://aqicn.org) project. |
 |[MMM-aviationwx](https://github.com/stuloh/MMM-aviationwx) |stuloh |Display aviation weather (METAR) and FAA delay data for continental U.S. airports. |
@@ -443,7 +443,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RAIN-MAP](https://github.com/jalibu/MMM-RAIN-MAP) |[Jalibu](https://github.com/jalibu) |A rain radar map based on OpenStreetMap. Multiple location markers, option for alternating positions and zoom levels. |
 |[MMM-RainForecast-FR](https://github.com/tttooommm56/MMM-RainForecast-FR) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual rain forecast for France. |
 |[MMM-RAIN-RADAR](https://github.com/jojoduquartier/MMM-RAIN-RADAR) |jojoDuQuartier |Displays a Precipitation Radar for your location. |
-|[MMM-SwissSmartUrbanHeatMap](https://github.com/git-pesche/MMM-SwissSmartUrbanHeatMap) |git-pesche |Allows you to view climatic data from stations of the measuring network [Smart Urban Heat Map Bern](https://smart-urban-heat-map.ch/) (temperature & humidity). |
+|[MMM-SwissSmartUrbanHeatMap](https://github.com/git-pesche/MMM-SwissSmartUrbanHeatMap) |git-pesche |Allows you to view climatic data from stations of the measuring network [Smart Urban Heat Map Bern](https://smart-urban-heat-map.ch) (temperature & humidity). |
 |[MMM-VigilanceMeteoFrance](https://github.com/grenagit/MMM-VigilanceMeteoFrance) |Grena |Display the current level of vigilance of weather phenomena and associated risks for France. |
 |[MMM-VigiCrues](https://github.com/grenagit/MMM-VigiCrues) |Grena |Display the last value of water level at a station in the Vigicrues network in France. |
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state. |
@@ -580,7 +580,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |Directly cast from the MagicMirror² server to a chromecast. |
 |[MMM-CommandToNotification](https://github.com/Tom-Hirschberger/MMM-CommandToNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Calls configurable scripts periodically and send the output as notification(s). |
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing. |
-|[MMM-ComEdPricing](https://github.com/skruglov2023/MMM-ComEdPricing/) |skruglov2023 |Displays ComEd 5 Minute and Hourly Average, the above repo (MMM-ComEdPrice) has not been updated in a while. |
+|[MMM-ComEdPricing](https://github.com/skruglov2023/MMM-ComEdPricing) |skruglov2023 |Displays ComEd 5 Minute and Hourly Average, the above repo (MMM-ComEdPrice) has not been updated in a while. |
 |[MMM-CountDown](https://github.com/daterrell/MMM-CountDown) |daterrell |Count down to or up from a datetime. |
 |[MMM-CountEvents](https://github.com/MMRIZE/MMM-CountEvents) |MMRIZE |Countdown or countup for events. Revamped 2024. |
 |[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay. |
@@ -626,7 +626,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleKeep](https://github.com/taxilof/MMM-GoogleKeep) |taxilof |Displays one list from Google Keep. |
 |[MMM-googlemaps](https://github.com/sp4ceman/MMM-googlemaps) |sp4ceman |Displays a google map of an origin and destination. |
 |[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a google shoppinglist items. |
-|[MMM-GoogleTasks](https://github.com/spydersoft-consulting/MMM-GoogleTasks) |[Spydersoft Consulting](https://github.com/spydersoft-consulting/) |Display Google Tasks with Planned View. |
+|[MMM-GoogleTasks](https://github.com/spydersoft-consulting/MMM-GoogleTasks) |[Spydersoft Consulting](https://github.com/spydersoft-consulting) |Display Google Tasks with Planned View. |
 |[MMM-GoogleSheets](https://github.com/ryan-d-williams/MMM-GoogleSheets) |ryan-d-williams |Display Google Sheets data. Highly customizable. |
 |[MMM-gpsd](https://github.com/brentpabst/MMM-gpsd) |[brentpabst](https://github.com/brentpabst) |Display real-time GPS data from GPSD. |
 |[MMM-GPIO-Notifications](https://github.com/Tom-Hirschberger/MMM-GPIO-Notifications) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Send notifications based on GPIO events. Can be used as PIR module and with rotary encoders. |
@@ -1052,7 +1052,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PokemonGOEvents](https://github.com/bigfoott/MMM-PokemonGOEvents) |[bigfoott](https://github.com/bigfoott) |Displays current or upcoming Pokemon GO Events. Event data is scraped from [LeekDuck](https://www.leekduck.com/events). |
 |[MMM-profile](https://github.com/kurtern84/MMM-profile) |[Kurtern84](https://github.com/kurtern84) |A simple module to show a profilpicture with your name and wheater report. |
 |[MMM-Pure-Snow](https://github.com/ptornhult/MMM-Pure-Snow) |ptornhult |Another snow plugin to improve your winter experience. |
-|[MMM-Quiz](https://github.com/Dennis-Rosenbaum/MMM-Quiz) |Dennis-Rosenbaum |Add a multiple choice quiz. Random questions are loaded usng the [Trivia API](https://the-trivia-api.com/). |
+|[MMM-Quiz](https://github.com/Dennis-Rosenbaum/MMM-Quiz) |Dennis-Rosenbaum |Add a multiple choice quiz. Random questions are loaded usng the [Trivia API](https://the-trivia-api.com). |
 |[MMM-quote-of-the-day](https://github.com/Sispheor/MMM-quote-of-the-day) |Sispheor |Show a random quote from an online collection of quotations by authors, celebrities, and newsmakers. Multi language supported. |
 |[MMM-Quotable](https://github.com/dfanica/MMM-Quotable) |dfanica |Display random quotes using the [Quotable API](https://github.com/lukePeavey/quotable). Filters quotes by max length and tags. |
 |[MagicMirror-QuoteCatalog](https://github.com/salpar/MagicMirror-QuoteCatalog) |salpar |Displays a random quote from various movies, books, and people. |
