@@ -790,6 +790,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
 |[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text. |
 |[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link) |Roger Poore |Display a QR code with a link to a local module. |
+|[MMM-Radarr](https://github.com/gravitykillseverything/MMM-Radarr) |gravitykillseverything |Displays recent downloads and upcoming monitored movies from Radarr. |
 |[MMM-RouterClients](https://github.com/buxxi/MMM-RouterClients) |buxxi |Displays a list of clients connected to your router. |
 |[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) |idoodler |Control the built in LEDs of your Raspberry Pi. |
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed. |
@@ -836,6 +837,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SolarEdgeLite](https://github.com/jeroenpeters1986/MMM-SolarEdgeLite) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display simple statistics from your SolarEdge (based on bertieuk). |
 |[MMM-Solarman](https://github.com/utzl/MMM-Solarman) |utzl |Display statistics from the Solarman API, e.g. from Bosswerk PV inverter. |
 |[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep |Uses SNMP to display bandwidth usage from a network device interface. |
+|[MMM-Sonarr](https://github.com/gravitykillseverything/MMM-Sonarr) |gravitykillseverything |Displays recent downloads and upcoming monitored TV Shows from Sonarr. |
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system. |
 |[MMM-Sonos](https://github.com/tbouron/MMM-Sonos) |[tbouron](https://github.com/tbouron) |Display playing tracks on your Sonos network. |
 |[MMM-StatusPageIo](https://github.com/spydersoft-consulting/MMM-StatusPageIo) |[Spydersoft Consulting](https://github.com/spydersoft-consulting) |Display incidents and component status from a StatusPage.io site. |
