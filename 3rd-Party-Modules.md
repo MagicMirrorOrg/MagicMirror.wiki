@@ -747,7 +747,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Notion](https://github.com/choffmann/MMM-Notion) |[choffmann](https://github.com/choffmann) |Display your Notion database. |
 |[MMM-ObjectBlocks](https://github.com/jimmykh/MMM-ObjectBlocks) |jimmykh |Talk to Arduino two-way via web-socket and ObjectBlocks platform. |
 |[octomirror-module](https://github.com/shbatm/octomirror-module) |shbatm |View & Control an OctoPrint 3d Printer Server Instance. |
+|[MMM-OctoMon](https://github.com/christopherpthomas/MMM-OctoMon) |ChrisThomas |Displays energy usage history for your Octopus Energy account. |
 |[MMM-octoprint](https://github.com/btastic/MMM-octoprint) |[btastic](https://github.com/btastic) |Octoprint API integration. |
+|[MMM-OctopusAgileChart](https://github.com/pants99/MMM-OctopusAgileChart) |pants99 |Display chart for Octopus Energy Agile tariff. |
 |[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) |Legion2 |Displays the network connection availability of the browser. |
 |[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries/packages by forwarding from any email address. |
 |[MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify) |[Fabrizz](https://github.com/Fabrizz) |Highly customizable module that displays what you are listening to in Spotify. Works with [MMM-LiveLyrics](https://github.com/Fabrizz/MMM-LiveLyrics) and allows theming other modules! |
@@ -756,8 +758,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-openhabQuickWatch](https://github.com/steve415/MMM-openhabQuickWatch) |steve415 |Display item states from openhab. |
 |[MMM-OpenSprinkler](https://github.com/johnny-co/MMM-OpenSprinkler) |[johnny-co](https://github.com/johnny-co) |Display OpenSprinkler lawn care station and programs. |
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway. |
-|[MMM-OctoMon](https://github.com/christopherpthomas/MMM-OctoMon) |ChrisThomas |Displays energy usage history for your Octopus Energy account. |
-|[MMM-OctopusAgileChart](https://github.com/pants99/MMM-OctopusAgileChart) |pants99 |Display chart for Octopus Energy Agile tariff |
 |[MMM-ovos-wakeword](https://github.com/smartgic/MMM-ovos-wakeword) |[Smart'Gic](https://github.com/smartgic) |When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears. |
 |[MMM-PageReader](https://github.com/dgburr/MMM-PageReader) |dgburr |Loads a website and highlights each sentence in turn (timer or event-driven). |
 |[MMM-Parcel](https://github.com/martinkooij/MMM-Parcel) |martinkooij |Glance over your parcel deliveries on your mirror, track your shipments. >700 couriers supported (Integrating via Tracktry.com (free) or AfterShip.com (paid & legacy free)). Various layout options depending on your need. With auto translate feature to your language. |
@@ -886,7 +886,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Wattvision](https://github.com/vincep5/MMM-Wattvision) |vincep5 |Displays energy consumption from Wattvision. |
 |[MMM-WestBerksBinDay](https://github.com/hdurdle/MMM-WestBerksBinDay) |hdurdle |Displays next refuse and recycling collections for West Berkshire (UK) houses based on Unique Property Reference Number. |
 |[MMM-WebView](https://github.com/Iketaki/MMM-WebView) |[Iketaki](https://github.com/Iketaki) |Embed any web pages by using a webview instead of an iframe. |
-|[MMM-Whoshome](https://github.com/yedidiaklein/MMM-whoshome) |YedidiaKlein |Get info about who is home on MM, based on ping to cell phone. Like Mrs. Weasley clock... |
+|[MMM-Whoshome](https://github.com/yedidiaklein/MMM-whoshome) |YedidiaKlein |Get info about who is home, based on ping to cell phone. Like Mrs. Weasley clock. |
 |[MMM-Widget](https://github.com/ulrichwisser/MMM-Widget) |ulrichwisser |Inserting, evaluating, excuting external web widgets on MM. |
 |[MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) |TeraTech |Displays WiFi password and QRCode. |
 |[MMM-WS281X-Server](https://github.com/coderpussy/MMM-WS281X-Server) |c0d3rpu55y |Have ws2812 LEDs on your mirror with [RPI-WS2812-Server](https://github.com/tom-2015/rpi-ws2812-server). |
