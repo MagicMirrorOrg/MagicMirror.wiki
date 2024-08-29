@@ -986,7 +986,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ISS](https://github.com/daterrell/MMM-ISS) |daterrell |Display International Space Station fly-overs in your area. |
 |[MMM-ITCH-IO](https://github.com/Xanthus1/MMM-ITCH-IO) |[Xanthus1](https://github.com/Xanthus1) |Displays recently featured and highly rated free games from <https://itch.io>. |
 |[MMM-ImageFileWatcher](https://github.com/basknol/MMM-ImageFileWatcher) |basknol |Displays an image for a period of time when added/uploaded to a directory. |
-|[MMM-ImageSlideshow](https://github.com/AdamMoses-GitHub/MMM-ImageSlideshow) |AdamMoses-GitHub |Displays images one-at-a-time from local folders. |
+|[MMM-ImageSlideshow](https://github.com/mihanich/MMM-ImageSlideshow) |mihanich |Displays images one-at-a-time from local folders. |
 |[MMM-ImagesPhotos](https://github.com/roramirez/MMM-ImagesPhotos) |roramirez |Show images and photos. |
 |[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.me. |
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020) |[AlexanderSalter](https://github.com/AlexanderSalter) |Display your Instagram photos and comments. It makes use of the new Facebook Instagram Graph API. |
