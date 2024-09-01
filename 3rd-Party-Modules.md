@@ -1148,7 +1148,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell) |Display upcoming assignments from Canvas LMS platform. |
 |[MMM-eswordoftheday](https://github.com/daniel-windsor/MMM-eswordoftheday) |[Dan Windsor](https://github.com/daniel-windsor) |Display a Spanish word of the day along with translations and example sentences. |
-|[facts](https://github.com/alanshen111/facts) |[Alan Shen](https://github.com/alanshen111) |Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
+|[MMM-Facts](https://github.com/alanshen111/facts) |[Alan Shen](https://github.com/alanshen111) |Displays some ✨interesting✨ facts! Makes your mirror look like an RPG loading screen. Example screenshot included. |
 |[MMM-FF-cht-sh](https://github.com/shin10/MMM-FF-cht-sh) |shin10 |Display random or your most treasured [cheat sheets](https://cht.sh) and learn something new while you have your cup of coffee. |
 |[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi) |TD |Learn Chinese Hanzi characters directly on your MagicMirror². This module rotates between a configurable number of characters. |
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium) |MMRIZE |Make your mirror to a Planetarium. |
