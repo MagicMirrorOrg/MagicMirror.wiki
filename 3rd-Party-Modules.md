@@ -542,13 +542,14 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-mmpm](https://github.com/Bee-Mar/MMM-mmpm) |Bee-Mar |Companion module for MMPM to enable hiding/showing of MagicMirror² modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) |rubinho101 |Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle). |
+|[MMM-Afvalwijzer](https://github.com/gertperdZA/MMM-Afvalwijzer) |gertperdZA |Display trashcollection days of the Afvalwijzer service in the Netherlands. |
 |[MMM-AirbarHelper](https://github.com/ryanzor/MMM-AirbarHelper) |Ryan Cooke |Add touch input to your mirror using a ~$50 USB plug and play sensor. |
 |[MMM-Airtable](https://github.com/yashatgit/MMM-Airtable) |Yash |Display tables from Airtable. |
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock) |fewieden |Alarm Clock Module (touch and non-touch). |
-|[MMM-Afvalwijzer](https://github.com/gertperdZA/MMM-Afvalwijzer) |gertperdZA |Display trashcollection days of the Afvalwijzer service in the Netherlands. |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) |[eric-h-st](https://github.com/eric-h-st) |Ambient brightness detection and Auto-Brightness of the mirror modules accordingly. |
 |[MMM-AnyList](https://github.com/codetheweb/MMM-AnyList) |codetheweb |Display a list from the AnyList app. |
 |[MMM-AOE2-STATS](https://github.com/FabianNiehaus89/MMM-AOE2-STATS) |Fabian Niehaus |Display Age of Empire stats by player ID. |
+|[MMM-ApexCharts](https://github.com/sharmstr/MMM-ApexCharts) |sharmstr |Chart data. Data can be supplied in config or pulled from JSON API. |
 |[MMM-API](https://github.com/juzim/MMM-Api) |JuZim |A somewhat RESTful(ish) API. |
 |[MMM-AquareaSmartCloud](https://github.com/martinburheimtingstad/MMM-AquareaSmartCloud) |[martinburheimtingstad](https://github.com/martinburheimtingstad) |This module integrates with Panasonic Aquarea Smart Cloud to display data from your heat pump. |
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) |Dentrax |This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module. |
