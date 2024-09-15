@@ -247,7 +247,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LAMetro](https://github.com/pbuabthong/MMM-LAMetro) |[pbuabthong](https://github.com/pbuabthong) |Shows real-time departures for LA Metro (Los Angeles, CA). |
 |[MMM-LocalTransport](https://github.com/CFenner/MMM-LocalTransport) |CFenner |Display the next public transport connections for a certain route. |
 |[MMM-LothianBuses](https://github.com/tbouron/MMM-LothianBuses) |[tbouron](https://github.com/tbouron) |Display live timetables for specific bus stops of Lothian buses network. |
-|[MMM-Luxembourg-Public-Transport](https://github.com/MarinescuEvghenii/MMM-Luxembourg-Public-Transport) |MarinescuEvghenii |Luxembourg public transport departures in real time. |
+|[MMM-Luxembourg-Public-Transport](https://github.com/uxigene/MMM-Luxembourg-Public-Transport) |uxigene |Luxembourg public transport departures in real time. |
 |[MMM-lyft](https://github.com/kyle-kelly/MMM-lyft) |kyle-kelly |Estimated arrival times for lyft. |
 |[MMM-MBTA](https://github.com/edward-shen/MMM-MBTA) |edward-shen |Displays information about a Massachusetts Bay Transportation Authority (MBTA) station, including upcoming arrivals and alerts and warnings. |
 |[MMM-MercedesMe](https://github.com/ashishtank/MMM-MercedesMe) |ashishtank |Displays EV/Fuel status and Range of Mercedes cars. |
@@ -578,14 +578,14 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Callmonitor-Current-Call](https://github.com/armybean/MMM-Callmonitor-Current-Call) |armybean |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor). Displays the currently active call. |
 |[camera](https://github.com/Rallymen007/camera) |Rallymen007 |Display a webcamera video feed. |
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) |Ulrich Wisser |Birthday calendar from your CardDav contacts. |
-|[MMM-Chart](https://github.com/MarinescuEvghenii/MMM-Chart) |MarinescuEvghenii |Chart module. This is a simple wrapper for [Chart.js](https://www.chartjs.org). |
+|[MMM-Chart](https://github.com/uxigene/MMM-Chart) |uxigene |Chart module. This is a simple wrapper for [Chart.js](https://www.chartjs.org). |
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |Directly cast from the MagicMirror² server to a chromecast. |
 |[MMM-CommandToNotification](https://github.com/Tom-Hirschberger/MMM-CommandToNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Calls configurable scripts periodically and send the output as notification(s). |
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing. |
 |[MMM-ComEdPricing](https://github.com/skruglov2023/MMM-ComEdPricing) |skruglov2023 |Displays ComEd 5 Minute and Hourly Average, the above repo (MMM-ComEdPrice) has not been updated in a while. |
 |[MMM-CountDown](https://github.com/daterrell/MMM-CountDown) |daterrell |Count down to or up from a datetime. |
 |[MMM-CountEvents](https://github.com/MMRIZE/MMM-CountEvents) |MMRIZE |Countdown or countup for events. Revamped 2024. |
-|[MMM-Cursor](https://github.com/MarinescuEvghenii/MMM-Cursor) |MarinescuEvghenii |Display cursor when user moves mouse and hide after delay. |
+|[MMM-Cursor](https://github.com/uxigene/MMM-Cursor) |uxigene |Display cursor when user moves mouse and hide after delay. |
 |[MMM-CustomMessage](https://github.com/jpcaldwell30/MMM-CustomMessage) |jpcaldwell30 |Post a message to your mirror either by MagicMirror API post or manual update (entering text onscreen). |
 |[MMM-CustomText](https://github.com/dathbe/MMM-CustomText) |dathbe |Display a custom message on your mirror, updatable via notification.  Similar to MMM-CustomMessage, but allows multiple instances. |
 |[MMM-CzechPost](https://github.com/RichieCZ/MMM-CzechPost) |RichieCZ |Display tracking information for parcels handled by Czech Post. |
@@ -788,7 +788,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions. |
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |[Snille](https://github.com/Snille) |Adding a background picture to the current profile. |
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
-|[MMM-QRCode](https://github.com/MarinescuEvghenii/MMM-QRCode) |MarinescuEvghenii |Show QRCode image of encoded text. |
+|[MMM-QRCode](https://github.com/uxigene/MMM-QRCode) |uxigene |Show QRCode image of encoded text. |
 |[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link) |Roger Poore |Display a QR code with a link to a local module. |
 |[MMM-Radarr](https://github.com/gravitykillseverything/MMM-Radarr) |gravitykillseverything |Displays recent downloads and upcoming monitored movies from Radarr. |
 |[MMM-RouterClients](https://github.com/buxxi/MMM-RouterClients) |buxxi |Displays a list of clients connected to your router. |
