@@ -1165,29 +1165,21 @@ The following modules are maintained by their respective authors. If you have a 
 |:-|:-:|:-|
 |[EXT-Alert](https://github.com/bugsounet/EXT-Alert)|[bugsounet](https://wiki.bugsounet.fr)|Display any warning, information or error on your screen about Assistant.|
 |[EXT-Background](https://github.com/bugsounet/EXT-Background)|[bugsounet](https://wiki.bugsounet.fr)|Change the default Google Assistant background to your own or with animated gifs for each status of the assistant.|
-|[EXT-Bring](https://github.com/bugsounet/EXT-Bring)|[bugsounet](https://wiki.bugsounet.fr)|Show your current shopping list of Bring!|
 |[EXT-Browser](https://github.com/bugsounet/EXT-Browser)|[bugsounet](https://wiki.bugsounet.fr)|Display any internet web page like a real browser in fullscreen.|
 |[EXT-Detector](https://github.com/bugsounet/EXT-Detector)|[bugsounet](https://wiki.bugsounet.fr)|Multi-keyword listener for MMM-GoogleAssistant.|
 |[EXT-FreeboxTV](https://github.com/bugsounet/EXT-FreeboxTV)|[bugsounet](https://wiki.bugsounet.fr)|Display Channel from French Internet Provider: Free.|
 |[EXT-GooglePhotos](https://github.com/bugsounet/EXT-GooglePhotos)|[bugsounet](https://wiki.bugsounet.fr)|Display your album directory with Google photos API in background or in MagicMirror² position.|
 |[EXT-Governor](https://github.com/bugsounet/EXT-Governor)|[bugsounet](https://wiki.bugsounet.fr)|CPU governor enables the operating system to scale the CPU frequency up or down in order to save power or improve performance.|
-|[EXT-Internet](https://github.com/bugsounet/EXT-Internet)|[bugsounet](https://wiki.bugsounet.fr)|Check your internet connexion, display ping.|
 |[EXT-Keyboard](https://github.com/bugsounet/EXT-Keyboard)|[bugsounet](https://wiki.bugsounet.fr)|Control your mirror with a keyboard.|
 |[EXT-Librespot](https://github.com/bugsounet/EXT-Librespot)|[bugsounet](https://wiki.bugsounet.fr)|Allow to play Spotify music on your mirror with Librespot.|
-|[EXT-Motion](https://github.com/bugsounet/EXT-Motion)|[bugsounet](https://wiki.bugsounet.fr)|Control your screen with a webcam (as motion detector).|
 |[EXT-MusicPlayer](https://github.com/bugsounet/EXT-MusicPlayer)|[bugsounet](https://wiki.bugsounet.fr)|Play any music found on a USB Key or in defined local directory.|
 |[EXT-Pages](https://github.com/bugsounet/EXT-Pages)|[bugsounet](https://wiki.bugsounet.fr)|This plugin allows you to have animated pages.|
 |[EXT-Photos](https://github.com/bugsounet/EXT-Photos)|[bugsounet](https://wiki.bugsounet.fr)|Displaying any photos discover by assistant in fullscreen.|
 |[EXT-Pir](https://github.com/bugsounet/EXT-Pir)|[bugsounet](https://wiki.bugsounet.fr)|Control your screen with a PIR Sensor.|
 |[EXT-RadioPlayer](https://github.com/bugsounet/EXT-RadioPlayer)|[bugsounet](https://wiki.bugsounet.fr)|Play radio station on MagicMirror².|
 |[EXT-Screen](https://github.com/bugsounet/EXT-Screen)|[bugsounet](https://wiki.bugsounet.fr)|After a configurated time without any user interaction the display will turn off and hide all modules for economy mode.|
-|[EXT-Selfies](https://github.com/bugsounet/EXT-Selfies)|[bugsounet](https://wiki.bugsounet.fr)|Take selfies from webcam.|
-|[EXT-SelfiesFlash](https://github.com/bugsounet/EXT-SelfiesFlash)|[bugsounet](https://wiki.bugsounet.fr)|Need a flash to take selfies?|
-|[EXT-SelfiesSender](https://github.com/bugsounet/EXT-SelfiesSender)|[bugsounet](https://wiki.bugsounet.fr)|Send your selfies to Telegram, google photos or by mail.|
-|[EXT-SelfiesViewer](https://github.com/bugsounet/EXT-SelfiesViewer)|[bugsounet](https://wiki.bugsounet.fr)|Slideshow of your best selfies.|
 |[EXT-SmartHome](https://github.com/bugsounet/EXT-SmartHome)|[bugsounet](https://wiki.bugsounet.fr)|Control MMM-GoogleAssistant with your smartphone from Google Home app.|
 |[EXT-Spotify](https://github.com/bugsounet/EXT-Spotify)|[bugsounet](https://wiki.bugsounet.fr)|This plugin show current spotify playback of any devices.|
-|[EXT-SpotifyCanvasLyrics](https://github.com/bugsounet/EXT-SpotifyCanvasLyrics)|[bugsounet](https://wiki.bugsounet.fr)|Create a server for displaying any Lyrics and Canvas from Spotify.|
 |[EXT-StreamDeck](https://github.com/bugsounet/EXT-StreamDeck)|[bugsounet](https://wiki.bugsounet.fr)|Control your mirror with a StreamDeck by elgato©.|
 |[EXT-TelegramBot](https://github.com/bugsounet/EXT-TelegramBot)|[bugsounet](https://wiki.bugsounet.fr)|You can remote-control plugins within Telegram.|
 |[EXT-Touch](https://github.com/bugsounet/EXT-Touch)|[bugsounet](https://wiki.bugsounet.fr)|Activate MMM-GoogleAssistant with a Touch Screen by Touching the Google Icon.|
