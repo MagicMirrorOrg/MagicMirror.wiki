@@ -381,7 +381,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AccuWeatherForecastDeluxe](https://github.com/BigBot89/MMM-AccuWeatherForecastDeluxe) |BigBot89 |A fork of maxbethge's weather module. This version fixes the hourly forecast and includes a missing icon for "hot" weather. It also disables a few options that break the layout. |
 |[MMM-AirNow](https://github.com/nigel-daniels/MMM-AirNow) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of air quality based on the US AirNow API. |
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location. |
-|[MMM-airquality](https://github.com/PierreGode/MMM-airquality) |Pierre Gode |Display air quality and Pollen information using data from the ambee API. |
+|[MMM-airquality](https://github.com/PierreGode/MMM-airquality) |Pierre Gode |Display air quality and Pollen information using data from the ambee API.<br>**Note:** API key is only available with a business email address. |
 |[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from [airly](https://airly.eu). |
 |[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |Get the Air Quality Index (AQI) using the World Air Quality Index project API. |
 |[MMM-aqicn](https://github.com/gpailler/MMM-aqicn) |[gpailler](https://github.com/gpailler) |Display the air quality index from [aqicn](https://aqicn.org) project. |
