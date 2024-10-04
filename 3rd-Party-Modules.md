@@ -1022,6 +1022,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MotionControl](https://github.com/nischi/MMM-MotionControl) |Nischi |Control HDMI TV if some movement are detected from 3rd Party modules. |
 |[MMM-MovieInfo](https://github.com/fewieden/MMM-MovieInfo) |fewieden |Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters. |
 |[MMM-MovieListings](https://github.com/Tueti/MMM-MovieListings) |Tueti |Displays the currently airing top movies in theaters around you. |
+|[MMM-MovieListings](https://github.com/mumblebaj/MMM-MovieListings) |mumblebaj |Forked from Tueti and updated. Displays the currently airing top movies in theaters around you. |
 |[MMM-MplayerRadio](https://github.com/Tom-Hirschberger/MMM-MplayerRadio) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Play m3u radio streams. Controllable by touch and notification. |
 |[MMM-MPRIS2-WebSocket](https://github.com/buxxi/MMM-MPRIS2-WebSocket) |buxxi |Displays current playing media on a remote machine with a MPRIS2 capable player. |
 |[MMM-mumble](https://github.com/ThePirateWhoSmellsOfSunflowers/MMM-mumble) |TPWSOS |Display users currently connected on the mumble server (murmur). |
