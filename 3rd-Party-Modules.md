@@ -144,7 +144,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MMM-air-raid-monitor-ua) |[PavlenkoM](https://github.com/PavlenkoM) |This module shows the current status of air raid sirens in Ukraine. |
 |[MMM-anotherNewsFeed](https://github.com/MMRIZE/MMM-anotherNewsFeed) |MMRIZE |Modified version of the default newsfeed module. |
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |[Qunu](https://github.com/qunu) |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
-|[MMM-CrisisInformationSweden](https://github.com/boghammar/MMM-CrisisInformationSweden) |boghammar |News feed from the **Swedish** Government Crisis Information (krisinformation.se). |
+|[MMM-CrisisInformationSweden](https://github.com/Pejjo/MMM-CrisisInformationSweden) |Pejjo |News feed from the **Swedish** Government Crisis Information (krisinformation.se). |
 |[MMM-CyberSecurityNews](https://github.com/gueguet/MMM-CyberSecurityNews) |[gueguet](https://github.com/gueguet) |This module allows you to display the last news about Cyber Security. |
 |[MMM-DogBrew](https://github.com/phpwun/MMM-Dogbrew) |phpwun |Rewrite of MMM-Brewdog, using new API and more info. |
 |[MMM-EarthquakeMonitor](https://github.com/rcollie/MMM-EarthquakeMonitor) |rcollie |This module allows you to display global earthquake data from the USGS. |
