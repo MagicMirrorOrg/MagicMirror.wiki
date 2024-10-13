@@ -621,7 +621,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GasMonitor](https://github.com/mumblebaj/MMM-GasMonitor) |[mumblebaj](https://github.com/mumblebaj) |Monitor your gas tank level on your mirror. |
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux |Track your GCP (Google Cloud Platform) activity. |
-|[MMM-Grocy](https://github.com/B0neD0ct0r/MMM-Grocy-Mealplan) |B0neD0ct0r| Shows your meal plan for the week from grocy. |
+|[MMM-Grocy](https://github.com/B0neD0ct0r/MMM-Grocy-Mealplan) |B0neD0ct0r |Shows your meal plan for the week from grocy. |
 |[MMM-GmailFeed](https://github.com/shaneapowell/MMM-GmailFeed) |shaneapowell |Show a list of unread gmails. |
 |[MMM-GmailNotifier](https://github.com/kurtern84/MMM-GmailNotifier)|[Kurtern84](https://github.com/kurtern84) |Displays the user's Gmail profile picture and name, and checks for unread emails in the inbox. |
 |[MMM-GoogleBirthdaysProvider](https://github.com/PalatinCoder/MMM-GoogleBirthdaysProvider) |PalatinCoder |Integrate your Google Contact's birthdays in the MagicMirror² calendar. |
@@ -640,7 +640,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-hass](https://github.com/aserramonner/MMM-HASS) |aserramonner |An alternate home-assistant integration. |
 |[MMM-HideAll](https://github.com/Snille/MMM-HideAll) |[Snille](https://github.com/Snille) |Hide everything on screen. With a lot of features and customizations. |
 |[MMM-Hive](https://github.com/flick116/MMM-Hive) |flick116 |Displays Hive (British Gas) inside / outside temperature. |
-|[MMM-HolidayCountdown](https://github.com/TouaregWarrior/MMM-HolidayCountdown) |TouaregWarrior| Displays the number of days until a Holiday/Trip. Displays the next 4 trips from a configured list.|
+|[MMM-HolidayCountdown](https://github.com/TouaregWarrior/MMM-HolidayCountdown) |TouaregWarrior |Displays the number of days until a Holiday/Trip. Displays the next 4 trips from a configured list. |
 |[MMM-HomeAssistant](https://github.com/zuo000/MMM-HomeAssistant) |[zuo000](https://github.com/zuo000) |HomeAssistant frontend module using HA REST API, including Light, Switch, Sensor. |
 |[MMM-homeassistant-sensors](https://github.com/leinich/MMM-homeassistant-sensors) |leinich |Display information from Home Assistant using the home assistant REST API. |
 |[MMM-homeassistant-sensors](https://github.com/Snille/MMM-homeassistant-sensors) |[Snille](https://github.com/Snille) |Fork of leinich module. Many new features added. Display information from Home Assistant using the home assistant REST API. |
@@ -708,7 +708,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ModulesGroupsRotation](https://github.com/mezderman/MMM-ModulesGroupsRotation)|[mezderman](https://github.com/mezderman) |Group modules and toggle their visibility over time. |
 |[MMM-MonthlyCalendar](https://github.com/kolbyjack/MMM-MonthlyCalendar) |kolbyjack |Display your calendar events in a monthly calendar view. |
 |[MMM-moonraker](https://github.com/btastic/MMM-moonraker) |btastic |Moonraker API integration for Klipper powered 3D printers. |
-|[MMM-MortgageCountdown](https://github.com/TouaregWarrior/MMM-MortgageCountdown) |TouaregWarrior| Tracks the number of mortgage payments left. |
+|[MMM-MortgageCountdown](https://github.com/TouaregWarrior/MMM-MortgageCountdown) |TouaregWarrior | Tracks the number of mortgage payments left. |
 |[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay) |pjestico |Display motion detected by your security camera. |
 |[MMM-Motion-Camera](https://github.com/yusinv/MMM-Motion-Camera) |yusinv |Show video from motion camera feed. |
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons). |
@@ -751,8 +751,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Notion](https://github.com/choffmann/MMM-Notion) |[choffmann](https://github.com/choffmann) |Display your Notion database. |
 |[MMM-ObjectBlocks](https://github.com/jimmykh/MMM-ObjectBlocks) |jimmykh |Talk to Arduino two-way via web-socket and ObjectBlocks platform. |
 |[octomirror-module](https://github.com/shbatm/octomirror-module) |shbatm |View & Control an OctoPrint 3d Printer Server Instance. |
-|[MMM-OctoMon](https://github.com/TouaregWarrior/MMM-OctoMonV2) |ChrisThomas |Displays energy usage history for your Octopus Energy account. |
-|[MMM-OctoMonV2](https://github.com/christopherpthomas/MMM-OctoMon) |TouaregWarrior |A modified version of Chris Thomas (christopherpthomas)'s Octopus Energy display monitor module for MagicMirror. This version has added functionality to include an extra column data to show exported energy calculations. |
+|[MMM-OctoMon](https://github.com/christopherpthomas/MMM-OctoMon) |ChrisThomas |Displays energy usage history for your Octopus Energy account. |
+|[MMM-OctoMonV2](https://github.com/TouaregWarrior/MMM-OctoMonV2) |TouaregWarrior |A modified version of Chris Thomas (christopherpthomas)'s Octopus Energy module. This version has added functionality to include an extra column data to show exported energy calculations. |
 |[MMM-octoprint](https://github.com/btastic/MMM-octoprint) |[btastic](https://github.com/btastic) |Octoprint API integration. |
 |[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) |Legion2 |Displays the network connection availability of the browser. |
 |[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries/packages by forwarding from any email address. |
