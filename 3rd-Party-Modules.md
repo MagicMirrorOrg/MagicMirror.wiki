@@ -267,7 +267,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB) |ottopaulsen |Show how many minutes until the next bus(es) goes from given bus stops. |
 |[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network. |
 |[MMM-NextTrains](https://github.com/CptMeetKat/MMM-NextTrains) |[CptMeetKat](https://github.com/CptMeetKat) |Display departures from Sydney train stations in NSW, Australia. |
-|[MMM-NLDepartureTimes](https://github.com/Travelbacon/MMM-NLDepartureTimes) |Travelbacon |Shows departure times of Dutch public transport. Where you can sort on destination and group stops in one stop. Good for hubs where multiple lines and authorities merge, so yo have one stop instead of multiple. |
+|[MMM-NLDepartureTimes](https://github.com/Travelbacon/MMM-NLDepartureTimes) |Travelbacon | 2024 - I have archived this module, because I have no public transport around me anymore. Shows departure times of Dutch public transport. Where you can sort on destination and group stops in one stop. Good for hubs where multiple lines and authorities merge, so yo have one stop instead of multiple. |
 |[MMM-NMBS-Connection](https://github.com/Jan-Bart/MMM-NMBS-Connection) |Jan-Bart |Display upcoming trains between 2 NMBS/SNCB stations (Belgium). |
 |[MMM-NsInfo](https://github.com/mfurious/MMM-NsInfo) |MFurious |Shows Dutch train departures from the NS (Dutch railways), based on a configurable train station. |
 |[MMM-nstreinen](https://github.com/qistoph/MMM-nstreinen) |qistoph |Shows information on trains departuring a configurable Dutch trainstation. |
