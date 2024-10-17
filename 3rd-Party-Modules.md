@@ -696,6 +696,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Mashie-Skolmat](https://github.com/Alvinger/MMM-Mashie-Skolmat) |Alvinger |Show school lunch menus from Mashie.com. (based on MMM-Skolmaten with different source for menus). |
 |[MMM-Mattermost](https://github.com/O5ten/MMM-Mattermost) |O5ten |Show specific messages from mattermost chat. (Similar to MMM-SlackAnnouncements, but not bound to a specific channel). |
 |[MMM-max](https://github.com/mirko3000/MMM-max) |mirko3000 |Displays the status of you MAX! radiator thermostats via the MAX! cube gateway. |
+|[MMM-MealViewer](https://github.com/ElliAndDad/MMM-MealViewer) |ElliAndDad |Displays school breakfast and lunch menus from MealViewer. |
 |[MMM-MensaMax](https://github.com/fuerst/MMM-MensaMax) |[fuerst](https://github.com/fuerst) |Show the menu of german school lunch service provider MensaMax. |
 |[MMM-MHZ19](https://github.com/awitwicki/MMM-MHZ19) |[awitwicki](https://github.com/awitwicki) |Display CO2 readings from MH-Z19 sensor. |
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo) |thobach |Displays your Microsoft To Do tasks on your mirror. |
