@@ -811,6 +811,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[Shelly-HT](https://github.com/Medve01/Shelly-HT) |[Medve](https://github.com/Medve01) |Display data from 1 Shelly HT sensor. |
 |[MMM-Shelly-PM](https://github.com/stefanjacobs/MMM-Shelly-PM) |[stefanjacobs](https://github.com/stefanjacobs) |Display data from 1 Shelly PM sensor, forked and modified by [Shelly-HT](https://github.com/Medve01/Shelly-HT). |
 |[MMM-Soliscloud](https://github.com/dekinet/MMM-Soliscloud) |dekinet |Display Soliscloud inverter data. |
+|[MMM-Scrapey](https://github.com/AndyHazz/MMM-Scrapey) |AndyHazz |Scrape a table from any webpage, choose which columns and rows you want and how often to refresh |
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) |Parnic |Read data from a Pentair ScreenLogic pool system. |
 |[MMM-Screen-Powersave-Notification](https://github.com/Tom-Hirschberger/MMM-Screen-Powersave-Notification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Screensaver module which shuts the screen off if USER_PRESENCE is not received within specified timeout. Can be used as PIR module in combination with [MMM-GPIO-Notifications](https://github.com/Tom-Hirschberger/MMM-GPIO-Notifications). |
 |[MMM-SE-Reputation](https://github.com/ChielChiel/MMM-SE-Reputation) |[ChielChiel](https://github.com/ChielChiel) |Display your reputation of a StackExchange site (such as StackOverflow). |
