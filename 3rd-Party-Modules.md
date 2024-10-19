@@ -808,10 +808,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) |relm923 |Display status of local Roomba. |
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display when and which type of trash will be collected by Dutch garbage service ROVA. |
 |[MMM-RubbishCollection](https://github.com/nikobix/MMM-RubbishCollection) |[nikobix](https://github.com/nikobix) |Skim council website and extract rubish collection times. |
-|[Shelly-HT](https://github.com/Medve01/Shelly-HT) |[Medve](https://github.com/Medve01) |Display data from 1 Shelly HT sensor. |
-|[MMM-Shelly-PM](https://github.com/stefanjacobs/MMM-Shelly-PM) |[stefanjacobs](https://github.com/stefanjacobs) |Display data from 1 Shelly PM sensor, forked and modified by [Shelly-HT](https://github.com/Medve01/Shelly-HT). |
-|[MMM-Soliscloud](https://github.com/dekinet/MMM-Soliscloud) |dekinet |Display Soliscloud inverter data. |
-|[MMM-Scrapey](https://github.com/AndyHazz/MMM-Scrapey) |AndyHazz |Scrape a table from any webpage, choose which columns and rows you want and how often to refresh |
+|[MMM-Scrapey](https://github.com/AndyHazz/MMM-Scrapey) |AndyHazz |Scrape a table from any webpage, choose which columns and rows you want and how often to refresh. |
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) |Parnic |Read data from a Pentair ScreenLogic pool system. |
 |[MMM-Screen-Powersave-Notification](https://github.com/Tom-Hirschberger/MMM-Screen-Powersave-Notification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Screensaver module which shuts the screen off if USER_PRESENCE is not received within specified timeout. Can be used as PIR module in combination with [MMM-GPIO-Notifications](https://github.com/Tom-Hirschberger/MMM-GPIO-Notifications). |
 |[MMM-SE-Reputation](https://github.com/ChielChiel/MMM-SE-Reputation) |[ChielChiel](https://github.com/ChielChiel) |Display your reputation of a StackExchange site (such as StackOverflow). |
@@ -825,7 +822,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ShairportMetadata](https://github.com/surekap/MMM-ShairportMetadata) |surekap |Integrate Apple AirTunes/Airplay metadata coming via shairport-sync into the MagicMirror². Does not work with video or mirroring. |
 |[MMM-Shell-Output](https://gitlab.com/khassel/MMM-Shell-Output) |[karsten13](https://gitlab.com/karsten13) |Shows output of commands executed on the host. |
 |[MMM-ShellyEMMeter](https://github.com/mgarrix/MMM-ShellyEMMeter) |[mgarrix](https://github.com/mgarrix) |Display data from Shelly EM sensor. |
+|[Shelly-HT](https://github.com/Medve01/Shelly-HT) |[Medve](https://github.com/Medve01) |Display data from 1 Shelly HT sensor. |
 |[MMM-ShellyPlus-HT](https://github.com/IoT-Coder/MMM-ShellyPlus-HT) |[IoT-Coder](https://github.com/IoT-Coder) |Display data from Shelly+ HT sensor. Forked from Shelly-HT for Gen2 device Shelly Plus HT. |
+|[MMM-Shelly-PM](https://github.com/stefanjacobs/MMM-Shelly-PM) |[stefanjacobs](https://github.com/stefanjacobs) |Display data from 1 Shelly PM sensor, forked and modified by [Shelly-HT](https://github.com/Medve01/Shelly-HT). |
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status. |
 |[MMM-SimpleLogo](https://github.com/frdteknikelektro/MMM-SimpleLogo) |frdteknikelektro |Simply displays logo with local image file path or url. |
 |[MMM-SimpleNotifyTrashDay](https://github.com/sabo10o29/MMM-SimpleNotifyTrashDay) |[sabo10o29](https://github.com/sabo10o29) |Shows trash days with simple setup. |
@@ -835,6 +834,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SleepWake](https://github.com/sdetweil/MMM-SleepWake) |sdetweil |Use an external source for motion detection, like a web camera. |
 |[MMM-Smappee](https://github.com/CFenner/MMM-Smappee) |CFenner |Integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor. |
 |[MMM-SmartWebDisplay](https://github.com/AgP42/MMM-SmartWebDisplay) |[AgP42](https://github.com/AgP42) |An iFrame module to display web content (including YouTube, IP cameras, etc.). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm). |
+|[MMM-Soliscloud](https://github.com/dekinet/MMM-Soliscloud) |dekinet |Display Soliscloud inverter data. |
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system. |
 |[MMM-SolarEdge](https://github.com/st3v0rr/MMM-SolarEdge) |[st3v0rr](https://github.com/st3v0rr) |Display live data and statistics from your SolarEdge inverter system. PV and optional battery support. |
 |[MMM-SolarEdge](https://github.com/bertieuk/MMM-SolarEdge) |bertieuk |Display statistics from your SolarEdge PV inverter system. |
