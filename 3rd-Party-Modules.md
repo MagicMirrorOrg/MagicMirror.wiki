@@ -60,7 +60,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-connection-status](https://github.com/sheyabernstein/MMM-connection-status) |SheyaBernstein |Display internet connection status. |
 |[cookiecutter-magic-mirror-module](https://github.com/xadamxk/cookiecutter-magic-mirror-module) |xadamxk |CookieCutter template for generating MagicMirror² modules. |
 |[MMM-CustomElementTime](https://github.com/MMRIZE/MMM-CustomElementTime) |MMRIZE |Custom element `mm-time` launcher. |
-|[MMM-DailyStoic](https://github.com/SmolinskiP/MMM-DailyStoic) |MrRoot |Your everyday stoic quote |
 |[MMM-Dynamic-Modules](https://github.com/Toreke/MMM-Dynamic-Modules) |Toreke |Change positions of modules. |
 |[MMM-FF-code-injector](https://github.com/shin10/MMM-FF-code-injector) |shin10 |Multi purpose module to inject code and mess around with your mirror without developing a complete new module. |
 |[MMM-Flick-Gestures](https://github.com/jancalve/MMM-flick-gestures) |jancalve |Detecting 3D gesture with GestIC Sensor (MGC3130). |
@@ -147,6 +146,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |[Qunu](https://github.com/qunu) |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
 |[MMM-CrisisInformationSweden](https://github.com/Pejjo/MMM-CrisisInformationSweden) |Pejjo |News feed from the **Swedish** Government Crisis Information (krisinformation.se). |
 |[MMM-CyberSecurityNews](https://github.com/gueguet/MMM-CyberSecurityNews) |[gueguet](https://github.com/gueguet) |This module allows you to display the last news about Cyber Security. |
+|[MMM-DailyStoic](https://github.com/SmolinskiP/MMM-DailyStoic) |MrRoot |Your everyday stoic quote |
 |[MMM-DogBrew](https://github.com/phpwun/MMM-Dogbrew) |phpwun |Rewrite of MMM-Brewdog, using new API and more info. |
 |[MMM-EarthquakeMonitor](https://github.com/rcollie/MMM-EarthquakeMonitor) |rcollie |This module allows you to display global earthquake data from the USGS. |
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne |Displays the tree counter from [Ecosia](https://ecosia.org). |
