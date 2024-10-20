@@ -594,6 +594,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Daikin](https://github.com/kymeyer/MMM-daikin) |KyMeyer |Displays information retreived from a Daikin Air Conditioner Unit. |
 |[MMM-DaikinAirbase](https://github.com/matt-thurling/MMM-DaikinAirbase) |matt-thurling |Forked from MMM-Daikin to work with Daikin Airbase controllers (wifi air conditioner controllers used in Australia/New Zealand regions). |
 |[MMM-DateCounter](https://github.com/alltopafi/MMM-DateCounter) |alltopafi |Shows either the time remaining to an event, or the time since an event. This module also supports having a supporting image. |
+|[MMM-DenHaag-TrashCalendar](https://github.com/cokceken/MMM-DenHaag-TrashCalendar) |cokceken|Display trash collection days in Den Haag / the Netherlands. |
 |[MMM-DiscordWatch](https://github.com/Smiche/MMM-DiscordWatch) |smiche |Display messages from discord channels. |
 |[MMM-Discourse-notifications](https://github.com/jordy-u/MMM-Discourse-notifications) |jordy-u & OsinixXx |Show user notifications of a site that runs on [Discourse](https://www.discourse.org). |
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer) |aaron64 |See your docker swarm running in real time through docker-swarm-visualizer. |
