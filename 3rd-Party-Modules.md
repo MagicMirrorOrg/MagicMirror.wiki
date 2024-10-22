@@ -449,6 +449,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state. |
 |[MMM-Regenradar](https://github.com/Linas1234/MMM-Regenradar) |Linas1234 |Rain radar for locations in Germany. The weather dates were provided by [Morgenwirdes](https://morgenwirdes.de). |
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature) |[balassy](https://github.com/balassy) |Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON. |
+|[MMM-RunningForecast](https://github.com/supermem613/MMM-RunningForecast) |supermem613 |Displays running forecasts from weather.com. |
 |[MMM-NestRemoteThermostat](https://github.com/sisimomo/MMM-NestRemoteThermostat) |[sisimomo](https://github.com/sisimomo) |Display a Nest Like thermostat from a remote sensor that is capable to POST values through HTTP protocol. It is designed to be generic. Useful when having Home Assistant and MagicMirror². |
 |[MMM-SwissAlpLakes](https://github.com/lbartk/MMM-SwissAlpLakes) |[lbartk](https://github.com/lbartk) |Customized module for displaying water temperature in Swiss lakes based on updated API. |
 |[MMM-SwissLakeTemperature](https://github.com/roufri/MMM-SwissLakeTemperature) |[roufri](https://github.com/roufri) |Display the water temperature of a Swiss lake at a given point. |
@@ -497,7 +498,10 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |[Slamet PS](https://github.com/slametps) |Display ayah/verse of Qur'an randomly. |
 |[MMM-Saint](https://github.com/bugsounet/MMM-Saint) |[bugsounet](https://github.com/bugsounet) |[FR] Affiche le saint du jour.<br />[EN] Displays the saint of the day. |
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules. |
+|[MMM-ShulSchedule](https://github.com/supermem613/MMM-ShulSchedule) |supermem613 |Displays a Shul's Schedule from ShulCloud. |
 |[MMM-Zmanim](https://github.com/shmulyeng/MMM-Zmanim) |shmulyeng |Displays daily Jewish calendar information. |
+|[MMM-Zmanim](https://github.com/supermem613/MMM-Zmanim) |supermem613 |Displays Zmanim (Jewish calendar information). |
+|[MMM-Yahrzeit](https://github.com/supermem613/MMM-Yahrzeit)| supermem613|Displays Yahrzeit (anniversary of a death according to the Jewish calendar). |
 
 ### Sports
 
