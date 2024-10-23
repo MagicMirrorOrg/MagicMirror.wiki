@@ -988,7 +988,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleDriveSlideShow](https://github.com/clegallic/MMM-GoogleDriveSlideShow) |clegallic |Slideshow of photos stored in Google Drive. |
 |[MMM-GooglePhotos](https://github.com/hermanho/MMM-GooglePhotos) |[hermanho](https://github.com/hermanho) |Image gallery or wallpaper with your Google Photos account. |
 |[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga |See what's playing in your Google Cast device. |
-|[MMM-Halloween🎃](https://github.com/SLFaleiro/MMM-Halloween) |[SLFaleiro](https://github.com/SLFaleiro) |MMM-Halloween is a Magic Mirror module that adds a spooky Halloween theme to your Magic Mirror display by animating ghosts across the screen. |
+|[MMM-Halloween](https://github.com/SLFaleiro/MMM-Halloween) |[SLFaleiro](https://github.com/SLFaleiro) |🎃 Adds a spooky Halloween theme to your display by animating ghosts across the screen. |
 |[MMM-HappyHours](https://github.com/aleckeller/MMM-HappyHours) |aleckeller |Find and display local happy hours. |
 |[MMM-History](https://github.com/cowboysdude/MMM-History) |Cowboysdude |Displays History that happened on today's date. |
 |[MMM-HolidayLights](https://github.com/justjim1220/MMM-HolidayLights) |justjim1220 |Modified from cowboydude's MMM-Xmas for different holidays, events, et.al. |
