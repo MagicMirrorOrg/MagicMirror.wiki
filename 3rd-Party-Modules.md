@@ -1145,9 +1145,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-COVID19-AMPEL](https://github.com/magic21nrw/MMM-COVID19-AMPEL) |magic21nrw |German Ampel for Incidence Value for your City. |
 |[MMM-covid19](https://github.com/0m4r/MMM-covid19) |0m4r |Live covid19 numbers provided via <https://covid19api.com/>. |
 |[MMM-GoogleFit](https://github.com/fry0815/MMM-GoogleFit) |fry0815 |Display google fit daily step count and weights. |
-|[MMM-Hevy](https://github.com/wathmal/MMM-Hevy) |[wathmal](https://github.com/wathmal) | Display strength training workout details and muscle split from Hevy workout tracker App|
+|[MMM-Hevy](https://github.com/wathmal/MMM-Hevy) |[wathmal](https://github.com/wathmal) |Display strength training workout details and muscle split from Hevy workout tracker App. |
 |[MMM-JustForTodayMeditation](https://github.com/LeftBrainCreated/MMM-JustForTodayMeditation) |LeftBrainCreated |Displays today's NA "Just For Today" Header. |
-|[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus |Keep track of blood glucose levels with ease thru your MagicMirror². |
+|[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus |Keep track of blood glucose levels with ease. |
 |[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip |Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter. |
 |[MMM-Oura](https://github.com/erchenger/MMM-Oura) |[erchenger](https://github.com/erchenger) |Allows you to see last night's sleep data from your Oura sleep tracker. WIP. |
 |[MMM-Oura2](https://github.com/themox/MMM-Oura2) |[themox](https://github.com/themox) |A more detailed Oura data display including readiness scores and heart rate data. |
