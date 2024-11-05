@@ -1084,6 +1084,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Rijks](https://github.com/73cirdan/MMM-Rijks) |73cirdan |Show exhibits of the Rijks Museum. |
 |[MMM-RottenTomatoes](https://github.com/AdamMoses-GitHub/MMM-RottenTomatoes) |AdamMoses-GitHub |Displays the Rotten Tomatoes meter score for the current box office and movies coming soon. |
 |[MMM-RocketLeagueZ](https://github.com/Zeprakadebra/MMM-RocketLeagueZ) |Zeprakadebra |Displays Rocket League Stats. |
+|[MMM-S3Photos](https://github.com/uphillcheddar/MMM-S3Photos) | [uphillcheddar](https://github.com/uphillcheddar) | Displays images from AWS S3, comes with setup script to set up AWS resources. Addtional features include MMM-Selfieshot uploads, photo attributations and various layout options|
 |[MMM-SearchLight](https://github.com/mykle1/MMM-SearchLight) |Mykle1 |Screensaver. |
 |[MMM-Screencast](https://github.com/kevinatown/MMM-Screencast) |kevinatown |Cast a video from your phone to your mirror (currently can only cast YouTube). |
 |[MMM-ScriptScheduler](https://github.com/ralberth/MMM-ScriptScheduler) |ralberth |Run a set of command-line scripts on a cron schedule and display an icon to differentiate. |
