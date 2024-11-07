@@ -8,7 +8,7 @@
   - [Weather](#weather)
   - [Religion](#religion)
   - [Sports](#sports)
-  - [Utility / IOT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
+  - [Utility / IoT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
   - [Entertainment / Misc](#entertainment--misc)
   - [Health](#health)
   - [Education](#education)
