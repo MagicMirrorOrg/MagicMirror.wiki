@@ -951,6 +951,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Clockinese](https://github.com/mykle1/MMM-Clockinese) |Mykle1 |A simple analog clock module using Chinese numbers. |
 |[MMM-CloneWarsQuotes](https://github.com/macd2point0/MMM-CloneWarsQuotes) |macd2point0 |Display a random intro quote from *The Clone Wars* television series, seasons 1-6. |
 |[MM-concert-calendar](https://github.com/muilpp/MM-concert-calendar) |[muilpp](https://github.com/muilpp) |Shows concerts around you of the bands you listen to the most. |
+|[MMM-Confucius-say](https://github.com/jttaylor/MMM-Confucius-say) |[jttaylor](https://github.com/jttaylor) |Displays some funny Confucius say quotes.. |
 |[MMM-CountUP](https://github.com/bibaldo/MMM-CountUP) |bibaldo |Shows a progressive counter from a specific date. |
 |[MMM-CoupleDays](https://github.com/wiesty/MMM-CoupleDays) |[wiesty](https://github.com/wiesty) |Display the number of days, weeks, months, and years since a specified date, serving as a romantic reminder for couples 💌. Can also be used for Birthdays 📆. |
 |[MMM-Cronixie](https://github.com/timophey/MMM-Cronixie) |[timophey](https://github.com/timophey) |Virtual model of physical Cronixie (Led Nixie) clock. |
