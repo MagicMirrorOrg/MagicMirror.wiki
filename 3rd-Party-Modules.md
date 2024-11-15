@@ -528,6 +528,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NBA](https://github.com/jupadin/MMM-NBA) |[jupadin](https://github.com/jupadin) |Display scores of National Basketball Association. |
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control). |
 |[MMM-NHL](https://github.com/parnic/MMM-NHL) |parnic |Display scores of National Hockey League. |
+|[MMM-NRL](https://github.com/EwwYumYuck/MMM-NRL/) |ewwyumyuck |Displays NRL (National Rugby League) match scores and information. |
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic games. |
 |[MMM-OLYMPIC-MEDALS](https://github.com/taylornoss/MMM-OLYMPIC-MEDALS) |[taylornoss](https://github.com/taylornoss) |Displays the medals for the Olympic games. Works for both summer and winter Olympics. |
 |[MMM-PGA](https://github.com/mumblebaj/MMM-PGA) |[mumblebaj](https://github.com/mcl8on) |Displays PGA tournaments scores. |
