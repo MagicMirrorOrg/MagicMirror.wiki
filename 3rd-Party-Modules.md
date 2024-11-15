@@ -1062,6 +1062,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex |Shows stats for Overwatch players. |
 |[MMM-PandorasMirror](https://github.com/spelinski/MMM-PandorasMirror) |spelinski |Streaming Pandora music. |
 |[MMM-PaprikaMenu](https://github.com/kaelspencer/MMM-PaprikaMenu) |[kaelspencer](https://github.com/kaelspencer) |Displays a weekly meal menu from the Paprika Recipe Manager app. |
+|[MMM-parrot-or-gif](https://github.com/tjmnmk/MMM-parrot-or-gif) |[tjmnmk](https://github.com/tjmnmk) |Displays a parrot GIF or any other GIF on the screen. The GIF can be shown continuously or at specific intervals.|
 |[MMM-PenPlotter](https://github.com/jbamford/MMM-PenPlotter) |[jbamford](https://github.com/jbamford) |Render mesmerizing line animations on your mirror. |
 |[MMM-PetFinder](https://github.com/PhantomOffKanagawa/MMM-PetFinder) |PhantomOffKanagawa |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard. |
 |[MMM-piwigo-photo-wheel](https://github.com/nsieg/MMM-piwigo-photo-wheel) |[nsieg](https://github.com/nsieg) |Display photos downloaded from a [Piwigo](https://piwigo.org) photo library instance. |
