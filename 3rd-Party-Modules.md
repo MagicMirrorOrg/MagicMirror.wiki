@@ -231,7 +231,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleMaps-Tracking](https://github.com/MartinGris/MMM-GoogleMaps-Tracking) |[MartinGris](https://github.com/MartinGris) |Tracking of multiple objects on a google map. Position can be updated by a notification. |
 |[MMM-GoogleMapsTraffic](https://github.com/doctorfree/MMM-GoogleMapsTraffic) |doctorfree |Displays a Google map, centered at provided coordinates, with traffic information. |
 |[MMM-google-route](https://github.com/mrdis/MMM-google-route) |mrdis |Displays the two best routes from an origin to a destination, using Google Directions API. |
-|[MMM-GoogleTrafficTimes](https://github.com/pjestico/MMM-GoogleTrafficTimes) |pjestico |Lists travel times to requested locations taking into account Google traffic information. |
 |[MMM-GoogleTrafficTimes](https://github.com/Jacopo1891/MMM-GoogleTrafficTimes) |[Jacopo1891](https://github.com/jacopo1891) |Lists travel times to requested locations taking into account Google traffic information with "classic view". |
 |[MMM-GyeonggiBus](https://github.com/iceship/MMM-GyeonggiBus) |iceship |Gyeonggi-Do, South Korea Bus Location ETA Time, Remaining Seat information. |
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. |
