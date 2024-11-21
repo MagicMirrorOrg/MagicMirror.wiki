@@ -629,6 +629,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Grocy](https://github.com/B0neD0ct0r/MMM-Grocy-Mealplan) |B0neD0ct0r |Shows your meal plan for the week from grocy. |
 |[MMM-GmailFeed](https://github.com/shaneapowell/MMM-GmailFeed) |shaneapowell |Show a list of unread gmails. |
 |[MMM-GmailNotifier](https://github.com/kurtern84/MMM-GmailNotifier)|[Kurtern84](https://github.com/kurtern84) |Displays the user's Gmail profile picture and name, and checks for unread emails in the inbox. |
+|[MMM-go2rtc](https://github.com/Anonym-tsk/MMM-go2rtc)|Anonym-tsk |Viewing IP cameras RTSP stream in real time using WebRTC technology. Depends on go2rtc installed. |
 |[MMM-GoogleBirthdaysProvider](https://github.com/PalatinCoder/MMM-GoogleBirthdaysProvider) |PalatinCoder |Integrate your Google Contact's birthdays in the MagicMirror² calendar. |
 |[MMM-GoogleDocs-Notes](https://github.com/No3x/MMM-GoogleDocs-Notes) |[No3x](https://github.com/No3x) |Display notes from a Google Doc. |
 |[MMM-GoogleKeep](https://github.com/taxilof/MMM-GoogleKeep) |taxilof |Displays one list from Google Keep. |
