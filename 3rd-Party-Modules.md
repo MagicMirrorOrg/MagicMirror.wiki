@@ -649,7 +649,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Hive](https://github.com/flick116/MMM-Hive) |flick116 |Displays Hive (British Gas) inside / outside temperature. |
 |[MMM-HolidayCountdown](https://github.com/TouaregWarrior/MMM-HolidayCountdown) |TouaregWarrior |Displays the number of days until a Holiday/Trip. Displays the next 4 trips from a configured list. |
 |[MMM-HomeAssistant](https://github.com/zuo000/MMM-HomeAssistant) |[zuo000](https://github.com/zuo000) |HomeAssistant frontend module using HA REST API, including Light, Switch, Sensor. |
-|[MMM-HomeAssistant](https://github.com/yourdawi/MMM-HomeAssistant) |[Dawi](https://github.com/yourdawi) |Display informations out of HomeAssistant |
+|[MMM-HomeAssistant](https://github.com/yourdawi/MMM-HomeAssistant) |[Dawi](https://github.com/yourdawi) |Display information out of HomeAssistant. |
 |[MMM-homeassistant-sensors](https://github.com/leinich/MMM-homeassistant-sensors) |leinich |Display information from Home Assistant using the home assistant REST API. |
 |[MMM-homeassistant-sensors](https://github.com/Snille/MMM-homeassistant-sensors) |[Snille](https://github.com/Snille) |Fork of leinich module. Many new features added. Display information from Home Assistant using the home assistant REST API. |
 |[MMM-HomeAssistant-Touch](https://github.com/mathewmeconry/MMM-HomeAssistant-Touch) |[mathewmeconry](https://github.com/mathewmeconry) |Displays information from HomeAssistant via Rest API. Litens for State changes with Websockets. Touch control for Entities. |
