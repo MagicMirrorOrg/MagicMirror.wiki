@@ -103,6 +103,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Scenes2](https://github.com/MMRIZE/MMM-Scenes2) |MMRIZE |Change screen scenes by time and order with animation effect. Successor of MMM-Scenes since MM 2.25 (AnimateCSS is introduced). |
 |[MMM-SendNotificationButton](https://github.com/ralberth/MMM-SendNotificationButton) |ralberth |Web form to send arbitrary messages via `this.sendNotification()`. |
 |[MMM-SmartTouch](https://github.com/EbenKouao/MMM-SmartTouch) |[EbenKouao](https://github.com/EbenKouao) |This module allows you to transform your MagicMirror² into a touchscreen interactive experience. This includes hiding all modules (Standby Mode) and Side Menu Option to shutdown your mirror via MagicMirror² UI. |
+|[MMM-SocketClientController](https://github.com/totoluto/MMM-SocketClientController) |[totoluto](https://github.com/totoluto/) | This module allows you to control your MagicMirror² via an external API. It listens to the socket events which are deployed by your socket server. |
 |[MMM-Tabulator](https://github.com/E3V3A/MMM-Tabulator) |[E:V:A](https://github.com/E3V3A) |A Demo module for using [Tabulator](https://tabulator.info) to directly parse JSON/XML into MM DHTML tables. |
 |[MMM-ViewNotifications](https://github.com/glitch452/MMM-ViewNotifications) |glitch452|Display a list of notifications that have been broadcast to all the modules. |
 
