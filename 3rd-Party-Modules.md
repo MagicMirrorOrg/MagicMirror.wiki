@@ -164,6 +164,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LeagueOfLegends](https://github.com/JulianEgbert/MMM-LeagueOfLegends) |Julian |Displays your rank in League Of Legends, as well as a match history of your recent games. |
 |[MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) |[Qunu](https://github.com/qunu) |Display the expected power cut periods throughout the day. |
 |[MMM-NewsAPI](https://github.com/mumblebaj/MMM-NewsAPI) |[mumblebaj](https://github.com/mumblebaj) |Get news from [newsapi.org](https://newsapi.org). |
+|[MMM-NewsAPI](https://github.com/totoluto/MMM-NewsAPI) |[totoluto](https://github.com/totoluto) | Get top headlines from [newsapi.org](https://newsapi.org). |
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module). |
 |[MMM-NINA](https://github.com/jalibu/MMM-NINA) |[Jalibu](https://github.com/Jalibu) |Client implementation for German NINA Warn API. Supports alerts of KatWarn, Biwapp and Mowas. |
 |[MMM-NOKElectricityForecast](https://github.com/AndreasHagman/MMM-NOKElectricityForecast) |Andreas Hagman | Norwegian electricity prices forecast. |
