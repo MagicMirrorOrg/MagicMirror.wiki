@@ -637,7 +637,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleDocs-Notes](https://github.com/No3x/MMM-GoogleDocs-Notes) |[No3x](https://github.com/No3x) |Display notes from a Google Doc. |
 |[MMM-GoogleKeep](https://github.com/taxilof/MMM-GoogleKeep) |taxilof |Displays one list from Google Keep. |
 |[MMM-googlemaps](https://github.com/sp4ceman/MMM-googlemaps) |sp4ceman |Displays a google map of an origin and destination. |
-|[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a google shoppinglist items. |
 |[MMM-GoogleTasks](https://github.com/spydersoft-consulting/MMM-GoogleTasks) |[Spydersoft Consulting](https://github.com/spydersoft-consulting) |Display Google Tasks with Planned View. |
 |[MMM-GoogleSheets](https://github.com/ryan-d-williams/MMM-GoogleSheets) |ryan-d-williams |Display Google Sheets data. Highly customizable. |
 |[MMM-gpsd](https://github.com/brentpabst/MMM-gpsd) |[brentpabst](https://github.com/brentpabst) |Display real-time GPS data from GPSD. |
@@ -1264,6 +1263,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API (DarkSky). |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-Glance](https://github.com/eouia/MMM-Glance) |eouia |Show specific module(s) and hide others for a some time by notification or command. |Archived. Repo has been archived at 2020-06-10. |
+|[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a google shoppinglist items. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location. |Abandoned. Repo has been archived at 2022-02-27. |
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create. |Abandoned. No reactions to issues since years. The installation instructions do not work with up-to-date systems. |
 |[MMM-TiHimawari8Earth](https://github.com/zhouxichun/MMM-TiHimawari8Earth) |[Zhouxichun](https://github.com/zhouxichun) |Fetch earth live image form Himawari #8 geostationary satellite and display images on screen. |Abandoned. No reactions to issues. Seems not to work anymore. |
