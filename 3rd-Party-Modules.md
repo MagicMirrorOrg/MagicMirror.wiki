@@ -1109,6 +1109,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-slamfm-playing-now](https://github.com/ngnijland/MMM-slamfm-playing-now) |[ngnijland](https://github.com/ngnijland) |Show what's currently playing now on the dutch radio station Slam!. |
 |[MMM-Snake](https://github.com/superuserx/MMM-Snake) |superuserx |Play the retro game Snake on your mirror using your smartphone. |
 |[MMM-Snow](https://github.com/MichMich/MMM-Snow) |MichMich |More realistic snow plugin to improve your winter experience. |
+| [MMM-SnowEffect](https://github.com/cgillinger/MMM-SnowEffect) | cgillinger | Performance-optimized falling snow effect with two modes - light mode for Raspberry Pi and rich mode for more powerful devices. Adds a gentle overlay of falling snowflakes across your entire mirror surface. |
 |[MMM-SolarPicture](https://github.com/grenagit/MMM-SolarPicture) |Grena |Display the last Solar Dynamics Observatory (SDO) picture. |
 |[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules. |
 |[MMM-SpaceX](https://github.com/koxm/MMM-SpaceX) |koxm |Show the previous and upcoming launches of SpaceX rockets. |
