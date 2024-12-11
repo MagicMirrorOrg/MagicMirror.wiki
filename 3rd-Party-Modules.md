@@ -876,7 +876,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-syslog](https://github.com/marcinomen/MMM-syslog) |marcinomen |API for sending notifications to your mirror. |
 |[MMM-SystemInfo](https://github.com/dientuki/MMM-SystemInfo) |dientuki |Get a lot of system stats from a PC board like CPU usage, ram usage, disk usage, CPU temperature, volume, internet status and private IP and status, beside that you can configure your WiFi network to create a QR code. |
 |[MMM-SystemMonitor](https://github.com/btastic/MMM-SystemMonitor) |[btastic](https://github.com/btastic) |Shows system stats similar to MMM-SystemStats. |
-|[MMM-SystemStats](https://github.com/fry0815/MMM-SystemStats) |BenRoe |Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime. |
+|[MMM-SystemStats](https://github.com/fry0815/MMM-SystemStats) |fry0815 |Shows Raspberry Pi system stats like CPU temperature, free Ram, System load, and Uptime. This is an active fork, the original module was abandoned. |
 |[MMM-SystemTemperature](https://github.com/MichMich/mmm-systemtemperature) |MichMich |Display your Raspberry Pi's processor temperature. |
 |[MMM-Tado](https://github.com/WouterEekhout/MMM-Tado) |[WouterEekhout](https://github.com/WouterEekhout) |Display information from your Tado Smart Thermostat. |
 |[MMM-TelegramBot](https://github.com/MMRIZE/MMM-TelegramBot) |MMRIZE |Interact with your mirror via Telegram. Revamped 2024. |
