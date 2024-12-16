@@ -480,7 +480,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WorldTides](https://github.com/yawnsde/MMM-WorldTides) |yawns |Displays low and high water time predictions for a given tide station, derived from worldtides.info. |
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](https://www.yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](https://www.yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
-
+|[MMM-NOAAAlerts](https://github.com/mmtsweng/MMM-NOAAAlerts) |[mmtsweng](https://github.com/mmtsweng) |This module displays current local weather warning and alerts from NOAA's [free api](https://www.weather.gov/documentation/services-web-api)|
 ### Religion
 
 |Title |Author |Description |
