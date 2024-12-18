@@ -726,7 +726,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MortgageCountdown](https://github.com/TouaregWarrior/MMM-MortgageCountdown) |TouaregWarrior |Tracks the number of mortgage payments left. |
 |[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay) |pjestico |Display motion detected by your security camera. |
 |[MMM-Motion-Camera](https://github.com/yusinv/MMM-Motion-Camera) |yusinv |Show video from motion camera feed. |
-|[MMM-MPlayer](https://github.com/evroom/MMM-MPlayer) |evroom |Uses MPlayer to display various video files and rtsp streams.  |
+|[MMM-MPlayer](https://github.com/evroom/MMM-MPlayer) |evroom |Uses MPlayer to display various video files and RTSP streams. |
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons). |
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS. |
 |[MMM-MQTTbridge](https://github.com/Tom-Hirschberger/MMM-MQTTbridge) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |A powerful module that subscribes to MQTT broker and read/send MQTT messages and MM Notifications with a lot of individual setup/rules. Allows you to integrate MM into smart home like Home Assistant. Powerful automation with structured Noti and MQTT dictionaries rules (e.g. one mqtt message could trigger many predefined noti, and one mm-noti could trigger different predefined mqtt messages). |
@@ -998,7 +998,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Flickr](https://github.com/kapsolas/MMM-Flickr) |kapsolas |Load last 20 images posted to user's Flickr photostream to mirror and animate them. API key required. |
 |[MMM-FlipClock](https://github.com/MarcLandis/MMM-FlipClock) |MarcLandis |A classic flip clock that is powered by the awesome [flip plugin](https://pqina.nl/flip). |
 |[MMM-Fortnite](https://github.com/retroflex/MMM-Fortnite) |retroflex |Shows Fortnite players' stats (score, matches played and kills). |
-|[MMM-Fortune](https://github.com/mykle1/MMM-Fortune) |Mykle1 |A fortune cookie for your MagicMirror². |
 |[MMM-FSAPI](https://github.com/MarcLandis/MMM-FSAPI) |MarcLandis |Show what is playing on your Frontier Silicon powered radio. |
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh |Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
 |[MMM-germanwordclock](https://github.com/alexBeuth/MMM-germanwordclock) |alexBeuth |Displays a Word Clock written in German. |
@@ -1269,6 +1268,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-FlightRadarTracker](https://github.com/jesmak/MMM-FlightRadarTracker) |jesmak |Track nearby planes based on Flightradar24 data. |Abandoned. Repo has been archived at 2024-01-22. |
 |[mmm-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu. |Deprecated. food2fork API isn't reachable anymore. |
 |[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API (DarkSky). |Deprecated. DarkSky API no longer works since 2023-03-31. |
+|[MMM-Fortune](https://github.com/mykle1/MMM-Fortune) |Mykle1 |A fortune cookie for your MagicMirror². |Abandoned. And [API is down](https://github.com/mykle1/MMM-Fortune/issues/4). |
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-Glance](https://github.com/eouia/MMM-Glance) |eouia |Show specific module(s) and hide others for a some time by notification or command. |Archived. Repo has been archived at 2020-06-10. |
 |[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a google shoppinglist items. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
