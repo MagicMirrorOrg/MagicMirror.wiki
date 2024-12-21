@@ -1233,10 +1233,6 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |:-|:-:|:-|:-|
 |[MMM-Admin-Interface](https://github.com/ItayXD/MMM-Admin-Interface)|ItayXD |An interface to manage your MagicMirror. |Abandoned. No updates since years. But may still work. |
 |[MMM-alertRsensoralerts](https://github.com/sqall01/MMM-alertRsensoralerts)|sqall01 |Displays alertR sensor alerts on the mirror. |Abandoned. No updates since years. But may still work. |
-
-
-
-
 |[MMM-Astronauts](https://github.com/mykle1/MMM-Astronauts) |Mykle1 |A rotation of astronauts that are currently in space and the spacecraft they are on. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-ATM](https://github.com/mykle1/MMM-ATM) |Mykle1 |Another Trivia Module? Really? |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa". |Abandoned. No reactions to issues since years. The documentation currently available does not work any more ([#3398](https://github.com/MagicMirrorOrg/MagicMirror/issues/3398)). |
