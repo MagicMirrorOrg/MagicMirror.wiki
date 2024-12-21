@@ -1231,6 +1231,12 @@ The following modules are maintained by their respective authors. If you have a 
 List of modules that are abandoned, deprecated, not working, or that are obsolete.
 |Title |Author |Description |State |
 |:-|:-:|:-|:-|
+|[MMM-Admin-Interface](https://github.com/ItayXD/MMM-Admin-Interface)|ItayXD |An interface to manage your MagicMirror. |Abandoned. No updates since years. But may still work. |
+|[MMM-alertRsensoralerts](https://github.com/sqall01/MMM-alertRsensoralerts)|sqall01 |Displays alertR sensor alerts on the mirror. |Abandoned. No updates since years. But may still work. |
+
+
+
+
 |[MMM-Astronauts](https://github.com/mykle1/MMM-Astronauts) |Mykle1 |A rotation of astronauts that are currently in space and the spacecraft they are on. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-ATM](https://github.com/mykle1/MMM-ATM) |Mykle1 |Another Trivia Module? Really? |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa". |Abandoned. No reactions to issues since years. The documentation currently available does not work any more ([#3398](https://github.com/MagicMirrorOrg/MagicMirror/issues/3398)). |
@@ -1239,14 +1245,17 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) |jannekalliola |Displays information about your BMW from the BMW Connected Drive API. |Abandoned. No longer works. Successor is MMM-MyBMW. Repo has been archived at 2024-04-05. |Apr 5, 2024 |
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position. |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-BMW-OW](https://github.com/mykle1/MMM-BMW-OW) |Mykle1 |Weather designed for bottom bar position, now using the OpenWeather API. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
+|[calendar_monthly](https://github.com/KirAsh4/calendar_monthly/)|KirAsh4 |Display a compact monthly calendar view. |Abandoned. No updates since years. But may still work. |
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100. |Abandoned. The API endpoint changed. There is a PR to fix that, but the author is inactive. |
+|[MMM-chuck-joke](https://github.com/bunnymc/MMM-chuck-joke)|bunnymc |A module that displays randomly one of ~600 Chuck Norris jokes. |Abandoned. No updates since years. But may still work. |
 |[MMM-Climacell-Hourly](https://github.com/mykle1/MMM-Climacell-Hourly) |Mykle1 |Hourly weather designed for bottom bar position using the Climacell API. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Cocktails](https://github.com/mykle1/MMM-Cocktails) |Mykle1 |How to make all kinds of mixed drinks - Instructions, ingredients and images. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-Coinbase](https://github.com/mlbonniec/MMM-Coinbase) |mlbonniec |Display your Bitcoin Coinbase balance. |Abandoned. Repo has been archived at 2023-07-26. |
 |[MMM-Covid19-Vaccination](https://github.com/fhinder/MMM-Covid19-Vaccination) |fhinder |Keep track of the covid19 vaccination progress for Germany/German states. |Obsolete, no new data since 2022-04-27. |
 |[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |blighter |This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government. |Obsolete, no new data since 2022-05-20. |
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event. |Abandoned. No reactions to issues since years. Seems not to work anymore. Try MMM-CountDown by daterrell instead. |
+|[MMM-cryptocoin by kodejak](https://github.com/kodejak/MMM-cryptocoin)|kodejak |A module that displays one or more cryptocoins e.g. BTC, ETC, DASH, ... . |Abandoned. No updates since years. But may still work. |
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) |eouia |Daily recurrent event alarms. |Abandoned. Repo has been archived at 2020-06-10. |
 |[MMM-darksky-hourly](https://github.com/jacquesCedric/MMM-darksky-hourly) |JacquesCedric |Hourly weather and precipitation pulled from DarkSky. |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-DarkSkyRadar](https://github.com/vincep5/MMM-DarkSkyRadar) |vincep5 |Display a radar map from DarkSky. |Deprecated. DarkSky API no longer works since 2023-03-31. |
@@ -1258,6 +1267,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-EARTH](https://github.com/mykle1/MMM-EARTH) |Mykle1 |Watch the sunlit side of Earth as it rotates. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-EARTH-Live](https://github.com/mykle1/MMM-EARTH-Live) |Mykle1 |Live video of the Earth from the International Space Station. |Abandoned. The URL to fetch the video doesn't work anymore. The author is inactive. |
 |[MMM-Earthquake](https://github.com/mykle1/MMM-Earthquake) |Mykle1 |The probability of an earthquake in your city. You'll be surprised! |Deprecated. API is disabled. |
+|[email-mirror by ronny3050](https://github.com/ronny3050/email-mirror)|ronny3050 |Display incoming emails. |Abandoned. No updates since years. But may still work. |
 |[MMM-EOL](https://github.com/mykle1/MMM-EOL) |Mykle1 |The Encyclopedia of Life. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Events](https://github.com/mykle1/MMM-Events) |Mykle1 |Upcoming events in your city. Concerts, Performances, Comedy Shows, Sporting Events, Theatre, Exhibits, Art Galleries, Museums, Festivals, Food & Drink and many more. |Deprecated. Eventful API discontinued. This module needs updated. |
 |[MMM-FAA-Delay](https://github.com/nigel-daniels/MMM-FAA-Delay) |nigel-daniels |Display information published by the FAA on delays and weather conditions at some US airports. |Deprecated. API changed (look at issue 3). |
@@ -1271,10 +1281,11 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Fortune](https://github.com/mykle1/MMM-Fortune) |Mykle1 |A fortune cookie for your MagicMirror². |Abandoned. And [API is down](https://github.com/mykle1/MMM-Fortune/issues/4). |
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-Glance](https://github.com/eouia/MMM-Glance) |eouia |Show specific module(s) and hide others for a some time by notification or command. |Archived. Repo has been archived at 2020-06-10. |
-|[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a google shoppinglist items. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
+|[MMM-googlemaps by sp4ceman](https://github.com/sp4ceman/MMM-googlemaps)|sp4ceman |Display an embedded google map between an origin and destination. |Abandoned. No updates since years. But may still work. |
+|[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a Google shoppinglist items. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location. |Abandoned. Repo has been archived at 2022-02-27. |
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create. |Abandoned. No reactions to issues since years. The installation instructions do not work with up-to-date systems. |
-|[MMM-TiHimawari8Earth](https://github.com/zhouxichun/MMM-TiHimawari8Earth) |[Zhouxichun](https://github.com/zhouxichun) |Fetch earth live image form Himawari #8 geostationary satellite and display images on screen. |Abandoned. No reactions to issues. Seems not to work anymore. |
+|[mm-hide-all by masters1222](https://github.com/masters1222/mm-hide-all)|masters1222 |Hide all modules on your screen. |Abandoned. No updates since years. But may still work. |
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-iFrame](https://github.com/alberttwong/MMM-iFrame) |alberttwong |A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more. |Abandoned. Repo has been archived at 2024-18-24. |
 |[MMM-Instagram](https://github.com/kapsolas/MMM-Instagram) |kapsolas |Load the images from a users Instagram feed. The images are displayed on the mirror and animated. API key required. |Deprecated. Doesn't work anymore. Checkout issue 17. |
@@ -1326,6 +1337,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-SunRiseSet](https://github.com/mykle1/MMM-SunRiseSet) |Mykle1 |More information than you ever wanted to know about the rising and setting of the sun. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. Also, source has altered API. |
 |[MagicMirror-Module-Template](https://github.com/roramirez/MagicMirror-Module-Template) |roramirez |Module to help developers to start building their own modules for the MagicMirror². |No changes since years. It's not a good start anymore. Use [MMM-Template](https://github.com/Dennis-Rosenbaum/MMM-Template) instead. |
 |[MMM-Tesla3](https://github.com/usncahill/MMM-Tesla3) |usncahill |Display Tesla data directly from Tesla API. Customizable GUI based on [MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate). |Abandoned. Repo has been archived at 2024-05-16. |
+|[MMM-TiHimawari8Earth](https://github.com/zhouxichun/MMM-TiHimawari8Earth) |[Zhouxichun](https://github.com/zhouxichun) |Fetch earth live image form Himawari #8 geostationary satellite and display images on screen. |Abandoned. No reactions to issues. Seems not to work anymore. |
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Abandoned. Repo has been archived at 2024-05-16. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia |Display Volvo car status and trip information by VolvoOnCall. |Abandoned. Repo has been archived at 2022-03-28. |
 |[MMM-VUB-Resto](https://github.com/OscarVsp/MMM-VUB-Resto) |Oscar Vsp |Get the menu of day of the VUB restaurant (Vrije Universiteit Brussel). Based on MMM-json. |Abandoned. Repo has been archived at 2023-09-20. |
