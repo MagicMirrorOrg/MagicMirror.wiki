@@ -1,1 +1,0 @@
-Installation instructions have been moved to the documentation: [Installation & Usage](https://docs.magicmirror.builders/getting-started/installation.html)
