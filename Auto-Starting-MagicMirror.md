@@ -1,1 +1,0 @@
-Information about Auto Starting have been moved to the documentation: [Autostart your MagicMirror²](https://docs.magicmirror.builders/configuration/autostart.html)
