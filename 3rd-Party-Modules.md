@@ -116,7 +116,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio. |
 |[MMM-Binance](https://github.com/brssaricicek/MMM-Binance) |brssaricicek |Display cryptocurrency information from the Binance website. |
 |[MMM-bunq](https://github.com/choffmann/MMM-bunq) |choffmann |Display your bunq account balance. |
+|[MMM-CoinGecko](https://github.com/malako/MMM-CoinGecko) |[malako](https://github.com/malako)|Display cryptocurrency information from [CoinGecko](https://www.coingecko.com/). Ticker Price, Logos, Sparkline Graphs, etc. |
 |[MMM-CoinMarketCap](https://github.com/glitch452/MMM-CoinMarketCap) |glitch452 |Display cryptocurrency information from the Coin Market Cap website. Ticker Price, Logos, Sparkline Graphs, etc. |
+|[MMM-CoinGecko](https://github.com/malako/MMM-CoinGecko) |[malako](https://github.com/malako) |Display cryptocurrency information from CoinGecko. Ticker Price, Logos, Sparkline Graphs, etc. |
 |[coinsquaremodule](https://github.com/marcomerens/coinsquaremodule) |marcomerens |Displays cryptocurreency values and trends in different currencies based of COINSQUARE. |
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time. |
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg) |consus2903 |Display the dollar price in real time. |
