@@ -111,6 +111,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
+|[MMM-CryptoPortfolio](https://github.com/DzMassi/MMM-CryptoPortfolio)|DzMassi|Displays real-time performance and balance of your cryptocurrency portfolio.|
 |[MMM-AVStock](https://github.com/lavolp3/MMM-AVStock) |lavolp3 |Display stock prices and charts using Yahoo Finance API. |
 |[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price. |
 |[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio. |
@@ -1256,7 +1257,6 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |blighter |This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government. |Obsolete, no new data since 2022-05-20. |
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event. |Abandoned. No reactions to issues since years. Seems not to work anymore. Try MMM-CountDown by daterrell instead. |
 |[MMM-cryptocoin](https://github.com/kodejak/MMM-cryptocoin)|kodejak |A module that displays one or more cryptocoins e.g. BTC, ETC, DASH, ... . |Abandoned. No updates since years. But may still work. |
-|[MMM-CryptoPortfolio](https://github.com/DzMassi/MMM-CryptoPortfolio)|DzMassi|Displays real-time performance and balance of your cryptocurrency portfolio.|
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) |eouia |Daily recurrent event alarms. |Abandoned. Repo has been archived at 2020-06-10. |
 |[MMM-darksky-hourly](https://github.com/jacquesCedric/MMM-darksky-hourly) |JacquesCedric |Hourly weather and precipitation pulled from DarkSky. |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-DarkSkyRadar](https://github.com/vincep5/MMM-DarkSkyRadar) |vincep5 |Display a radar map from DarkSky. |Deprecated. DarkSky API no longer works since 2023-03-31. |
