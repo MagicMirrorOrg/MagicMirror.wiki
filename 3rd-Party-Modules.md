@@ -988,6 +988,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-EasyPix](https://github.com/KristjanESPERANTO/MMM-EasyPix) |KristjanESPERANTO |The easiest way to show pictures on your mirror. |
 |[MMM-EventHorizon](https://github.com/mykle1/MMM-EventHorizon) |Mykle1 |Simple countdown timer for events. Birthdays, weddings, anniversaries, vacations, etc. |
 |[MMM-EveryNews](https://github.com/themox/MMM-EveryNews) |themox |Over 30,000 News sources! Up to 10 at once. Simplified addition to your config entry. |
+|[MMM-EventSearch](https://github.com/ChrisF1976/MMM-EventSearch) |ChrisF1976 |Fetches and displays event information using the SerpAPI to search for events based on a given query. |
 |[MMM-EyeCandy](https://github.com/mykle1/MMM-EyeCandy) |Mykle1 |Add some EyeCandy to your mirror. You can even choose your own local images or internet images. |
 |[MMM-FF-digital-rain](https://github.com/shin10/MMM-FF-digital-rain) |shin10 |Wake up, $USER... A module giving you the cyberpunk feeling in the morning that you deserve. The Matrix has you... |
 |[MMM-FF-Evan-Roth-Red-Lines](https://github.com/shin10/MMM-FF-Evan-Roth-Red-Lines) |shin10 |Display Evan Roth's artwork "Red Lines" (2018) and participate in it's p2p ring. If you wonder what it is or why it's important, head to [www.redlines.network](https://www.redlines.network) or check out installations and talks on [youtube](https://www.youtube.com/results?search_query=evan+roth+red+lines). |
