@@ -258,6 +258,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[mmm-miami-transit](https://github.com/istvanfedak/mmm-miami-transit) |[istvanfedak](https://github.com/istvanfedak) |Displays the Miami Metrorail times for a given train station. |
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) |bibaldo |Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI). |
 |[MMM-MTA-NextBus](https://github.com/tie624/MMM-MTA-NextBus) |Tie |Displays the arrival time of the next few buses for a particular bus stop. This is for the Metropolitan Transit Authority (MTA) in New York City. |
+|[MMM-MVG](https://github.com/KoblerS/MMM-MVG) |KoblerS |Display public transportation from Munich (MVG) in Germany. |
 |[MMM-MVVWiesty](https://github.com/wiesty/MMM-MVVWiesty) |wiesty |Display public transport 🚐 from Munich in Germany. |
 |[MMM-MyBMW](https://github.com/Jargendas/MMM-MyBMW) |Jargendas |Display data from MyBMW for your car. |
 |[MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute) |Jeff Clarke |Displays your commute times to several destinations. Highly configurable. |
