@@ -353,7 +353,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using JavaScript only. |
 |[MMM-AlexaControl](https://github.com/JoChef2/MMM-AlexaControl) |JoChef2 |The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules. |
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm |Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
-|[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |[bugsounet](https://wiki.bugsounet.fr) |MMM-GoogleAssistant is an real embedded Google assistant on MagicMirror² with many [plugins](#extended-plugins-for-mmm-googleassistant). |
+|[MMM-GoogleAssistant](https://github.com/bugsounet/MMM-GoogleAssistant) |[bugsounet](https://wiki.bugsounet.fr) |MMM-GoogleAssistant is an real embedded Google assistant on MagicMirror² with many plugins. |
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE |Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |
 |[MMM-Hive](https://github.com/NateBrownProjects/MMM-Hive) |NateBrownProjects |Implements H.I.V.E AI into your mirror. |
@@ -1205,35 +1205,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
 |[MMM-wordnik](https://github.com/SVendittelli/MMM-wordnik) |Vendittelli |Get the word of the day, its definition, and origin. |
 |[MMM-WOTD](https://github.com/mumblebaj/MMM-WOTD) |mumblebaj |Yet another word of the day module. The special feature of this module is that you can select multiple languages and it will display as a carousel. |
-
-### Extended plugins for MMM-GoogleAssistant
-
-|Title |Author |Description |
-|:-|:-:|:-|
-|[EXT-Background](https://github.com/bugsounet/EXT-Background)|[bugsounet](https://wiki.bugsounet.fr)|Change the default Google Assistant background to your own or with animated gifs for each status of the assistant.|
-|[EXT-Browser](https://github.com/bugsounet/EXT-Browser)|[bugsounet](https://wiki.bugsounet.fr)|Display any internet web page like a real browser in fullscreen.|
-|[EXT-Detector](https://github.com/bugsounet/EXT-Detector)|[bugsounet](https://wiki.bugsounet.fr)|Multi-keyword listener for MMM-GoogleAssistant.|
-|[EXT-FreeboxTV](https://github.com/bugsounet/EXT-FreeboxTV)|[bugsounet](https://wiki.bugsounet.fr)|Display Channel from French Internet Provider: Free.|
-|[EXT-GooglePhotos](https://github.com/bugsounet/EXT-GooglePhotos)|[bugsounet](https://wiki.bugsounet.fr)|Display your album directory with Google photos API in background or in MagicMirror² position.|
-|[EXT-Keyboard](https://github.com/bugsounet/EXT-Keyboard)|[bugsounet](https://wiki.bugsounet.fr)|Control your mirror with a keyboard.|
-|[EXT-Librespot](https://github.com/bugsounet/EXT-Librespot)|[bugsounet](https://wiki.bugsounet.fr)|Allow to play Spotify music on your mirror with Librespot.|
-|[EXT-MusicPlayer](https://github.com/bugsounet/EXT-MusicPlayer)|[bugsounet](https://wiki.bugsounet.fr)|Play any music found on a USB Key or in defined local directory.|
-|[EXT-Pages](https://github.com/bugsounet/EXT-Pages)|[bugsounet](https://wiki.bugsounet.fr)|This plugin allows you to have animated pages.|
-|[EXT-Photos](https://github.com/bugsounet/EXT-Photos)|[bugsounet](https://wiki.bugsounet.fr)|Displaying any photos discover by assistant in fullscreen.|
-|[EXT-RadioPlayer](https://github.com/bugsounet/EXT-RadioPlayer)|[bugsounet](https://wiki.bugsounet.fr)|Play radio station on MagicMirror².|
-|[EXT-Screen](https://github.com/bugsounet/EXT-Screen)|[bugsounet](https://wiki.bugsounet.fr)|After a configurated time without any user interaction the display will turn off and hide all modules for economy mode.|
-|[EXT-SmartHome](https://github.com/bugsounet/EXT-SmartHome)|[bugsounet](https://wiki.bugsounet.fr)|Control MMM-GoogleAssistant with your smartphone from Google Home app.|
-|[EXT-Spotify](https://github.com/bugsounet/EXT-Spotify)|[bugsounet](https://wiki.bugsounet.fr)|This plugin show current spotify playback of any devices.|
-|[EXT-StreamDeck](https://github.com/bugsounet/EXT-StreamDeck)|[bugsounet](https://wiki.bugsounet.fr)|Control your mirror with a StreamDeck by elgato©.|
-|[EXT-TelegramBot](https://github.com/bugsounet/EXT-TelegramBot)|[bugsounet](https://wiki.bugsounet.fr)|You can remote-control plugins within Telegram.|
-|[EXT-Touch](https://github.com/bugsounet/EXT-Touch)|[bugsounet](https://wiki.bugsounet.fr)|Activate MMM-GoogleAssistant with a Touch Screen by Touching the Google Icon.|
-|[EXT-Updates](https://github.com/bugsounet/EXT-Updates)|[bugsounet](https://wiki.bugsounet.fr)|This plugin allow to auto-update if an update is detected.|
-|[EXT-VLCServer](https://github.com/bugsounet/EXT-VLCServer)|[bugsounet](https://wiki.bugsounet.fr)|This plugin play wanted media on MagicMirror² with VLC.|
-|[EXT-Volume](https://github.com/bugsounet/EXT-Volume)|[bugsounet](https://wiki.bugsounet.fr)|Control the sound volume level of your mirror.|
-|[EXT-Website](https://github.com/bugsounet/EXT-Website)|[bugsounet](https://wiki.bugsounet.fr)|Application to configure MMM-GoogleAssistant from your browser.|
-|[EXT-Welcome](https://github.com/bugsounet/EXT-Welcome)|[bugsounet](https://wiki.bugsounet.fr)|Allow to send a welcome on start of MagicMirror².|
-|[EXT-YouTube](https://github.com/bugsounet/EXT-YouTube)|[bugsounet](https://wiki.bugsounet.fr)|This plugins allows to play YouTube video.|
-|[EXT-YouTubeCast](https://github.com/bugsounet/EXT-YouTubeCast)|[bugsounet](https://wiki.bugsounet.fr)|Allow to cast a YouTube video on MagicMirror².|
 
 ### Outdated Modules
 
