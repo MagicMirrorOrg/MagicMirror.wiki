@@ -954,6 +954,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
 |[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. |
+|[MMM-Birthday](https://github.com/cgillinger/MMM-Birthday) |[cgillinger](https://github.com/cgillinger) |Celebrate birthdays with animated fireworks and confetti effects. |
 |[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Show french jokes from the BlaguesAPI <https://www.blagues-api.fr>. |
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex |Shows stats (level, trophies and victories) for players of mobile game Brawl Stars. |
 |[MMM-Brewdog](https://github.com/jsteel715/MMM-Brewdog) |jsteel715 |Displays information about beers available from Brewdog. |
