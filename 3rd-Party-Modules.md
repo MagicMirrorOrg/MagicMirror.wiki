@@ -685,6 +685,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-iframes](https://github.com/mathew-fleisch/MMM-iframes) |draxiom |A simple way to cycle through a list of iframe sources. Example shows live video sources from YouTube and other webcam sources. |
 |[MMM-iFrame-GSlides](https://github.com/jharttech/MMM-iFrame-GSlides) |jharttech |Add an iFrame of a published Google Slides Presentation. |
 |[MMM-iFrame-Ping](https://github.com/AgP42/MMM-iFrame-Ping) |[AgP42](https://github.com/AgP42) |An iFrame module to display any web content to your MagicMirror² (including YouTube, IP cameras, etc.). Several functionalities like auto-refresh, Ping the URL before to display it and last update time display. See also [MMM-SmartWebDisplay](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm). |
+|[MMM-IntelliCenter](https://github.com/parnic/MMM-IntelliCenter) |Parnic |Read data from and allow control of a Pentair IntelliCenter pool system. |
 |[MMM-IntelligentOctopus](https://github.com/ianmccon/MMM-IntelligentOctopus) |ianmccon |Displays energy usage history for your Octopus Energy account. For use if you are on the Intelligent Octopus tarrif. Based on MMM-OctoMon. |
 |[internet-monitor](https://github.com/BrianHepler/internet-monitor) |BrianHepler |Display internet statistics such as strength and speed information. |
 |[MMM-IOTStatus](https://github.com/aduyng/MMM-IOTStatus) |aduyng |Show my Smartthings Home automation device status using firebase realtime database. |
