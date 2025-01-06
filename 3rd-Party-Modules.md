@@ -388,8 +388,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-aqicn](https://github.com/gpailler/MMM-aqicn) |[gpailler](https://github.com/gpailler) |Display the air quality index from [aqicn](https://aqicn.org) project. |
 |[MMM-AuroraWatchUK](https://github.com/AndyHazz/MMM-AuroraWatchUK) |AndyHazz |Display Aurora alerts when visibility is likely in the UK. |
 |[MMM-aviationwx](https://github.com/stuloh/MMM-aviationwx) |stuloh |Display aviation weather (METAR) and FAA delay data for continental U.S. airports. |
-|[MMM-bergfex](https://github.com/nebulx29/MMM-bergfex) |nebulx |Displays snow reports from bergfex.at. |
-|[MMM-bergfex](https://gitlab.com/MajorChris1983/MMM-bergfex) |MajorChris1983 |Displays snow reports from bergfex.at, forked version. Countries provided by bergfex.at can be configured and set. |
+|[MMM-bergfex](https://gitlab.com/MajorChris1983/MMM-bergfex) |MajorChris1983 |Displays snow reports from bergfex.at. Countries provided by bergfex.at can be configured and set.<br>This is a fork of [the unmaintained module from nebulux](https://github.com/nebulx29/MMM-bergfex). |
 |[MMM-CanadianPublicWeatherAlerts](https://github.com/aSouchereau/MMM-CanadianPublicWeatherAlerts) |aSouchereau |Gets weather watches, warnings, and advisories for user specified regions. Using alert data published by Environment Canada. |
 |[MMM-Currentweather-MQTT](https://github.com/spitzlbergerj/MMM-Currentweather-MQTT) |[spitzlbergerj](https://github.com/spitzlbergerj) |Extension of the standard module currentweather by the possibility to process and integrate MQTT telegrams of an own weather station. |
 |[MMM-Buienradar](https://github.com/StefanNienhuis/MMM-Buienradar) |[StefanNienhuis](https://github.com/StefanNienhuis) |This module will show a map with the weather forecast provided by Buienradar. |
