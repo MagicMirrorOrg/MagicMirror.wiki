@@ -290,6 +290,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PublicTransportVVO](https://github.com/ChristianGeie/MMM-PublicTransportVVO) |ChristianGeie |Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO). |
 |[MMM-RATP](https://gitlab.com/closingin/mmm-ratp) |[closingin](https://gitlab.com/closingin) |Display next passing times and traffic information from the RATP for Metros, RERs, and Tramways of Paris, France. Fully featured. |
 |[MMM-ResRobot](https://github.com/Alvinger/MMM-ResRobot) |Alvinger |Public transport information for Sweden. |
+|[MMM-Resseltrafiken](https://github.com/cgillinger/MMM-Resseltrafiken) |[cgillinger](https://github.com/cgillinger) |Displays timetables for Sjöstadstrafiken and M/S Emelie ferry services in Stockholm. Features color-coded departures, custom stop highlighting, and automatic handling of holiday schedules. |
 |[MMM-RMV](https://github.com/Com-Lum/MMM-RMV) |Com-Lum |Rhein-Main local transport system (RMV) - Departure Monitor. |
 |[MMM-RNV](https://github.com/jalibu/MMM-RNV) |[jalibu](https://github.com/jalibu) |A departure monitor for stations within the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
 |[MMM-RNV](https://github.com/jupadin/MMM-RNV) |[jupadin](https://github.com/jupadin) |Departure Monitor for stations in the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
