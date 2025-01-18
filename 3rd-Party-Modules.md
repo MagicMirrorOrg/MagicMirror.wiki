@@ -385,7 +385,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AirQuality](https://github.com/CFenner/MMM-AirQuality) |CFenner |Display the air quality index for a certain location. |
 |[MMM-airquality](https://github.com/PierreGode/MMM-airquality) |Pierre Gode |Display air quality and Pollen information using data from the ambee API.<br>**Note:** API key is only available with a business email address. |
 |[MMM-Airly](https://github.com/mstarzec386/MMM-Airly) |mstarzec386 |Air pollution in Polish cities. Data from [airly](https://airly.eu). |
-|[MMM-AlplakesLiveTemperature](https://github.com/teemoo7/MMM-AlplakesLiveTemperature) | [teemoo7](https://github.com/teemoo7) | Display live temperature of a given lake in the Alps (Switzerland, Italy, France, ...). Based on [Alplakes](https://www.alplakes.eawag.ch/) API. |
+|[MMM-AlplakesLiveTemperature](https://github.com/teemoo7/MMM-AlplakesLiveTemperature) |[teemoo7](https://github.com/teemoo7) | Display live temperature of a given lake in the Alps (Switzerland, Italy, France, ...). Based on [Alplakes](https://www.alplakes.eawag.ch/) API. |
 |[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |Get the Air Quality Index (AQI) using the World Air Quality Index project API. |
 |[MMM-aqicn](https://github.com/gpailler/MMM-aqicn) |[gpailler](https://github.com/gpailler) |Display the air quality index from [aqicn](https://aqicn.org) project. |
 |[MMM-AuroraWatchUK](https://github.com/AndyHazz/MMM-AuroraWatchUK) |AndyHazz |Display Aurora alerts when visibility is likely in the UK. |
@@ -635,10 +635,10 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FroelingConnect](https://github.com/eckonator/MMM-FroelingConnect) |[Eckonator](https://github.com/eckonator) |The module builds charts to your FRÖLING pellet boiler based on data from the FRÖLING Connect API. Inspiration and code base comes from [TA2k/ioBroker.froeling](https://github.com/TA2k/ioBroker.froeling). |
 |[MMM-fronius](https://github.com/peteyjaym/MMM-fronius) |peteyjaym |Fronius Solar Module. Display data from a Fronius Solar Inverter. |
 |[MMM-Fronius2](https://github.com/deg0nz/MMM-Fronius2) |deg0nz |Displays data from a Fronius Solar Inverter, supports auto-off inverters and can be used as a data source for [MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor). |
-|[MMM-FroniusSolar](https://github.com/ChrisF1976/MMM-FroniusSolar) |ChrisF1976 |visualize solar energy data from a Fronius solar system. It displays energy consumption using one compact gauge.|
-|[MMM-FroniusSolar2](https://github.com/ChrisF1976/MMM-FroniusSolar2) |ChrisF1976 | It displays energy flows of a Fronius inverter using intuitive gauges and flow lines.|
-|[MMM-FroniusSolar3](https://github.com/ChrisF1976/MMM-FroniusSolar3) |ChrisF1976 |uses also gauges but no flow lines. Module can be adjusted in width and gauges follow it.|
-|[MMM-FroniusSolar4](https://github.com/ChrisF1976/MMM-FroniusSolar4) |ChrisF1976 |Similar to #2 but can display energy from a Shelly device as well.|
+|[MMM-FroniusSolar](https://github.com/ChrisF1976/MMM-FroniusSolar) |ChrisF1976 |Visualize solar energy data from a Fronius solar system. It displays energy consumption using one compact gauge. |
+|[MMM-FroniusSolar2](https://github.com/ChrisF1976/MMM-FroniusSolar2) |ChrisF1976 |Display energy flows of a Fronius inverter using intuitive gauges and flow lines. |
+|[MMM-FroniusSolar3](https://github.com/ChrisF1976/MMM-FroniusSolar3) |ChrisF1976 |Uses also gauges but no flow lines. Module can be adjusted in width and gauges follow it. |
+|[MMM-FroniusSolar4](https://github.com/ChrisF1976/MMM-FroniusSolar4) |ChrisF1976 |Similar to #2 but can display energy from a Shelly device as well. |
 |[MMM-FTP-image](https://github.com/jboucly/MMM-FTP-image) |[jboucly](https://github.com/jboucly) |Displays images from an FTP server with a display delay. |
 |[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GasMonitor](https://github.com/mumblebaj/MMM-GasMonitor) |[mumblebaj](https://github.com/mumblebaj) |Monitor your gas tank level on your mirror. |
@@ -1090,7 +1090,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex |Shows stats for Overwatch players. |
 |[MMM-PandorasMirror](https://github.com/spelinski/MMM-PandorasMirror) |spelinski |Streaming Pandora music. |
 |[MMM-PaprikaMenu](https://github.com/kaelspencer/MMM-PaprikaMenu) |[kaelspencer](https://github.com/kaelspencer) |Displays a weekly meal menu from the Paprika Recipe Manager app. |
-|[MMM-MagicReplicator](https://github.com/ivlovric/MMM-MagicReplicator) |[ivlovric](https://github.com/ivlovric) |Recipes collection as cards from local file or Paprika for Magic Mirror |
+|[MMM-MagicReplicator](https://github.com/ivlovric/MMM-MagicReplicator) |[ivlovric](https://github.com/ivlovric) |Recipes collection as cards from local file or Paprika. |
 |[MMM-parrot-or-gif](https://github.com/tjmnmk/MMM-parrot-or-gif) |[tjmnmk](https://github.com/tjmnmk) |Displays a parrot GIF or any other GIF on the screen. The GIF can be shown continuously or at specific intervals.|
 |[MMM-PenPlotter](https://github.com/jbamford/MMM-PenPlotter) |[jbamford](https://github.com/jbamford) |Render mesmerizing line animations on your mirror. |
 |[MMM-PetFinder](https://github.com/PhantomOffKanagawa/MMM-PetFinder) |PhantomOffKanagawa |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard. |
