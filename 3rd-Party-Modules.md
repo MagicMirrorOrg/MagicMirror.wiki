@@ -53,7 +53,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AlertExt](https://github.com/MMRIZE/MMM-AlertExt) |MMRIZE |Alternative programmable alert/notification presenter. |
 |[MMM-AutoDimmer](https://github.com/Fifteen15Studios/MMM-AutoDimmer) |[Fifteen15Studios](https://github.com/Fifteen15Studios) |Set 1 or more schedules to dim and brighten your screen at specific times. |
 |[MMM-Bash](https://github.com/mathew-fleisch/MMM-Bash) |draxiom |A simple module to run a bash/terminal command on a loop, displaying stdout/stderr to screen. |
-|[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) |werthdavid |Flicker the whole screen to prevent a burn-in effect on your display. |
+|[MMM-Burn](https://github.com/werthdavid/MMM-Burn) |werthdavid |Flicker the whole screen to prevent a burn-in effect on your display. |
 |[MMM-Button](https://github.com/ptrbld/MMM-Button) |[PtrBld](https://github.com/ptrbld) |Use a button to hide or show different modules via a broadcast message. |
 |[MMM-Buttons](https://github.com/MarcLandis/MMM-Buttons) |MarcLandis |Allows you to enhance your setup by integrating physical buttons via GPIO. This module supports multiple buttons, each of which can be individually configured to perform different actions based on short or long presses. With configurable notifications and versatile functionality, MMM-Buttons provides a powerful way to interact with your MagicMirror². |
 |[MMM-Carousel](https://github.com/shbatm/MMM-Carousel) |[shbatm](https://github.com/shbatm) |Rotate modules, to save space on screen. |
@@ -765,6 +765,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Netatmo-Presence](https://github.com/AgP42/MMM-Netatmo-Presence) |[AgP42](https://github.com/AgP42) |Display live snapshot of Netatmo Presence and Welcome cameras and an events timeline of all your Netatmo Presence cameras. |
 |[MMM-NetworkScanner](https://github.com/spitzlbergerj/MMM-NetworkScanner) |[spitzlbergerj](https://github.com/spitzlbergerj) |Display the status of devices on the network based on their MAC address with nice columnview. |
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels. |
+|[MMM-NextCloud-Tasks](https://github.com/Coernel82/MMM-NextCloud-Tasks) |Coernel82|Displays ToDo list(s) from NextCloud Tasks app. Task can be toggled and sent back to the server, styling options and more filter options. Fork of (abandoned?) module from Starlingfire below |
 |[MMM-NextCloud-Tasks](https://github.com/starlingfire/MMM-NextCloud-Tasks) |Starlingfire |Displays ToDo list(s) from NextCloud Tasks app. |
 |[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2). |
 |[next-train-transilien](https://github.com/trizome/next-train-transilien) |[trizome](https://github.com/trizome) |Next trains / RER transilien (SNCF) Ile-de-France from a station. |
