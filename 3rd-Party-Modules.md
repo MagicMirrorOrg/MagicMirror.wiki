@@ -1299,7 +1299,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. |Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |Managing monitor with PIR motion sensor (automatic standby when presence isn't detected). |Abandoned. Repo has been archived at 2024-01-10. There seems to be [an active fork](https://github.com/hervidero/MMM-PIR-Sensor-Lite), but the clone command has not yet been adapted. |
 |[MMM-PIR-Sensor](https://github.com/MarcLandis/MMM-PIR-Sensor) |MarcLandis |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it. |Deprecated. The author no longer works on it and recommends using [MMM-Pir](https://github.com/bugsounet/MMM-Pir) instead. |
-|[MMM-SimplePIR](https://github.com/ryanjblajda/MMM-SimplePIR) |ryanjblajda |A very simple PIR motion sensor module
+|[MMM-SimplePIR](https://github.com/ryanjblajda/MMM-SimplePIR) |ryanjblajda |A very simple PIR motion sensor module |
 |[MMM-PVoutput](https://github.com/mrvanes/MMM-PVoutput)|mrvanes |Display Solar PV generation and consumption data based on pvoutput.org API.|Abandoned. No updates since years. But may still work. |
 |[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) |DustinBryant |Displays a video stream of your Ring doorbell when someone rings your doorbell. |Abandoned. Repo has been archived at 2022-08-25. |
 |[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder |RKI-Covid19 data for German counties. |Obsolete, no new data. |
