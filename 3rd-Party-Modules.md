@@ -1172,6 +1172,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
+|[MMM-ApothekenNotdienst](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst) |KristjanESPERANTO |Display pharmacies that are on emergency duty in Germany. |
 |[MMM-Breathwork](https://github.com/yashatgit/MMM-Breathwork) |Yash |Quick Breathing Exercise to calm you down. |
 |[MMM-COVID19](https://github.com/bibaldo/MMM-COVID19) |bibaldo |Keep track of Corona Virus (COVID-19) cases via rapidapi API. |
 |[MMM-COVID19-AMPEL](https://github.com/magic21nrw/MMM-COVID19-AMPEL) |magic21nrw |German Ampel for Incidence Value for your City. |
