@@ -676,6 +676,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Hue](https://github.com/MitchSS/MMM-Hue) |MitchSS |Display the status of groups or lights in your Philips Hue setup. |
 |[MMM-Hue-Controller](https://github.com/gueguet/MMM-Hue-Controller) |[gueguet](https://github.com/gueguet) |This module allows you to control your Philips Hue lights with simple buttons. |
 |[MMM-Hue-Controller-2](https://github.com/jboucly/MMM-Hue-Controller-2) |[jboucly](https://github.com/jboucly) |List your Hue light and allows complete interaction. |
+|[MMM-HueControl](https://github.com/DreamyChloe/MMM-HueControl) |DreamyChloe |Control other MagicMirror modules using Philips Hue v2 API. |
 |[MMM-HVIEW-Snapshot](https://github.com/coderpussy/MMM-HVIEW-Snapshot) |[c0d3rpu55y](https://github.com/coderpussy) |Display a snapshot from your H.View security camera. |
 |[MMM-ICA](https://github.com/PierreGode/MMM-ICA) |[Pierre Gode](https://github.com/PierreGode) |List information from swedish food grocery ICA. |
 |[MMM-iCal-ToDo](https://github.com/nixnuex/MMM-iCal-ToDo) |nixnuex |Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud. |
@@ -714,7 +715,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) |idoodler |MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
 |[MMM-MacAddressScan](https://github.com/doctorfree/MMM-MacAddressScan) |doctorfree |Determine the status of devices on the network based on their MAC address. It can also look up devices by IP addresses or hostnames. This module is an enhanced clone of the excellent MMM-NetworkScanner module by [Ian Perrin](https://github.com/ianperrin). |
 |[MMM-MagicHexClock](https://github.com/Lavve/MMM-MagicHexClock) |Lavve |Shows a clock in cool hexadecimal colors. |
-|[MMM-MagicDraw](https://github.com/ivlovric/MMM-MagicDraw) |Ivica Lovric |SDrawing board for Magic Mirror with touch interactive UI interface |
+|[MMM-MagicDraw](https://github.com/ivlovric/MMM-MagicDraw) |Ivica Lovric |Drawing board for MagicMirror with touch interactive UI interface. |
 |[MMM-MailMessage](https://github.com/Unclearogre/MMM-MailMessage) |[Uncle Roger](https://github.com/Unclearogre)|Send messages to be displayed on your MagicMirror via e-mail. |
 |[MMM-Mashie-Skolmat](https://github.com/Alvinger/MMM-Mashie-Skolmat) |Alvinger |Show school lunch menus from Mashie.com. (based on MMM-Skolmaten with different source for menus). |
 |[MMM-Mattermost](https://github.com/O5ten/MMM-Mattermost) |O5ten |Show specific messages from mattermost chat. (Similar to MMM-SlackAnnouncements, but not bound to a specific channel). |
@@ -823,6 +824,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RTSPStream](https://github.com/shbatm/MMM-RTSPStream) |shbatm |Show RTSP video stream(s) from one or more security cameras. |
 |[MMM-RTSPtoWeb](https://github.com/shbatm/MMM-RTSPtoWeb) |shbatm |Viewing IP cameras RTSP stream in real time using WebRTC technology. |
 |[MMM-RemoteCompliments](https://github.com/mitchelltmarino/MMM-RemoteCompliments) |mitchelltmarino |Provides seamless integration with Google Drive™ to display compliments and images from Drive. |
+|[MMM-RemoteYoutube](https://github.com/DreamyChloe/MMM-RemoteYoutube) |DreamyChloe |Allows you to play YouTube videos and playlists using notifications. |
 |[MMM-RepoStats](https://gitlab.com/khassel/MMM-RepoStats) |[karsten13](https://gitlab.com/karsten13) |Shows repository statistics for DockerHub, GitHub and GitLab. |
 |[MMM-RepRapFirmware](https://github.com/arirobinson/MMM-RepRapFirmware) |[arirobinson](https://github.com/arirobinson) |Display live info from your 3D printer running [RepRapFirmware](https://github.com/dc42/RepRapFirmware). This firmware is mainly used on [Duet3D control boards (Duet Wifi & Ethernet)](https://www.duet3d.com). |
 |[MMM-RescueTime](https://github.com/Duske/MMM-RescueTime) |Duske |Show your daily time spent using your digital devices with [RescueTime](https://www.rescuetime.com). |
