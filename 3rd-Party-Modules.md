@@ -714,6 +714,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) |idoodler |MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
 |[MMM-MacAddressScan](https://github.com/doctorfree/MMM-MacAddressScan) |doctorfree |Determine the status of devices on the network based on their MAC address. It can also look up devices by IP addresses or hostnames. This module is an enhanced clone of the excellent MMM-NetworkScanner module by [Ian Perrin](https://github.com/ianperrin). |
 |[MMM-MagicHexClock](https://github.com/Lavve/MMM-MagicHexClock) |Lavve |Shows a clock in cool hexadecimal colors. |
+|[MMM-MagicDraw](https://github.com/ivlovric/MMM-MagicDraw) |Ivica Lovric |SDrawing board for Magic Mirror with touch interactive UI interface |
 |[MMM-MailMessage](https://github.com/Unclearogre/MMM-MailMessage) |[Uncle Roger](https://github.com/Unclearogre)|Send messages to be displayed on your MagicMirror via e-mail. |
 |[MMM-Mashie-Skolmat](https://github.com/Alvinger/MMM-Mashie-Skolmat) |Alvinger |Show school lunch menus from Mashie.com. (based on MMM-Skolmaten with different source for menus). |
 |[MMM-Mattermost](https://github.com/O5ten/MMM-Mattermost) |O5ten |Show specific messages from mattermost chat. (Similar to MMM-SlackAnnouncements, but not bound to a specific channel). |
