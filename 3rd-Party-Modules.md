@@ -489,6 +489,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
+|[MMM-BibleVerseClock](https://github.com/Tydyrium/MMM-BibleVerseClock) |Tydyrium |Display a new verse per minute corresonding to the current time, from <https://bible.helloao.org/docs/>. |
 |[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse) |Arthur Garza |Display the verse of the day from <www.biblegateway.com>. |
 |[MMM-DailyBuddhismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham |Display a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home". |
 |[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |Display the bible verse of the day from [DailyPower](https://dailypower.oemel09.de). |
