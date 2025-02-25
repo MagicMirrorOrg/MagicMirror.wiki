@@ -793,6 +793,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PageReader](https://github.com/dgburr/MMM-PageReader) |dgburr |Loads a website and highlights each sentence in turn (timer or event-driven). |
 |[MMM-Parcel](https://github.com/martinkooij/MMM-Parcel) |martinkooij |Glance over your parcel deliveries on your mirror, track your shipments. >700 couriers supported (Integrating via Tracktry.com (free) or AfterShip.com (paid & legacy free)). Various layout options depending on your need. With auto translate feature to your language. |
 |[MMM-ParticleStatus](https://github.com/NickEngmann/MMM-ParticleStatus) |[NickEngmann & yummypasta](https://github.com/NickEngmann) |Display Particle.io device data. |
+|[MMM-PDFSlideshow](https://github.com/ChrisF1976/MMM-PDFSlideshow) |[ChrisF1976](https://github.com/ChrisF1976) |Displays PDF documents as a slideshow. |
 |[MMM-PC-Stats](https://github.com/mykle1/MMM-PC-Stats) |mykle1 |Get system stats from a PC board. Supports multiple core CPU's. |
 |[MMM-Peloton](https://github.com/chicohernando/MMM-Peloton) |[chicohernando](https://github.com/chicohernando) |This will show you your Peloton information to keep you motivated to achieve your goals. |
 |[MMM-PhilipsHue](https://github.com/mumblebaj/MMM-PhilipsHue) |[mumblebaj](https://github.com/mumblebaj) |Grab the status of your lights from your Hue Bridge with some updated features to display status of lights or groups. |
