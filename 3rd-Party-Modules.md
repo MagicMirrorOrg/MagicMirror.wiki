@@ -20,23 +20,21 @@ There is always a need for more modules. Check out the [forum](https://forum.mag
 
 ### Create your own module
 
-If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://docs.magicmirror.builders/development/introduction.html). When you're done, just edit this page and add your module to the list!
+If you want to build your own modules, check out the [MagicMirror² Module Development Documentation](https://docs.magicmirror.builders/development/introduction.html).
+
+When you're done, just edit this page and add your module to the list!
 
 Don't forget to present your module in the [forum](https://forum.magicmirror.builders/category/5/modules).
 
 ### General Advice
 
-As **MagicMirror² is a fantastic project that is highly connected with aesthetics**, it is surprising to see how few module developers actually bother to put a screenshot on their README pages. As MM has gained huge popularity, so has the number of available modules. For new users and developers alike, it is very time consuming to navigate around the various repositories in order to find out what exactly a certain module does, how it looks and what it depends on. Unfortunately, more often than not, this information is rarely available nor easily obtained without having to install it.
-
-Therefore, **we highly recommend you to include the following information in your README file.**
+We highly recommend you to include the following information in your README file:
 
 - A high quality screenshot of your working module.
 - A short, one sentence, clear description what it does.
 - What external APIs it depend on, including web links to those
 - Whether the API/request require a key and the user limitations of those. (Is it free?)
 - What is the current development status (WIP, searching for new maintainer or abandoned).
-
-Surely this also help you get better recognition and feedback for your work.
 
 ## Module List
 
