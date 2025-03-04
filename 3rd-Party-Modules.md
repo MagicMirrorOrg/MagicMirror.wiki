@@ -182,6 +182,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 |[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
+|[MMM-LOTR-Quotes](https:github.com/jaylingelbach/MMM-LOTR-Quotes)| Jay Lingelbach| Displays random Lord of the rings quotes. |
 
 ### Transport / Travel
 
