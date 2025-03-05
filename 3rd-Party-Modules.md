@@ -950,7 +950,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MM-Adventskalender](https://github.com/ChrisF1976/MMM-Adventskalender) |ChrisF1976 |Simple advent calendar. New in 2024. Will be updated in 2025. |
 |[mmm-amazon-photos](https://github.com/sthuber90/mmm-amazon-photos) |sthuber90 |Amazon Photos as background images. |
 |[MMM-AmLich](https://github.com/diyeverythingvn/MMM-AmLich) |CuongNV |Am Lich - Lunar Date - Vietnamese Language. |
-|[anniversarymodule](https://github.com/marcomerens/anniversarymodule) |marcomerens |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
 |[MMM-AoC](https://github.com/JonasTriki/MMM-AoC) |[JonasTriki](https://github.com/JonasTriki) |Displays a private leaderboard in Advent of Code. |
 |[MMM-ApexLegends](https://github.com/retroflex/MMM-ApexLegends) |retroflex |Shows stats (level, kills and global rank) for players of Apex Legends. |
 |[MMM-APOD](https://github.com/grenagit/MMM-APOD) |Grena |Display the last Astronomy Picture Of the Day (APOD). This is an evolution of MMM-nasaastropic. Supports image and video and display title, description and copyright. |
@@ -961,6 +960,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
 |[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. |
 |[MMM-Birthday](https://github.com/cgillinger/MMM-Birthday) |[cgillinger](https://github.com/cgillinger) |Celebrate birthdays with animated fireworks and confetti effects. |
+|[MMM-Birthdays](https://github.com/dennisklad/MMM-Birthdays) |dennisklad |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
 |[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Show french jokes from the BlaguesAPI <https://www.blagues-api.fr>. |
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex |Shows stats (level, trophies and victories) for players of mobile game Brawl Stars. |
 |[MMM-Brewdog](https://github.com/jsteel715/MMM-Brewdog) |jsteel715 |Displays information about beers available from Brewdog. |
