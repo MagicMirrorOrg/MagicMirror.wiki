@@ -103,23 +103,28 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Tabulator](https://github.com/E3V3A/MMM-Tabulator) |[E:V:A](https://github.com/E3V3A) |A Demo module for using [Tabulator](https://tabulator.info) to directly parse JSON/XML into MM DHTML tables. |
 |[MMM-ViewNotifications](https://github.com/glitch452/MMM-ViewNotifications) |glitch452|Display a list of notifications that have been broadcast to all the modules. |
 
+### Cryptocurrency
+
+|Title |Author |Description |
+|[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price. |
+|[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |jeroenpeters1986 |Display bitcoin ticket price + worth of your own wallet/portfolio. |
+|[MMM-Binance](https://github.com/brssaricicek/MMM-Binance) |brssaricicek |Display cryptocurrency information from the Binance website. |
+|[MMM-CoinGecko](https://github.com/malako/MMM-CoinGecko) |malako|Display cryptocurrency information from [CoinGecko](https://www.coingecko.com/). Ticker price, logos, 7d sparkline, holdings etc. |
+|[MMM-CoinMarketCap](https://github.com/glitch452/MMM-CoinMarketCap) |glitch452 |Display cryptocurrency information from the Coin Market Cap website. Ticker Price, Logos, Sparkline Graphs, etc. |
+|[coinsquaremodule](https://github.com/marcomerens/coinsquaremodule) |marcomerens |Displays cryptocurreency values and trends in different currencies based of COINSQUARE. |
+|[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time. |
+|[MMM-CryptoPortfolio](https://github.com/DzMassi/MMM-CryptoPortfolio)|DzMassi |Displays real-time performance and balance of your cryptocurrency portfolio. |
+|[MMM-ethereum](https://github.com/hansman84/MMM-ethereum) |hansman84 |Display ethereum ticker. |
+|[MMM-Ethermine](https://github.com/AjaxCarroway/MMM-ethermine) |AjaxCarroway |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool. |
+|[MMM-NouncilVotes](https://github.com/XppaiCyberr/MMM-NouncilVotes) |XppaiCyberr |This module displays Nouncil voting participation data. |
+
 ### Finance
 
 |Title |Author |Description |
 |:-|:-:|:-|
 |[MMM-AVStock](https://github.com/lavolp3/MMM-AVStock) |lavolp3 |Display stock prices and charts using Yahoo Finance API. |
-|[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price. |
-|[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display bitcoin ticket price + worth of your own wallet/portfolio. |
-|[MMM-Binance](https://github.com/brssaricicek/MMM-Binance) |brssaricicek |Display cryptocurrency information from the Binance website. |
 |[MMM-bunq](https://github.com/choffmann/MMM-bunq) |choffmann |Display your bunq account balance. |
-|[MMM-CoinGecko](https://github.com/malako/MMM-CoinGecko) |[malako](https://github.com/malako)|Display cryptocurrency information from [CoinGecko](https://www.coingecko.com/). Ticker price, logos, 7d sparkline, holdings etc. |
-|[MMM-CoinMarketCap](https://github.com/glitch452/MMM-CoinMarketCap) |glitch452 |Display cryptocurrency information from the Coin Market Cap website. Ticker Price, Logos, Sparkline Graphs, etc. |
-|[coinsquaremodule](https://github.com/marcomerens/coinsquaremodule) |marcomerens |Displays cryptocurreency values and trends in different currencies based of COINSQUARE. |
-|[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time. |
-|[MMM-CryptoPortfolio](https://github.com/DzMassi/MMM-CryptoPortfolio)|DzMassi |Displays real-time performance and balance of your cryptocurrency portfolio. |
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg) |consus2903 |Display the dollar price in real time. |
-|[MMM-ethereum](https://github.com/hansman84/MMM-ethereum) |hansman84 |Display ethereum ticker. |
-|[MMM-Ethermine](https://github.com/AjaxCarroway/MMM-ethermine) |AjaxCarroway |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool. |
 |[MMM-EUElectricityPrice](https://github.com/late4marshmellow/MMM-EUElectricityPrice) |late4marshmellow |Display EU electricity prices from Nord Pool. |
 |[MMM-FearAndGreedIndex](https://github.com/Pip1405/MMM-FearAndGreedIndex) |Pip1405 |Displays color-coded Fear & Greed Index Values from CNBC for Stocks and from Alternative.me for Crypto. |
 |[MMM-Helium-Wallet](https://github.com/hayseedbyte/MMM-Helium-Wallet) |hayseedbyte |Display your helium wallet balance and value (in your chosen currency). |
@@ -140,7 +145,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
-|[MMM-NouncilVotes](https://github.com/XppaiCyberr/MMM-NouncilVotes) |[XppaiCyber](https://github.com/XppaiCyberr) | This module displays Nouncil voting participation data |
 |[MMM-affluences](https://github.com/kahllenny/MMM-affluences) |kahllenny |Module shows the occupancy rate of a place using affluences |
 |[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MMM-air-raid-monitor-ua) |[PavlenkoM](https://github.com/PavlenkoM) |This module shows the current status of air raid sirens in Ukraine. |
 |[MMM-anotherNewsFeed](https://github.com/MMRIZE/MMM-anotherNewsFeed) |MMRIZE |Modified version of the default newsfeed module. |
