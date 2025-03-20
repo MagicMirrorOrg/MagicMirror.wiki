@@ -147,7 +147,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
-|[MMM-affluences](https://github.com/kahllenny/MMM-affluences) |kahllenny |Module shows the occupancy rate of a place using affluences |
+|[MMM-affluences](https://github.com/kahllenny/MMM-affluences) |kahllenny |Module shows the occupancy rate of a place using affluences. |
 |[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MMM-air-raid-monitor-ua) |[PavlenkoM](https://github.com/PavlenkoM) |This module shows the current status of air raid sirens in Ukraine. |
 |[MMM-anotherNewsFeed](https://github.com/MMRIZE/MMM-anotherNewsFeed) |MMRIZE |Modified version of the default newsfeed module. |
 |[MMM-Blitzer](https://github.com/yourdawi/MMM-Blitzer) |[Dawi](https://github.com/yourdawi) | Show radar traps around based on blitzer.de. |
@@ -811,7 +811,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MagicMirror-Ping-Module](https://github.com/CFenner/MagicMirror-Ping-Module) |CFenner |Display the mirrors connection status. |
 |[MMM-ping](https://github.com/fewieden/MMM-ping) |fewieden |Display status from website/ip's. |
 |[MMM-PingTime](https://github.com/Protonosgit/MMM-PingTime) |Protonos |Show the ping time based on a websocket connection. |
-|[MMM-Pir](https://github.com/Coernel82/MMM-Pir) |Coernel82 |The rescued Pir module of Bugsounet. |Coernel82 cannot give support! |
+|[MMM-Pir](https://github.com/Coernel82/MMM-Pir) |Coernel82 |The rescued Pir module of Bugsounet. Coernel82 cannot give support! |
 |[MMM-PiTemp](https://github.com/ckoutavas/MMM-PiTemp) |ckoutavas |MMM-PiTemp works in conjunction with MagicMirror² and tells you the temperature of your raspberry pi's CPU. If the temperature is ever greater than 85 degrees then the pi shuts down. |
 |[MMM-Plantower](https://github.com/gimdh/MMM-Plantower) |[gimdh](https://github.com/gimdh) |Displays air quality readings from Plantower PMSx003 series sensors. |
 |[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of your services with opened/closed ports. |
@@ -862,7 +862,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ShellyPV](https://github.com/ChrisF1976/MMM-ShellyPV) |[ChrisF1976](https://github.com/ChrisF1976) |Monitor and display the status and energy consumption of Shelly devices, specifically focusing on devices related to solar power (PV systems) and energy usage. |
 |[MMM-ShellyStatusTable](https://github.com/ChrisF1976/MMM-ShellyStatusTable) |[ChrisF1976](https://github.com/ChrisF1976) |Displays switch status and power consumption of Shelly devices via the Shelly Cloud API. Should be independent from the used devices. |
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status. |
-[MMM-ShoppingList](https://github.com/miguelrflor/MMM-ShoppingList) |miguelrflor |Display a shopping list and interact with it using [MMM-GoogleAssistant](https://wiki.bugsounet.fr/en/MMM-GoogleAssistant). |
+|[MMM-ShoppingList](https://github.com/miguelrflor/MMM-ShoppingList) |miguelrflor |Display a shopping list and interact with it using [MMM-GoogleAssistant](https://wiki.bugsounet.fr/en/MMM-GoogleAssistant). |
 |[MMM-SimpleLogo](https://github.com/frdteknikelektro/MMM-SimpleLogo) |frdteknikelektro |Simply displays logo with local image file path or url. |
 |[MMM-SimpleNotifyTrashDay](https://github.com/sabo10o29/MMM-SimpleNotifyTrashDay) |[sabo10o29](https://github.com/sabo10o29) |Shows trash days with simple setup. |
 |[MMM-SimplePIR](https://github.com/ryanjblajda/MMM-SimplePIR) |ryanjblajda |A very simple PIR motion sensor module |
@@ -1224,6 +1224,7 @@ The following modules are maintained by their respective authors. If you have a 
 ### Outdated Modules
 
 List of modules that are abandoned, deprecated, not working, or that are obsolete.
+
 |Title |Author |Description |State |
 |:-|:-:|:-|:-|
 |[MMM-Admin-Interface](https://github.com/ItayXD/MMM-Admin-Interface)|ItayXD |An interface to manage your MagicMirror. |Abandoned. No updates since years. But may still work. |
@@ -1233,7 +1234,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa". |Abandoned. No reactions to issues since years. The documentation currently available does not work any more ([#3398](https://github.com/MagicMirrorOrg/MagicMirror/issues/3398)). |
 |[MMM-BMI](https://github.com/mykle1/MMM-BMI) |Mykle1 |Body Mass Index Calculator. For those seeking separation or divorce. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-BMW-CC](https://github.com/mykle1/MMM-BMW-CC) |Mykle1 |Weather designed for bottom bar position, now using the ClimaCell API. |Abandoned. The API endpoint changed. This module needs updated, but the author is inactive. |
-|[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) |jannekalliola |Displays information about your BMW from the BMW Connected Drive API. |Abandoned. No longer works. Successor is MMM-MyBMW. Repo has been archived at 2024-04-05. |Apr 5, 2024 |
+|[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) |jannekalliola |Displays information about your BMW from the BMW Connected Drive API. |Abandoned. No longer works. Successor is MMM-MyBMW. Repo has been archived at 2024-04-05. |
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position. |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-BMW-OW](https://github.com/mykle1/MMM-BMW-OW) |Mykle1 |Weather designed for bottom bar position, now using the OpenWeather API. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly/)|KirAsh4 |Display a compact monthly calendar view. |Abandoned. No updates since years. But may still work. |
