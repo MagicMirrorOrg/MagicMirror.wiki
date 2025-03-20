@@ -811,7 +811,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MagicMirror-Ping-Module](https://github.com/CFenner/MagicMirror-Ping-Module) |CFenner |Display the mirrors connection status. |
 |[MMM-ping](https://github.com/fewieden/MMM-ping) |fewieden |Display status from website/ip's. |
 |[MMM-PingTime](https://github.com/Protonosgit/MMM-PingTime) |Protonos |Show the ping time based on a websocket connection. |
-|[MMM-Pir](https://github.com/Coernel82/MMM-Pir) |Coernel82 |The rescued Pir module of Bugsounet. Coernel82 cannot give support! |
+|[MMM-Pir](https://github.com/Coernel82/MMM-Pir) |Coernel82 |The rescued Pir module of Bugsounet. Coernel82 cannot give support! Try [MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) if you have any issues. |
 |[MMM-PiTemp](https://github.com/ckoutavas/MMM-PiTemp) |ckoutavas |MMM-PiTemp works in conjunction with MagicMirror² and tells you the temperature of your raspberry pi's CPU. If the temperature is ever greater than 85 degrees then the pi shuts down. |
 |[MMM-Plantower](https://github.com/gimdh/MMM-Plantower) |[gimdh](https://github.com/gimdh) |Displays air quality readings from Plantower PMSx003 series sensors. |
 |[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of your services with opened/closed ports. |
@@ -862,7 +862,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ShellyPV](https://github.com/ChrisF1976/MMM-ShellyPV) |[ChrisF1976](https://github.com/ChrisF1976) |Monitor and display the status and energy consumption of Shelly devices, specifically focusing on devices related to solar power (PV systems) and energy usage. |
 |[MMM-ShellyStatusTable](https://github.com/ChrisF1976/MMM-ShellyStatusTable) |[ChrisF1976](https://github.com/ChrisF1976) |Displays switch status and power consumption of Shelly devices via the Shelly Cloud API. Should be independent from the used devices. |
 |[MMM-ShipmentTracking](https://github.com/fewieden/MMM-ShipmentTracking) |fewieden |Display your shipment tracking status. |
-|[MMM-ShoppingList](https://github.com/miguelrflor/MMM-ShoppingList) |miguelrflor |Display a shopping list and interact with it using [MMM-GoogleAssistant](https://wiki.bugsounet.fr/en/MMM-GoogleAssistant). |
 |[MMM-SimpleLogo](https://github.com/frdteknikelektro/MMM-SimpleLogo) |frdteknikelektro |Simply displays logo with local image file path or url. |
 |[MMM-SimpleNotifyTrashDay](https://github.com/sabo10o29/MMM-SimpleNotifyTrashDay) |[sabo10o29](https://github.com/sabo10o29) |Shows trash days with simple setup. |
 |[MMM-SimplePIR](https://github.com/ryanjblajda/MMM-SimplePIR) |ryanjblajda |A very simple PIR motion sensor module |
@@ -1316,7 +1315,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Pull](https://github.com/mboskamp/MMM-Pull) |mboskamp |This module enables the user to pull updates for modules and/or MagicMirror² itself via Telegram commands. |Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-PIR](https://github.com/mboskamp/MMM-PIR) |mboskamp |Another PIR monitoring module that allows you to run custom scripts and integrates MMM-TelegramBot commands. |Abandoned. Repo has been archived at 2022-08-26. |
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |Managing monitor with PIR motion sensor (automatic standby when presence isn't detected). |Abandoned. Repo has been archived at 2024-01-10. There seems to be [an active fork](https://github.com/hervidero/MMM-PIR-Sensor-Lite), but the clone command has not yet been adapted. |
-|[MMM-PIR-Sensor](https://github.com/MarcLandis/MMM-PIR-Sensor) |MarcLandis |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it. |Deprecated. The author no longer works on it and recommends using [MMM-Pir](https://github.com/bugsounet/MMM-Pir) instead. |
+|[MMM-PIR-Sensor](https://github.com/MarcLandis/MMM-PIR-Sensor) |MarcLandis |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it. |Deprecated. The author no longer works on it. Try [MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) instead. |
 |[MMM-PVoutput](https://github.com/mrvanes/MMM-PVoutput)|mrvanes |Display Solar PV generation and consumption data based on pvoutput.org API.|Abandoned. No updates since years. But may still work. |
 |[MMM-Remote-Control-Repository](https://github.com/MMRIZE/MMM-Remote-Control-Repository) |MMRIZE |Plugin for `MMM-Remote-Control` to update installable modules automatically. | Obsolete. MMM-Remote-Control now updates it's modules.json itself. |
 |[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) |DustinBryant |Displays a video stream of your Ring doorbell when someone rings your doorbell. |Abandoned. Repo has been archived at 2022-08-25. |
@@ -1325,6 +1324,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Scenes](https://github.com/MMRIZE/MMM-Scenes) |MMRIZE |Change screen scenes by time and order with animation effect. |Deprecated. The successor is MMM-Scenes2. |
 |[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings. |Abandoned. Repo has been archived at 2020-05-09. |
 |[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes) |vikramraja1995 |Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. |Abandoned. The API used no longer works, there is a new API but the developer no longer seems to be active. |
+|[MMM-ShoppingList](https://github.com/miguelrflor/MMM-ShoppingList) |miguelrflor |Display a shopping list and interact with it using MMM-GoogleAssistant. | Deprecated. MMM-GoogleAssistant doesn't work anymore. |
 |[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages. |Abandoned. Repo has been archived at 2022-05-22. |
 |[MMM-Slideshow](https://github.com/bryngo/MMM-Slideshow)|bryngo |Run a simple slideshow. |Abandoned. No updates since years. But may still work. |
 |[MMM-SORT](https://github.com/mykle1/MMM-SORT) |Mykle1 |Static Or Rotating Tides module. Replaces/combines MMM-SimpleTides and MMM-StaticTides. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
