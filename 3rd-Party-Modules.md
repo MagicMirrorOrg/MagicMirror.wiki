@@ -82,7 +82,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-network-signal](https://github.com/PoOwAa/MMM-network-signal) |PoOwAa |Display a solid wifi logo as network signal based on ping speed. |
 |[MMM-NotificationTrigger](https://github.com/MMRIZE/MMM-NotificationTrigger) |MMRIZE |MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION. |
 |[MMM-OnScreenMenu](https://github.com/shbatm/MMM-OnScreenMenu) |shbatm |Simple On-Screen Menu for controlling the MagicMirror². |
-|[MMM-pages](https://github.com/sdetweil/MMM-pages) |sdetweil |Rotate out pages of modules. |
+|[MMM-pages](https://github.com/edward-shen/MMM-pages) |edward-shen |Rotate out pages of modules. |
+|[MMM-pages](https://github.com/sdetweil/MMM-pages) |sdetweil |Rotate out pages of modules. This is a fork with the additional feature of individual rotation times. |
 |[MMM-Pages-Screencast](https://github.com/jboucly/MMM-Pages-Screencast) |[jboucly](https://github.com/jboucly) |Interface module between [MMM-pages](https://github.com/edward-shen/MMM-pages) and [MMM-Screencast](https://github.com/kevinatown/MMM-Screencast). Module to automatically change page when a video is cast on the MagicMirror². |
 |[MMM-page-indicator](https://github.com/edward-shen/MMM-page-indicator) |edward-shen |A helper module to display what page you're on. Intended to be used with other modules that rotate out modules. |
 |[MMM-Page-Pusher](https://github.com/zerosamski/MMM-Page-Pusher) |zerosamski |Use 2 HCSR04 sensors to enable switching between pages by making a push gesture. |
