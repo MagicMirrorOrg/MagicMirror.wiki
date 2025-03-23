@@ -481,7 +481,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[mmm-weatherchart](https://github.com/paphko/mmm-weatherchart) |paphko |Display a weather diagram provided by yr.no. |
 |[MMM-WeatherChart](https://github.com/mtatsuma/MMM-WeatherChart) |[mtatsuma](https://github.com/mtatsuma) |Display a weather forecast chart using [OpenWeather](https://openweathermap.org) API and [Chart.js](https://www.chartjs.org), an open-source library to plot data on charts. |
 |[MMM-WeatherDependentClothes](https://github.com/fruestueck/MMM-WeatherDependentClothes) |[fruestueck](https://github.com/fruestueck) |Display clothing depending on the weather forecast and your personal preferences. |
-|[MMM-weatherforecast](https://github.com/jharttech/MMM-weatherforecast) |jharttech |This is a new version of the weather forecast module. This one does not come as a default module. This version has been edited to allow the days of the week to span left to right, each with its own weather icon and details. Uses openweathermap.org API Key. |
 |[MMM-WeatherHourlyByDay](https://github.com/dWoolridge/MMM-WeatherHourlyByDay) |[dWoolridge](https://github.com/dWoolridge) |Displays an hourly forecast table for multiple days. Allows you to specify what hours of the day to include and which forecast components will be displayed. |
 |[MMM-WetterOnline](https://github.com/bogenpirat/MMM-WetterOnline) |bogenpirat |Display weather data from WetterOnline. |
 |[MMM-WH2600](https://github.com/st3v0rr/MMM-WH2600) |[st3v0rr](https://github.com/st3v0rr) |This module integrates a WH2600 System to display several statistics like temperature and humidity for all registered sensors, wind data, UV index and rain data. |
@@ -536,7 +535,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings. |
 |[MMM-MLB-Scoreboard](https://github.com/jclarke54/MMM-MLB-Scoreboard) |[jclarke54](https://github.com/jclarke54) |Display the days Major League Baseball games. |
 |[MMM-MyScoreboard](https://github.com/dathbe/MMM-MyScoreboard) |dathbe |Display today's scores for your favourite teams across multiple sports. |
-|[MMM-MyStandings](https://github.com/vincep5/MMM-MyStandings) |vincep5 |Display ESPN standings for major US Sports and international soccer leagues. (this repository has not been updated in a while; a patched fork is available [here](https://github.com/dathbe/MMM-MyStandings))|
+|[MMM-MyStandings](https://github.com/dathbe/MMM-MyStandings) |dathbe |Display ESPN standings for major US Sports and international soccer leagues. |
 |[MMM-NBA](https://github.com/jupadin/MMM-NBA) |[jupadin](https://github.com/jupadin) |Display scores of National Basketball Association. |
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control). |
 |[MMM-NHL](https://github.com/parnic/MMM-NHL) |parnic |Display scores of National Hockey League. |
@@ -1343,6 +1342,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Abandoned. Repo has been archived at 2024-05-16. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia |Display Volvo car status and trip information by VolvoOnCall. |Abandoned. Repo has been archived at 2022-03-28. |
 |[MMM-VUB-Resto](https://github.com/OscarVsp/MMM-VUB-Resto) |Oscar Vsp |Get the menu of day of the VUB restaurant (Vrije Universiteit Brussel). Based on MMM-json. |Abandoned. Repo has been archived at 2023-09-20. |
+|[MMM-weatherforecast](https://github.com/jharttech/MMM-weatherforecast) |jharttech |This is a new version of the weather forecast module. This one does not come as a default module. This version has been edited to allow the days of the week to span left to right, each with its own weather icon and details. Uses openweathermap.org API Key. |Abandoned. The author no longer maintains this module. |
 |[wuforecast](https://github.com/MattLugar/wuforecast) |MattLugar |Weather Underground Forecast Module retrieves forecast from Weather Underground. Also adds a percentage probability of precipitation to forecast display. |Deprecated. Wunderground API isn't working anymore. |
 |[MMM-WunderGround](https://github.com/RedNax67/MMM-WunderGround) |RedNax67 |Display weather based on wunderground API. |Deprecated. Wunderground API isn't working anymore. Check out MMM-MyWeather which is a fork with another API. |
 |[MMM-wundergroundBar](https://github.com/Fifteen15Studios/MMM-wundergroundBar) |Fifteen15Studios |Minimalist Weather for the bottom_bar or thirds position of your mirror. |Deprecated. Wunderground API isn't working anymore. |
