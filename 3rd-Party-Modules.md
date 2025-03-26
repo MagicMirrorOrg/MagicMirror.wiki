@@ -754,6 +754,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MQTTbind](https://github.com/janm84/MMM-MQTTbind) |Janm84 |Subscribe to MQTT topics and forward the payload (as it is) as notification and vice versa. Features QoS, Clean Session, Retained Messages and Shortcuts. |
 |[MMM-MQTT-Publisher](https://github.com/cybex-dev/MMM-MQTT-Publisher) |cybex-dev |Publishe notifications with any payload (messages, values, etc) sent via received by `sendNotification()` method to specified topics on MQTT Broker(s). |
 |[MMM-MQTTfloorplan](https://github.com/DMailMan/MMM-MQTTfloorplan) |DMailMan |Subscribe to topics from MQTT message queues, and display the sensor results on a floor plan of your house. |
+|[MMM-MQTTScreenOnOff](https://github.com/olexs/MMM-MQTTScreenOnOff) |olexs |Allows you to control the mirror screen on/off state using MQTT messages, for example from a smart home motion sensor via Zigbee2MQTT or any other MQTT-compatible source. |
 |[MMM-Memo](https://github.com/schnibel/MMM-Memo) |schnibel |Add one to many memo notes ("post-it look & feel"). Content is manageable through HTTP get requests. |
 |[MMM-MotionDetector](https://github.com/rejas/MMM-MotionDetector) |rejas |Camera based motion detector that turns of your display after a while, updated fork of alexyaks version. |
 |[MMM-Multimonth](https://github.com/BKeyport/MMM-Multimonth) |[BKeyport](https://github.com/BKeyport) |Display multiple mini-calendars at the same time. |
