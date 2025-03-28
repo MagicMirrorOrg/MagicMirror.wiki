@@ -734,6 +734,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MealViewer](https://github.com/ElliAndDad/MMM-MealViewer) |ElliAndDad |Displays school breakfast and lunch menus from MealViewer. |
 |[MMM-MensaMax](https://github.com/fuerst/MMM-MensaMax) |[fuerst](https://github.com/fuerst) |Show the menu of german school lunch service provider MensaMax. |
 |[MMM-MHZ19](https://github.com/awitwicki/MMM-MHZ19) |[awitwicki](https://github.com/awitwicki) |Display CO2 readings from MH-Z19 sensor. |
+|[MMM-SCD-30](https://github.com/Yours3lf/MMM-SCD-30) |[Yours3lf](https://github.com/Yours3lf) |Display CO2 readings from SCD-30 sensor. |
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo) |thobach |Displays your Microsoft To Do tasks on your mirror. |
 |[MMM-MieleAtHome](https://github.com/SAR71/MMM-MieleAtHome) |ViDiBi |Displays the status of you Miele@Home Devices. |
 |[MMM-MinecraftServer](https://github.com/ItsMeBrille/MMm-MinecraftServer) |[ItsMeBrille](https://github.com/ItsMeBrille) |Display Minecraft server status and shows list of active players. |
