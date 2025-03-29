@@ -123,6 +123,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NounsAuction](https://github.com/XppaiCyberr/MMM-NounsAuction) |XppaiCyberr |This module displays real-time Nouns auction status. |
 |[MMM-NounsTreasury](https://github.com/XppaiCyberr/MMM-NounsTreasury) |XppaiCyberr |This module displays the current value of the Nouns Treasury. |
 |[MMM-NounsProposal](https://github.com/XppaiCyberr/MMM-NounsProposal) |XppaiCyberr |This module displays recent Nouns DAO governance proposals with voting information. |
+|[MMM-NounsTimeline](https://github.com/XppaiCyberr/MMM-NounsTimeline) |XppaiCyberr |This module displays a timeline of casts from Nouns Warpcast Channel.|
 
 ### Finance
 
