@@ -40,7 +40,7 @@ We highly recommend you to include the following information in your README file
 
 The following modules are maintained by their respective authors. If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars#starring-a-repository) the modules you like! 
 
-[Here](https://kristjanesperanto.github.io/MagicMirror-3rd-Party-Modules) you can find an unofficial list based on this official list, but supplemented with screenshots and a search function.
+[Here](https://modules.magicmirror.builders/) you can find another list based on this official list, but supplemented with screenshots and a search function.
 
 ### Development / Core MagicMirror²
 
@@ -123,18 +123,18 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NounsAuction](https://github.com/XppaiCyberr/MMM-NounsAuction) |XppaiCyberr |This module displays real-time Nouns auction status. |
 |[MMM-NounsTreasury](https://github.com/XppaiCyberr/MMM-NounsTreasury) |XppaiCyberr |This module displays the current value of the Nouns Treasury. |
 |[MMM-NounsProposal](https://github.com/XppaiCyberr/MMM-NounsProposal) |XppaiCyberr |This module displays recent Nouns DAO governance proposals with voting information. |
-|[MMM-NounsTimeline](https://github.com/XppaiCyberr/MMM-NounsTimeline) |XppaiCyberr |This module displays a timeline of casts from Nouns Warpcast Channel.|
+|[MMM-NounsTimeline](https://github.com/XppaiCyberr/MMM-NounsTimeline) |XppaiCyberr |This module displays a timeline of casts from Nouns Warpcast Channel. |
 
 ### Finance
 
 |Title |Author |Description |
 |:-|:-:|:-|
-|[MMM-Actual](https://github.com/trumpetx/MMM-Actual) |trumpetx |Display financial balances from Actual Budget |
+|[MMM-Actual](https://github.com/trumpetx/MMM-Actual) |trumpetx |Display financial balances from Actual Budget. |
 |[MMM-AVStock](https://github.com/lavolp3/MMM-AVStock) |lavolp3 |Display stock prices and charts using Yahoo Finance API. |
 |[MMM-bunq](https://github.com/choffmann/MMM-bunq) |choffmann |Display your bunq account balance. |
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg) |consus2903 |Display the dollar price in real time. |
 |[MMM-EUElectricityPrice](https://github.com/late4marshmellow/MMM-EUElectricityPrice) |late4marshmellow |Display EU electricity prices from Nord Pool. |
-|[MMM-FamZoo](https://github.com/trumpetx/MMM-FamZoo) |trumpetx |Display FamZoo balances |
+|[MMM-FamZoo](https://github.com/trumpetx/MMM-FamZoo) |trumpetx |Display FamZoo balances. |
 |[MMM-FearAndGreedIndex](https://github.com/Pip1405/MMM-FearAndGreedIndex) |Pip1405 |Displays color-coded Fear & Greed Index Values from CNBC for Stocks and from Alternative.me for Crypto. |
 |[MMM-Helium-Wallet](https://github.com/hayseedbyte/MMM-Helium-Wallet) |hayseedbyte |Display your helium wallet balance and value (in your chosen currency). |
 |[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu) |A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API. Supports international stocks, crypto currencies and index symbols. No API key required. |
@@ -295,7 +295,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-pathtime](https://github.com/Comf0rTS1997/MMM-pathtime) |comf0rts |An unofficial module to show Port Autority Trans-Hudson(PATH) Train schedules. |
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań. |
 |[MMM-PGHBus](https://github.com/yuhanx0728/MMM-PGHBus) |yuhanx0728 |Real Time Pittsburgh bus information from Port Authority. |
-|[MMM-PublicTransit](https://github.com/thariq-shanavas/MMM-PublicTransit) |thariq-shanavas |Public transit departure times from [Transit App](https://transitapp.com/), supporting 25 countries and 800+ cities.|
+|[MMM-PublicTransit](https://github.com/thariq-shanavas/MMM-PublicTransit) |thariq-shanavas |Public transit departure times from [Transit App](https://transitapp.com/), supporting 25 countries and 800+ cities. |
 |[MMM-PublicTransportBerlin](https://github.com/deg0nz/MMM-PublicTransportBerlin) |deg0nz |Display departures for public transport in Berlin and Brandenburg (Covers VBB Area). |
 |[MMM-PublicTransportHafas](https://github.com/KristjanESPERANTO/MMM-PublicTransportHafas) |KristjanESPERANTO |Displays departure information for public transportation in Germany and some other European countries. The [hafas-client](https://github.com/public-transport/hafas-client) is used to query the information. The interface of the Deutsche Bahn is used as standard, this includes most of the local networks with buses, trams, etc. However, [other hafas interfaces](https://github.com/public-transport/hafas-client/blob/main/p/readme.md) can also be used. |
 |[MMM-PublicTransportVVO](https://github.com/ChristianGeie/MMM-PublicTransportVVO) |ChristianGeie |Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO). |
