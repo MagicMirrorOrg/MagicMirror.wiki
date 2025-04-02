@@ -536,7 +536,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FieldHockey-FFH](https://github.com/mmourcia/MMM-FieldHockey-FFH) |[mmourcia](https://github.com/mmourcia) |Display field hockey french rankings. |
 |[MMM-GConnect](https://github.com/tderflinger/MMM-GConnect) |[td](https://github.com/tderflinger) |Display sports data from your Garmin Connect(tm) account. |
 |[MMM-GHIN](https://github.com/C-Deck/MMM-GHIN) |[C-Deck](https://github.com/C-Deck) |Display your official USGA Ghin handicap. |
-|[MMM-Handball-Netz](https://github.com/tschumel/MMM-handball-netz) |[tschumel](https://github.com/tschumel) |Display results and standings of your favorite German handball league. Supporting all leagues from amateur up to HBL |
+|[MMM-Handball-Netz](https://github.com/tschumel/MMM-handball-netz) |[tschumel](https://github.com/tschumel) |Display results and standings of your favorite German handball league. Supporting all leagues from amateur up to HBL. |
 |[MMM-Liquipedia-Matches](https://github.com/buxxi/MMM-Liquipedia-Matches) |buxxi |Displays current and upcoming pro matches in different e-sport games from Liquipedia (dota2, cs, lol etc). |
 |[MMM-LOLESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-LOLESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league schedules. |
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings. |
@@ -590,6 +590,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) |da4throux |Dynamic compliments leveraging Google Tasks. |
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) |[awitwicki](https://github.com/awitwicki) |Display temperature, humidity, and pressure readings from BME280 I2C sensor. |
 |[MMM-CalDAV](https://github.com/MMRIZE/MMM-CalDAV) |MMRIZE |CalDav Parser to convert to iCal format. |
+|[MMM-CalDAV-Tasks](https://github.com/Coernel82/MMM-CalDAV-Tasks) |Coernel82 |Displays ToDo list(s) from NextCloud Tasks app and other ical / CalDav sources. Task can be toggled and sent back to the server, styling options and more filter options. Formerly this module was called MMM-Nextcloud-Tasks. |
 |[MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2) |klaernie |Extended calendar and event view. |
 |[MMM-CalendarExt3](https://github.com/MMRIZE/MMM-CalendarExt3) |MMRIZE |Extended calendar and event view. |
 |[MMM-CalendarExt3Agenda](https://github.com/MMRIZE/MMM-CalendarExt3Agenda) |MMRIZE |Extended calendar and event view. Show calendar as agenda. |
