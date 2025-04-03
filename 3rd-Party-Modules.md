@@ -220,6 +220,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) |wkra |Real time tram departure from selected stop in Cracow (Poland). |
 |[MMM-CTA](https://github.com/NateDee/MMM-CTA) |[NateDee](https://github.com/NateDee) |Displays arrival times for the Chicago Transit Authority 'L' system buses and trains. |
 |[MMM-CTA](https://github.com/jhwelch/mmm-cta) |[JHWelch](https://github.com/jhwelch) |Arrival times for Chicago Transit Authority buses and trains. Supports multiple bus and/or train stops. |
+|[MMM-Ctan][(https://github.com/jhwelch/mmm-cta)](https://github.com/Infinitte/MMM-Ctan) |[Infinitte](https://github.com/Infinitte) |Arrival times for Andalusian Transport Consortium. |
 |[MMM-CuandoLlega](https://github.com/bibaldo/MMM-CuandoLlega) |bibaldo |Real time bus information from Rosario, Santa Fe, Argentina. |
 |[MMM-DBF](https://github.com/Helpi90/MMM-DBF) |Helpi90 |Display train arrivals/departures (unofficial frontend for db navigator) with details for Germany. |
 |[MMM-DCMetroTimes](https://github.com/kyle-kelly/MMM-DCMetroTimes) |[Kyle Kelly](https://github.com/kyle-kelly) |A fork of [MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) (above) that also displays arrival times for buses. |
