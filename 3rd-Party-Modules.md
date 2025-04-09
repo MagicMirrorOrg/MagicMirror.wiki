@@ -733,6 +733,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LKY-TIC](https://github.com/djey47/MMM-LKY-TIC) |djey47 |Display info about home power supply - FRANCE TELEINFO ENEDIS. |
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer) |RayTCosgrove |A lightweight local video player. |
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) |idoodler |MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
+|[MMM-Lyrion](https://github.com/barnosch/MMM-Lyrion) |barnosch | Shows the current Song and Player from your Lyrion Music / Logitech Media / LMS Server |
 |[MMM-MacAddressScan](https://github.com/doctorfree/MMM-MacAddressScan) |doctorfree |Determine the status of devices on the network based on their MAC address. It can also look up devices by IP addresses or hostnames. This module is an enhanced clone of the excellent MMM-NetworkScanner module by [Ian Perrin](https://github.com/ianperrin). |
 |[MMM-MagicHexClock](https://github.com/Lavve/MMM-MagicHexClock) |Lavve |Shows a clock in cool hexadecimal colors. |
 |[MMM-MagicDraw](https://github.com/ivlovric/MMM-MagicDraw) |Ivica Lovric |Drawing board for MagicMirror with touch interactive UI interface. |
