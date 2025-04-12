@@ -546,7 +546,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings. |
 |[MMM-MLB-Scoreboard](https://github.com/jclarke54/MMM-MLB-Scoreboard) |[jclarke54](https://github.com/jclarke54) |Display the days Major League Baseball games. |
 |[MMM-MyScoreboard](https://github.com/dathbe/MMM-MyScoreboard) |dathbe |Display scores for your favorite teams from many major sports. |
-|[MMM-MyStandings](https://github.com/dathbe/MMM-MyStandings) |dathbe |Display standings for your favorite leagues and divisions from many major sports. |
+|[MMM-MyStandings](https://github.com/dathbe/MMM-MyStandings) |dathbe |Display standings and rankings for your favorite leagues and divisions from many major sports, including Olympics. |
 |[MMM-NBA](https://github.com/jupadin/MMM-NBA) |[jupadin](https://github.com/jupadin) |Display scores of National Basketball Association. |
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control). |
 |[MMM-NHL](https://github.com/parnic/MMM-NHL) |parnic |Display scores of National Hockey League. |
