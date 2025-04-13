@@ -38,7 +38,7 @@ We highly recommend you to include the following information in your README file
 
 ## Module List
 
-The following modules are maintained by their respective authors. If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars#starring-a-repository) the modules you like! 
+The following modules are maintained by their respective authors. If you have a GitHub account, don't forget [to star ⭐](https://docs.github.com/en/get-started/exploring-projects-on-github/saving-repositories-with-stars#starring-a-repository) the modules you like!
 
 [Here](https://modules.magicmirror.builders/) you can find another list based on this official list, but supplemented with screenshots and a search function.
 
@@ -126,7 +126,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NounsTimeline](https://github.com/XppaiCyberr/MMM-NounsTimeline) |XppaiCyberr |This module displays a timeline of casts from Nouns Warpcast Channel. |
 |[MMM-NounsStream](https://github.com/XppaiCyberr/MMM-NounsStream) |XppaiCyberr |This module displays Payroll Stream from Nouns DAO. |
 
-
 ### Finance
 
 |Title |Author |Description |
@@ -140,9 +139,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FearAndGreedIndex](https://github.com/Pip1405/MMM-FearAndGreedIndex) |Pip1405 |Displays color-coded Fear & Greed Index Values from CNBC for Stocks and from Alternative.me for Crypto. |
 |[MMM-Helium-Wallet](https://github.com/hayseedbyte/MMM-Helium-Wallet) |hayseedbyte |Display your helium wallet balance and value (in your chosen currency). |
 |[MMM-Jast](https://github.com/jalibu/MMM-Jast) |[Jalibu](https://github.com/jalibu) |A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API. Supports international stocks, crypto currencies and index symbols. No API key required. |
-|[MMM-MktIndex](https://github.com/thess/MMM-MktIndex) |thess |Display market indicies using (free) Yahoo Finance API. |
+|[MMM-MktIndex](https://github.com/thess/MMM-MktIndex) |thess |Display market indices using (free) Yahoo Finance API. |
 |[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections) |TemianMihai |Display details about a NFT collection. |
-|[MMM-Nordic-Electrical-Spot-Prices](https://github.com/cSharpBastard/mmm-nordic-electrical-spot-prices) |[cSharpBastard](https://github.com/cSharpBastard) |Display current electrical spot prices in northen Europe (also works in Germany). |
+|[MMM-Nordic-Electrical-Spot-Prices](https://github.com/cSharpBastard/mmm-nordic-electrical-spot-prices) |[cSharpBastard](https://github.com/cSharpBastard) |Display current electrical spot prices in northern Europe (also works in Germany). |
 |[MMM-PreciousMetals](https://github.com/Fifteen15Studios/MMM-PreciousMetals) |Fifteen15Studios |Displays prices of select precious metals and commodities, like gold and silver. Retrieves information from API provided by [api.metals.live](https://api.metals.live). |
 |[MMM-Questrade](https://github.com/Daniel1145/MMM-Questrade) |Daniel1145 |Displays your Questrade positions. |
 |[MMM-Sbanken](https://github.com/reidarw/MMM-Sbanken) |reidarw |Displaying transactions and account balance from Sbanken (Norway). |
@@ -733,7 +732,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LKY-TIC](https://github.com/djey47/MMM-LKY-TIC) |djey47 |Display info about home power supply - FRANCE TELEINFO ENEDIS. |
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer) |RayTCosgrove |A lightweight local video player. |
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) |idoodler |MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
-|[MMM-Lyrion](https://github.com/barnosch/MMM-Lyrion) |barnosch | Shows the current Song and Player from your Lyrion Music / Logitech Media / LMS Server |
+|[MMM-Lyrion](https://github.com/barnosch/MMM-Lyrion) |barnosch |Shows the current song and player from your Lyrion Music / Logitech Media / LMS Server. |
 |[MMM-MacAddressScan](https://github.com/doctorfree/MMM-MacAddressScan) |doctorfree |Determine the status of devices on the network based on their MAC address. It can also look up devices by IP addresses or hostnames. This module is an enhanced clone of the excellent MMM-NetworkScanner module by [Ian Perrin](https://github.com/ianperrin). |
 |[MMM-MagicHexClock](https://github.com/Lavve/MMM-MagicHexClock) |Lavve |Shows a clock in cool hexadecimal colors. |
 |[MMM-MagicDraw](https://github.com/ivlovric/MMM-MagicDraw) |Ivica Lovric |Drawing board for MagicMirror with touch interactive UI interface. |
@@ -1336,7 +1335,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder |RKI-Covid19 data for German counties. |Obsolete, no new data. |
 |[MMM-Ruter](https://github.com/CatoAntonsen/MMM-Ruter) |CatoAntonsen |Display public transport information for Oslo and Akershus in Norway. |Abandoned. Repo has been archived at 2019-03-14. See [MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) instead. |
 |[MMM-Scenes](https://github.com/MMRIZE/MMM-Scenes) |MMRIZE |Change screen scenes by time and order with animation effect. |Deprecated. The successor is MMM-Scenes2. |
-|[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings. |Abandoned. Repo has been archived at 2020-05-09. See [MMM-MyStandings](https://github.com/dathbe/MMM-MyStandings) instead.|
+|[MMM-ScottishPremierLeague](https://github.com/fewieden/MMM-ScottishPremierLeague) |fewieden |Display scottish premiere league standings. |Abandoned. Repo has been archived at 2020-05-09. See [MMM-MyStandings](https://github.com/dathbe/MMM-MyStandings) instead. |
 |[MMM-SFMuniBusTimes](https://github.com/vikramraja1995/MMM-SFMuniBusTimes) |vikramraja1995 |Displays the ETA of San Francisco's MUNI Bus and Rail systems based on the given stops and routes. |Abandoned. The API used no longer works, there is a new API but the developer no longer seems to be active. |
 |[MMM-ShoppingList](https://github.com/miguelrflor/MMM-ShoppingList) |miguelrflor |Display a shopping list and interact with it using MMM-GoogleAssistant. | Deprecated. MMM-GoogleAssistant doesn't work anymore. |
 |[MMM-Simple-Swiper](https://github.com/Bee-Mar/MMM-Simple-Swiper) |Bee-Mar |Simple, multi-threaded interface for HC-SR04 ultra sonic sensors to be used with MMM-pages. |Abandoned. Repo has been archived at 2022-05-22. |
