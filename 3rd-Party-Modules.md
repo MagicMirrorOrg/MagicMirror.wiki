@@ -258,7 +258,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-IDF-LOCALTRANSPORT](https://github.com/djey47/MMM-IDF-LOCALTRANSPORT) |[djey47](https://github.com/djey47) |Local transport in IDF (STIF) module based on [MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG). |
 |[MMM-IdF-Transport](https://github.com/FalseIlyu/MMM-IdF-Transport) |[FalseIlyu](https://github.com/FalseIlyu) |Display next bus/tramway/metro/train in the Paris/Ile-de-France region in France using IDFM API. |
 |[MMM-idos](https://github.com/soyrubio/MMM-idos) |[soyrubio](https://github.com/soyrubio) |Display estimated departures for public transport stops in the Czech Republic. |
-|[MMM-iHaveBeenThere](https://github.com/KristjanESPERANTO/MMM-iHaveBeenThere) |KristjanESPERANTO |Visualizes the places where you have been traveled or intend to go. |
+|[MMM-iHaveBeenThere](https://github.com/basti0001/MMM-iHaveBeenThere) |basti0001 |Visualizes the places where you have been traveled or intend to go. |
 |[MMM-Ilevia-Lille](https://github.com/Jilano5/MMM-Ilevia-Lille) |Jilano5 |Time to the next buses, tramways from a list of stations / lines for Lille (Ilevia). |
 |[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) |[Adman](https://github.com/Adman) |Display real-time estimations for public transport stops in Bratislava, Slovakia. |
 |[MMM-JNV](https://github.com/michgue/MMM-JNV) |michgue |Station monitor for the Jena/Germany local transport (JNV) bus and tram. |
