@@ -1223,6 +1223,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Bengali](https://github.com/ethanwang4/MMM-Bengali) |ethanwang4 |Cyclically displays Bengali Words and Bengali Pronunciations with English Translations. |
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/chase-cromwell/MMM-Canvas) |[Chase Cromwell](https://github.com/chase-cromwell) |Display upcoming assignments from Canvas LMS platform. |
+|[MMM-Duolingo-Streak](https://github.com/thomaspich/MMM-Duolingo-Streak)|[thomaspich](https://github.com/thomaspich)|Display current Duolingo Streak.|
 |[MMM-eswordoftheday](https://github.com/daniel-windsor/MMM-eswordoftheday) |[Dan Windsor](https://github.com/daniel-windsor) |Display a Spanish word of the day along with translations and example sentences. |
 |[MMM-Facts](https://github.com/alanshen111/MMM-Facts) |[Alan Shen](https://github.com/alanshen111) |Displays some interesting facts! Makes your mirror look like an RPG loading screen. |
 |[MMM-FF-cht-sh](https://github.com/shin10/MMM-FF-cht-sh) |shin10 |Display random or your most treasured [cheat sheets](https://cht.sh) and learn something new while you have your cup of coffee. |
