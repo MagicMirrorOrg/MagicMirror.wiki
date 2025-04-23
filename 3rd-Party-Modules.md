@@ -723,7 +723,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-jitsi](https://github.com/nomis6432/MMM-jitsi) |[nomis6432](https://github.com/nomis6432) |Jitsi meet IFrame integration. |
 |[MMM-JsonGraph](https://github.com/timdows/MMM-JsonGraph) |Timdows |Creates a SVG bar chart based on a list gathered from a JSON request. |
 |[MMM-JsonTable](https://github.com/timdows/MMM-JsonTable) |Timdows |Creates a table filled by a list gathered from a JSON request, and puts all variables of the object in its own table column. |
-|[MMM-KeyBindings](https://github.com/shbatm/MMM-KeyBindings) |shbatm |Getting bluetooth remote control and keyboard inputs. |
+|[MMM-KeyBindings](https://github.com/shbatm/MMM-KeyBindings) |shbatm |Getting Bluetooth remote control and keyboard inputs. |
 |[MMM-Keyboard](https://github.com/lavolp3/MMM-Keyboard) |lavolp3 |Creates a virtual keyboard to be used to send commands or text to other modules. |
 |[MMM-Keypress](https://github.com/ItsMeBrille/MMM-Keypress) |[ItsMeBrille](https://github.com/ItsMeBrille) |Sending notifications to other modules based on keys pressed. |
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) |MJØD |Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the "q" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content. |
