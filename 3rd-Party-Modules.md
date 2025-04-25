@@ -843,7 +843,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-QRCode](https://github.com/uxigene/MMM-QRCode) |uxigene |Show QRCode image of encoded text. |
 |[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link) |Roger Poore |Display a QR code with a link to a local module. |
 |[MMM-Radarr](https://github.com/gravitykillseverything/MMM-Radarr) |gravitykillseverything |Displays recent downloads and upcoming monitored movies from Radarr. |
-|[MMM-RadarPresence](https://github.com/Harishcchadichal/mmm-radarpresence) | [Harish](https://github.com/Harishcchadichal) & Nikhil| Uses a radar sensor to detect presence and control your MagicMirror's display accordingly. |
+|[MMM-RadarPresence](https://github.com/Harishcchadichal/MMM-RadarPresence) |[Harish](https://github.com/Harishcchadichal) & Nikhil |Uses a radar sensor to detect presence and control your MagicMirror's display accordingly. |
 |[MMM-RouterClients](https://github.com/buxxi/MMM-RouterClients) |buxxi |Displays a list of clients connected to your router. |
 |[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) |idoodler |Control the built in LEDs of your Raspberry Pi. |
 |[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed. |
