@@ -554,7 +554,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NRL](https://github.com/EwwYumYuck/MMM-NRL/) |ewwyumyuck |Displays NRL (National Rugby League) match scores and information. |
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic games. |
 |[MMM-OLYMPIC-MEDALS](https://github.com/taylornoss/MMM-OLYMPIC-MEDALS) |[taylornoss](https://github.com/taylornoss) |Displays the medals for the Olympic games. Works for both summer and winter Olympics. |
-|[MMM-PGA](https://github.com/dathbe/MMM-PGA) |[dathbe](https://github.com/dathbe) |Displays PGA tournaments scores. |
+|[MMM-PGA](https://github.com/dathbe/MMM-PGA) |[dathbe](https://github.com/dathbe) |Displays PGA leaderboards, tournaments, and rankings. |
 |[MMM-Promiedos](https://github.com/matiasmtl/MMM-promiedos) |[matiasmtl](https://github.com/matiasmtl/) |Displays Argentinian main soccer league (LPF) rankings for both zones, A and B. |
 |[MMM-Rugby](https://github.com/mumblebaj/MMM-Rugby) |mumblebaj |Display Rugby World Rankings and Upcoming Matches and results. |
 |[MMM-SHL](https://github.com/bureus/MMM-SHL) |bureus |Display stands of Svenska Hockey Ligan (SHL). |
