@@ -650,10 +650,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FroelingConnect](https://github.com/eckonator/MMM-FroelingConnect) |[Eckonator](https://github.com/eckonator) |The module builds charts to your FRÖLING pellet boiler based on data from the FRÖLING Connect API. Inspiration and code base comes from [TA2k/ioBroker.froeling](https://github.com/TA2k/ioBroker.froeling). |
 |[MMM-fronius](https://github.com/peteyjaym/MMM-fronius) |peteyjaym |Fronius Solar Module. Display data from a Fronius Solar Inverter. |
 |[MMM-Fronius2](https://github.com/deg0nz/MMM-Fronius2) |deg0nz |Displays data from a Fronius Solar Inverter, supports auto-off inverters and can be used as a data source for [MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor). |
-|[MMM-FroniusSolar](https://github.com/ChrisF1976/MMM-FroniusSolar) |ChrisF1976 |Visualize solar energy data from a Fronius solar system. It displays energy consumption using one compact gauge. |
-|[MMM-FroniusSolar2](https://github.com/ChrisF1976/MMM-FroniusSolar2) |ChrisF1976 |Display energy flows of a Fronius inverter using intuitive gauges and flow lines. |
-|[MMM-FroniusSolar3](https://github.com/ChrisF1976/MMM-FroniusSolar3) |ChrisF1976 |Uses also gauges but no flow lines. Module can be adjusted in width and gauges follow it. |
-|[MMM-FroniusSolar4](https://github.com/ChrisF1976/MMM-FroniusSolar4) |ChrisF1976 |Similar to #2 but can display energy from a Shelly device as well. |
+|[MMM-FroniusSolar](https://github.com/ChrisF1976/MMM-FroniusSolar) |[ChrisF1976](https://github.com/ChrisF1976) |Visualize solar energy data from a Fronius solar system. It displays energy consumption using one compact gauge. |
+|[MMM-FroniusSolar2](https://github.com/ChrisF1976/MMM-FroniusSolar2) |[ChrisF1976](https://github.com/ChrisF1976) |Display energy flows of a Fronius inverter using intuitive gauges and flow lines. |
+|[MMM-FroniusSolar3](https://github.com/ChrisF1976/MMM-FroniusSolar3) |[ChrisF1976](https://github.com/ChrisF1976) |Uses also gauges but no flow lines. Module can be adjusted in width and gauges follow it. |
+|[MMM-FroniusSolar4](https://github.com/ChrisF1976/MMM-FroniusSolar4) |[ChrisF1976](https://github.com/ChrisF1976) |Similar to #2 but can display energy from a Shelly device as well. |
+|[MMM-FroniusSolar5](https://github.com/ChrisF1976/MMM-FroniusSolar5) |[ChrisF1976](https://github.com/ChrisF1976) |Similar to #2 but can monitor and visualize solar energy data from multiple Fronius inverters simultaneously. |
 |[MMM-FTP-image](https://github.com/jboucly/MMM-FTP-image) |[jboucly](https://github.com/jboucly) |Displays images from an FTP server with a display delay. |
 |[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GasMonitor](https://github.com/mumblebaj/MMM-GasMonitor) |[mumblebaj](https://github.com/mumblebaj) |Monitor your gas tank level on your mirror. |
