@@ -629,6 +629,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DiscordWatch](https://github.com/Smiche/MMM-DiscordWatch) |smiche |Display messages from discord channels. |
 |[MMM-Discourse-notifications](https://github.com/jordy-u/MMM-Discourse-notifications) |jordy-u & OsinixXx |Show user notifications of a site that runs on [Discourse](https://www.discourse.org). |
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer) |aaron64 |See your docker swarm running in real time through docker-swarm-visualizer. |
+|[MMM-DoomsdayClock](https://github.com/crimsonclyde/MMM-DoomsdayClock) |CrimsonClyde |Sarcastic way to display the current Doomsday clock. |
 |[MMM-Ecobee](https://github.com/parnic/MMM-Ecobee) |Parnic |Display data from ecobee thermostats and remote sensors. |
 |[MMM-edgerouter-throughput](https://github.com/mscharl/MMM-edgerouter-throughput) |Michael Scharl |Show the interface throughput of an Ubiquity EdgeRouter. |
 |[MMM-EmbedURL](https://github.com/Tom-Hirschberger/MMM-EmbedURL) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Embed one or multiple websites with there URL. |
@@ -939,8 +940,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TuyaSL](https://github.com/slametps/MMM-TuyaSL) |[Slamet PS](https://github.com/slametps) |Display the status of smarthome devices based on Tuya IoT-Platform (managed by SmartLife app). |
 |[MMM-Transmission](https://github.com/nikxif/MMM-Transmission) |[nikxif](https://github.com/nikxif) |Connect to the Transmission BitTorrent client and display current torrent list information. |
 |[MMM-Timetagger](https://github.com/tderflinger/MMM-Timetagger) |TD |Shows the latest hours tracked by the time tracking application Timetagger. |
-|[MMM-DoomsdayClock](https://github.com/crimsonclyde/MMM-DoomsdayClock) |CrimsonClyde |Sarcastic way to display the current Doomsday clock. |
-|[mmm-udr](https://github.com/crimsonclyde/mmm-udr) |CrimsonClyde |Display own events in default compliments module style. - Deprecated |
 |[MMM-UniFi-Voucher](https://github.com/bacherd/MMM-UniFi-Voucher) |bacherd |Displays UniFi hotspot vouchers. |
 |[MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) |[karsten13](https://gitlab.com/karsten13) |A simple PIR motion sensor module where you can specify your own commands for controlling gpio and screen. |
 |[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01). |
@@ -1359,6 +1358,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Tesla3](https://github.com/usncahill/MMM-Tesla3) |usncahill |Display Tesla data directly from Tesla API. Customizable GUI based on [MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate). |Abandoned. Repo has been archived at 2024-05-16. |
 |[MMM-TiHimawari8Earth](https://github.com/zhouxichun/MMM-TiHimawari8Earth) |[Zhouxichun](https://github.com/zhouxichun) |Fetch earth live image form Himawari #8 geostationary satellite and display images on screen. |Abandoned. No reactions to issues. Seems not to work anymore. |
 |[magic-mirror-voice](https://github.com/whyjustin/magic-mirror-voice) |whyjustin |Voice control based on based on Sphinx and Alexa. |Abandoned. No reactions to Pull Requests and issues since years. Seems not to work anymore. |
+|[mmm-udr](https://github.com/crimsonclyde/mmm-udr) |CrimsonClyde |Display own events in default compliments module style. |Deprecated. |
 |[mmm-uk-pollen-forecast](https://github.com/szech/mmm-uk-pollen-forecast) |szech |Displays pollen forecast for your area in the UK. |Abandoned. No reactions to issues for a long time. Seems not to work anymore. |
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Abandoned. Repo has been archived at 2024-05-16. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia |Display Volvo car status and trip information by VolvoOnCall. |Abandoned. Repo has been archived at 2022-03-28. |
