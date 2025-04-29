@@ -95,7 +95,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ProxyImage](https://github.com/daxiang28/MMM-ProxyImage) |daxiang28 |Display basic auth images through a simple Express proxy. |
 |[MMM-RaiderIO](https://github.com/jwcnewton/MMM-RaiderIO) |jwcnewton |Display Raider IO score for multiple characters over any realms or regions. |
 |[MMM-RelativeTime-i18n](https://github.com/buxxi/MMM-RelativeTime-i18n) |buxxi |Customize all the relative times in the default module (and others) that depend on moment.js |
-|[MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control) |Jopyth |Cleanly shutdown (or reboot) your mirror, edit which modules are shown on your mirror and turn your monitor off and on from a simple website, i.e. from your smartphone. |
+|[MMM-Remote-Control](https://github.com/Jopyth/MMM-Remote-Control) |Jopyth |Cleanly shutdown or reboot your mirror, install and configure modules, and turn your monitor on and off from a simple web page, i.e. from your smartphone. |
 |[MM-Remote](https://github.com/Klettner/MM-Remote) |[Klettner](https://github.com/Klettner) |Android 📱 and Windows-desktop 💻 app to control your MagicMirror² remotely. (Shutdown, reboot, toggle monitor on/off, change brightness of monitor, custom-commands, etc.). |
 |[MMM-Scenes2](https://github.com/MMRIZE/MMM-Scenes2) |MMRIZE |Change screen scenes by time and order with animation effect. Successor of MMM-Scenes since MM 2.25 (AnimateCSS is introduced). |
 |[MMM-SendNotificationButton](https://github.com/ralberth/MMM-SendNotificationButton) |ralberth |Web form to send arbitrary messages via `this.sendNotification()`. |
