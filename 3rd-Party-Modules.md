@@ -1199,6 +1199,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY |Enables easy integration of YouTube videos. |
 |[MMM-YouTube-Live-Stream](https://github.com/ngnijland/MMM-YouTube-Live-Stream) |[ngnijland](https://github.com/ngnijland) |Check if a YouTube channel if streaming. If it is, it plays the live stream. |
 |[MMM-YT-SubCount](https://github.com/choffmann/MMM-YT-SubCount) |[choffmann](https://github.com/choffmann) |Show the subscription from Youtube Channel. |
+|[MMM-Cinestar-FDW](https://github.com/LukasWestholt/MMM-Cinestar-FDW) |[LukasWestholt](https://github.com/LukasWestholt) |Displays "Film der Woche" of Cinestar cinemas. |
 
 ### Health
 
