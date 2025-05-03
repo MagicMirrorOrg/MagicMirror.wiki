@@ -997,6 +997,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) |Nischi |Send Notification to this module to turn TV over HDMI on or off. |
 |[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef) |Display your chess.com games on your mirror (chess skills optional!). |
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris) |[Todd Santoro](https://toddsantoro.com) |Displays a random Chuck Norris fact using a free public API. |
+|[MMM-Cinestar-FDW](https://github.com/LukasWestholt/MMM-Cinestar-FDW) |LukasWestholt |Displays "Film der Woche" of Cinestar cinemas in Germany. |
 |[MMM-CivitAI](https://github.com/Andoramb/MMM-CivitAI) |andoramb |Display AI generated images from CivitAI. |
 |[MMM-ClashofClans-Player](https://github.com/AdmiralMurtho/MMM-ClashofClans-Player) |[AdmiralMurtho](https://github.com/AdmiralMurtho) |This module show you the name, trophies and clan of an player. |
 |[MMM-Clash-Royale](https://github.com/ianperrin/MMM-Clash-Royale) |ian |Display random Clash Royale decks. |
@@ -1199,7 +1200,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY |Enables easy integration of YouTube videos. |
 |[MMM-YouTube-Live-Stream](https://github.com/ngnijland/MMM-YouTube-Live-Stream) |[ngnijland](https://github.com/ngnijland) |Check if a YouTube channel if streaming. If it is, it plays the live stream. |
 |[MMM-YT-SubCount](https://github.com/choffmann/MMM-YT-SubCount) |[choffmann](https://github.com/choffmann) |Show the subscription from Youtube Channel. |
-|[MMM-Cinestar-FDW](https://github.com/LukasWestholt/MMM-Cinestar-FDW) |[LukasWestholt](https://github.com/LukasWestholt) |Displays "Film der Woche" of Cinestar cinemas. |
 
 ### Health
 
