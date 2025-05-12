@@ -1073,7 +1073,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-InstagramView](https://gitlab.com/doctorfree/MMM-InstagramView) |[doctorfree](https://github.com/doctorfree) |Display your Instagram photos, videos, multiple media postings, and post description. Makes use of the Facebook Instagram Graph API. |
 |[MMM-JEOPARDY-Enhanced](https://github.com/fering3/MMM-JEOPARDY-Enhanced) |fering3 |Discover a treasure trove of over 156,800 meticulously crafted clues and answers from the show, ensuring endless entertainment and excitement. |
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn |This module displays the current Jewish date. |
-|[MMM-jokes](https://github.com/aegis1980/MMM-jokes) |aegis1980 |Load random jokes from the web. |
+|[MMM-Jokes](https://github.com/n00b42/MMM-Jokes) |n00b42 |Load random jokes from the web (Fork of outdated aegis1980 MMM-jokes). |
 |[MMM-Kanji-Random](https://github.com/njwilliams/MMM-Kanji-Random) |njwilliams |Show a random Kanji. |
 |[MMM-KudaGo](https://github.com/polarbearjngl/MMM-KudaGo) |polarbearjngl |Can show upcoming events (concerts, theater plays, exhibitions and etc.), that collected from [KudaGo](https://kudago.com). |
 |[MMM-kudos](https://github.com/thomo/MMM-kudos) |thomo |Compliment clone - allows to define when (at which hour) the used kudo(compliment) subset will change and you can define further subsets - up to one for each hour. |
@@ -1307,6 +1307,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-iFrame](https://github.com/alberttwong/MMM-iFrame) |alberttwong |A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more. |Abandoned. Repo has been archived at 2024-18-24. |
 |[MMM-Instagram](https://github.com/kapsolas/MMM-Instagram) |kapsolas |Load the images from a users Instagram feed. The images are displayed on the mirror and animated. API key required. |Deprecated. Doesn't work anymore. Checkout issue 17. |
 |[MMM-ISS](https://github.com/mykle1/MMM-ISS) |Mykle1 |Know when the International Space Station is visible from your location. Can be seen with the naked eye. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
+|[MMM-jokes](https://github.com/aegis1980/MMM-jokes) |aegis1980 |Load random jokes from the web. |
 |[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |Display data from any JSON source. |Deprecated. Repo has been archived at 2020-08-03. |
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. |Abandoned. Repo has been archived at 2019-03-08. |
 |[MMM-Koket-by-Sodexo](https://github.com/Alvinger/MMM-Koket-by-Sodexo) |Alvinger |Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus). |Abandoned. Repo has been archived at 2020-12-10. |
