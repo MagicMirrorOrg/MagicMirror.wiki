@@ -702,7 +702,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Hue-Controller](https://github.com/gueguet/MMM-Hue-Controller) |[gueguet](https://github.com/gueguet) |This module allows you to control your Philips Hue lights with simple buttons. |
 |[MMM-Hue-Controller-2](https://github.com/jboucly/MMM-Hue-Controller-2) |[jboucly](https://github.com/jboucly) |List your Hue light and allows complete interaction. |
 |[MMM-HueControl](https://github.com/DreamyChloe/MMM-HueControl) |DreamyChloe |Control other MagicMirror modules using Philips Hue v2 API. |
-|[MMM-HusqvarnaAutomower](https://github.com/ASteinsdoerfer/MMM-HusqvarnaAutomower) | [ASteinsdoerfer](https://github.com/ASteinsdoerfer) | display the current status of a Husqvarna Automower. | 
+|[MMM-HusqvarnaAutomower](https://github.com/ASteinsdoerfer/MMM-HusqvarnaAutomower) | [ASteinsdoerfer](https://github.com/ASteinsdoerfer) | display the current status of a Husqvarna Automower.| 
 |[MMM-HVIEW-Snapshot](https://github.com/coderpussy/MMM-HVIEW-Snapshot) |[c0d3rpu55y](https://github.com/coderpussy) |Display a snapshot from your H.View security camera. |
 |[MMM-ICA](https://github.com/PierreGode/MMM-ICA) |[Pierre Gode](https://github.com/PierreGode) |List information from swedish food grocery ICA. |
 |[MMM-iCal-ToDo](https://github.com/nixnuex/MMM-iCal-ToDo) |nixnuex |Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud. |
