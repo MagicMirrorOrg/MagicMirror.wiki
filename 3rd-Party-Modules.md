@@ -402,10 +402,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AuroraWatchUK](https://github.com/AndyHazz/MMM-AuroraWatchUK) |AndyHazz |Display Aurora alerts when visibility is likely in the UK. |
 |[MMM-aviationwx](https://github.com/stuloh/MMM-aviationwx) |stuloh |Display aviation weather (METAR) and FAA delay data for continental U.S. airports. |
 |[MMM-bergfex](https://gitlab.com/MajorChris1983/MMM-bergfex) |MajorChris1983 |Displays snow reports from bergfex.at. Countries provided by bergfex.at can be configured and set.<br>This is a fork of [the unmaintained module from nebulux](https://github.com/nebulx29/MMM-bergfex). |
+|[MMM-Buienradar](https://github.com/StefanNienhuis/MMM-Buienradar) |StefanNienhuis |This module will show a map with the weather forecast provided by Buienradar. |
 |[MMM-CanadianPublicWeatherAlerts](https://github.com/aSouchereau/MMM-CanadianPublicWeatherAlerts) |aSouchereau |Gets weather watches, warnings, and advisories for user specified regions. Using alert data published by Environment Canada. |
 |[MMM-ChameleonWeather](https://github.com/ChrisF1976/MMM-ChameleonWeather) |[ChrisF1976](https://github.com/ChrisF1976) |A fun and visually dynamic module that shows a chameleon whose appearance changes depending on the temperature and weather conditions. |
-|[MMM-Currentweather-MQTT](https://github.com/spitzlbergerj/MMM-Currentweather-MQTT) |[spitzlbergerj](https://github.com/spitzlbergerj) |Extension of the standard module currentweather by the possibility to process and integrate MQTT telegrams of an own weather station. |
-|[MMM-Buienradar](https://github.com/StefanNienhuis/MMM-Buienradar) |[StefanNienhuis](https://github.com/StefanNienhuis) |This module will show a map with the weather forecast provided by Buienradar. |
 |[MMM-DefaultWeatherAnimated](https://github.com/MatthiPi/MMM-DefaultWeatherAnimated) |MatthiPi |Adds animated icons and changes layout of default weather plugin. |
 |[MMM-DHT](https://github.com/ckoutavas/MMM-DHT) |ckoutavas |Reads the temperature and humidity from a DHT22 sensor and displays one or both with custom coloring based on a temperature/humidity range you specify. |
 |[MMM-DHT-Sensor](https://github.com/grenagit/MMM-DHT-Sensor) |Grena |Display the current temperature and humidity from DHT11, DHT22 and AM2302 sensors. |
@@ -521,7 +520,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-shabbat](https://github.com/sheyabernstein/MMM-shabbat) |SheyaBernstein |Display shabbat times for the current week and optionally hide all modules. |
 |[MMM-ShulSchedule](https://github.com/supermem613/MMM-ShulSchedule) |supermem613 |Displays a Shul's schedule from ShulCloud. |
 |[MMM-Yahrzeit](https://github.com/supermem613/MMM-Yahrzeit)| supermem613|Displays Yahrzeit (anniversary of a death according to the Jewish calendar). |
-|[MMM-Zmanim](https://github.com/shmulyeng/MMM-Zmanim) |shmulyeng |Displays daily Jewish calendar information. |
 |[MMM-Zmanim](https://github.com/supermem613/MMM-Zmanim) |supermem613 |Displays Zmanim (Jewish calendar information). |
 
 ### Sports
@@ -1273,7 +1271,8 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Covid19-Vaccination](https://github.com/fhinder/MMM-Covid19-Vaccination) |fhinder |Keep track of the covid19 vaccination progress for Germany/German states. |Obsolete, no new data since 2022-04-27. |
 |[MMM-covid19uk-stats](https://github.com/blighter/MMM-covid19uk-stats) |blighter |This module displays a table of the 5 latest statistics for COVID-19 New Vaccinations as published by the UK Government. |Obsolete, no new data since 2022-05-20. |
 |[MMM-CountDown](https://github.com/boazarad/MMM-CountDown) |boazarad |Display a count down to a date/event. |Abandoned. No reactions to issues since years. Seems not to work anymore. Try MMM-CountDown by daterrell instead. |
-|[MMM-cryptocoin](https://github.com/kodejak/MMM-cryptocoin)|kodejak |A module that displays one or more cryptocoins e.g. BTC, ETC, DASH, ... . |Abandoned. No updates since years. But may still work. |
+|[MMM-cryptocoin](https://github.com/kodejak/MMM-cryptocoin)|kodejak |A module that displays one or more cryptocoins e.g. BTC, ETC, DASH, ... |Abandoned. No updates since years. But may still work. |
+|[MMM-Currentweather-MQTT](https://github.com/spitzlbergerj/MMM-Currentweather-MQTT) |[spitzlbergerj](https://github.com/spitzlbergerj) |Extension of the standard module currentweather by the possibility to process and integrate MQTT telegrams of an own weather station. |Abandoned. Repo has been archived at 2025-04-21. |
 |[MMM-DailyAlarm](https://github.com/eouia/MMM-DailyAlarm) |eouia |Daily recurrent event alarms. |Abandoned. Repo has been archived at 2020-06-10. |
 |[MMM-darksky-hourly](https://github.com/jacquesCedric/MMM-darksky-hourly) |JacquesCedric |Hourly weather and precipitation pulled from DarkSky. |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-DarkSkyRadar](https://github.com/vincep5/MMM-DarkSkyRadar) |vincep5 |Display a radar map from DarkSky. |Deprecated. DarkSky API no longer works since 2023-03-31. |
