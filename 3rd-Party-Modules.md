@@ -608,7 +608,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[camera](https://github.com/Rallymen007/camera) |Rallymen007 |Display a webcamera video feed. |
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) |Ulrich Wisser |Birthday calendar from your CardDav contacts. |
 |[MMM-Chart](https://github.com/uxigene/MMM-Chart) |uxigene |Chart module. This is a simple wrapper for [Chart.js](https://www.chartjs.org). |
-|[MMM-Chores](https://github.com/PierreGode/MMM-Chores) |PierreGode | Manage and keep track of your household chores.
+|[MMM-Chores](https://github.com/PierreGode/MMM-Chores) |PierreGode |Manage and keep track of your household chores. |
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |Directly cast from the MagicMirror² server to a chromecast. |
 |[MMM-CommandToNotification](https://github.com/Tom-Hirschberger/MMM-CommandToNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Calls configurable scripts periodically and send the output as notification(s). |
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing. |
