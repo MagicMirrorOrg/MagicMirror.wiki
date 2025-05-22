@@ -272,6 +272,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MercedesMe](https://github.com/ashishtank/MMM-MercedesMe) |ashishtank |Displays EV/Fuel status and Range of Mercedes cars. |
 |[mmm-miami-transit](https://github.com/istvanfedak/mmm-miami-transit) |[istvanfedak](https://github.com/istvanfedak) |Displays the Miami Metrorail times for a given train station. |
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) |bibaldo |Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI). |
+|[MMM-MPKLodz](https://github.com/Xioner19/MMM-MPKLodz) | [Xioner19](https://github.com/Xioner19) | Displays real-time bus and tram departures for Łódź public transport (MPK Łódź). |
 |[MMM-MTA-NextBus](https://github.com/tie624/MMM-MTA-NextBus) |Tie |Displays the arrival time of the next few buses for a particular bus stop. This is for the Metropolitan Transit Authority (MTA) in New York City. |
 |[MMM-MVG](https://github.com/KoblerS/MMM-MVG) |KoblerS |Display public transportation from Munich (MVG) in Germany. |
 |[MMM-MVVWiesty](https://github.com/wiesty/MMM-MVVWiesty) |wiesty |Display public transport 🚐 from Munich in Germany. |
