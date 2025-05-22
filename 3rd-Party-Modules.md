@@ -681,6 +681,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-HideAll](https://github.com/Snille/MMM-HideAll) |[Snille](https://github.com/Snille) |Hide everything on screen. With a lot of features and customizations. |
 |[MMM-Hive](https://github.com/flick116/MMM-Hive) |flick116 |Displays Hive (British Gas) inside / outside temperature. |
 |[MMM-HolidayCountdown](https://github.com/TouaregWarrior/MMM-HolidayCountdown) |TouaregWarrior |Displays the number of days until a Holiday/Trip. Displays the next 4 trips from a configured list. |
+|[MMM-HomeAssistant](https://github.com/ambarusa/MMM-HomeAssistant) |[ambarusa](https://github.com/ambarusa) |A MagicMirror² module that creates an MQTT device with Home Assistant autodiscovery. |
 |[MMM-HomeAssistant](https://github.com/zuo000/MMM-HomeAssistant) |[zuo000](https://github.com/zuo000) |HomeAssistant frontend module using HA REST API, including Light, Switch, Sensor. |
 |[MMM-HomeAssistant](https://github.com/yourdawi/MMM-HomeAssistant) |[Dawi](https://github.com/yourdawi) |Display information out of HomeAssistant. |
 |[MMM-homeassistant-sensors](https://github.com/ledsi/MMM-homeassistant-sensors) |ledsi |Display information from Home Assistant using the home assistant REST API. |
