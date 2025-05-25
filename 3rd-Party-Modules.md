@@ -218,7 +218,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel) |[JonasTriki](https://github.com/JonasTriki) |Display the availability of the city bikes around in Norway from A to B. |
 |[MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) |efritz09 |Caltrain (San Francisco Bay Area) status monitoring. |
 |[MMM-Caltrain](https://github.com/zzhenney/MMM-Caltrain) |[Zac Henney](https://github.com/zzhenney) |Display departure times or estimated time to departure for the selected Caltrain station. |
-|[MMM-ClosestFlight](https://github.com/rc7/MMM-ClosestFlight) |RC7| Displays the closest aircraft's callsign and altitude using ADS-B data. |
+|[MMM-ClosestFlight](https://github.com/rc7/MMM-ClosestFlight) |RC7 |Displays the closest aircraft's callsign and altitude using ADS-B data. |
 |[MMM-CoupEscooters](https://github.com/bogomips/MMM-CoupEscooters) |Bogomips |Display COUP e-scooters around you and sort them by distance. It works for Berlin and other cities. |
 |[MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) |wkra |Real time tram departure from selected stop in Cracow (Poland). |
 |[MMM-CTA](https://github.com/NateDee/MMM-CTA) |[NateDee](https://github.com/NateDee) |Displays arrival times for the Chicago Transit Authority 'L' system buses and trains. |
@@ -272,10 +272,10 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MercedesMe](https://github.com/ashishtank/MMM-MercedesMe) |ashishtank |Displays EV/Fuel status and Range of Mercedes cars. |
 |[mmm-miami-transit](https://github.com/istvanfedak/mmm-miami-transit) |[istvanfedak](https://github.com/istvanfedak) |Displays the Miami Metrorail times for a given train station. |
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) |bibaldo |Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI). |
-|[MMM-MPKLodz](https://github.com/Xioner19/MMM-MPKLodz) |[Xioner19](https://github.com/Xioner19) | Displays real-time bus and tram departures for Łódź public transport (MPK Łódź). |
-|[MMM-MTA-BusAlerts](https://github.com/avianto/MMM-MTA-BusAlerts) |[avianto](https://github.com/avianto) | Displays real-time service alerts for the New York City MTA Bus system. It includes the ability to filter alerts by specific bus route numbers. |
+|[MMM-MPKLodz](https://github.com/Xioner19/MMM-MPKLodz) |[Xioner19](https://github.com/Xioner19) |Displays real-time bus and tram departures for Łódź public transport (MPK Łódź). |
+|[MMM-MTA-BusAlerts](https://github.com/avianto/MMM-MTA-BusAlerts) |[avianto](https://github.com/avianto) |Displays real-time service alerts for the New York City MTA Bus system. It includes the ability to filter alerts by specific bus route numbers. |
 |[MMM-MTA-NextBus](https://github.com/tie624/MMM-MTA-NextBus) |Tie |Displays the arrival time of the next few buses for a particular bus stop. This is for the Metropolitan Transit Authority (MTA) in New York City. |
-|[MMM-MTA-SubwayAlerts](https://github.com/avianto/MMM-MTA-SubwayAlerts) |[avianto](https://github.com/avianto) | Displays real-time service alerts for the New York City MTA Subway. It allows you to filter alerts by specific subway lines. |
+|[MMM-MTA-SubwayAlerts](https://github.com/avianto/MMM-MTA-SubwayAlerts) |[avianto](https://github.com/avianto) |Displays real-time service alerts for the New York City MTA Subway. It allows you to filter alerts by specific subway lines. |
 |[MMM-MVG](https://github.com/KoblerS/MMM-MVG) |KoblerS |Display public transportation from Munich (MVG) in Germany. |
 |[MMM-MVVWiesty](https://github.com/wiesty/MMM-MVVWiesty) |wiesty |Display public transport 🚐 from Munich in Germany. |
 |[MMM-MyBMW](https://github.com/Jargendas/MMM-MyBMW) |Jargendas |Display data from MyBMW for your car. |
@@ -1074,6 +1074,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ImageFileWatcher](https://github.com/basknol/MMM-ImageFileWatcher) |basknol |Displays an image for a period of time when added/uploaded to a directory. |
 |[MMM-ImageSlideshow](https://github.com/mihanich/MMM-ImageSlideshow) |mihanich |Displays images one-at-a-time from local folders. |
 |[MMM-ImagesPhotos](https://github.com/sdetweil/MMM-ImagesPhotos) |sdetweil |Show images and photos. |
+|[MMM-ImmichSlideShow](https://github.com/pelaxa/MMM-ImmichSlideShow) |pelaxa |Display images fullscreen, one at a time on a fixed interval, from [Immich](https://immich.app/). |
 |[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.me. |
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020) |[AlexanderSalter](https://github.com/AlexanderSalter) |Display your Instagram photos and comments. It makes use of the new Facebook Instagram Graph API. |
 |[MMM-InstagramView](https://gitlab.com/doctorfree/MMM-InstagramView) |[doctorfree](https://github.com/doctorfree) |Display your Instagram photos, videos, multiple media postings, and post description. Makes use of the Facebook Instagram Graph API. |
