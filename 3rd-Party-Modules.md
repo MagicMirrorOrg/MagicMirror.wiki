@@ -982,6 +982,7 @@ The following modules are maintained by their respective authors. If you have a 
 |:-|:-:|:-|
 |[MMM-1-Second-A-Day](https://github.com/GaryLChew/MMM-1-Second-A-Day) |[GaryLChew](https://github.com/GaryLChew) and [Kyle-Stadelmann](https://github.com/Kyle-Stadelmann) |Record daily 1-second-clips and automatically generate a 1-second-a-day video of your life. |
 |[MM-Adventskalender](https://github.com/ChrisF1976/MMM-Adventskalender) |ChrisF1976 |Simple advent calendar. New in 2024. Will be updated in 2025. |
+|[MMM-fortnite-stats](https://github.com/sebastian-ch/MMM-fortnite-stats) |[sebastian-ch](https://github.com/sebastian-ch) |Display Fortnite Stats. |
 |[mmm-amazon-photos](https://github.com/sthuber90/mmm-amazon-photos) |sthuber90 |Amazon Photos as background images. |
 |[MMM-AmLich](https://github.com/diyeverythingvn/MMM-AmLich) |CuongNV |Am Lich - Lunar Date - Vietnamese Language. |
 |[MMM-AoC](https://github.com/JonasTriki/MMM-AoC) |[JonasTriki](https://github.com/JonasTriki) |Displays a private leaderboard in Advent of Code. |
