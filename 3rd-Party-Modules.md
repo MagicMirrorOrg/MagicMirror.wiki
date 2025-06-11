@@ -576,7 +576,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AirbarHelper](https://github.com/ryanzor/MMM-AirbarHelper) |Ryan Cooke |Add touch input to your mirror using a ~$50 USB plug and play sensor. |
 |[MMM-Airtable](https://github.com/yashatgit/MMM-Airtable) |Yash |Display tables from Airtable. |
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock) |fewieden |Alarm Clock Module (touch and non-touch). |
-|[MMM-AlphaESS](https://github.com/El-Chloro/MMM-AlphaESS) |El-Chloro|Displays key real-time and daily data from your AlphaESS energy storage system |
+|[MMM-AlphaESS](https://github.com/El-Chloro/MMM-AlphaESS) |El-Chloro |Displays key real-time and daily data from your AlphaESS energy storage system. |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) |[eric-h-st](https://github.com/eric-h-st) |Ambient brightness detection and Auto-Brightness of the mirror modules accordingly. |
 |[MMM-AnyList](https://github.com/codetheweb/MMM-AnyList) |codetheweb |Display a list from the AnyList app. |
 |[MMM-AOE2-STATS](https://github.com/FabianNiehaus89/MMM-AOE2-STATS) |Fabian Niehaus |Display Age of Empire stats by player ID. |
