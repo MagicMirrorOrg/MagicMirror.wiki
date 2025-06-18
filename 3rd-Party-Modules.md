@@ -176,7 +176,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar. |
 |[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV) |Helpi90 |Show CS:GO matches provided by HLTV. |
 |[JIR-Tarifa-luz](https://github.com/jirsis/JIR-tarifa-luz) |[jirsis](https://github.com/jirsis) |This module shows the different ranges of electricity prices in Spain during the day. |
-|[MMM-IsraelNews](https://github.com/neshkoli/MMM-IsraelNews) |[neshkoli] |displays the latest news headlines from Israel in Hebrew. It fetches news from an RSS feed and presents it in a customizable scrolling ticker format. |
+|[MMM-IsraelNews](https://github.com/neshkoli/MMM-IsraelNews) |[neshkoli](https://github.com/neshkoli) |Displays latest news headlines from RSS feeds and presenting it with a vertical scrolling. |
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version). |
 |[MMM-LeagueOfLegends](https://github.com/JulianEgbert/MMM-LeagueOfLegends) |Julian |Displays your rank in League Of Legends, as well as a match history of your recent games. |
 |[MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) |[Qunu](https://github.com/qunu) |Display the expected power cut periods throughout the day. |
