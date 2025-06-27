@@ -1011,7 +1011,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris) |[Todd Santoro](https://toddsantoro.com) |Displays a random Chuck Norris fact using a free public API. |
 |[MMM-Cinestar-FDW](https://github.com/LukasWestholt/MMM-Cinestar-FDW) |LukasWestholt |Displays "Film der Woche" of Cinestar cinemas in Germany. |
 |[MMM-CivitAI](https://github.com/Andoramb/MMM-CivitAI) |andoramb |Display AI generated images from CivitAI. |
-|[MMM-ClashofClans-Player](https://github.com/AdmiralMurtho/MMM-ClashofClans-Player) |[AdmiralMurtho](https://github.com/AdmiralMurtho) |This module show you the name, trophies and clan of an player. |
 |[MMM-Clash-Royale](https://github.com/ianperrin/MMM-Clash-Royale) |ian |Display random Clash Royale decks. |
 |[MMM-ClashRoyaleChests](https://github.com/chicohernando/MMM-ClashRoyaleChests) |[chicohernando](https://github.com/chicohernando) |This will show you your upcoming chests to open in ClashRoyale. |
 |[MMM-Clockinese](https://github.com/mykle1/MMM-Clockinese) |Mykle1 |A simple analog clock module using Chinese numbers. |
