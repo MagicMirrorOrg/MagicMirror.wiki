@@ -609,8 +609,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CalendarExtMinimonth](https://github.com/MMM-CalendarExt2/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtPlan](https://github.com/MMM-CalendarExt2/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) |heskja |Display a weekly (n days) calendar view. |
-|[MMM-HebrewCalendar](https://github.com/neshkoli/MMM-HebrewCalendar) |[neshkoli](https://github.com/neshkoli) |Hebrew calendar in monthly view. |
-|[MMM-WeeksCalendar](https://github.com/arnaudsnomsed/MMM-WeeksCalendar) |[arnaudsnomsed](https://github.com/arnaudsnomsed) | Calendar of current month with weeks numbers |
 |[MMM-Callmonitor-Current-Call](https://github.com/armybean/MMM-Callmonitor-Current-Call) |armybean |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor). Displays the currently active call. |
 |[camera](https://github.com/Rallymen007/camera) |Rallymen007 |Display a webcamera video feed. |
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) |Ulrich Wisser |Birthday calendar from your CardDav contacts. |
@@ -685,6 +683,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Growatt-Stats](https://github.com/mumblebaj/MMM-Growatt-Stats) |[mumblebaj](https://github.com/mumblebaj) |Display status data from Growatt Inveter. Support multiple Growatt Inverter types. Made to work in conjunction with [MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt) or independently. |
 |[MMM-HabiticaStats](https://github.com/delightedCrow/MMM-HabiticaStats) |delightedCrow, ArrayOfFrost |Display your an overview of your [Habitica](https://habitica.com) player stats. |
 |[MMM-hass](https://github.com/aserramonner/MMM-HASS) |aserramonner |An alternate home-assistant integration. |
+|[MMM-HebrewCalendar](https://github.com/neshkoli/MMM-HebrewCalendar) |neshkoli |Hebrew calendar in monthly view. |
 |[MMM-HideAll](https://github.com/Snille/MMM-HideAll) |[Snille](https://github.com/Snille) |Hide everything on screen. With a lot of features and customizations. |
 |[MMM-Hive](https://github.com/flick116/MMM-Hive) |flick116 |Displays Hive (British Gas) inside / outside temperature. |
 |[MMM-HolidayCountdown](https://github.com/TouaregWarrior/MMM-HolidayCountdown) |TouaregWarrior |Displays the number of days until a Holiday/Trip. Displays the next 4 trips from a configured list. |
@@ -966,6 +965,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WasteCollectionWuerzburg](https://github.com/mercredo/MMM-WasteCollectionWuerzburg) |[mercredo](https://github.com/mercredo) |Keep track of Würzburg (and surrounding areas) waste collection dates so you know when to put your garbage out. |
 |[MMM-WatchDog](https://github.com/MichMich/MMM-WatchDog) |MichMich |Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure. |
 |[MMM-Wattvision](https://github.com/vincep5/MMM-Wattvision) |vincep5 |Displays energy consumption from Wattvision. |
+|[MMM-WeeksCalendar](https://github.com/arnaudsnomsed/MMM-WeeksCalendar) |arnaudsnomsed |Calendar of current month with weeks numbers. |
 |[MMM-WestBerksBinDay](https://github.com/hdurdle/MMM-WestBerksBinDay) |hdurdle |Displays next refuse and recycling collections for West Berkshire (UK) houses based on Unique Property Reference Number. |
 |[MMM-WebView](https://github.com/Iketaki/MMM-WebView) |[Iketaki](https://github.com/Iketaki) |Embed any web pages by using a webview instead of an iframe. |
 |[MMM-Whoshome](https://github.com/yedidiaklein/MMM-whoshome) |YedidiaKlein |Get info about who is home, based on ping to cell phone. Like Mrs. Weasley clock. |
