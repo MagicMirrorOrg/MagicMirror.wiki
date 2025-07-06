@@ -610,6 +610,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CalendarExtPlan](https://github.com/MMM-CalendarExt2/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) |heskja |Display a weekly (n days) calendar view. |
 |[MMM-HebrewCalendar](https://github.com/neshkoli/MMM-HebrewCalendar) |[neshkoli](https://github.com/neshkoli) |Hebrew calendar in monthly view. |
+|[MMM-WeeksCalendar](https://github.com/arnaudsnomsed/MMM-WeeksCalendar) |[arnaudsnomsed](https://github.com/arnaudsnomsed) | Calendar of current month with weeks numbers |
 |[MMM-Callmonitor-Current-Call](https://github.com/armybean/MMM-Callmonitor-Current-Call) |armybean |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor). Displays the currently active call. |
 |[camera](https://github.com/Rallymen007/camera) |Rallymen007 |Display a webcamera video feed. |
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) |Ulrich Wisser |Birthday calendar from your CardDav contacts. |
