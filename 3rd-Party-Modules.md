@@ -1233,6 +1233,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Oura2](https://github.com/themox/MMM-Oura2) |[themox](https://github.com/themox) |A more detailed Oura data display including readiness scores and heart rate data. |
 |[MMM-Pregnancy](https://github.com/bibaldo/MMM-Pregnancy) |bibaldo |Allows you to get instant info of your developing pregnancy. |
 |[MMM-PregnancyTracker](https://github.com/gowthamravichandran/MMM-PregnancyTracker) |gowthamravichandran |A MagicMirror² module that tracks pregnancy progress and displays fetus images based on the current week of pregnancy. |
+|[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976/) |Helps you visualize your progress after quitting smoking. |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie |Displays last reading from your Dexcom G6 via the share API. |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides |A simple Water Reminder Module. |
 
