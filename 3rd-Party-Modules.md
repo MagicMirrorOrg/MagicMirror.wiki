@@ -420,6 +420,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DynamicSnow](https://github.com/cgillinger/MMM-DynamicSnow) |cgillinger |Performance-optimized falling snow effect with two modes - light mode for Raspberry Pi and rich mode for more powerful devices. Adds a gentle overlay of falling snowflakes across your entire mirror surface. |
 |[MMM-DynamicWeather](https://github.com/scottcl88/MMM-DynamicWeather) |scottcl88|A heavily configurable module to display different animations based on current weather and show customized event effects. |
 |[MMM-EnvCanada](https://github.com/CharlesMorris78/MMM-EnvCanada) |CharlesMorris78 |Display weather forecast information from Environment Canada. |
+|[MMM-evcc-SolarYield](https://github.com/Coernel82/MMM-evcc-SolarYield) |Coernel82|Display the solar yield prognosis using the [evcc](https://evcc.io/)-Api |
 |[MMM-Farevarsel](https://github.com/mabahj/MMM-Farevarsel) |mabahj |Shows the text based weather alerts from the Norwegian Meteorological Institute (the Yr weather providers). Norwegian language only. |
 |[MMM-FF-multigeiger](https://github.com/shin10/MMM-FF-multigeiger) |shin10 |Show radiation charts from [https://multigeiger.citysensor.de](https://multigeiger.citysensor.de). |
 |[MMM-FHEM](https://github.com/BenRoe/MMM-FHEM) |BenRoe |Display Readings/Values from your FHEM device like temperature or humidity. |
