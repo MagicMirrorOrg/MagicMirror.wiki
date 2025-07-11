@@ -1214,6 +1214,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. Fully supported and updated.|
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge |Instead of default compliments with classical poems, just supports Chinese. 随机产生一句古诗词。. |
+|[MMM-YoLink](https://github.com/lindsaycole/MMM-YoLink) |[lindsaycole](https://github.com/lindsaycole) |Integrate with YoLink Sensors. |
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY |Enables easy integration of YouTube videos. |
 |[MMM-YouTube-Live-Stream](https://github.com/ngnijland/MMM-YouTube-Live-Stream) |[ngnijland](https://github.com/ngnijland) |Check if a YouTube channel if streaming. If it is, it plays the live stream. |
 |[MMM-YT-SubCount](https://github.com/choffmann/MMM-YT-SubCount) |[choffmann](https://github.com/choffmann) |Show the subscription from Youtube Channel. |
