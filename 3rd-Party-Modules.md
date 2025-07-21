@@ -1099,6 +1099,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LOTR-Quotes](https://github.com/jaylingelbach/MMM-LOTR-Quotes) |[Jay Lingelbach](https://github.com/jaylingelbach) |Displays random Lord of the rings quotes. |
 |[MMM-LunarDate](https://github.com/MMRIZE/MMM-LunarDate) |MMRIZE |Displays the lunar date of today (Chinese Zodiac). |
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero) |Lavve |Shows super heroes on your mirror. |
+|[MMM-MarineTraffic](https://github.com/owenfromcanada/MMM-MarineTraffic) |[OwenFromCanada](https://owenfromcanada.com) |Displays marine traffic for a customized area. |
 |[MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) |[AndreaGrandieri](https://github.com/AndreaGrandieri) |Write Markdown. Render it on the MagicMirror². |
 |[MMM-MTG](https://github.com/crisvdn/MMM-MTG) |[crisvdn](https://github.com/crisvdn) |Fetches a random MTG card on a configured interval and displays this. |
 |[MMM-Mensamuc](https://github.com/wiesty/MMM-Mensamuc) |wiesty |Display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens. |
