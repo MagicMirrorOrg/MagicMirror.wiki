@@ -70,7 +70,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GroveGestures](https://github.com/MMRIZE/MMM-GroveGestures) |MMRIZE |Detecting 3D gesture with GroveGesture Sensor(PAJ7620u2). |
 |[MMM-HTMLSnippet](https://github.com/ulrichwisser/MMM-HTMLSnippet) |ulrichwisser |Include arbitrary HTML snippets in an iframe (script tags work). |
 |[MMM-JokeAPI](https://github.com/Kreshnik/MMM-JokeAPI) |Kreshnik |Show jokes from the JokeAPI. |
-|[MMM-LogExt](https://github.com/MMRIZE/MMM-LogExt) |MMRIZE |Deliver the logs from Frontend to Backend and more features. |
+|[MMM-LogExt](https://github.com/MMRIZE/MMM-LogExt) |MMRIZE |Deliver the logs from frontend to backend and more features. |
 |[MMM-Logging](https://github.com/shbatm/MMM-Logging) |shbatm |More details and customization for MM's Node.js console logs. |
 |[MMM-MagicMover](https://github.com/Lavve/MMM-MagicMover) |Lavve |Prevent screen burn-in on your MagicMirror². |
 |[MMM-Markdown](https://github.com/wmawhinney1990/MMM-Markdown) |[wmawhinney1990](https://github.com/wmawhinney1990) |Render markdown files on your MagicMirror². |
