@@ -1208,7 +1208,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-VocabularyTrainer](https://github.com/fewieden/MMM-VocabularyTrainer) |[fewieden](https://github.com/fewieden) |Learn new languages on your MagicMirror². |
 |[MMM-Volume](https://github.com/Anonym-tsk/MMM-Volume) |Anonym-tsk |Control volume of MagicMirror². |
 |[MMM-volumio-playing](https://github.com/mrdis/MMM-volumio-playing) |mrdis |Displays what a Volumio device is currently playing. |
-|[WallberryTheme](https://github.com/delightedCrow/WallberryTheme) |delightedCrow |Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from unsplash.com. |
+|[WallberryTheme](https://github.com/mvlbarcelos/WallberryTheme) |mvlbarcelos |Re-themes MagicMirror² to look like a beautiful digital photo wall display. It adds a new font, styles, redesigned clock and weather displays, and rotating background image pulled from unsplash.com. |
 |[MMM-WebHookAlerts](https://github.com/PjTewkesbury/MMM-WebHookAlerts) |PJTewkesbury-GitHub |Displays HTTP POST webhook notifications on screen and supports templates for alert message formatting. |
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit. |
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
