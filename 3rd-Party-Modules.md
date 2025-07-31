@@ -1230,7 +1230,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DailyJuice](https://github.com/BerkSmash1984/MMM-DailyJuice) |BerkSmash1984 |Displays a random juice recipe daily, including the image, title, and ingredients. |
 |[MMM-GoogleFit](https://github.com/fry0815/MMM-GoogleFit) |fry0815 |Display google fit daily step count and weights. |
 |[MMM-Hevy](https://github.com/wathmal/MMM-Hevy) |[wathmal](https://github.com/wathmal) |Display strength training workout details and muscle split from Hevy workout tracker App. |
-|[MMM-SkinAnalysis](https://github.com/syedali040205/MMM-SkinAnalysis)|[Saniya Afzali](https://github.com/SaniyaAfzali),[Krishnahitha Jagannatham](https://github.com/KrishnahithaJagannatham)|Performs skin analysis using AI and displays results like acne level, skin tone, etc., based on the user's face detected. |
+|[MMM-SkinAnalysis](https://github.com/syedali040205/MMM-SkinAnalysis)|[Saniya Afzali](https://github.com/SaniyaAfzali),[Krishnahitha Jagannatham](https://github.com/KrishnahithaJagannatham)|Performs skin analysis and detects skin defects like acne, pimples, and dark circles, then suggests relevant products and natural remedies.|
 |[MMM-JustForTodayMeditation](https://github.com/LeftBrainCreated/MMM-JustForTodayMeditation) |LeftBrainCreated |Displays today's NA "Just For Today" Header. |
 |[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus |Keep track of blood glucose levels with ease. |
 |[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip |Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter. |
