@@ -695,6 +695,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-homeassistant-sensors](https://github.com/Snille/MMM-homeassistant-sensors) |[Snille](https://github.com/Snille) |Fork of leinich module. Many new features added. Display information from Home Assistant using the home assistant REST API. |
 |[MMM-HomeAssistant-Touch](https://github.com/mathewmeconry/MMM-HomeAssistant-Touch) |[mathewmeconry](https://github.com/mathewmeconry) |Displays information from HomeAssistant via Rest API. Litens for State changes with Websockets. Touch control for Entities. |
 |[MMM-HomeAssistantDisplay](https://github.com/wonderslug/MMM-HomeAssistantDisplay) |[WonderSlug](https://github.com/wonderslug) |Displays information from Home Assistant using Home Assistant Templates to render any HTML you want for the module. Includes support for Material Design Icons, Websockets for fast updating, and auto reconnect on Home Assistant restarts. Allows you to show or hide a whole module based on a Home Assistant Template as well. |
+|[MMM-HomeAssistant-WebRTC](https://github.com/Anonym-tsk/MMM-HomeAssistant-WebRTC) |Anonym-tsk |Displays IP camera RTSP stream in real time using WebRTC technology.
+ Depends on HomeAssistant [WebRTC Camera](https://github.com/AlexxIT/WebRTC) component. |
 |[MMM-HomeAutomationNotifications](https://github.com/john3300/MMM-HomeAutomationNotifications) |[john3300](https://github.com/john3300) |Displays notifications sent with a simple HTTP POST request. |
 |[MMM-HomeConnect](https://github.com/djerik/MMM-HomeConnect) |[djerik](https://github.com/djerik) |Shows status such as remaining program time of your Home Connect appliances. |
 |[MMM-Homematic](https://github.com/Sickboy78/MMM-Homematic) |[Sickboy78](https://github.com/Sickboy78) |Shows values and warnings from HomeMatic smart home components and system variables as text and/or icons. Highly flexible and customizable design. |
@@ -1230,7 +1232,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DailyJuice](https://github.com/BerkSmash1984/MMM-DailyJuice) |BerkSmash1984 |Displays a random juice recipe daily, including the image, title, and ingredients. |
 |[MMM-GoogleFit](https://github.com/fry0815/MMM-GoogleFit) |fry0815 |Display google fit daily step count and weights. |
 |[MMM-Hevy](https://github.com/wathmal/MMM-Hevy) |[wathmal](https://github.com/wathmal) |Display strength training workout details and muscle split from Hevy workout tracker App. |
-|[MMM-SkinAnalysis](https://github.com/syedali040205/MMM-SkinAnalysis)|[Saniya Afzali](https://github.com/SaniyaAfzali),[Krishnahitha Jagannatham](https://github.com/KrishnahithaJagannatham)|Performs skin analysis and detects skin defects like acne, pimples, and dark circles, then suggests relevant products and natural remedies.|
 |[MMM-JustForTodayMeditation](https://github.com/LeftBrainCreated/MMM-JustForTodayMeditation) |LeftBrainCreated |Displays today's NA "Just For Today" Header. |
 |[MMM-Nightscout](https://github.com/bureus/MMM-Nightscout) |bureus |Keep track of blood glucose levels with ease. |
 |[MMM-OneTouchReveal](https://github.com/Canonip/MMM-OneTouchReveal) |Canonip |Keep track of blood glucose levels measured with your LifeScan OneTouch Glucose Meter. |
@@ -1238,6 +1239,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Oura2](https://github.com/themox/MMM-Oura2) |[themox](https://github.com/themox) |A more detailed Oura data display including readiness scores and heart rate data. |
 |[MMM-Pregnancy](https://github.com/bibaldo/MMM-Pregnancy) |bibaldo |Allows you to get instant info of your developing pregnancy. |
 |[MMM-PregnancyTracker](https://github.com/gowthamravichandran/MMM-PregnancyTracker) |gowthamravichandran |A MagicMirror² module that tracks pregnancy progress and displays fetus images based on the current week of pregnancy. |
+|[MMM-SkinAnalysis](https://github.com/syedali040205/MMM-SkinAnalysis) |[Saniya Afzali](https://github.com/SaniyaAfzali), [Krishnahitha Jagannatham](https://github.com/KrishnahithaJagannatham) |Performs skin analysis and detects skin defects like acne, pimples, and dark circles, then suggests relevant products and natural remedies. |
 |[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976/) |Helps you visualize your progress after quitting smoking. |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie |Displays last reading from your Dexcom G6 via the share API. |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides |A simple Water Reminder Module. |
