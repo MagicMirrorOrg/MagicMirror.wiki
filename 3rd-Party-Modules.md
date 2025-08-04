@@ -1206,6 +1206,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Udvaronc](https://github.com/balassy/MMM-Udvaronc) |[balassy](https://github.com/balassy) |Displays Hungarian compliments from [Uvaronc](https://udvaronc.hu). |
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash) |parnic |Display a random image from Unsplash categories. |
 |[MMM-UselessFacts](https://github.com/yourdawi/MMM-UselessFacts) |[Dawi](https://github.com/yourdawi) |Display a random useless fact (eng/ger). |
+|[MMM-VESAR](https://github.com/ilsegs/MMM-VESAR) |ilsegs |Displays upcoming trash collection dates for Vestfold kommune. |
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |Playing video from any device on the same network. |
 |[MMM-Videoplayer](https://github.com/Snille/MMM-Videoplayer) |[Snille](https://github.com/Snille) |Play a video file (from local folder or internet) in any region. The module will pause the video when hidden and resume when shown. You can also pause and play by using notifications. |
 |[MMM-VocabularyTrainer](https://github.com/fewieden/MMM-VocabularyTrainer) |[fewieden](https://github.com/fewieden) |Learn new languages on your MagicMirror². |
