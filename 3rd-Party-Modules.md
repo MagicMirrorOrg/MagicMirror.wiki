@@ -198,6 +198,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 |[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
+|[MMM-CustomTable](https://github.com/Unclearogre/MMM-CustomTable) |[Uncle Roger](https://github.com/Unclearogre) |Display static info in an HTML table|
+|[MMM-AddressBook](https://github.com/Unclearogre/MMM-AddressBook) |[Uncle Roger](https://github.com/Unclearogre) |This is a module to display an Address Book type listing. It can be used as a simple address book or for any sort of data that can be fit into such a layout.|
 
 ### Transport / Travel
 
