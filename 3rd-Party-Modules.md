@@ -1028,6 +1028,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CountUP](https://github.com/bibaldo/MMM-CountUP) |bibaldo |Shows a progressive counter from a specific date. |
 |[MMM-CoupleDays](https://github.com/wiesty/MMM-CoupleDays) |[wiesty](https://github.com/wiesty) |Display the number of days, weeks, months, and years since a specified date, serving as a romantic reminder for couples 💌. Can also be used for Birthdays 📆. |
 |[MMM-Cronixie](https://github.com/timophey/MMM-Cronixie) |[timophey](https://github.com/timophey) |Virtual model of physical Cronixie (Led Nixie) clock. |
+|[MMM-CrumbleCOTW](https://github.com/dcwestra/MMM-CrumbleCOTW) |[dcwestra](https://github.com/dcwestra) |Displays the current Cookies of the Week for Crumble Cookies. |
+|[MMM-CulversFOTD](https://github.com/dcwestra/MMM-CulversFOTD) |[dcwestra](https://github.com/dcwestra) |Displays the current Flavor of the Day from your local Culver's restaurant. |
 |[MMM-CyanideHappiness](https://github.com/werthdavid/MMM-CyanideHappiness) |werthdavid |Displays the daily Cyanide&Happiness Comic. |
 |[MMM-Dad-Jokes](https://github.com/brucetony/MMM-Dad-Jokes) |brucetony |Simple display of dad jokes from icanhazdadjoke.com. |
 |[MMM-DailyACVillager](https://github.com/Nickiroo/MMM-DailyACVillager) |[Nickiroo](https://github.com/Nickiroo) |Displays a random AC villager with a picture and some traits. Inspired by MMM-DailyPokemon. |
