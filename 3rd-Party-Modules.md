@@ -195,7 +195,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PlaceInfo](https://github.com/njwilliams/MMM-PlaceInfo) |njwilliams |Displays brief information (flag, weather, exchange rate) about multiple locations at once. |
 |[MMM-Pelletpreise](https://github.com/eckonator/MMM-Pelletpreise) |[Eckonator](https://github.com/eckonator) |The module displays pellet prices for the current year based on Chart.js and the API of heizpellets24.de. |
 |[MMM-Reddit-News-Ticker](https://github.com/hayseedbyte/MMM-Reddit-News-Ticker) |[hayseedbyte](https://github.com/hayseedbyte) |Horizontal scrolling news ticker using reddit r/news titles to avoid clickbait. |
-|[MMM-SRVMA](https://github.com/cgillinger/MMM-SRVMA) |[cgillinger](https://github.com/cgillinger) |Displays real-time Swedish VMA (Viktigt Meddelande till Allmänheten) alerts, including public safety notifications, weather warnings, and emergency updates. Supports Swedish (`sv-SE`) and English (`en-US`) localization. |
 |[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) |[uncleLem](https://github.com/uncleLem) |The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
@@ -419,7 +418,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DWD-Pollen](https://github.com/carstendirks/MMM-DWD-Pollen) |carstendirks |Displays Pollen data from DWD for Germany. |
 |[MMM-dht22](https://github.com/nebulx29/MMM-dht22) |nebulx29 |Displays temperature/humidity readings from DHT22 sensor connected via GPIOs. |
 |[MMM-DHT22](https://github.com/J0n4e/MMM-DHT22) |J0n4e |Displays temperature/humidity readings from DHT22 sensor. |
-|[MMM-DynamicSnow](https://github.com/cgillinger/MMM-DynamicSnow) |cgillinger |Performance-optimized falling snow effect with two modes - light mode for Raspberry Pi and rich mode for more powerful devices. Adds a gentle overlay of falling snowflakes across your entire mirror surface. |
 |[MMM-DynamicWeather](https://github.com/scottcl88/MMM-DynamicWeather) |scottcl88|A heavily configurable module to display different animations based on current weather and show customized event effects. |
 |[MMM-EnvCanada](https://github.com/CharlesMorris78/MMM-EnvCanada) |CharlesMorris78 |Display weather forecast information from Environment Canada. |
 |[MMM-evcc-SolarYield](https://github.com/Coernel82/MMM-evcc-SolarYield) |Coernel82 |Display the solar yield prognosis using the [evcc](https://evcc.io/)-Api |
@@ -461,7 +459,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode. |
 |[MMM-pollen](https://github.com/devduisburg/MMM-pollen) |devduisburg |Display 2 day pollen forecast based on DWD geoserver data. |
 |[MMM-Pollen-FR](https://github.com/lekesako/MMM-Pollen-FR) |[lekesako](https://github.com/lekesako) |Display pollen.fr information for your FR region code. |
-|[MMM-PollenSwe](https://github.com/cgillinger/MMM-PollenSwe) |[cgillinger](https://github.com/cgillinger) |Displays pollen forecast information for Sweden from Pollenrapporten.se. Includes customizable layout and regional forecasts. |
 |[MMM-ProfileAndWeatherAlerts](https://github.com/kurtern84/MMM-ProfileAndWeatherAlerts) |[Kurtern84](https://github.com/kurtern84) |A module  that shows profile picture (optional), name (optional) and shows extream weather warnings from metalerts 2.0 (Yr.no.). |
 |[MMM-PurpleAir](https://github.com/ajones/MMM-PurpleAir) |[ajones](https://github.com/ajones) |Display air quality sensor data from [Purple Air](https://www2.purpleair.com). |
 |[MMM-RBB-Weather](https://github.com/nkl-kst/MMM-RBB-Weather) |[nkl-kst](https://github.com/nkl-kst) |Display RBB weather data. |
@@ -1004,7 +1001,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
 |[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. |
-|[MMM-Birthday](https://github.com/cgillinger/MMM-Birthday) |[cgillinger](https://github.com/cgillinger) |Celebrate birthdays with animated fireworks and confetti effects. |
 |[MMM-Birthdays](https://github.com/dennisklad/MMM-Birthdays) |dennisklad |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
 |[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Show french jokes from the BlaguesAPI <https://www.blagues-api.fr>. |
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex |Shows stats (level, trophies and victories) for players of mobile game Brawl Stars. |
