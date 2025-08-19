@@ -910,6 +910,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Solarman](https://github.com/utzl/MMM-Solarman) |utzl |Display statistics from the Solarman API, e.g. from Bosswerk PV inverter. |
 |[MMM-Soliscloud](https://github.com/dekinet/MMM-Soliscloud) |dekinet |Display Soliscloud inverter data. |
 |[MMM-SolaxPV](https://github.com/KayosPi/MMM-SolaxPV) |KayosPi |Monitor a Solax inverter using the API. Text and graphical layouts available. |
+|[MMM-Solunar](https://github.com/poolis/MMM-Solunar) |poolis |Display day rating and optimal fishing/hunting times based on the Solunar theory. |
 |[MMM-Sonarr](https://github.com/gravitykillseverything/MMM-Sonarr) |gravitykillseverything |Displays recent downloads and upcoming monitored TV Shows from Sonarr. |
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system. |
 |[MMM-Sonos](https://github.com/tbouron/MMM-Sonos) |[tbouron](https://github.com/tbouron) |Display playing tracks on your Sonos network. |
