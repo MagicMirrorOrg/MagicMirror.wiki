@@ -367,6 +367,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WMATA](https://github.com/btoconnor/MMM-WMATA) |[btoconnor](https://github.com/btoconnor) |Display WMATA Bus and Train arrival times. Rewritten version from MMM-DCMetroTimes and MMM-DCMetroTrainTimes. |
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) |DimmanT |Displays car routes on the map, using Yandex.Maps API. |
 |[MMM-ZAPTEC](https://github.com/PierreGode/MMM-ZAPTEC) |PierreGode |Display ZAPTEC charging API. |
+|[MMM-Planrfinder](https://github.com/kds54/MMM-Planefinder) |kds54 |Display of planes currently obverhead. |
 
 ### Voice Control
 
