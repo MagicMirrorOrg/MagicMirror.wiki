@@ -1087,6 +1087,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ImageSlideshow](https://github.com/mihanich/MMM-ImageSlideshow) |mihanich |Displays images one-at-a-time from local folders. |
 |[MMM-ImagesPhotos](https://github.com/sdetweil/MMM-ImagesPhotos) |sdetweil |Show images and photos. |
 |[MMM-ImmichSlideShow](https://github.com/pelaxa/MMM-ImmichSlideShow) |pelaxa |Display images fullscreen, one at a time on a fixed interval, from [Immich](https://immich.app/). |
+|[MMM-ImmichTileSlideShow](https://github.com/enarciso/MMM-ImmichTileSlideShow) |enarciso |Fullscreen, tile‑based [Immich](https://immich.app/) slideshow (mosaic) with internal proxy, captions, featured center tiles, and periodic reshuffle. |
 |[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.me. |
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020) |[AlexanderSalter](https://github.com/AlexanderSalter) |Display your Instagram photos and comments. It makes use of the new Facebook Instagram Graph API. |
 |[MMM-InstagramView](https://gitlab.com/doctorfree/MMM-InstagramView) |doctorfree |Display your Instagram photos, videos, multiple media postings, and post description. Makes use of the Facebook Instagram Graph API. |
