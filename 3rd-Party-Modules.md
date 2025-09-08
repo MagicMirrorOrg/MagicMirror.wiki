@@ -1210,6 +1210,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed. |
 |[MMM-Udvaronc](https://github.com/balassy/MMM-Udvaronc) |[balassy](https://github.com/balassy) |Displays Hungarian compliments from [Uvaronc](https://udvaronc.hu). |
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash) |parnic |Display a random image from Unsplash categories. |
+|[MMM-UpcomingMovies](https://github.com/PakshalGada/MMM-UpcomingMovies) |PakshalGada |Displays upcoming movies using TMDB API. |
 |[MMM-UselessFacts](https://github.com/yourdawi/MMM-UselessFacts) |[Dawi](https://github.com/yourdawi) |Display a random useless fact (eng/ger). |
 |[MMM-VESAR](https://github.com/ilsegs/MMM-VESAR) |ilsegs |Displays upcoming trash collection dates for Vestfold kommune. |
 |[MMM-VideoPlayer](https://github.com/asimhsidd/MMM-VideoPlayer) |Asimsidd |Playing video from any device on the same network. |
@@ -1228,7 +1229,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YouTube-API](https://github.com/C4TFLY/MMM-YouTube-API) |C4TFLY |Enables easy integration of YouTube videos. |
 |[MMM-YouTube-Live-Stream](https://github.com/ngnijland/MMM-YouTube-Live-Stream) |[ngnijland](https://github.com/ngnijland) |Check if a YouTube channel if streaming. If it is, it plays the live stream. |
 |[MMM-YT-SubCount](https://github.com/choffmann/MMM-YT-SubCount) |[choffmann](https://github.com/choffmann) |Show the subscription from Youtube Channel. |
-|[MMM-UpcomingMovies](https://github.com/PakshalGada/MMM-UpcomingMovies) | [pakshal](https://github.com/PakshalGada) | Displays upcoming movies using TMDB api |
 
 
 ### Health
