@@ -352,6 +352,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TrainTimesRTT](https://github.com/tticehurst/MMM-TrainTimesRTT) |[tticehurst](https://github.com/tticehurst) |Displays live train times making use of the [RTT.io](https://api.rtt.io) api. |
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App. |
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) |robotfishe |Pull charging and range data from your EV via Tronity Platform. |
+|[MMM-HAEV](https://github.com/robotfishe/MMM-HAEV) |robotfishe |Pull charging and range data from your EV via Home Assistant. Configurable entities to work with any HA vehicle integration.|
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status) |nigel-daniels |Simple at-a-glance display of the London Underground system status. See [MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) for more modes (e.g., Elizabeth line, DLR, Buses, Tram, etc.). |
 |[MMM-TUZSAZaragoza](https://github.com/rafagale/MMM-TUZSAZaragoza) |rafagale |Get estimations for bus stops in the city of Zaragoza (Spain). |
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) |kyle-kelly |Estimated arrival times for UBER. |
