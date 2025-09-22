@@ -255,6 +255,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-google-route](https://github.com/mrdis/MMM-google-route) |mrdis |Displays the two best routes from an origin to a destination, using Google Directions API. |
 |[MMM-GoogleTrafficTimes](https://github.com/Jacopo1891/MMM-GoogleTrafficTimes) |[Jacopo1891](https://github.com/jacopo1891) |Lists travel times to requested locations taking into account Google traffic information with "classic view". |
 |[MMM-GyeonggiBus](https://github.com/iceship/MMM-GyeonggiBus) |iceship |Gyeonggi-Do, South Korea Bus Location ETA Time, Remaining Seat information. |
+|[MMM-HAEV](https://github.com/robotfishe/MMM-HAEV) |robotfishe |Pull charging and range data from your EV via Home Assistant. Configurable entities to work with any HA vehicle integration. |
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. |
 |[MMM-HK-Transport-ETA](https://github.com/winstonma/MMM-HK-Transport-ETA) |[winstonma](https://github.com/winstonma) |Display Estimated Time of Arrival (ETA) of Hong Kong public transport. |
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) |ZakarFin |Display departures for public transport in Helsinki region - Finland. |
@@ -352,7 +353,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TrainTimesRTT](https://github.com/tticehurst/MMM-TrainTimesRTT) |[tticehurst](https://github.com/tticehurst) |Displays live train times making use of the [RTT.io](https://api.rtt.io) api. |
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App. |
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) |robotfishe |Pull charging and range data from your EV via Tronity Platform. |
-|[MMM-HAEV](https://github.com/robotfishe/MMM-HAEV) |robotfishe |Pull charging and range data from your EV via Home Assistant. Configurable entities to work with any HA vehicle integration.|
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status) |nigel-daniels |Simple at-a-glance display of the London Underground system status. See [MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) for more modes (e.g., Elizabeth line, DLR, Buses, Tram, etc.). |
 |[MMM-TUZSAZaragoza](https://github.com/rafagale/MMM-TUZSAZaragoza) |rafagale |Get estimations for bus stops in the city of Zaragoza (Spain). |
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) |kyle-kelly |Estimated arrival times for UBER. |
@@ -664,7 +664,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FroniusSolar4](https://github.com/ChrisF1976/MMM-FroniusSolar4) |[ChrisF1976](https://github.com/ChrisF1976) |Similar to #2 but can display energy from a Shelly device as well. |
 |[MMM-FroniusSolar5](https://github.com/ChrisF1976/MMM-FroniusSolar5) |[ChrisF1976](https://github.com/ChrisF1976) |Similar to #2 but can monitor and visualize solar energy data from multiple Fronius inverters simultaneously. |
 |[MMM-FTP-image](https://github.com/jboucly/MMM-FTP-image) |[jboucly](https://github.com/jboucly) |Displays images from an FTP server with a display delay. |
-|[MMM-Local-Starlink-Status-Graph](https://github.com/jboucly/MMM-Local-Starlink-Status-Graph) |[jboucly](https://github.com/jboucly) |Displays your local connection of your starlink in a graph. |
 |[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GasMonitor](https://github.com/mumblebaj/MMM-GasMonitor) |[mumblebaj](https://github.com/mumblebaj) |Monitor your gas tank level on your mirror. |
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux |Track your GCP (Google Cloud Platform) activity. |
@@ -750,6 +749,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LittleBockFermentationLog](https://github.com/SBrendan/MMM-LittleBockFermentationLog) |[SBrendan](https://github.com/SBrendan) |🍺 Display beer fermentation log from [LittleBock](https://www.littlebock.fr) API. |
 |[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh) |Display HLS live feeds with Arduino powered channel changing. |
 |[MMM-LKY-TIC](https://github.com/djey47/MMM-LKY-TIC) |djey47 |Display info about home power supply - FRANCE TELEINFO ENEDIS. |
+|[MMM-Local-Starlink-Status-Graph](https://github.com/jboucly/MMM-Local-Starlink-Status-Graph) |jboucly |Displays your local connection of your starlink in a graph. |
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer) |RayTCosgrove |A lightweight local video player. |
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) |idoodler |MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
 |[MMM-Lyrion](https://github.com/barnosch/MMM-Lyrion) |barnosch |Shows the current song and player from your Lyrion Music / Logitech Media / LMS Server. |
@@ -1257,7 +1257,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
-|[MMM-Stundenplan](https://github.com/AJOCHAM/MMM-Stundenplan) |AJocham |A simple timetable module for MagicMirror. Configuration exclusively via config.js. Supports iCal holiday calendars, multiple children, colors, times, and rooms. |
 |[MMM-Bengali](https://github.com/ethanwang4/MMM-Bengali) |ethanwang4 |Cyclically displays Bengali Words and Bengali Pronunciations with English Translations. |
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/dbeltjr/MMM-Canvas) |[Dale Belt](https://github.com/dbeltjr) |Display upcoming assignments from Canvas LMS platform. Fork from chase-cromwell/MMM-Canvas (no longer active). |
@@ -1269,6 +1268,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium) |MMRIZE |Make your mirror to a Planetarium. |
 |[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish word of the day with examples and the English translations. |
 |[MMM-Skola24](https://github.com/retroflex/MMM-Skola24) |retroflex |Shows this week's school timetable from the Swedish school system Skola24. |
+|[MMM-Stundenplan](https://github.com/AJOCHAM/MMM-Stundenplan) |AJocham |A simple timetable module for MagicMirror. Configuration exclusively via config.js. Supports iCal holiday calendars, multiple children, colors, times, and rooms. |
 |[MMM-Webuntis](https://github.com/HeikoGr/MMM-Webuntis) |HeikoGr |It allows you to display your kids' canceled and irregular lessons for schools using [Untis](https://www.untis.at) software to organize school's timetables. |
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occasionally, its origin. |
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
