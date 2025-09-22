@@ -664,6 +664,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FroniusSolar4](https://github.com/ChrisF1976/MMM-FroniusSolar4) |[ChrisF1976](https://github.com/ChrisF1976) |Similar to #2 but can display energy from a Shelly device as well. |
 |[MMM-FroniusSolar5](https://github.com/ChrisF1976/MMM-FroniusSolar5) |[ChrisF1976](https://github.com/ChrisF1976) |Similar to #2 but can monitor and visualize solar energy data from multiple Fronius inverters simultaneously. |
 |[MMM-FTP-image](https://github.com/jboucly/MMM-FTP-image) |[jboucly](https://github.com/jboucly) |Displays images from an FTP server with a display delay. |
+|[MMM-Local-Starlink-Status-Graph](https://github.com/jboucly/MMM-Local-Starlink-Status-Graph) |[jboucly](https://github.com/jboucly) |Displays your local connection of your starlink in a graph. |
 |[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GasMonitor](https://github.com/mumblebaj/MMM-GasMonitor) |[mumblebaj](https://github.com/mumblebaj) |Monitor your gas tank level on your mirror. |
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux |Track your GCP (Google Cloud Platform) activity. |
