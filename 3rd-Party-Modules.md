@@ -669,7 +669,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux |Track your GCP (Google Cloud Platform) activity. |
 |[MMM-GetShellScript](https://github.com/uphillcheddar/MMM-GetShellScript) |[uphillcheddar](https://github.com/uphillcheddar) |Simple HTTP endpoint to your MagicMirror installation for executing predefined shell scripts. |
 |[MMM-Grocy](https://github.com/B0neD0ct0r/MMM-Grocy-Mealplan) |B0neD0ct0r |Shows your meal plan for the week from grocy. |
-|[MMM-GlobalPositioner](https://github.com/ChrisF1976/MMM-GlobalPositioner) |[ChrisF1976](https://github.com/ChrisF1976) |MagicMirror² module to globally reposition other modules on screen via fixed coordinates. |
+|[MMM-GlobalPositioner](https://github.com/ChrisF1976/MMM-GlobalPositioner) |[ChrisF1976](https://github.com/ChrisF1976) |Globally reposition other modules on screen via fixed coordinates. |
 |[MMM-GmailFeed](https://github.com/shaneapowell/MMM-GmailFeed) |shaneapowell |Show a list of unread gmails. |
 |[MMM-GmailNotifier](https://github.com/kurtern84/MMM-GmailNotifier)|[Kurtern84](https://github.com/kurtern84) |Displays the user's Gmail profile picture and name, and checks for unread emails in the inbox. |
 |[MMM-go2rtc](https://github.com/Anonym-tsk/MMM-go2rtc)|Anonym-tsk |Viewing IP cameras RTSP stream in real time using WebRTC technology. Depends on go2rtc installed. |
@@ -1132,7 +1132,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NameDay](https://github.com/RichieCZ/MMM-NameDay) |RichieCZ |Nameday module (multiple countries). |
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag) |[Menturan](https://github.com/Menturan) |Displays Swedish name of the day. |
 |[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar) |Mykle1|Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages. |
-|[MMM-Nextcloud](https://github.com/schlomm/MMM-Nextcloud) |schlomm|MagicMirror² module for displaying random photos from your Nextcloud instance. |
+|[MMM-Nextcloud](https://github.com/schlomm/MMM-Nextcloud) |schlomm |Displayg random photos from your Nextcloud instance. |
 |[MMM-next-episode](https://github.com/PierreGode/MMM-next-episode) |[Pierre Gode](https://github.com/PierreGode) |Display your upcomming show's and movies from your next-episode account. |
 |[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix |Simple virtual Nixie Clock. |
 |[MMM-nixie-clock](https://github.com/Isaac-the-Man/MMM-nixie-clock) |[Isaac-the-Man](https://github.com/Isaac-the-Man) |Retro nixie clock display. |
@@ -1248,7 +1248,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Oura](https://github.com/erchenger/MMM-Oura) |[erchenger](https://github.com/erchenger) |Allows you to see last night's sleep data from your Oura sleep tracker. WIP. |
 |[MMM-Oura2](https://github.com/themox/MMM-Oura2) |[themox](https://github.com/themox) |A more detailed Oura data display including readiness scores and heart rate data. |
 |[MMM-Pregnancy](https://github.com/bibaldo/MMM-Pregnancy) |bibaldo |Allows you to get instant info of your developing pregnancy. |
-|[MMM-PregnancyTracker](https://github.com/gowthamravichandran/MMM-PregnancyTracker) |gowthamravichandran |A MagicMirror² module that tracks pregnancy progress and displays fetus images based on the current week of pregnancy. |
+|[MMM-PregnancyTracker](https://github.com/gowthamravichandran/MMM-PregnancyTracker) |gowthamravichandran |Tracks pregnancy progress and displays fetus images based on the current week of pregnancy. |
 |[MMM-SkinAnalysis](https://github.com/syedali040205/MMM-SkinAnalysis) |[Saniya Afzali](https://github.com/SaniyaAfzali), [Krishnahitha Jagannatham](https://github.com/KrishnahithaJagannatham) |Performs skin analysis and detects skin defects like acne, pimples, and dark circles, then suggests relevant products and natural remedies. |
 |[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976/) |Helps you visualize your progress after quitting smoking. |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie |Displays last reading from your Dexcom G6 via the share API. |
