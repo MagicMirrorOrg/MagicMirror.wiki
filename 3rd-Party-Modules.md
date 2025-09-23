@@ -1132,6 +1132,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NameDay](https://github.com/RichieCZ/MMM-NameDay) |RichieCZ |Nameday module (multiple countries). |
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag) |[Menturan](https://github.com/Menturan) |Displays Swedish name of the day. |
 |[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar) |Mykle1|Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages. |
+|[MMM-Nextcloud](https://github.com/schlomm/MMM-Nextcloud) |schlomm|MagicMirror² module for displaying random photos from your Nextcloud instance. |
 |[MMM-next-episode](https://github.com/PierreGode/MMM-next-episode) |[Pierre Gode](https://github.com/PierreGode) |Display your upcomming show's and movies from your next-episode account. |
 |[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix |Simple virtual Nixie Clock. |
 |[MMM-nixie-clock](https://github.com/Isaac-the-Man/MMM-nixie-clock) |[Isaac-the-Man](https://github.com/Isaac-the-Man) |Retro nixie clock display. |
