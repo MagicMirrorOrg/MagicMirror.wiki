@@ -706,6 +706,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Homematic-Thermostats](https://github.com/spitzlbergerj/MMM-Homematic-Thermostats) |[spitzlbergerj](https://github.com/spitzlbergerj) |Shows values from HomeMatic smart home radiator and wall thermostats. |
 |[MMM-Home-Presence](https://github.com/tomgroenwoldt/MMM-home-presence) |[tomgroenwoldt](https://github.com/tomgroenwoldt) |Monitors reachability of local IP addresses. |
 |[MMM-Hover](https://github.com/dancj/MMM-Hover) |dancj |Connects to HoverLabs hover gesture detector and can raise notifications on swipes and taps. |
+|[MMM-HoymilesPVMonitor](https://github.com/CuddlyCow/MMM-HoymilesPVMonitor) |CuddlyCow |Displays real-time photovoltaic data from Hoymiles inverters.  |
 |[MMM-Hoymiles-Wifi](https://github.com/schris88/MMM-Hoymiles-Wifi) |schris88 & evroom |Shows the current PV output of a Wifi enabled HMS Hoymiles inverter. |
 |[MMM-HRS-PickupPlan](https://github.com/maan75/MMM-HRS-PickupPlan) |[Martin Andreassen](https://github.com/maan75) |Display upcoming pickup dates for garbage in the Norwegian municipalities of Harstad, Narvik, Evenes, Gratangen, Ibestad, Kvæfjord, Lavangen and Tjeldsund. |
 |[mmm-hue-lights](https://github.com/michael5r/mmm-hue-lights) |[michael5r](https://github.com/michael5r) |Display the status of your Philips Hue lights and light groups. Supports multiple view types and modes. |
