@@ -229,6 +229,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Ctan](https://github.com/Infinitte/MMM-Ctan) |[Infinitte](https://github.com/Infinitte) |Arrival times for Andalusian Transport Consortium. |
 |[MMM-CuandoLlega](https://github.com/bibaldo/MMM-CuandoLlega) |bibaldo |Real time bus information from Rosario, Santa Fe, Argentina. |
 |[MMM-DBF](https://github.com/Helpi90/MMM-DBF) |Helpi90 |Display train arrivals/departures (unofficial frontend for db navigator) with details for Germany. |
+|[MMM-DBF-Navigator](https://github.com/Pascal-nie/MMM-DBF-Navigator) |[Paschke](https://github.com/Pascal-nie) |Display real time Deutsche Bahn train departures, including delays, from one or more selected stations. |
 |[MMM-DCMetroTimes](https://github.com/kyle-kelly/MMM-DCMetroTimes) |[Kyle Kelly](https://github.com/kyle-kelly) |A fork of [MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) (above) that also displays arrival times for buses. |
 |[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors. |
 |[MMM-DeLijn](https://github.com/wouter-heerwegh/MMM-DeLijn) |[wouter-heerwegh](https://github.com/wouter-heerwegh) |Retrieves live timings of busses for a specific bus stop. |
