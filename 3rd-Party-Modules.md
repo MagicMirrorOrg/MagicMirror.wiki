@@ -72,8 +72,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-JokeAPI](https://github.com/Kreshnik/MMM-JokeAPI) |Kreshnik |Show jokes from the JokeAPI. |
 |[MMM-LogExt](https://github.com/MMRIZE/MMM-LogExt) |MMRIZE |Deliver the logs from frontend to backend and more features. |
 |[MMM-Logging](https://github.com/shbatm/MMM-Logging) |shbatm |More details and customization for MM's Node.js console logs. |
-|[MMM-MagicMover](https://github.com/Lavve/MMM-MagicMover) |Lavve |Prevent screen burn-in on your MagicMirror². |
-|[MMM-Markdown](https://github.com/wmawhinney1990/MMM-Markdown) |[wmawhinney1990](https://github.com/wmawhinney1990) |Render markdown files on your MagicMirror². |
+|[MMM-MagicMover](https://github.com/Lavve/MMM-MagicMover) |Lavve |Prevent screen burn-in on your display. |
+|[MMM-Markdown](https://github.com/wilfullyapt/MMM-Markdown) |wilfullyapt |Render markdown files on your mirror. |
 |[MMM-ModuleMonkeyPatch](https://github.com/MMRIZE/MMM-ModuleMonkeyPatch) |MMRIZE |On running-time monkey patch for other module. |
 |[MMM-ModuleScheduler](https://github.com/ianperrin/MMM-ModuleScheduler) |ianperrin |Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules. |
 |[MMM-ModuleToggleButton](https://github.com/balassy/MMM-ModuleToggleButton) |[balassy](https://github.com/balassy) |Shows or hides other modules when a momentary push button is pressed. Useful for development and maintenance after the module is deployed. |
@@ -296,7 +296,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network. |
 |[MMM-NextTrains](https://github.com/CptMeetKat/MMM-NextTrains) |[CptMeetKat](https://github.com/CptMeetKat) |Display departures from Sydney train stations in NSW, Australia. |
 |[MMM-NMBS-Connection](https://github.com/Jan-Bart/MMM-NMBS-Connection) |Jan-Bart |Display upcoming trains between 2 NMBS/SNCB stations (Belgium). |
-|[MMM-NsInfo](https://github.com/mfurious/MMM-NsInfo) |MFurious |Shows Dutch train departures from the NS (Dutch railways), based on a configurable train station. |
+|[MMM-NsInfo](https://github.com/ItsCrotix/MMM-NsInfo) |ItsCrotix |Shows Dutch train departures from the NS (Dutch railways), based on a configurable train station. |
 |[MMM-nstreinen](https://github.com/qistoph/MMM-nstreinen) |qistoph |Shows information on trains departuring a configurable Dutch trainstation. |
 |[MMM-NexusMetroRTI](https://github.com/jcktwd/MMM-NexusMetroRTI) |jcktwd |Shows live estimates of train arrival times at stations along the Nexus Tyne and Wear Metro, located in the North-East of the UK. |
 |[MMM-nyc-transit](https://github.com/elaniobro/MMM-nyc-transit) |elaniobro |Real-time MTA subway countdown clock for stations you choose. Configurable for marquee and or list view. |
@@ -307,7 +307,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PasadenaTransit](https://github.com/pbuabthong/MMM-PasadenaTransit) |[pbuabthong](https://github.com/pbuabthong) |Shows real-time departures for Pasadena Transit. |
 |[MMM-pathtime](https://github.com/Comf0rTS1997/MMM-pathtime) |comf0rts |An unofficial module to show Port Autority Trans-Hudson(PATH) Train schedules. |
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań. |
-|[MMM-PGHBus](https://github.com/yuhanx0728/MMM-PGHBus) |yuhanx0728 |Real Time Pittsburgh bus information from Port Authority. |
+|[MMM-PGHBus](https://github.com/yuhanx0728/smart-mirror-bus-info) |yuhanx0728 |Real Time Pittsburgh bus information from Port Authority. |
 |[MMM-Planefinder](https://github.com/kds54/MMM-Planefinder) |kds54 |Display of planes currently overhead. |
 |[MMM-PublicTransit](https://github.com/thariq-shanavas/MMM-PublicTransit) |thariq-shanavas |Public transit departure times from [Transit App](https://transitapp.com/), supporting 25 countries and 800+ cities. |
 |[MMM-PublicTransportBerlin](https://github.com/deg0nz/MMM-PublicTransportBerlin) |deg0nz |Display departures for public transport in Berlin and Brandenburg (Covers VBB Area). |
@@ -324,7 +324,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SG-Transport-V2](https://github.com/mosesyong/MMM-SG-Transport-V2) |[mosesyong](https://github.com/mosesyong) |Display bus transport info in Singapore. |
 |[MMM-Skyss](https://github.com/PabloDons/MMM-Skyss) |PabloDons |Based on MMM-Ruter, but for the municipality of Hordaland in Norway. |
 |[MMM-SL-PublicTransport](https://github.com/ulrichwisser/MMM-SL-PublicTransport) |ulrichwisser |Display public transport in Stockholm in Sweden. Updated to use latest API (mandatory from April 2024)! |
-|[MMM-SNCF](https://github.com/jvanoost/MMM-SNCF) |jvanoost |Display upcoming trains between 2 SNCF stations (France). |
+|[MMM-SNCF](https://github.com/tsoonav/MMM-SNCF) |tsoonav |Display upcoming trains between 2 SNCF stations (France). |
 |[MMM-socialbicycles](https://github.com/0lek/MMM-socialbicycles) |0lek |Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland. |
 |[MMM-Star-Metro](https://github.com/alexandreLavenant/MMM-Star-Metro) |alexandreLavenant |Display upcoming metros in Rennes (France). |
 |[MMM-stib2](https://github.com/bendardenne/MMM-stib2) |bendardenne |STIB waiting times. Re-write of danito's MMM-stib, using the official STIB API and no XML parsing. |
@@ -346,7 +346,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TomTomTrafficIncidents](https://github.com/Travelbacon/MMM-TomTomTrafficIncidents) |[travelbacon](https://github.com/Travelbacon) |Shows on a TomTom map of your location the current traffic and actual traffic incidents like crashes and road construction. You can choose if you want traffic delay/jam or traffic speed/flow to be displayed. |
 |[MMM-Toulouse-Transports](https://github.com/LoneWanderer-GH/MMM-Toulouse-Transports) |[LoneWanderer-GH](https://github.com/LoneWanderer-GH) |time to the next buses lines for Toulouse (Tisseo). |
 |[MMM-TracCar](https://github.com/asimhsidd/MMM-TracCar) |[asimhsidd](https://github.com/asimhsidd) |Track moving objects through Traccar.org APIs on google maps. This is based on a websocket connection to the Traccar.org server over which the locations of all the registered users are received upon any update. Not only the markers are updated but also the map's center & zoom level. All online users have a green icon, rest are red. Error handling is built in too. |
-|[MMM-Traffic](https://github.com/SamLewis0602/MMM-Traffic) |[SamLewis0602](https://github.com/samlewis0602) |Display commute travel time with current traffic conditions factored in. Can be used for driving, biking, walking, and public transit. |
+|[MMM-Traffic](https://github.com/saml-dev/MMM-Traffic) |saml-dev |Display commute travel time with current traffic conditions factored in. Can be used for driving, biking, walking, and public transit. |
 |[MMM-TrainConnections](https://github.com/Bangee44/MMM-TrainConnections) |Bangee44 |Display trains from your favorite departure station to any destination in Europe. |
 |[MMM-Trains-Trafikverket](https://github.com/per-garden/MMM-Trains-Trafikverket) |per-garden |Display train departure times for railway stations within Sweden, as supplied by the Swedish Transport Administration (Trafikverket). |
 |[MMM-transitfeed](https://github.com/bnitkin/MMM-transitfeed) |[bnitkin](https://github.com/bnitkin) |Upcoming departures for any transit agencies that publishes GTFS. |
@@ -355,7 +355,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TransLoc](https://github.com/OrangeHoopla/MMM-TransLoc) |OrangleHoopla |Display TransLoc locations for a bus stop, used by the Rider App. |
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) |robotfishe |Pull charging and range data from your EV via Tronity Platform. |
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status) |nigel-daniels |Simple at-a-glance display of the London Underground system status. See [MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) for more modes (e.g., Elizabeth line, DLR, Buses, Tram, etc.). |
-|[MMM-TUZSAZaragoza](https://github.com/rafagale/MMM-TUZSAZaragoza) |rafagale |Get estimations for bus stops in the city of Zaragoza (Spain). |
+|[MMM-TUZSAZaragoza](https://github.com/hxreborn/MMM-TUZSAZaragoza) |hxreborn |Get estimations for bus stops in the city of Zaragoza (Spain). |
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) |kyle-kelly |Estimated arrival times for UBER. |
 |[MMM-UKLiveBusStopInfo](https://github.com/AndyHazz/MMM-UKLiveBusStopInfo) |AndyHazz |Displays LIVE UK information about a specific bus stop and the routes that serve it. |
 |[MMM-UKLiveTrainDepartures](https://github.com/XBCreepinJesus/MMM-UKLiveTrainDepartures) |XBCreepinJesus |Show live train departure/arrival times for the UK's National Rail network. |
@@ -384,7 +384,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Hotword2](https://github.com/MMRIZE/MMM-Hotword2) |MMRIZE |Hotword detector / Voice Commander / Utterance recorder with Picovoice. |
 |[MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope) |sispheor |Control MM from Kalliope assistant. |
 |[MMM-MirrorMirrorOnTheWall](https://github.com/joanaz/MMM-MirrorMirrorOnTheWall) |joanaz |Alexa voice control to show/hide modules, search for images or Youtube video, and display them with the search term on the mirror. |
-|[MMM-OTIS](https://github.com/Gomez0015/MMM-OTIS) |Gomez0015 |Machine learning AI to take input and pass it through the AI to get an answer, best use is when combined with other modules to have full control over MagicMirror² with voice. |
+|[MMM-OTIS](https://github.com/RaxoCoding/MMM-OTIS) |RaxoCoding |Machine learning AI to take input and pass it through the AI to get an answer, best use is when combined with other modules to have full control over MagicMirror² with voice. |
 |[MMM-Polly](https://github.com/dgburr/MMM-Polly) |dgburr |Text-to-Speech using Amazon Polly. |
 |[MMM-TTS](https://github.com/fewieden/MMM-TTS) |fewieden |Offline Text-To-Speech based on festival. |
 |[MMM-voice](https://github.com/fewieden/MMM-voice) |fewieden |Offline Voice Recognition Module, with ability to control other modules, based on pocketsphinx. |
@@ -682,7 +682,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleSheets](https://github.com/ryan-d-williams/MMM-GoogleSheets) |ryan-d-williams |Display Google Sheets data. Highly customizable. |
 |[MMM-gpsd](https://github.com/brentpabst/MMM-gpsd) |[brentpabst](https://github.com/brentpabst) |Display real-time GPS data from GPSD. |
 |[MMM-GPIO-Notifications](https://github.com/Tom-Hirschberger/MMM-GPIO-Notifications) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Send notifications based on GPIO events. Can be used as PIR module and with rotary encoders. |
-|[MMM-GrafanaChart](https://github.com/SvenSommer/MMM-GrafanaChart) |SvenSommer |Display a diagram generated by Grafana. |
+|[MMM-GrafanaChart](https://github.com/MagicMirrorModules/MMM-GrafanaChart) |SvenSommer |Display a diagram generated by Grafana. |
 |[MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt) |[mumblebaj](https://github.com/mumblebaj) |Display data from Growatt Inveter. Support multiple Growatt Inverter types. |
 |[MMM-Growatt](https://github.com/dekinet/MMM-Growatt) |dekinet |Simple display for data from a Growatt solar panel inverter. |
 |[MMM-Growatt-Stats](https://github.com/mumblebaj/MMM-Growatt-Stats) |[mumblebaj](https://github.com/mumblebaj) |Display status data from Growatt Inveter. Support multiple Growatt Inverter types. Made to work in conjunction with [MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt) or independently. |
@@ -827,7 +827,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify) |[Fabrizz](https://github.com/Fabrizz) |Highly customizable module that displays what you are listening to in Spotify. Works with [MMM-LiveLyrics](https://github.com/Fabrizz/MMM-LiveLyrics) and allows theming other modules! |
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server. |
 |[MMM-OpenHAB-Items](https://github.com/hggh/MMM-OpenHAB-Items) |hggh |Show OpenHAB Items (label, values) in a list. Also supports touchscreen to toggle Switches or use RollerShutter items. |
-|[MMM-openhabQuickWatch](https://github.com/steve415/MMM-openhabQuickWatch) |steve415 |Display item states from openhab. |
+|[MMM-openhabQuickWatch](https://github.com/codingis-life/MMM-openhabQuickWatch) |codingis-life |Display item states from openhab. |
 |[MMM-OpenSprinkler](https://github.com/johnny-co/MMM-OpenSprinkler) |[johnny-co](https://github.com/johnny-co) |Display OpenSprinkler lawn care station and programs. |
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway. |
 |[MMM-ovos-wakeword](https://github.com/smartgic/MMM-ovos-wakeword) |[Smart'Gic](https://github.com/smartgic) |When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears. |
@@ -844,7 +844,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-pihole-stats](https://github.com/sheyabernstein/MMM-pihole-stats) |SheyaBernstein |Display stats from Pi-Hole DNS ad blocking. |
 |[MMM-PimaticFloorplan](https://github.com/marcelwinh/MMM-PimaticFloorplan) |marcelwinh |Show lights and window states on a floorplan given from a pimatic server. |
 |[MMM-Pinfo](https://github.com/SalekurPolas/MMM-Pinfo) |[Salekur Rahaman](https://github.com/SalekurPolas) |Informational module to display mirror information like Raspberry Pi model, unique serial number, network information, IPv4, IPv6, MAC address, OS information, CPU information, and more. |
-|[MagicMirror-Ping-Module](https://github.com/CFenner/MagicMirror-Ping-Module) |CFenner |Display the mirrors connection status. |
+|[MMM-Ping](https://github.com/CFenner/MMM-Ping) |CFenner |Display the mirrors connection status. |
 |[MMM-ping](https://github.com/fewieden/MMM-ping) |fewieden |Display status from website/ip's. |
 |[MMM-PingTime](https://github.com/Protonosgit/MMM-PingTime) |Protonos |Show the ping time based on a websocket connection. |
 |[MMM-Pir](https://github.com/Coernel82/MMM-Pir) |Coernel82 |The rescued Pir module of Bugsounet. Coernel82 cannot give support! Try [MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) if you have any issues. |
@@ -866,7 +866,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RadarPresence](https://github.com/Harishcchadichal/MMM-RadarPresence) |[Harish](https://github.com/Harishcchadichal) & Nikhil |Uses a radar sensor to detect presence and control your MagicMirror's display accordingly. |
 |[MMM-RouterClients](https://github.com/buxxi/MMM-RouterClients) |buxxi |Displays a list of clients connected to your router. |
 |[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) |idoodler |Control the built in LEDs of your Raspberry Pi. |
-|[MMM-RSS-FEED](https://github.com/Taolanoz/MMM-RSS-FEED) |taolanoz |Display any RSS feed. |
+|[MMM-RSS-FEED](https://github.com/maxenxe/MMM-RSS-FEED) |maxenxe |Display any RSS feed. |
 |[MMM-RTSPStream](https://github.com/shbatm/MMM-RTSPStream) |shbatm |Show RTSP video stream(s) from one or more security cameras. |
 |[MMM-RTSPtoWeb](https://github.com/shbatm/MMM-RTSPtoWeb) |shbatm |Viewing IP cameras RTSP stream in real time using WebRTC technology. |
 |[MMM-RemoteCompliments](https://github.com/mitchelltmarino/MMM-RemoteCompliments) |mitchelltmarino |Provides seamless integration with Google Drive™ to display compliments and images from Drive. |
@@ -876,7 +876,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RescueTime](https://github.com/Duske/MMM-RescueTime) |Duske |Show your daily time spent using your digital devices with [RescueTime](https://www.rescuetime.com). |
 |[MMM-Rest](https://github.com/Tuxdiver/MMM-Rest) |Tuxdiver |Fetching REST data and display them on the mirror. |
 |[MMM-RingAlarm](https://github.com/parnic/MMM-RingAlarm) |Parnic |Display status and allow arming/disarming of a Ring alarm system. |
-|[MMM-Roomba980](https://github.com/relm923/MMM-Roomba980) |relm923 |Display status of local Roomba. |
+|[MMM-Roomba](https://github.com/relm923/MMM-Roomba) |relm923 |Display status of local Roomba. |
 |[MMM-ROVA-trashcalendar](https://github.com/jeroenpeters1986/MMM-ROVA-trashcalendar) |[jeroenpeters1986](https://github.com/jeroenpeters1986) |Display when and which type of trash will be collected by Dutch garbage service ROVA. |
 |[MMM-RubbishCollection](https://github.com/nikobix/MMM-RubbishCollection) |[nikobix](https://github.com/nikobix) |Skim council website and extract rubish collection times. |
 |[MMM-Scrapey](https://github.com/AndyHazz/MMM-Scrapey) |AndyHazz |Scrape a table from any webpage, choose which columns and rows you want and how often to refresh. |
@@ -1104,7 +1104,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Lastfm](https://github.com/RineshRamadhin/MMM-Lastfm) |RineshRamadhin |Displays the Last.fm scrobble currently playing. Supports Spotify, YouTube, Tidal, SoundCloud, MixCloud and [many others](https://www.last.fm/about/trackmymusic). |
 |[MMM-learnlanguage](https://github.com/thekampany/MMM-learnlanguage) |theKampany |Learn a (new foreign language) word every time you look in the mirror. |
 |[MMM-Letterboxd](https://github.com/tristanburke/MMM-Letterboxd) |tristanburke |Display recent Letterbox reviews from a list of users. |
-|[MMM-lichess-daily](https://github.com/tonymorris/MMM-lichess-daily) |tonymorris |The lichess.org daily puzzle. |
+|[MMM-lichess-daily](https://github.com/tonymorris-MM/MMM-lichess-daily) |tonymorris-MM |The lichess.org daily puzzle. |
 |[MMM-LiveLyrics](https://github.com/Fabrizz/MMM-LiveLyrics) |[Fabrizz](https://github.com/Fabrizz) |Show the lyrics of your current Spotify track. Connects to [MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify), customizable everything! |
 |[MMM-LocalEvents](https://github.com/dwoolridge/MMM-LocalEvents) |dwoolridge |Upcoming events in your city from G**gle. Could be an update to the "Eventful API". Modular so additional event providers can be added. |
 |[MMM-LOTR-Quotes](https://github.com/jaylingelbach/MMM-LOTR-Quotes) |[Jay Lingelbach](https://github.com/jaylingelbach) |Displays random Lord of the rings quotes. |
@@ -1131,7 +1131,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft) |[framboise-pi](https://github.com/framboise-pi) |Displays Minecraft server(s) informations. |
 |[MMM-MyTraktSeries](https://github.com/TheVieiraAkA/MMM-MyTraktSeries) |TheVieiraAkA |Display your show's watch progress in a private list in your [trakt.tv](https://trakt.tv) account. |
 |[MMM-MyVideoPlayer](https://github.com/justjim1220/MMM-MyVideoPlayer) |justjim1220|A video player with buttons to select a video to play. |
-|[MMM-NameDay](https://github.com/RichieCZ/MMM-NameDay) |RichieCZ |Nameday module (multiple countries). |
+|[MMM-NameDay](https://github.com/richardfous/MMM-NameDay) |richardfous |Nameday module (multiple countries). |
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag) |[Menturan](https://github.com/Menturan) |Displays Swedish name of the day. |
 |[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar) |Mykle1|Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages. |
 |[MMM-Nextcloud](https://github.com/schlomm/MMM-Nextcloud) |schlomm |Displayg random photos from your Nextcloud instance. |
