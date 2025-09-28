@@ -552,6 +552,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Liquipedia-Matches](https://github.com/buxxi/MMM-Liquipedia-Matches) |buxxi |Displays current and upcoming pro matches in different e-sport games from Liquipedia (dota2, cs, lol etc). |
 |[MMM-LOLESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-LOLESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league schedules. |
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings. |
+|[MMM-MyTeams-LeagueTable](https://github.com/gitgitaway/MMM-MyTeams-LeagueTable) |[gitgitaway](https://github.com/gitgitaway) |Displays League Tables for most Major Soccer Leagues and allows you to have an automated cycling display of te leauges you wish to follow. |
+|[MMM-MyTeams-Fixtures](https://github.com/gitgitaway/MMM-MyTeams-Fixtures) |[gitgitaway](https://github.com/gitgitaway) |Displays upcoming fixtures for all leagues that your team is participating in and allows you to have an automated cycling display of 2All" or "Home" or "Away" fixtures. |
+|[MMM-MyTeams-Clock](https://github.com/gitgitaway/MMM-MyTeams-Clock) |[gitgitaway](https://github.com/gitgitaway) |Displays an analogue clock superimposed upon your teams club crest.|
+|[MMM-MyTeams-Honours](https://github.com/gitgitaway/MMM-MyTeams-Honours) |[gitgitaway](https://github.com/gitgitaway) |Displays a graphical depction of all the major trophys your team has won.|
+|[MMM-Celtic-OnThisDay](https://github.com/gitgitaway/MMM-Celtic-OnThisDay) |[gitgitaway](https://github.com/gitgitaway) |Shows a tiker tape banner at the bottom of the mirror detailing historical events in Celtic Fc`s history which occured on this day.|
 |[MMM-MLB-Scoreboard](https://github.com/jclarke54/MMM-MLB-Scoreboard) |[jclarke54](https://github.com/jclarke54) |Display the days Major League Baseball games. |
 |[MMM-MyScoreboard](https://github.com/dathbe/MMM-MyScoreboard) |dathbe |Display scores for your favorite teams from many major sports. |
 |[MMM-MyStandings](https://github.com/dathbe/MMM-MyStandings) |dathbe |Display standings and rankings for your favorite leagues and divisions from many major sports, including Olympics. |
