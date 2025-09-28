@@ -628,7 +628,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Cursor](https://github.com/uxigene/MMM-Cursor) |uxigene |Display cursor when user moves mouse and hide after delay. |
 |[MMM-CustomMessage](https://github.com/jpcaldwell30/MMM-CustomMessage) |jpcaldwell30 |Post a message to your mirror either by MagicMirror API post or manual update (entering text onscreen). |
 |[MMM-CustomText](https://github.com/dathbe/MMM-CustomText) |dathbe |Display a custom message on your mirror, updatable via notification.  Similar to MMM-CustomMessage, but allows multiple instances. |
-|[MMM-CzechPost](https://github.com/richardfous/MMM-CzechPost |richardfous |Display tracking information for parcels handled by Czech Post. |
+|[MMM-CzechPost](https://github.com/richardfous/MMM-CzechPost) |richardfous |Display tracking information for parcels handled by Czech Post. |
 |[MMM-D2L](https://github.com/berryerlouis/MMM-D2L) |lberryer |Displays information retreived from a D2L module for Linky. |
 |[MMM-Daikin](https://github.com/kymeyer/MMM-daikin) |KyMeyer |Displays information retreived from a Daikin Air Conditioner Unit. |
 |[MMM-DaikinAirbase](https://github.com/matt-thurling/MMM-DaikinAirbase) |matt-thurling |Forked from MMM-Daikin to work with Daikin Airbase controllers (wifi air conditioner controllers used in Australia/New Zealand regions). |
