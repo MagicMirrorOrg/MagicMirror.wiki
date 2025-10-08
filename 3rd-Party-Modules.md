@@ -389,7 +389,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Voice-Commands](https://github.com/Veldrovive/MMM-Voice-Commands) |Veldrovive |Highly configurable voice control based on annyang. |
 |[MMM-Voice-Control](https://github.com/dr4ke616/MMM-Voice-Control) |dr4ke616 |Voice control based on annyang. |
 |[MMM-WhisperGPT](https://github.com/Nikro/MMM-WhisperGPT) |Nikro |Adds a personal ChatGPT (3.5) voice-controlled (through PicoVoice, Whisper, Mimic3) assistant. |
-|[MMM-WebSpeechTTS](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS) |KristjanESPERANTO |A Text-To-Speech module which uses the Web Speech API of the browser. It is in an early stage of development. So far only German is supported. |
+|[MMM-WebSpeechTTS](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS) |KristjanESPERANTO |A text-to-speech module that uses the browser's Web Speech API.<br><br>Let a voice greet you when your MagicMirror starts up — have the time read aloud at the touch of a button — etc.<br>Other modules can send notifications to this module so that they will be read aloud. |
 
 ### Weather
 
