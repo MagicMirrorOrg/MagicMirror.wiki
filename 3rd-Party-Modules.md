@@ -182,7 +182,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version). |
 |[MMM-LeagueOfLegends](https://github.com/JulianEgbert/MMM-LeagueOfLegends) |Julian |Displays your rank in League Of Legends, as well as a match history of your recent games. |
 |[MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) |[Qunu](https://github.com/qunu) |Display the expected power cut periods throughout the day. |
-|[MMM-Mastodon](https://github.com/KristjanESPERANTO/MMM-Mastodon) |KristjanESPERANTO |Display timelines from Mastodon. |
+|[MMM-Mastodon](https://github.com/KristjanESPERANTO/MMM-Mastodon) |KristjanESPERANTO |Bring the thrill of [Mastodon](https://mastodon.social) – a decentralized social network where you can toot, connect, and build vibrant communities across the open fediverse – to your mirror: Display timelines, hashtags, and profiles with media thumbnails, QR codes, and rotating posts. |
 |[MMM-NewsAPI](https://github.com/mumblebaj/MMM-NewsAPI) |[mumblebaj](https://github.com/mumblebaj) |Get news from [newsapi.org](https://newsapi.org). |
 |[MMM-NewsAPI](https://github.com/totoluto/MMM-NewsAPI) |[totoluto](https://github.com/totoluto) |Get top headlines from [newsapi.org](https://newsapi.org). |
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module). |
