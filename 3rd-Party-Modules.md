@@ -173,7 +173,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne |Displays the tree counter from [Ecosia](https://ecosia.org). |
 |[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual informations from [Ecowatt](https://www.monecowatt.fr). |
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com). |
-|[MMM-Fediverse](https://github.com/KristjanESPERANTO/MMM-Fediverse) |KristjanESPERANTO |Display timelines from Fediverse services (initially Mastodon). |
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27 |Displays information from the [flatastic](https://www.flatastic-app.com) commune management app. |
 |[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror². Currently only in French. |
 |[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar. |
@@ -183,6 +182,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version). |
 |[MMM-LeagueOfLegends](https://github.com/JulianEgbert/MMM-LeagueOfLegends) |Julian |Displays your rank in League Of Legends, as well as a match history of your recent games. |
 |[MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) |[Qunu](https://github.com/qunu) |Display the expected power cut periods throughout the day. |
+|[MMM-Mastodon](https://github.com/KristjanESPERANTO/MMM-Mastodon) |KristjanESPERANTO |Display timelines from Mastodon. |
 |[MMM-NewsAPI](https://github.com/mumblebaj/MMM-NewsAPI) |[mumblebaj](https://github.com/mumblebaj) |Get news from [newsapi.org](https://newsapi.org). |
 |[MMM-NewsAPI](https://github.com/totoluto/MMM-NewsAPI) |[totoluto](https://github.com/totoluto) |Get top headlines from [newsapi.org](https://newsapi.org). |
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module). |
