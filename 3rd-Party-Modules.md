@@ -757,6 +757,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh) |Display HLS live feeds with Arduino powered channel changing. |
 |[MMM-LKY-TIC](https://github.com/djey47/MMM-LKY-TIC) |djey47 |Display info about home power supply - FRANCE TELEINFO ENEDIS. |
 |[MMM-Local-Starlink-Status-Graph](https://github.com/jboucly/MMM-Local-Starlink-Status-Graph) |jboucly |Displays your local connection of your starlink in a graph. |
+|[MMM-Husqvarna-status](https://github.com/jboucly/MMM-Husqvarna-status) |jboucly |Displays the status of your Husqvarna Automower with animations and information from your mower. |
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer) |RayTCosgrove |A lightweight local video player. |
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) |idoodler |MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
 |[MMM-Lyrion](https://github.com/barnosch/MMM-Lyrion) |barnosch |Shows the current song and player from your Lyrion Music / Logitech Media / LMS Server. |
