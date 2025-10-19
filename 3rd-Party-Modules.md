@@ -560,6 +560,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyTeams-Fixtures](https://github.com/gitgitaway/MMM-MyTeams-Fixtures) |gitgitaway |Displays upcoming fixtures for all leagues that your team is participating in and allows you to have an automated cycling display of "All" or "Home" or "Away" fixtures. |
 |[MMM-MyTeams-Honours](https://github.com/gitgitaway/MMM-MyTeams-Honours) |gitgitaway |Displays a graphical depction of all the major trophys your team has won.|
 |[MMM-MyTeams-LeagueTable](https://github.com/gitgitaway/MMM-MyTeams-LeagueTable) |gitgitaway |Displays League Tables for most Major Soccer Leagues and allows you to have an automated cycling display of te leauges you wish to follow. |
+|[MMM-MyTeams-DriveToMatch](https://github.com/gitgitaway/MMM-MyTeams-DriveToMatch) |gitgitaway |Displays your teams next fixture and a summary of the fastest/shrtest driving route from your Lat/Lon to the match venue. Uses the free Tom Tom API. Works for most Soccer teams. |
 |[MMM-NBA](https://github.com/jupadin/MMM-NBA) |[jupadin](https://github.com/jupadin) |Display scores of National Basketball Association. |
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control). |
 |[MMM-NHL](https://github.com/parnic/MMM-NHL) |parnic |Display scores of National Hockey League. |
