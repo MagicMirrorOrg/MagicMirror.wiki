@@ -234,6 +234,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DCMetroTimes](https://github.com/kyle-kelly/MMM-DCMetroTimes) |[Kyle Kelly](https://github.com/kyle-kelly) |A fork of [MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) (above) that also displays arrival times for buses. |
 |[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors. |
 |[MMM-DeLijn](https://github.com/wouter-heerwegh/MMM-DeLijn) |[wouter-heerwegh](https://github.com/wouter-heerwegh) |Retrieves live timings of busses for a specific bus stop. |
+|[MMM-PID](https://github.com/lucasbotka/MMM-PID) |[lucasbotka](https://github.com/lucasbotka) |Display real-time departures for public transport in Prague region - Czech Republic. Fetching data from [PID](https://pid.cz/). |
 |[MMM-DisneyWaitTimes](https://github.com/gberg927/MMM-DisneyWaitTimes) |[gberg927](https://github.com/gberg927) |Displays ride wait times at the Disney World Parks. |
 |[MMM-Dorba-Trails](https://github.com/drventure/MMM-Dorba-Trails) |[drventure](https://github.com/drventure) |Display status of mountain bike trails via the trailforks.com website. |
 |[MMM-DublinRTPI](https://github.com/galaktor/MMM-DublinRTPI) |[galaktor](https://github.com/galaktor) |Customisable real-time stop data for Dublin Bus, Luas and IrishRail stops. |
