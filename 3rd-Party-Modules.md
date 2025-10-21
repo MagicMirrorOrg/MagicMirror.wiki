@@ -234,7 +234,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DCMetroTimes](https://github.com/kyle-kelly/MMM-DCMetroTimes) |[Kyle Kelly](https://github.com/kyle-kelly) |A fork of [MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) (above) that also displays arrival times for buses. |
 |[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors. |
 |[MMM-DeLijn](https://github.com/wouter-heerwegh/MMM-DeLijn) |[wouter-heerwegh](https://github.com/wouter-heerwegh) |Retrieves live timings of busses for a specific bus stop. |
-|[MMM-PID](https://github.com/lucasbotka/MMM-PID) |[lucasbotka](https://github.com/lucasbotka) |Display real-time departures for public transport in Prague region - Czech Republic. Fetching data from [PID](https://pid.cz/). |
 |[MMM-DisneyWaitTimes](https://github.com/gberg927/MMM-DisneyWaitTimes) |[gberg927](https://github.com/gberg927) |Displays ride wait times at the Disney World Parks. |
 |[MMM-Dorba-Trails](https://github.com/drventure/MMM-Dorba-Trails) |[drventure](https://github.com/drventure) |Display status of mountain bike trails via the trailforks.com website. |
 |[MMM-DublinRTPI](https://github.com/galaktor/MMM-DublinRTPI) |[galaktor](https://github.com/galaktor) |Customisable real-time stop data for Dublin Bus, Luas and IrishRail stops. |
@@ -310,6 +309,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-pathtime](https://github.com/Comf0rTS1997/MMM-pathtime) |comf0rts |An unofficial module to show Port Autority Trans-Hudson(PATH) Train schedules. |
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań. |
 |[MMM-PGHBus](https://github.com/yuhanx0728/smart-mirror-bus-info) |yuhanx0728 |Real Time Pittsburgh bus information from Port Authority. |
+|[MMM-PID](https://github.com/lucasbotka/MMM-PID) |lucasbotka |Display real-time departures for public transport in Prague region - Czech Republic. Fetching data from [PID](https://pid.cz/). |
 |[MMM-Planefinder](https://github.com/kds54/MMM-Planefinder) |kds54 |Display of planes currently overhead. |
 |[MMM-PublicTransit](https://github.com/thariq-shanavas/MMM-PublicTransit) |thariq-shanavas |Public transit departure times from [Transit App](https://transitapp.com/), supporting 25 countries and 800+ cities. |
 |[MMM-PublicTransportBerlin](https://github.com/deg0nz/MMM-PublicTransportBerlin) |deg0nz |Display departures for public transport in Berlin and Brandenburg (Covers VBB Area). |
@@ -598,6 +598,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AquareaSmartCloud](https://github.com/martinburheimtingstad/MMM-AquareaSmartCloud) |[martinburheimtingstad](https://github.com/martinburheimtingstad) |This module integrates with Panasonic Aquarea Smart Cloud to display data from your heat pump. |
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) |Dentrax |This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module. |
 |[MMM-August-Lock](https://github.com/relm923/MMM-August-Lock) |relm923 |This module pulls data (lock and door status) from August Locks connected to the configured account using august-connect. |
+|[MMM-AuthenticatedUptimeKuma](https://github.com/totoluto/MMM-AuthenticatedUptimeKuma) |[totoluto](https://github.com/totoluto) |Display monitor data from selfhosted <https://github.com/louislam/uptime-kuma>. Uses token authentication and does not need a public status page like MMM-uptimekuma. There are also more styling options and different values can be displayed. |
 |[MMM-BambuLabNotify](https://github.com/LuckyDuckTx/MMM-BambuLabNotify) |[LuckyDuckTx](https://github.com/LuckyDuckTx) |Provides real-time notifications and status updates from your Bambu Lab printer. |
 |[MMM-birthdays](https://github.com/amitchone/MMM-birthdays) |[amitchone](https://github.com/amitchone) |A simple, lightweight birthday reminder - specified either via simple JSON file or in `config.js`. Supports multiple languages. |
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) |vincep5 |Display Ecobee runtime data from beestat.io API. |
@@ -640,6 +641,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-D2L](https://github.com/berryerlouis/MMM-D2L) |lberryer |Displays information retreived from a D2L module for Linky. |
 |[MMM-Daikin](https://github.com/kymeyer/MMM-daikin) |KyMeyer |Displays information retreived from a Daikin Air Conditioner Unit. |
 |[MMM-DaikinAirbase](https://github.com/matt-thurling/MMM-DaikinAirbase) |matt-thurling |Forked from MMM-Daikin to work with Daikin Airbase controllers (wifi air conditioner controllers used in Australia/New Zealand regions). |
+|[MMM-DailyMetArt](https://github.com/flightlesstux/MMM-DailyMetArt) |flightlesstux |Displays daily artwork from The Metropolitan Museum of Art's public collection. Transform your mirror into a digital art gallery that showcases masterpieces from one of the world's most prestigious museums. |
 |[MMM-DateCounter](https://github.com/alltopafi/MMM-DateCounter) |alltopafi |Shows either the time remaining to an event, or the time since an event. This module also supports having a supporting image. |
 |[MMM-DenHaag-TrashCalendar](https://github.com/cokceken/MMM-DenHaag-TrashCalendar) |cokceken |Display trash collection days in Den Haag / the Netherlands. |
 |[MMM-DiscordWatch](https://github.com/Smiche/MMM-DiscordWatch) |smiche |Display messages from discord channels. |
@@ -976,7 +978,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01). |
 |[MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) |mrVragec |Display monitor data (online/offline detection) from <https://uptimerobot.com/>. |
 |[MMM-uptimekuma](https://github.com/MikeBishop/MMM-uptimekuma) |MikeBishop |Display monitor data (online/offline detection) from selfhosted <https://github.com/louislam/uptime-kuma>. |
-|[MMM-AuthenticatedUptimeKuma](https://github.com/totoluto/MMM-AuthenticatedUptimeKuma) |[totoluto](https://github.com/totoluto) |Display monitor data from selfhosted <https://github.com/louislam/uptime-kuma>. Uses token authentication and does not need a public status page like MMM-uptimekuma. There are also more styling options and different values can be displayed. |
 |[MMM-UserPresenceToMQTT](https://github.com/olexs/MMM-UserPresenceToMQTT) |olexs |Publish USER_PRESENCE from PIR or motion detector modules to MQTT, allowing to use the mirror as a smart home presence sensor. |
 |[MMM-VartaESS](https://github.com/deg0nz/MMM-VartaESS) |deg0nz |Displays data from Varta Energy Storage Systems and can be used as data source for [MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor). |
 |[MMM-ValuesByNotification](https://github.com/Tom-Hirschberger/MMM-ValuesByNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display the values of messages of notifications. Titles, icons, reformatting and parsing are supported. |
@@ -1000,7 +1001,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information. |
 |[MMM-YouTubeWebView](https://gitlab.com/doctorfree/MMM-YouTubeWebView) |[doctorfree](https://github.com/doctorfree) |Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe. |
 |[mmm-zabbix-alerts](https://github.com/spectroman/mmm-zabbix-alerts) |Spectroman |Show the status of triggers from Zabbix via API calls. |
-|[MMM-DailyMetArt](https://github.com/flightlesstux/MMM-DailyMetArt) |flightlesstux |A beautiful MagicMirror² module that displays daily artwork from The Metropolitan Museum of Art's public collection. Transform your mirror into a digital art gallery that showcases masterpieces from one of the world's most prestigious museums. |
 
 ### Entertainment / Misc
 
