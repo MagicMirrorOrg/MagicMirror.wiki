@@ -944,6 +944,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SunnyPortal](https://github.com/linuxtuxie/MMM-SunnyPortal) |linuxtuxie |Display the current, monthly and yearly power output of your SunnyPortal Solar Panels.(<https://www.sunnyportal.com>). |
 |[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock) |[mumblebaj](https://github.com/mumblebaj) |Display a classic railway clock. |
 |[MMM-Swipe](https://github.com/Simon089/MMM-Swipe) |Simon089 |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press". |
+|[MMM-Synology-Download_Station](https://github.com/TAGinside/MMM-Synology-Download_Station) |TAGinside |Display Synology Download Station tasks. Auto-hide when no tasks |
 |[MMM-synology-ds](https://github.com/Thlb/MMM-synology-ds) |Thlb |Display Synology Download Station tasks. |
 |[MMM-SynologySurveillance](https://github.com/Tom-Hirschberger/MMM-SynologySurveillance) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display the video streams of cameras connected to your Synology Disc Stations and control their positions. |
 |[MMM-syslog](https://github.com/marcinomen/MMM-syslog) |marcinomen |API for sending notifications to your mirror. |
