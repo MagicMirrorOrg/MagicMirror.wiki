@@ -71,7 +71,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-HTMLSnippet](https://github.com/ulrichwisser/MMM-HTMLSnippet) |ulrichwisser |Include arbitrary HTML snippets in an iframe (script tags work). |
 |[MMM-JokeAPI](https://github.com/Kreshnik/MMM-JokeAPI) |Kreshnik |Show jokes from the JokeAPI. |
 |[MMM-LogExt](https://github.com/MMRIZE/MMM-LogExt) |MMRIZE |Deliver the logs from frontend to backend and more features. |
-|[MMM-LogfileViewer](https://github.com/schlomm/MMM-LogfileViewer) |schlomm |Monitor your system logs, application logs, or any text file with live updates and beautiful log-level color coding as a MagicMirror Module. |
+|[MMM-LogfileViewer](https://github.com/schlomm/MMM-LogfileViewer) |schlomm |Monitor your system logs, application logs, or any text file with live updates and beautiful log-level color coding. |
 |[MMM-Logging](https://github.com/shbatm/MMM-Logging) |shbatm |More details and customization for MM's Node.js console logs. |
 |[MMM-MagicMover](https://github.com/Lavve/MMM-MagicMover) |Lavve |Prevent screen burn-in on your display. |
 |[MMM-Markdown](https://github.com/wilfullyapt/MMM-Markdown) |wilfullyapt |Render markdown files on your mirror. |
@@ -160,7 +160,7 @@ The following modules are maintained by their respective authors. If you have a 
 |:-|:-:|:-|
 |[MMM-AddressBook](https://github.com/Unclearogre/MMM-AddressBook) |[Uncle Roger](https://github.com/Unclearogre) |Display an Address Book type listing. It can be used as a simple address book or for any sort of data that can be fit into such a layout. |
 |[MMM-affluences](https://github.com/kahllenny/MMM-affluences) |kahllenny |Shows the occupancy rate of a place using affluences. |
-|[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MMM-air-raid-monitor-ua) |PavlenkoM |Shows the current status of air raid sirens in Ukraine. |
+|[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MagicMirror-air-raid-monitor-ua) |PavlenkoM |Shows the current status of air raid sirens in Ukraine. |
 |[MMM-anotherNewsFeed](https://github.com/MMRIZE/MMM-anotherNewsFeed) |MMRIZE |Modified version of the default newsfeed module. |
 |[MMM-Blitzer](https://github.com/yourdawi/MMM-Blitzer) |[Dawi](https://github.com/yourdawi) |Show radar traps around based on blitzer.de. |
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |[Qunu](https://github.com/qunu) |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
@@ -222,7 +222,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes) |cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops. |
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel) |[JonasTriki](https://github.com/JonasTriki) |Display the availability of the city bikes around in Norway from A to B. |
 |[MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) |efritz09 |Caltrain (San Francisco Bay Area) status monitoring. |
-|[MMM-Caltrain](https://github.com/zzhenney/MMM-Caltrain) |[Zac Henney](https://github.com/zzhenney) |Display departure times or estimated time to departure for the selected Caltrain station. |
+|[MMM-Caltrain](https://github.com/zzflops/MMM-Caltrain) |zzflops |Display departure times or estimated time to departure for the selected Caltrain station. |
 |[MMM-ClosestFlight](https://github.com/rc7/MMM-ClosestFlight) |RC7 |Displays the closest aircraft's callsign and altitude using ADS-B data. |
 |[MMM-CoupEscooters](https://github.com/bogomips/MMM-CoupEscooters) |Bogomips |Display COUP e-scooters around you and sort them by distance. It works for Berlin and other cities. |
 |[MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) |wkra |Real time tram departure from selected stop in Cracow (Poland). |
@@ -270,7 +270,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) |[Adman](https://github.com/Adman) |Display real-time estimations for public transport stops in Bratislava, Slovakia. |
 |[MMM-JNV](https://github.com/michgue/MMM-JNV) |michgue |Station monitor for the Jena/Germany local transport (JNV) bus and tram. |
 |[MMM-KVV](https://github.com/yo-less/MMM-KVV) |yo-less |Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system. |
-|[MMM-KVV-Trias](https://github.com/ZeroTwoWeeb/MMM-KVV-Trias) |kob |Show Station Data for stations in the Karlsruhe Region pulled from the KVV Trias API. |
+|[MMM-KVV-Trias](https://github.com/jkobber/MMM-KVV-Trias) |jkobber |Show Station Data for stations in the Karlsruhe Region pulled from the KVV Trias API. |
 |[MMM-LAMetro](https://github.com/pbuabthong/MMM-LAMetro) |[pbuabthong](https://github.com/pbuabthong) |Shows real-time departures for LA Metro (Los Angeles, CA). |
 |[MMM-LocalTransport](https://github.com/CFenner/MMM-LocalTransport) |CFenner |Display the next public transport connections for a certain route. |
 |[MMM-LothianBuses](https://github.com/tbouron/MMM-LothianBuses) |[tbouron](https://github.com/tbouron) |Display live timetables for specific bus stops of Lothian buses network. |
@@ -435,7 +435,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-HDC1080](https://github.com/MichiMich/MMM-HDC1080) |MichiMich |Display the temperature and humidity of the I2C-based HDC1080-sensor. |
 |[MMM-IndoorTemp](https://github.com/sebastianhodapp/MMM-IndoorTemp) |sebastianhodapp |The module emits the notification "INDOOR_TEMPERATURE" to display the indoor temperature received via a subscribed MQTT topic in the default [Current Weather module](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/currentweather). |
 |[MMM-IndoorClimate-Endpoint](https://github.com/buxxi/MMM-IndoorClimate-Endpoint) |buxxi |This module exposes a HTTP-endpoint on the MagicMirror² that can receive the indoor temperature and/or humidity and then emits that value as notification "INDOOR_TEMPERATURE"/"INDOOR_HUMIDITY". |
-|[MMM-IQAir](https://github.com/PavlenkoM/MMM-IQAir) |[PavlenkoM](https://github.com/PavlenkoM) |Air quality widget based on [IQAir API](https://www.iqair.com). |
+|[MMM-IQAir](https://github.com/PavlenkoM/MagicMirror-IQAir) |[PavlenkoM](https://github.com/PavlenkoM) |Air quality widget based on [IQAir API](https://www.iqair.com). |
 |[MMM-LocalTemperature](https://github.com/glitch452/MMM-LocalTemperature) |glitch452 |Show the temperature and/or humidity from a DHT11, DHT22, or AM2302 sensor. |
 |[MMM-loldht22](https://github.com/cslev/MMM-loldht22) |cslev |Show the temperature and humidity from a DHT22 sensor. This module uses the loldht_22 library and can work inside a docker container, i.e., when your Magicmirror² is inside a docker. Lot of settings can be made for how the temperature/humidity data are shown. Change colors, icons, layout, as well as, define threshold values when icons/colors should change according to the temperature. |
 |[MMM-Looko2-aq](https://github.com/marska/MMM-Looko2-aq) |marska |Display the air quality index from [looko2](https://looko2.pl) sensor. |
@@ -944,7 +944,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SunnyPortal](https://github.com/linuxtuxie/MMM-SunnyPortal) |linuxtuxie |Display the current, monthly and yearly power output of your SunnyPortal Solar Panels.(<https://www.sunnyportal.com>). |
 |[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock) |[mumblebaj](https://github.com/mumblebaj) |Display a classic railway clock. |
 |[MMM-Swipe](https://github.com/Simon089/MMM-Swipe) |Simon089 |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press". |
-|[MMM-Synology-Download_Station](https://github.com/TAGinside/MMM-Synology-Download_Station) |TAGinside |Display Synology Download Station tasks. Auto-hide when no tasks |
+|[MMM-Synology-Download_Station](https://github.com/TAGinside/MMM-Synology-Download_Station) |TAGinside |Display Synology Download Station tasks. Auto-hide when no tasks. |
 |[MMM-synology-ds](https://github.com/Thlb/MMM-synology-ds) |Thlb |Display Synology Download Station tasks. |
 |[MMM-SynologySurveillance](https://github.com/Tom-Hirschberger/MMM-SynologySurveillance) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display the video streams of cameras connected to your Synology Disc Stations and control their positions. |
 |[MMM-syslog](https://github.com/marcinomen/MMM-syslog) |marcinomen |API for sending notifications to your mirror. |
@@ -1423,4 +1423,3 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-WunderGround](https://github.com/RedNax67/MMM-WunderGround) |RedNax67 |Display weather based on wunderground API. |Deprecated. Wunderground API isn't working anymore. Check out MMM-MyWeather which is a fork with another API. |
 |[MMM-wundergroundBar](https://github.com/Fifteen15Studios/MMM-wundergroundBar) |Fifteen15Studios |Minimalist Weather for the bottom_bar or thirds position of your mirror. |Deprecated. Wunderground API isn't working anymore. |
 |[MMM-WWI](https://github.com/mykle1/MMM-WWI) |Mykle1 |Nope! Not World War I. It's **Weather Without Icons**. Up to the minute weather. Full weather information, yet a small footprint. |Deprecated. DarkSky API no longer works since 2023-03-31. |
-
