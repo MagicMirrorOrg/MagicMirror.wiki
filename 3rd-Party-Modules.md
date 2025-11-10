@@ -1019,6 +1019,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Astrology](https://github.com/cowboysdude/MMM-Astrology) |Cowboysdude |Displays daily, weekly or monthly horoscopes for MM2. |
 |[MMM-AvfallshentingOslo](https://github.com/blixhavn/MMM-AvfallshentingOslo) |Blixhavn |Show the next waste pickup dates for any address in Oslo, Norway. |
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
+|[MMM-SynPhotoSlideshow](https://github.com/spydersoft-consulting/MMM-SynPhotoSlideshow) | [Spydersoft Consulting](https://github.com/spydersoft-consulting) | Show full screen slideshow in background using images from Synology Photos. |
 |[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
 |[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. |
