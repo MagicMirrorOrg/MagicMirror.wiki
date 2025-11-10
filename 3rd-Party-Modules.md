@@ -664,7 +664,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-fitbit](https://github.com/SVendittelli/MMM-fitbit) |SVendittelli |Display your Fitbit statistics. |
 |[MMM-flicio](https://github.com/nomis6432/MMM-flicio) |[nomis6432](https://github.com/nomis6432) |Send notifications to other modules with flic.io buttons. |
 |[MMM-FortniteStats](https://github.com/yourdawi/MMM-FortniteStats) |[Dawi](https://github.com/yourdawi) |Display Fortnite Stats. |
-|[MMM-Fortune](https://github.com/jasonmce/MMM-Fortune) |JasonMcE |A fortune cookie for your MagicMirror². |
+|[MMM-Fortune](https://github.com/jasonmce/MMM-Fortune) |[JasonMcE](https://github.com/jasonmce) |A fortune cookie for your MagicMirror². |
 |[MMM-FrameLight](https://github.com/RaspiManu/MMM-FrameLight) |RaspiManu |Controlling an RGB-LED strip around a smart mirror with or without touch input. It provides features for static background lighting, highly customizable effects on notifications and party lighting. |
 |[MMM-FreeBox-Monitor](https://github.com/tataille/MMM-FreeBox-Monitor) |tataille |Display data from your FreeBox v6 server (Revolution) from the french ISP free. |
 |[MMM-FRITZ-Box-Callmonitor-py3](https://github.com/drtorchwood/MMM-FRITZ-Box-Callmonitor-py3) |drtorchwood |FRITZ!Box Callmonitor. Display an alert when someone is calling and offers a call history. |
