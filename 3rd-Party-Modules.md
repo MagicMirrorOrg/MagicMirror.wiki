@@ -598,6 +598,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AOE2-STATS](https://github.com/FabianNiehaus89/MMM-AOE2-STATS) |Fabian Niehaus |Display Age of Empire stats by player ID. |
 |[MMM-ApexCharts](https://github.com/sharmstr/MMM-ApexCharts) |sharmstr |Chart data. Data can be supplied in config or pulled from JSON API. |
 |[MMM-API](https://github.com/juzim/MMM-Api) |JuZim |A somewhat RESTful(ish) API. |
+|[MMM-AptUpdateNotifier](https://github.com/ctd-mh3/MMM-AptUpdateNotifier) | ctd-mh3 |Provides notification if any apt package updates are available. |
 |[MMM-AquareaSmartCloud](https://github.com/martinburheimtingstad/MMM-AquareaSmartCloud) |[martinburheimtingstad](https://github.com/martinburheimtingstad) |This module integrates with Panasonic Aquarea Smart Cloud to display data from your heat pump. |
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) |Dentrax |This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module. |
 |[MMM-August-Lock](https://github.com/relm923/MMM-August-Lock) |relm923 |This module pulls data (lock and door status) from August Locks connected to the configured account using august-connect. |
