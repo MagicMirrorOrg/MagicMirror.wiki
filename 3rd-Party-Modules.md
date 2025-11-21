@@ -789,6 +789,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar) |[Snille](https://github.com/Snille) |Add touch buttons for showing/hiding other modules. |
 |[MMM-ModuleHandler](https://github.com/ahmedwab/MMM-ModuleHandler) |[ahmedwab](https://github.com/ahmedwab) |An application that adds and removes any desired modules found on this website. |
 |[MMM-ModulesGroupsRotation](https://github.com/mezderman/MMM-ModulesGroupsRotation)|[mezderman](https://github.com/mezderman) |Group modules and toggle their visibility over time. |
+|[MMM-ModuleUpdateNotifier](https://github.com/ctd-mh3/MMM-ModuleUpdateNotifier) | ctd-mh3 |Provides notification if any module updates are available. |
 |[MMM-MonthlyCalendar](https://github.com/kolbyjack/MMM-MonthlyCalendar) |kolbyjack |Display your calendar events in a monthly calendar view. |
 |[MMM-moonraker](https://github.com/btastic/MMM-moonraker) |btastic |Moonraker API integration for Klipper powered 3D printers. |
 |[MMM-MortgageCountdown](https://github.com/TouaregWarrior/MMM-MortgageCountdown) |[TouaregWarrior](https://github.com/TouaregWarrior) |Tracks the number of mortgage payments left. |
