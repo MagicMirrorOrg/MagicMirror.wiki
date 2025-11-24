@@ -431,7 +431,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FHEM](https://github.com/BenRoe/MMM-FHEM) |BenRoe |Display Readings/Values from your FHEM device like temperature or humidity. |
 |[MMM-FloGraph](https://github.com/kagjerde/MMM-FloGraph) |KAG |Displays tide graph for Norway. |
 |[MMM-Flo](https://github.com/kagjerde/MMM-Flo) |KAG |Displays tide table for Norway. |
-|[MMM-FOSHKplugin-PWS-Observations](https://github.com/git-olicat/MMM-FOSHKplugin-PWS-Observations) |[olicat](https://github.com/git-olicat/MMM-FOSHKplugin-PWS-Observations)|display local current weather data from your PWS via [FOSHKplugin](https://foshkplugin.phantasoft.de/generic)
+|[MMM-FOSHKplugin-PWS-Observations](https://github.com/git-olicat/MMM-FOSHKplugin-PWS-Observations) |[olicat](https://github.com/git-olicat/MMM-FOSHKplugin-PWS-Observations)|Display local current weather data from your PWS via [FOSHKplugin](https://foshkplugin.phantasoft.de/generic) |
 |[MMM-GameOfLife](https://github.com/raywo/MMM-GameOfLife) |raywo |Displays a grid simulating the [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). |
 |[MMM-GPollen](https://github.com/martijndoes/MMM-GPollen) |[martijndoes](https://github.com/martijndoes)|Displays the pollen information (in table or map form) for your location based on the Google API. |
 |[MMM-HDC1080](https://github.com/MichiMich/MMM-HDC1080) |MichiMich |Display the temperature and humidity of the I2C-based HDC1080-sensor. |
@@ -599,7 +599,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AOE2-STATS](https://github.com/FabianNiehaus89/MMM-AOE2-STATS) |Fabian Niehaus |Display Age of Empire stats by player ID. |
 |[MMM-ApexCharts](https://github.com/sharmstr/MMM-ApexCharts) |sharmstr |Chart data. Data can be supplied in config or pulled from JSON API. |
 |[MMM-API](https://github.com/juzim/MMM-Api) |JuZim |A somewhat RESTful(ish) API. |
-|[MMM-AptUpdateNotifier](https://github.com/ctd-mh3/MMM-AptUpdateNotifier) | ctd-mh3 |Provides notification if any apt package updates are available. |
+|[MMM-AptUpdateNotifier](https://github.com/ctd-mh3/MMM-AptUpdateNotifier) |ctd-mh3 |Provides notification if any apt package updates are available. |
 |[MMM-AquareaSmartCloud](https://github.com/martinburheimtingstad/MMM-AquareaSmartCloud) |[martinburheimtingstad](https://github.com/martinburheimtingstad) |This module integrates with Panasonic Aquarea Smart Cloud to display data from your heat pump. |
 |[MMM-ArduPort](https://github.com/Dentrax/MMM-ArduPort) |Dentrax |This module provides Arduino serial communication support with Raspberry PI. Arduino sends the sensor's data value to the module using Python. Your next favorite Plug&Play utility module. |
 |[MMM-August-Lock](https://github.com/relm923/MMM-August-Lock) |relm923 |This module pulls data (lock and door status) from August Locks connected to the configured account using august-connect. |
@@ -790,7 +790,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar) |[Snille](https://github.com/Snille) |Add touch buttons for showing/hiding other modules. |
 |[MMM-ModuleHandler](https://github.com/ahmedwab/MMM-ModuleHandler) |[ahmedwab](https://github.com/ahmedwab) |An application that adds and removes any desired modules found on this website. |
 |[MMM-ModulesGroupsRotation](https://github.com/mezderman/MMM-ModulesGroupsRotation)|[mezderman](https://github.com/mezderman) |Group modules and toggle their visibility over time. |
-|[MMM-ModuleUpdateNotifier](https://github.com/ctd-mh3/MMM-ModuleUpdateNotifier) | ctd-mh3 |Provides notification if any module updates are available. |
+|[MMM-ModuleUpdateNotifier](https://github.com/ctd-mh3/MMM-ModuleUpdateNotifier) |ctd-mh3 |Provides notification if any module updates are available. Note: There is already a module (https://docs.magicmirror.builders/modules/updatenotification.html) for this functionality, which is included in the MagicMirror core. |
 |[MMM-MonthlyCalendar](https://github.com/kolbyjack/MMM-MonthlyCalendar) |kolbyjack |Display your calendar events in a monthly calendar view. |
 |[MMM-moonraker](https://github.com/btastic/MMM-moonraker) |btastic |Moonraker API integration for Klipper powered 3D printers. |
 |[MMM-MortgageCountdown](https://github.com/TouaregWarrior/MMM-MortgageCountdown) |[TouaregWarrior](https://github.com/TouaregWarrior) |Tracks the number of mortgage payments left. |
@@ -1171,7 +1171,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PenPlotter](https://github.com/jbamford/MMM-PenPlotter) |[jbamford](https://github.com/jbamford) |Render mesmerizing line animations on your mirror. |
 |[MMM-PetFinder](https://github.com/PhantomOffKanagawa/MMM-PetFinder) |PhantomOffKanagawa |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard. |
 |[MMM-Photoprism](https://github.com/Brtrnd/MMM-Photoprism) |Brtrnd |Show pictures from Photoprism (local photo gallery). |
-|[MMM-Photoprism2](https://github.com/HeikoGr/MMM-Photoprism2) |HeikoGr |Show pictures from Photoprism (local photo gallery). Enhanced Version |
+|[MMM-Photoprism2](https://github.com/HeikoGr/MMM-Photoprism2) |HeikoGr |Show pictures from Photoprism (local photo gallery). Enhanced version. |
 |[MMM-piwigo-photo-wheel](https://github.com/nsieg/MMM-piwigo-photo-wheel) |[nsieg](https://github.com/nsieg) |Display photos downloaded from a [Piwigo](https://piwigo.org) photo library instance. |
 |[MMM-PlexNowPlaying](https://github.com/glitch452/MMM-PlexNowPlaying) |glitch452 |Displays the list of playback sessions for a Plex Media Server. |
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets. |
@@ -1207,7 +1207,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Snake](https://github.com/superuserx/MMM-Snake) |superuserx |Play the retro game Snake on your mirror using your smartphone. |
 |[MMM-Snow](https://github.com/MichMich/MMM-Snow) |MichMich |More realistic snow plugin to improve your winter experience. |
 |[MMM-SolarPicture](https://github.com/grenagit/MMM-SolarPicture) |Grena |Display the last Solar Dynamics Observatory (SDO) picture. |
-|[MMM-Solarwatt](https://github.com/wiiare/MMM-Solarwatt) |wiiare |MagicMirror² module for Solarwatt PV systems, which displays live data, battery status and cumulative daily values. |
+|[MMM-Solarwatt](https://github.com/wiiare/MMM-Solarwatt) |wiiare |Displays live data, battery status and cumulative daily values for Solarwatt PV systems. |
 |[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules. |
 |[MMM-SpaceX](https://github.com/koxm/MMM-SpaceX) |koxm |Show the previous and upcoming launches of SpaceX rockets. |
 |[MMM-Spotify](https://github.com/skuethe/MMM-Spotify) |skuethe |Spotify Controller - with device and account switch buttons, easy volume change via touch and much more. |
