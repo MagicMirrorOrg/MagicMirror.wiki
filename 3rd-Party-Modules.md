@@ -105,6 +105,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SocketClientController](https://github.com/totoluto/MMM-SocketClientController) |[totoluto](https://github.com/totoluto/) |This module allows you to control your MagicMirror² via an external API. It listens to the socket events which are deployed by your socket server. |
 |[MMM-Tabulator](https://github.com/E3V3A/MMM-Tabulator) |[E:V:A](https://github.com/E3V3A) |A Demo module for using [Tabulator](https://tabulator.info) to directly parse JSON/XML into MM DHTML tables. |
 |[MMM-ViewNotifications](https://github.com/glitch452/MMM-ViewNotifications) |glitch452|Display a list of notifications that have been broadcast to all the modules. |
+|[MMM-LaunchBrowser](https://github.com/Aws505/MMM-LaunchBrowser) |[Aws505](https://github.com/Aws505) |Let your MagicMirror² launch a browser on top of itself. Contains control bar to return to MagicMirror² |
+|[MMM-ClickToNavigate](https://github.com/Aws505/MMM-ClickToNavigate) |[Aws505](https://github.com/Aws505) |Make clickable text on MagicMirror² to navigate to different pages |
 
 ### Cryptocurrency
 
