@@ -1120,7 +1120,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-JEOPARDY-Enhanced](https://github.com/fering3/MMM-JEOPARDY-Enhanced) |fering3 |Discover a treasure trove of over 156,800 meticulously crafted clues and answers from the show, ensuring endless entertainment and excitement. |
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn |Displays the current Jewish date. |
 |[MMM-Jokes](https://github.com/n00b42/MMM-Jokes) |n00b42 |Load random jokes from the web (Fork of outdated aegis1980 MMM-jokes). |
-|[MMM-JukeBox](https://github.com/gitgitaway/MMM-JukeBox) |gitgitaway |JukeBox faceplate that automaticaly populates with buttons that lets you play your music from the SD card, USB or URL, can be set to auto shuffel play and will continue playing even when module hidden. |
+|[MMM-JukeBox](https://github.com/gitgitaway/MMM-JukeBox) |[gitgitaway](https://.github.com/gitgitaway)|JukeBox faceplate that automaticaly populates with buttons that lets you play your music from the SD card, USB or URL, can be set to auto shuffel play and will continue playing even when module hidden. |
 |[MMM-Kanji-Random](https://github.com/njwilliams/MMM-Kanji-Random) |njwilliams |Show a random Kanji. |
 |[MMM-KudaGo](https://github.com/polarbearjngl/MMM-KudaGo) |polarbearjngl |Can show upcoming events (concerts, theater plays, exhibitions and etc.), that collected from [KudaGo](https://kudago.com). |
 |[MMM-kudos](https://github.com/thomo/MMM-kudos) |thomo |Compliment clone - allows to define when (at which hour) the used kudo(compliment) subset will change and you can define further subsets - up to one for each hour. |
