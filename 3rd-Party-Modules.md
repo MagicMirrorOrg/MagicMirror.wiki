@@ -563,6 +563,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MLB-Scoreboard](https://github.com/jclarke54/MMM-MLB-Scoreboard) |[jclarke54](https://github.com/jclarke54) |Display the days Major League Baseball games. |
 |[MMM-MyScoreboard](https://github.com/dathbe/MMM-MyScoreboard) |dathbe |Display scores for your favorite teams from many major sports. |
 |[MMM-MyStandings](https://github.com/dathbe/MMM-MyStandings) |dathbe |Display standings and rankings for your favorite leagues and divisions from many major sports, including Olympics. |
+|[MMM-MyTeams-Adventskalendar](https://github.com/gitgitaway/MMM-MyTeams-Adventskalendar) |gitgitaway |Celtic FC themed advent calendar ( forked from the original MMM-Adventskalendar) that takes you on a journey through the clubs 138year history. easily customisable for other clubs/themes.|
 |[MMM-MyTeams-Clock](https://github.com/gitgitaway/MMM-MyTeams-Clock) |gitgitaway |Displays an analogue clock superimposed upon your teams club crest.|
 |[MMM-MyTeams-Fixtures](https://github.com/gitgitaway/MMM-MyTeams-Fixtures) |gitgitaway |Displays upcoming fixtures for all leagues that your team is participating in and allows you to have an automated cycling display of "All" or "Home" or "Away" fixtures. |
 |[MMM-MyTeams-Honours](https://github.com/gitgitaway/MMM-MyTeams-Honours) |gitgitaway |Displays a graphical depction of all the major trophys your team has won.|
