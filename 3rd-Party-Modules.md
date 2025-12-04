@@ -1132,7 +1132,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LocalEvents](https://github.com/dwoolridge/MMM-LocalEvents) |dwoolridge |Upcoming events in your city from G**gle. Could be an update to the "Eventful API". Modular so additional event providers can be added. |
 |[MMM-LOTR-Quotes](https://github.com/jaylingelbach/MMM-LOTR-Quotes) |[Jay Lingelbach](https://github.com/jaylingelbach) |Displays random Lord of the rings quotes. |
 |[MMM-LunarDate](https://github.com/MMRIZE/MMM-LunarDate) |MMRIZE |Displays the lunar date of today (Chinese Zodiac). |
-|[MMM-LunchMenu](https://github.com/mjryan253/mmm-lunchmenu) |MJRyan253 |Display school lunch menus. Default is once-a-day scrape, and serve of the daily information. Use it to collect info off any site and display in MagicMirror². |
+|[MMM-LunchMenu](https://github.com/mjryan253/mmm-lunchmenu) |[MJRyan253](https://github.com/mjryan253) |Display school lunch menus. Default is once-a-day scrape, and serve of the daily information. Use it to collect info off any site and display in MagicMirror². |
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero) |Lavve |Shows super heroes on your mirror. |
 |[MMM-MarineTraffic](https://github.com/owenfromcanada/MMM-MarineTraffic) |[OwenFromCanada](https://owenfromcanada.com) |Displays marine traffic for a customized area. |
 |[MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) |AndreaGrandieri |Write Markdown. Render it on the MagicMirror². |
