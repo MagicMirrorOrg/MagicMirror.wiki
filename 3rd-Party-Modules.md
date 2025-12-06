@@ -598,6 +598,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock) |fewieden |Alarm Clock Module (touch and non-touch). |
 |[MMM-AlphaESS](https://github.com/El-Chloro/MMM-AlphaESS) |El-Chloro |Displays key real-time and daily data from your AlphaESS energy storage system. |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) |[eric-h-st](https://github.com/eric-h-st) |Ambient brightness detection and Auto-Brightness of the mirror modules accordingly. |
+|[MMM-Anycubic](https://github.com/balassy/MMM-Anycubic) |[balassy](https://github.com/balassy) |Displays the status of an Anycubic 3D printer. |
 |[MMM-AnyList](https://github.com/codetheweb/MMM-AnyList) |codetheweb |Display a list from the AnyList app. |
 |[MMM-AOE2-STATS](https://github.com/FabianNiehaus89/MMM-AOE2-STATS) |Fabian Niehaus |Display Age of Empire stats by player ID. |
 |[MMM-ApexCharts](https://github.com/sharmstr/MMM-ApexCharts) |sharmstr |Chart data. Data can be supplied in config or pulled from JSON API. |
@@ -1239,7 +1240,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SimpleBackgroundSlideshow](https://github.com/muhammedsaidckr/MMM-SimpleBackgroundSlideshow) |[muhammedsaidckr](https://github.com/muhammedsaidckr) |Display a simple, customizable background slideshow. |
 |[MMM-teamspeak3](https://github.com/Thlb/MMM-teamspeak3) |Thlb |Display client list of a Teamspeak3 server. |
 |[twitControl](https://github.com/Blastitt/twitControl) |Blastitt |Display your Twitter feed. |
-|[MMM-Udvaronc](https://github.com/balassy/MMM-Udvaronc) |[balassy](https://github.com/balassy) |Displays Hungarian compliments from [Uvaronc](https://udvaronc.hu). |
+|[MMM-Udvaronc](https://github.com/balassy/MMM-Udvaronc) |[balassy](https://github.com/balassy) |Displays Hungarian compliments from [Udvaronc](https://udvaronc.hu). |
 |[MMM-Unsplash](https://github.com/parnic/MMM-Unsplash) |parnic |Display a random image from Unsplash categories. |
 |[MMM-UpcomingMovies](https://github.com/PakshalGada/MMM-UpcomingMovies) |PakshalGada |Displays upcoming movies using TMDB API. |
 |[MMM-UselessFacts](https://github.com/yourdawi/MMM-UselessFacts) |[Dawi](https://github.com/yourdawi) |Display a random useless fact (eng/ger). |
