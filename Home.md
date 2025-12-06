@@ -37,5 +37,3 @@ To install 3rd party or your own custom modules just follow these steps:
 ```
 
 to the list of modules. You can look at the default modules for examples and further details can be found on the main readme.
-
-[MMM-SenseHat](https://github.com/GEmanuel2558/MMM-SenseHat) – Displays Raspberry Pi Sense HAT sensor data (temperature, humidity, pressure, orientation) and controls the 8×8 LED matrix for status colors or scrolling text.
