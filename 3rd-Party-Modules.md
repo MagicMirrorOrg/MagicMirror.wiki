@@ -79,7 +79,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ModuleScheduler](https://github.com/ianperrin/MMM-ModuleScheduler) |ianperrin |Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules. |
 |[MMM-ModuleToggleButton](https://github.com/balassy/MMM-ModuleToggleButton) |[balassy](https://github.com/balassy) |Shows or hides other modules when a momentary push button is pressed. Useful for development and maintenance after the module is deployed. |
 |[MMM-Navigate](https://github.com/Ax-LED/MMM-Navigate) |AxLED |Connect a rotary encoder to MagicMirror² and use it for navigation inside of MagicMirror². |
-| [MMM-SenseHat](https://github.com/GEmanuel2558/MMM-SenseHat) |GEmanuel2558 |Integrates the official Raspberry Pi Sense HAT with MagicMirror²: shows temperature, humidity, pressure, optional orientation, and can control the 8×8 LED matrix (status colors or scrolling text). |
 |[MMM-NetworkConnection](https://github.com/slametps/MMM-NetworkConnection) |[Slamet PS](https://github.com/slametps) |Display network connection status (ping, download speed, upload speed). |
 |[MMM-network-signal](https://github.com/PoOwAa/MMM-network-signal) |PoOwAa |Display a solid wifi logo as network signal based on ping speed. |
 |[MMM-NotificationTrigger](https://github.com/MMRIZE/MMM-NotificationTrigger) |MMRIZE |MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION. |
@@ -595,6 +594,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle). |
 |[MMM-Afvalwijzer](https://github.com/gertperdZA/MMM-Afvalwijzer) |gertperdZA |Display trashcollection days of the Afvalwijzer service in the Netherlands. |
 |[MMM-AirbarHelper](https://github.com/ryanzor/MMM-AirbarHelper) |Ryan Cooke |Add touch input to your mirror using a ~$50 USB plug and play sensor. |
+| [MMM-SenseHat](https://github.com/GEmanuel2558/MMM-SenseHat) |GEmanuel2558 |Integrates the official Raspberry Pi Sense HAT with MagicMirror²: shows temperature, humidity, pressure, optional orientation, and can control the 8×8 LED matrix (status colors or scrolling text). |
 |[MMM-Airtable](https://github.com/yashatgit/MMM-Airtable) |Yash |Display tables from Airtable. |
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock) |fewieden |Alarm Clock Module (touch and non-touch). |
 |[MMM-AlphaESS](https://github.com/El-Chloro/MMM-AlphaESS) |El-Chloro |Displays key real-time and daily data from your AlphaESS energy storage system. |
