@@ -279,7 +279,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Luxembourg-Public-Transport](https://github.com/uxigene/MMM-Luxembourg-Public-Transport) |uxigene |Luxembourg public transport departures in real time. |
 |[MMM-lyft](https://github.com/kyle-kelly/MMM-lyft) |kyle-kelly |Estimated arrival times for lyft. |
 |[MMM-MBTA](https://github.com/edward-shen/MMM-MBTA) |edward-shen |Displays information about a Massachusetts Bay Transportation Authority (MBTA) station, including upcoming arrivals and alerts and warnings. |
-|[MMM-MercedesMe](https://github.com/ashishtank/MMM-MercedesMe) |ashishtank |Displays EV/Fuel status and Range of Mercedes cars. |
 |[mmm-miami-transit](https://github.com/istvanfedak/mmm-miami-transit) |[istvanfedak](https://github.com/istvanfedak) |Displays the Miami Metrorail times for a given train station. |
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) |bibaldo |Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI). |
 |[MMM-MPKLodz](https://github.com/Xioner19/MMM-MPKLodz) |[Xioner19](https://github.com/Xioner19) |Displays real-time bus and tram departures for Łódź public transport (MPK Łódź). |
@@ -1384,6 +1383,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Lottery](https://github.com/mykle1/MMM-Lottery) |Mykle1 |Display truly random lottery numbers, coinciding with many International lotteries. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! |Deprecated. Doesn't work anymore (API is down). |
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
+|[MMM-MercedesMe](https://github.com/ashishtank/MMM-MercedesMe) |ashishtank |Displays EV/Fuel status and Range of Mercedes cars. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[mmm-moon-phases](https://github.com/spectroman/mmm-moon-phases) |spectroman |Show an image of the current moon phase. |Abandoned. Repo has been archived at 2023-10-16. |
 |[MMM-MPD](https://github.com/timjong93/MMM-MPD) |timjong93 |Uses MPD to show the state and playlist of your music player. |Abandoned. No reactions to issues since years. Seems not to work anymore. Use MMM-Mopidy-MPD instead. |
 |[motiondetector](https://github.com/alexyak/motiondetector) |alexyak |Camera based motion detector. |Abandoned. No reactions to issues since years. No installation instructions. |
