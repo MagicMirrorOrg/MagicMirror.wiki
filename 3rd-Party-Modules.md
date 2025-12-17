@@ -316,7 +316,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PublicTransit](https://github.com/thariq-shanavas/MMM-PublicTransit) |thariq-shanavas |Public transit departure times from [Transit App](https://transitapp.com/), supporting 25 countries and 800+ cities. |
 |[MMM-PublicTransportBerlin](https://github.com/deg0nz/MMM-PublicTransportBerlin) |deg0nz |Display departures for public transport in Berlin and Brandenburg (Covers VBB Area). |
 |[MMM-PublicTransportHafas](https://github.com/KristjanESPERANTO/MMM-PublicTransportHafas) |KristjanESPERANTO |Displays departure information for public transportation in Germany and some other European countries. The [hafas-client](https://github.com/public-transport/hafas-client) is used to query the information. The interface of the Deutsche Bahn is used as standard, this includes most of the local networks with buses, trams, etc. However, [other hafas interfaces](https://github.com/public-transport/hafas-client/blob/main/p/readme.md) can also be used. |
-|[MMM-PublicTransportVVO](https://github.com/ostfilinchen/MMM-PublicTransportVVO) |ostfilinchen |Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO). |  
+|[MMM-PublicTransportVVO](https://github.com/ostfilinchen/MMM-PublicTransportVVO) |ostfilinchen |Display live departures from public passenger transport service of the 'Verkehrsverbund Oberelbe' (VVO). |
 |[MMM-RATP](https://gitlab.com/closingin/mmm-ratp) |[closingin](https://gitlab.com/closingin) |Display next passing times and traffic information from the RATP for Metros, RERs, and Tramways of Paris, France. Fully featured. |
 |[MMM-ResRobot](https://github.com/Alvinger/MMM-ResRobot) |Alvinger |Public transport information for Sweden. |
 |[MMM-RMV](https://github.com/Com-Lum/MMM-RMV) |Com-Lum |Rhein-Main local transport system (RMV) - Departure Monitor. |
@@ -689,7 +689,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GasMonitor](https://github.com/mumblebaj/MMM-GasMonitor) |[mumblebaj](https://github.com/mumblebaj) |Monitor your gas tank level on your mirror. |
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux |Track your GCP (Google Cloud Platform) activity. |
-|[MMM-GeminiWallpaper](https://github.com/vigc0/MMM-GeminiWallpaper) | [vigc0](https://github.com/vigc0) | Automatically generates unique, photorealistic sports-themed wallpapers using Google Gemini AI (Model 2.5 Flash Image). |
+|[MMM-GeminiWallpaper](https://github.com/vigc0/MMM-GeminiWallpaper) |[vigc0](https://github.com/vigc0) |Automatically generates unique, photorealistic sports-themed wallpapers using Google Gemini AI (Model 2.5 Flash Image). |
 |[MMM-GetShellScript](https://github.com/uphillcheddar/MMM-GetShellScript) |[uphillcheddar](https://github.com/uphillcheddar) |Simple HTTP endpoint to your MagicMirror installation for executing predefined shell scripts. |
 |[MMM-Grocy](https://github.com/B0neD0ct0r/MMM-Grocy-Mealplan) |B0neD0ct0r |Shows your meal plan for the week from grocy. |
 |[MMM-GlobalPositioner](https://github.com/ChrisF1976/MMM-GlobalPositioner) |[ChrisF1976](https://github.com/ChrisF1976) |Globally reposition other modules on screen via fixed coordinates. |
@@ -1184,7 +1184,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PlexNowPlaying](https://github.com/glitch452/MMM-PlexNowPlaying) |glitch452 |Displays the list of playback sessions for a Plex Media Server. |
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets. |
 |[MMM-PlexSlideshow](https://github.com/PjTewkesbury/MMM-PlexSlideshow) |PJTewkesbury-GitHub |Displays images in the background one at a time, pulling the images from a PLEX Media Server. |
-|[MMM-Podcast](https://github.com/ptrbld/MMM-Podcast) |PtrBld |This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module). |
 |[MMM-PopulationClock](https://github.com/mykle1/MMM-PopulationClock) |Mykle1 |Live World Population Clock. |
 |[MMM-PokemonGOEvents](https://github.com/bigfoott/MMM-PokemonGOEvents) |[bigfoott](https://github.com/bigfoott) |Displays current or upcoming Pokemon GO Events. Event data is scraped from [LeekDuck](https://www.leekduck.com/events). |
 |[MMM-profile](https://github.com/kurtern84/MMM-profile) |[Kurtern84](https://github.com/kurtern84) |A simple module to show a profilpicture with your name and wheater report. |
@@ -1404,6 +1403,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MagicMirror-Olympia-Module](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |Display the medals for the summer olympics 2016. |Outdated: Only works for Rio 2016 Summer Olympics. |
 |[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API. |Deprecated. DarkSky API no longer works since 2023-03-31. |
+|[MMM-Podcast](https://github.com/ptrbld/MMM-Podcast) |PtrBld |This module can show/hide a video downloaded from a Podcast or a private server (needs static file path). At the moment you can only display the video by clicking a button (use the MMM-Button module). |Deprecated. Doesn't work anymore. |
 |[MMM-Podcast2](https://github.com/Ax-LED/MMM-Podcast2) |Ax-LED |This module can stream the video of 100 Sekunden Tagesschau by using omxplayer. It can be controlled by MM notification system. |omxplayer has been deprecated since 2020. |
 |[MMM-Porcupine](https://github.com/SikandAlex/MMM-Porcupine) |SikandAlex |Picovoice Porcupine hotword detection, works with MMM-AssistantMk2. |Deprecated, since MMM-AssistantMk2 isn't working anymore. |
 |[publika](https://github.com/alonsourbano/publika) |alonsourbano |Display local transport for different regions of Finland (Helsinki, Hämeenlinna, Joensuu, Jyväskylä, Kajaani, Kotka, Kouvola, Kuopio, Lahti, Lappeenranta, Mikkeli, Tampere, Oulu, Rovaniemi, Turku, Vaasa) |Abandoned. No reactions to issues since years. Missing instructions to install used dependency. API not working without API key anymore. |
