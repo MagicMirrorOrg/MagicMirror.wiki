@@ -689,7 +689,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GamepadEvents](https://github.com/victor-paumier/MMM-GamepadEvents) |victor-paumier |Use Gamepad to send event of exec a command. |
 |[MMM-GasMonitor](https://github.com/mumblebaj/MMM-GasMonitor) |[mumblebaj](https://github.com/mumblebaj) |Monitor your gas tank level on your mirror. |
 |[MMM-GCP](https://github.com/da4throux/MMM-GCP) |da4throux |Track your GCP (Google Cloud Platform) activity. |
-|[MMM-GeminiWallpaper](https://github.com/vigc0/MMM-GeminiWallpaper) |vigc0 | Automatically generates unique, photorealistic sports-themed wallpapers using Google Gemini AI (Model 2.5 Flash Image). |
+|[MMM-GeminiWallpaper](https://github.com/vigc0/MMM-GeminiWallpaper) | [vigc0](https://github.com/vigc0) | Automatically generates unique, photorealistic sports-themed wallpapers using Google Gemini AI (Model 2.5 Flash Image). |
 |[MMM-GetShellScript](https://github.com/uphillcheddar/MMM-GetShellScript) |[uphillcheddar](https://github.com/uphillcheddar) |Simple HTTP endpoint to your MagicMirror installation for executing predefined shell scripts. |
 |[MMM-Grocy](https://github.com/B0neD0ct0r/MMM-Grocy-Mealplan) |B0neD0ct0r |Shows your meal plan for the week from grocy. |
 |[MMM-GlobalPositioner](https://github.com/ChrisF1976/MMM-GlobalPositioner) |[ChrisF1976](https://github.com/ChrisF1976) |Globally reposition other modules on screen via fixed coordinates. |
