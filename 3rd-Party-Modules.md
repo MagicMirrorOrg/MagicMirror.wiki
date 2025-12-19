@@ -251,6 +251,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FlightsAbove](https://github.com/E3V3A/MMM-FlightsAbove) |[E:V:A](https://github.com/E3V3A) |A flight radar that display airplane/flight details of what is currently flying in the airspace above some location. |
 |[MMM-FlightTracker](https://github.com/tbouron/MMM-FlightTracker) |[tbouron](https://github.com/tbouron) |Use ADS-B systems to track and display nearby planes. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display gas station prices. |
+|[MMM-Fuel-NSW](https://github.com/bughaver/MMM-Fuel-NSW) |[balassy](https://github.com/bughaver) |Get real-time fuel prices from over 800 NSW service stations. |
 |[MMM-Futar](https://github.com/balassy/MMM-Futar) |[balassy](https://github.com/balassy) |Displays Budapest public transport information directly from the Futár webservice. |
 |[MMM-Gas](https://github.com/cowboysdude/MMM-Gas) |cowboysdude |Display gas station prices in the USA. |
 |[MMM-GasPricesPT](https://github.com/Fneves7/MMM-GasPricesPT) |[Fneves7](https://github.com/Fneves7) |Display the cheapest gas station prices in Portugal. |
