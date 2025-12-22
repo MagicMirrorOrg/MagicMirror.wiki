@@ -551,6 +551,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CollegeFootballTop25](https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25) |AdamMoses-GitHub |Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling. |
 |[MMM-CricketScores](https://github.com/dsouzadrian/MMM-CricketScores) |[dsouzadrian](https://github.com/dsouzadrian) |Display cricket scores for ongoing live cricket matches. |
 |[MMM-Cricket-Scores](https://github.com/Dennis-Rosenbaum/MMM-Cricket-Scores) |[Dennis-Rosenbaum](https://github.com/Dennis-Rosenbaum) and [GertperdZA](https://github.com/gertperdZA) |Display cricket scores and automatically loop through them. |
+|[MMM-Cricket-Live-Score](https://github.com/souravj96/MMM-Cricket-Live-Score) |[souravj96](https://github.com/souravj96) |Display live cricket scores with team logos in a beautiful scoreboard format using Cricbuzz RapidAPI. |
 |[MMM-euro2024](https://github.com/0m4r/MMM-euro2024) |0m4r |Display live scores of Euro 2024 football games. |
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |Display the driver standings from the current Formula 1 season. |
 |[MMM-F1](https://github.com/jupadin/MMM-F1) |[jupadin](https://github.com/jupadin) |Displays the current driver standings of the current Formula 1 season. |
@@ -1442,4 +1443,3 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-WunderGround](https://github.com/RedNax67/MMM-WunderGround) |RedNax67 |Display weather based on wunderground API. |Deprecated. Wunderground API isn't working anymore. Check out MMM-MyWeather which is a fork with another API. |
 |[MMM-wundergroundBar](https://github.com/Fifteen15Studios/MMM-wundergroundBar) |Fifteen15Studios |Minimalist Weather for the bottom_bar or thirds position of your mirror. |Deprecated. Wunderground API isn't working anymore. |
 |[MMM-WWI](https://github.com/mykle1/MMM-WWI) |Mykle1 |Nope! Not World War I. It's **Weather Without Icons**. Up to the minute weather. Full weather information, yet a small footprint. |Deprecated. DarkSky API no longer works since 2023-03-31. |
-|[MMM-Cricket-Live-Score](https://github.com/souravj96/MMM-Cricket-Live-Score) |[souravj96](https://github.com/souravj96) |Display live cricket scores with team logos in a beautiful scoreboard format using Cricbuzz RapidAPI. | |
