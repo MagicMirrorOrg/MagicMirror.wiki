@@ -1140,6 +1140,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LunchMenu](https://github.com/mjryan253/mmm-lunchmenu) |[MJRyan253](https://github.com/mjryan253) |Display school lunch menus. Default is once-a-day scrape, and serve of the daily information. Use it to collect info off any site and display in MagicMirror². |
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero) |Lavve |Shows super heroes on your mirror. |
 |[MMM-MarineTraffic](https://github.com/owenfromcanada/MMM-MarineTraffic) |[OwenFromCanada](https://owenfromcanada.com) |Displays marine traffic for a customized area. |
+|[MMM-MatrixRain](https://github.com/syntosys-101/MMM-MatrixRain) |syntosys-101 |Displays a fullscreen Matrix-style digital rain animation as a background layer behind all your other modules. |
 |[MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) |AndreaGrandieri |Write Markdown. Render it on the MagicMirror². |
 |[MMM-MTG](https://github.com/crisvdn/MMM-MTG) |crisvdn |Fetches a random MTG card on a configured interval and displays this. |
 |[MMM-Mensamuc](https://github.com/wiesty/MMM-Mensamuc) |wiesty |Display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens. |
