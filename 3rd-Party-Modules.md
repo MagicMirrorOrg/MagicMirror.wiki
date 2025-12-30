@@ -210,7 +210,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Author |Description |
 |:-|:-:|:-|
-|[MMM-AC-aseag](https://github.com/j-hiller/MMM-AC-aseag) |[j-hiller](https://github.com/j-hiller) |Displays departures for ASEAG busses in Aachen, Germany. |
 |[MMM-AtbSanntid](https://github.com/Springvar/MMM-AtbSanntid) |Springvar |Unofficial module showing departure times from given stops for the public transport service in Trøndelag, Norway - AtB. |
 |[MMM-AT-Bus](https://github.com/byronxlg/MMM-AT-Bus) |byronxlg |Displays arrival time in minutes or scheduled arrival for a selected bus or stop in Auckland, NZ. |
 |[MMM-Autobahn](https://github.com/JockeyDoe/MMM-Autobahn) |JockeyDoe |Traffic warnings for the German Autobahn. |
@@ -1318,6 +1317,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |Title |Author |Description |State |
 |:-|:-:|:-|:-|
 |[MMM-Admin-Interface](https://github.com/ItayXD/MMM-Admin-Interface) |ItayXD |An interface to manage your MagicMirror. |Abandoned. No updates since years. But may still work. |
+|[MMM-AC-aseag](https://github.com/j-hiller/MMM-AC-aseag) |[j-hiller](https://github.com/j-hiller) |Displays departures for ASEAG busses in Aachen, Germany. |Deprecated. API seems not to work anymore, repository is unmaintained, old `request` dependency. |
 |[MMM-alertRsensoralerts](https://github.com/sqall01/MMM-alertRsensoralerts) |sqall01 |Displays alertR sensor alerts on the mirror. |Abandoned. No updates since years. But may still work. |
 |[MMM-alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using JavaScript only. |Abandoned. No longer works, no reactions to issues and no updates since years. |
 |[MMM-AlexaControl](https://github.com/JosefJantzen/MMM-AlexaControl) |JosefJantzen |The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules. |Abandoned. No longer works. Repo has been archived at 2025-07-15. |
