@@ -80,7 +80,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ModuleMonkeyPatch](https://github.com/MMRIZE/MMM-ModuleMonkeyPatch) |MMRIZE |On running-time monkey patch for other module. |
 |[MMM-ModuleScheduler](https://github.com/ianperrin/MMM-ModuleScheduler) |ianperrin |Create schedules to control when other modules are shown, hidden or dimmed and to send notifications to other modules. |
 |[MMM-ModuleToggleButton](https://github.com/balassy/MMM-ModuleToggleButton) |[balassy](https://github.com/balassy) |Shows or hides other modules when a momentary push button is pressed. Useful for development and maintenance after the module is deployed. |
-|[MMM-ModuleZoom](https://github.com/st3v0rr/MMM-ModuleZoom.git) |[st3v0rr](https://github.com/st3v0rr) |Unhappy with your overall module alignment? Scale the MagicMirror UI globally or by screen position. |
+|[MMM-ModuleZoom](https://github.com/st3v0rr/MMM-ModuleZoom) |[st3v0rr](https://github.com/st3v0rr) |Unhappy with your overall module alignment? Scale the MagicMirror UI globally or by screen position. |
 |[MMM-Navigate](https://github.com/Ax-LED/MMM-Navigate) |AxLED |Connect a rotary encoder to MagicMirror² and use it for navigation inside of MagicMirror². |
 |[MMM-NetworkConnection](https://github.com/slametps/MMM-NetworkConnection) |[Slamet PS](https://github.com/slametps) |Display network connection status (ping, download speed, upload speed). |
 |[MMM-network-signal](https://github.com/PoOwAa/MMM-network-signal) |PoOwAa |Display a solid wifi logo as network signal based on ping speed. |
