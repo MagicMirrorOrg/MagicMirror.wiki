@@ -483,6 +483,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Regenradar](https://github.com/Linas1234/MMM-Regenradar) |Linas1234 |Rain radar for locations in Germany. The weather dates were provided by [Morgenwirdes](https://morgenwirdes.de). |
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature) |[balassy](https://github.com/balassy) |Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON. |
 |[MMM-RunningForecast](https://github.com/supermem613/MMM-RunningForecast) |supermem613 |Displays running forecasts from weather.com. |
+|[MMM-SevereWeatherAlerts](https://github.com/syntosys-101/MMM-SevereWeatherAlerts) |syntosys-101|Displays forecast for today and 3 days with added severe weather warnings. |
 |[MMM-SnowDay](https://github.com/matthew-burley/MMM-SnowDay) |mat |Displays the percentage chance of getting a snow day tomorrow for a provided postal code. |
 |[MMM-SwissAlpLakes](https://github.com/lbartk/MMM-SwissAlpLakes) |[lbartk](https://github.com/lbartk) |Customized module for displaying water temperature in Swiss lakes based on updated API. |
 |[MMM-SwissLakeTemperature](https://github.com/roufri/MMM-SwissLakeTemperature) |[roufri](https://github.com/roufri) |Display the water temperature of a Swiss lake at a given point. |
