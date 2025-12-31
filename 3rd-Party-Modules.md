@@ -1237,6 +1237,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TvheadendDVR](https://github.com/XBCreepinJesus/MMM-TvheadendDVR) |[CreepinJesus](https://github.com/XBCreepinJesus) |Show your upcoming Tvheadend recordings. |
 |[MMM-TweetsByTimelineOrList](https://github.com/AdamMoses-GitHub/MMM-TweetsByTimelineOrList) |AdamMoses-GitHub |Displays tweets a few at a time from a user's home timeline or list. |
 |[MMM-TwitchAlert](https://github.com/WilliamFitzjohn/MMM-TwitchAlert) |[WilliamFitzjohn](https://github.com/WilliamFitzjohn) |Get notified when your favourite Twitch streamers go live. |
+|[MMM-TwitchStats](https://github.com/Didi-Tools/MMM-TwitchStats) |[DidiLaRaye](https://github.com/DidiLaRaye) |Get real-time Follower, Subscriber and Viewers for your own Twitch Channel. |
 |[MMM-TwitterTrendsByPlace](https://github.com/AdamMoses-GitHub/MMM-TwitterTrendsByPlace) |AdamMoses-GitHub |Displays the Twitter Trending Topics for a given place or city, as well as showing the tweet volume for each topic. |
 |[MMM-social-counter](https://github.com/ngnijland/MMM-social-counter) |[ngnijland](https://github.com/ngnijland) |Displays the follower count of a Twitter user of choice. |
 |[PlutoTime](https://github.com/croxis/PlutoTime) |croxis |Display the next time on a clear morning or evening that you can go outside and experience the brightness of high noon on Pluto. |
