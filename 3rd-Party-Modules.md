@@ -84,7 +84,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Navigate](https://github.com/Ax-LED/MMM-Navigate) |AxLED |Connect a rotary encoder to MagicMirror² and use it for navigation inside of MagicMirror². |
 |[MMM-NetworkConnection](https://github.com/slametps/MMM-NetworkConnection) |[Slamet PS](https://github.com/slametps) |Display network connection status (ping, download speed, upload speed). |
 |[MMM-network-signal](https://github.com/PoOwAa/MMM-network-signal) |PoOwAa |Display a solid wifi logo as network signal based on ping speed. |
-|[MMM-NotificationSender](https://github.com/ChrisF1976/MMM-NotificationSender) |[ChrisF1976](https://github.com/ChrisF1976) |provides a simple UI with buttons to send customizable notifications to other MagicMirror modules. |
+|[MMM-NotificationSender](https://github.com/ChrisF1976/MMM-NotificationSender) |[ChrisF1976](https://github.com/ChrisF1976) |Provides a simple UI with buttons to send customizable notifications to other modules. |
 |[MMM-NotificationTrigger](https://github.com/MMRIZE/MMM-NotificationTrigger) |MMRIZE |MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION. |
 |[MMM-OnScreenMenu](https://github.com/shbatm/MMM-OnScreenMenu) |shbatm |Simple On-Screen Menu for controlling the MagicMirror². |
 |[MMM-pages](https://github.com/edward-shen/MMM-pages) |edward-shen |Organize modules into multiple pages to display different information, with the option to automatically rotate through these pages. |
@@ -826,7 +826,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyGarbage](https://github.com/htilburgs/MMM-MyGarbage) |HTilburgs |Displays your Custom Garbage Calendar. |
 |[MMM-MyHomeWizard](https://github.com/htilburgs/MMM-MyHomeWizard) |HTilburgs |Displays HomeWizard P1 Meter and/or Water Meter information. |
 |[MMM-MyMonthlyCalendar](https://github.com/htilburgs/MMM-MyMonthlyCalendar) |HTilburgs |Display a compact monthly calendar view. |
-|[MMM-MyTasklist](https://github.com/htilburgs/MMM-MyTasklist) |HTilburgs | Simple Tasklist, adding Tasks through webpage |
+|[MMM-MyTasklist](https://github.com/htilburgs/MMM-MyTasklist) |HTilburgs |Simple task list, adding tasks through webpage. |
 |[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more. |
 |[MMM-MysqlData](https://github.com/tabsl/MMM-MySQLData) |tabsl |Connect to a MySQL database, run a select query (one value) and display the result. |
 |[MMM-MysqlQuery](https://github.com/ralberth/MMM-MysqlQuery) |ralberth |Run a SQL SELECT against a MySQL database and display the results in an HTML table. |
