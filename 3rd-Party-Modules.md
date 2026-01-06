@@ -825,7 +825,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-mycroft-bridge](https://github.com/oenstrom/MMM-mycroft-bridge) |oenstrom |Connecting your mirror to the Mycroft messagebus. |
 |[MMM-MyGarbage](https://github.com/htilburgs/MMM-MyGarbage) |HTilburgs |Displays your Custom Garbage Calendar. |
 |[MMM-MyHomeWizard](https://github.com/htilburgs/MMM-MyHomeWizard) |HTilburgs |Displays HomeWizard P1 Meter and/or Water Meter information. |
-|[MMM-MyMonthlyCalendar](https://github.com/htilburgs/MMM-MyMonthlyCalendar) |htilburgs |Display a compact monthly calendar view. |
+|[MMM-MyMonthlyCalendar](https://github.com/htilburgs/MMM-MyMonthlyCalendar) |HTilburgs |Display a compact monthly calendar view. |
+|[MMM-MyTasklist](https://github.com/htilburgs/MMM-MyTasklist) |HTilburgs | Simple Tasklist, adding Tasks through webpage |
 |[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more. |
 |[MMM-MysqlData](https://github.com/tabsl/MMM-MySQLData) |tabsl |Connect to a MySQL database, run a select query (one value) and display the result. |
 |[MMM-MysqlQuery](https://github.com/ralberth/MMM-MysqlQuery) |ralberth |Run a SQL SELECT against a MySQL database and display the results in an HTML table. |
