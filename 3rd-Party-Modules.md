@@ -186,6 +186,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[JIR-Tarifa-luz](https://github.com/jirsis/JIR-tarifa-luz) |[jirsis](https://github.com/jirsis) |Shows the different ranges of electricity prices in Spain during the day. |
 |[MMM-IsraelNews](https://github.com/neshkoli/MMM-IsraelNews) |[neshkoli](https://github.com/neshkoli) |Displays latest news headlines from RSS feeds and presenting it with a vertical scrolling. |
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version). |
+|[MMM-Kermis](https://github.com/htilburgs/MMM-Kermis) |HTilburgs |Display upcoming Carnivals (Kermissen), adding through a Webinterface (Only Dutch version)|
 |[MMM-LeagueOfLegends](https://github.com/JulianEgbert/MMM-LeagueOfLegends) |Julian |Displays your rank in League Of Legends, as well as a match history of your recent games. |
 |[MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) |[Qunu](https://github.com/qunu) |Display the expected power cut periods throughout the day. |
 |[MMM-Mastodon](https://github.com/KristjanESPERANTO/MMM-Mastodon) |KristjanESPERANTO |Bring the thrill of [Mastodon](https://mastodon.social) – a decentralized social network where you can toot, connect, and build vibrant communities across the open fediverse – to your mirror: Display timelines, hashtags, and profiles with media thumbnails, QR codes, and rotating posts. |
