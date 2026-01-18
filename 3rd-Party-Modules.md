@@ -186,7 +186,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[JIR-Tarifa-luz](https://github.com/jirsis/JIR-tarifa-luz) |[jirsis](https://github.com/jirsis) |Shows the different ranges of electricity prices in Spain during the day. |
 |[MMM-IsraelNews](https://github.com/neshkoli/MMM-IsraelNews) |[neshkoli](https://github.com/neshkoli) |Displays latest news headlines from RSS feeds and presenting it with a vertical scrolling. |
 |[MMM-LesJoiesDuCode](https://github.com/Tomadelostacos/MMM-LesJoiesDuCode) |Tomadelostacos |Displays the last post from Les Joies Du Code, or TheCodingLove (The english version). |
-|[MMM-Kermis](https://github.com/htilburgs/MMM-Kermis) |HTilburgs |Display upcoming Carnivals (Kermissen), adding through a Webinterface (Only Dutch version)|
+|[MMM-Kermis](https://github.com/htilburgs/MMM-Kermis) |HTilburgs |Displays upcoming Carnivals (Kermissen), adding through a Webinterface (only Dutch version). |
 |[MMM-LeagueOfLegends](https://github.com/JulianEgbert/MMM-LeagueOfLegends) |Julian |Displays your rank in League Of Legends, as well as a match history of your recent games. |
 |[MMM-LoadShedding](https://github.com/qunu/MMM-LoadShedding) |[Qunu](https://github.com/qunu) |Display the expected power cut periods throughout the day. |
 |[MMM-Mastodon](https://github.com/KristjanESPERANTO/MMM-Mastodon) |KristjanESPERANTO |Bring the thrill of [Mastodon](https://mastodon.social) – a decentralized social network where you can toot, connect, and build vibrant communities across the open fediverse – to your mirror: Display timelines, hashtags, and profiles with media thumbnails, QR codes, and rotating posts. |
@@ -384,7 +384,7 @@ The following modules are maintained by their respective authors. If you have a 
 |Title |Author |Description |
 |:-|:-:|:-|
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm |Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
-|[MMM-Assistant](https://github.com/rahil234/MMM-Assistant) |rahil234 |modular, offline-first voice assistant for MagicMirror² processes the user input using AI running locally or cloud. |
+|[MMM-Assistant](https://github.com/rahil234/MMM-Assistant) |rahil234 |Modular, offline-first voice assistant for MagicMirror² processes the user input using AI running locally or cloud. |
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE |Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |
 |[MMM-Hive](https://github.com/NateBrownProjects/MMM-Hive) |NateBrownProjects |Implements H.I.V.E AI into your mirror. |
@@ -630,7 +630,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) |[awitwicki](https://github.com/awitwicki) |Display temperature, humidity, and pressure readings from BME280 I2C sensor. |
 |[MMM-CalDAV](https://github.com/MMRIZE/MMM-CalDAV) |MMRIZE |CalDav Parser to convert to iCal format. |
 |[MMM-CalDAV-Tasks](https://github.com/Coernel82/MMM-CalDAV-Tasks) |Coernel82 |Displays ToDo list(s) from NextCloud Tasks app and other ical / CalDav sources. Task can be toggled and sent back to the server, styling options and more filter options. Formerly this module was called MMM-Nextcloud-Tasks. |
-|[MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2) |KristjanESPERANTO |Extended calendar with 10+ view types (agenda, timeline, upcoming, current events), attendee display, and extensive customization options. |
+|[MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2) |klaernie & KristjanESPERANTO |Extended calendar with 10+ view types (agenda, timeline, upcoming, current events), attendee display, and extensive customization options. |
 |[MMM-CalendarExt3](https://github.com/MMRIZE/MMM-CalendarExt3) |MMRIZE |Lightweight calendar with week/month views, weather integration, and interactive popovers. |
 |[MMM-CalendarExt3Agenda](https://github.com/MMRIZE/MMM-CalendarExt3Agenda) |MMRIZE |Extended calendar and event view. Show calendar as agenda. |
 |[MMM-CalendarExt3Journal](https://github.com/MMRIZE/MMM-CalendarExt3Journal) |MMRIZE |Presenting events as daily/weekly journal style. |
@@ -830,7 +830,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyMonthlyCalendar](https://github.com/htilburgs/MMM-MyMonthlyCalendar) |HTilburgs |Display a compact monthly calendar view. |
 |[MMM-MyTasklist](https://github.com/htilburgs/MMM-MyTasklist) |HTilburgs |Simple task list, adding tasks through webpage. |
 |[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more. |
-|[MMM-myStrom](https://github.com/ch1ledbe/MMM-myStrom) |Bernie | A module for monitoring [myStrom](https://mystrom.ch/) smart home devices (Switch, Bulb, PIR) |
+|[MMM-myStrom](https://github.com/ch1ledbe/MMM-myStrom) |Bernie |Monitoring [myStrom](https://mystrom.ch/) smart home devices (Switch, Bulb, PIR). |
 |[MMM-MysqlData](https://github.com/tabsl/MMM-MySQLData) |tabsl |Connect to a MySQL database, run a select query (one value) and display the result. |
 |[MMM-MysqlQuery](https://github.com/ralberth/MMM-MysqlQuery) |ralberth |Run a SQL SELECT against a MySQL database and display the results in an HTML table. |
 |[MMM-MyWastePickup](https://github.com/jclarke0000/MMM-MyWastePickup) |Jeff Clarke |Displays your schedule for Toronto curb-side waste collection. |
