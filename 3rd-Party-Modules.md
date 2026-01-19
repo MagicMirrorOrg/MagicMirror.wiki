@@ -493,6 +493,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SwissSmartUrbanHeatMap](https://github.com/git-pesche/MMM-SwissSmartUrbanHeatMap) |git-pesche |Allows you to view climatic data from stations of the measuring network [Smart Urban Heat Map Bern](https://smart-urban-heat-map.ch) (temperature & humidity). |
 |[MMM-TAF](https://github.com/imperian/MMM-TAF) |imperian |Display METAR and TAF data for airports world-wide. |
 |[MMM-Temperature](https://github.com/Tom-Hirschberger/MMM-Temperature) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display tempature, humdity, and more of DHT11, DHT22, BMT280, HTU21, DS18B20 or other sensors. |
+|[MMM-TemperatureRadar](https://github.com/sanghviharshit/MMM-TemperatureRadar) |[sanghviharshit](https://github.com/sanghviharshit) |Displays temperature readings from multiple rooms in a radar chart. Integrates with Home Assistant to show real-time temperature data. |
 |[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings) |maloakes |Display weather warnings for the UK issued by UK Met Office. |
 |[MMM-UVIndex](https://bitbucket.org/rsperezn/mmm-uvindex) |rsperezn |Displays the current and forecasted UV Index for a given location given its longitude and latitude. It requires a free API token from <https://www.openuv.io/>. |
 |[MMM-uv-index](https://github.com/thariq-shanavas/MMM-uv-index) |thariq-shanavas |Displays UV Index from openweathermap.org OneCall API 3.0. |
