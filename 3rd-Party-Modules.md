@@ -203,6 +203,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Pelletpreise](https://github.com/eckonator/MMM-Pelletpreise) |[Eckonator](https://github.com/eckonator) |The module displays pellet prices for the current year based on Chart.js and the API of heizpellets24.de. |
 |[MMM-Reddit-News-Ticker](https://github.com/hayseedbyte/MMM-Reddit-News-Ticker) |[hayseedbyte](https://github.com/hayseedbyte) |Horizontal scrolling news ticker using reddit r/news titles to avoid clickbait. |
 |[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) |[uncleLem](https://github.com/uncleLem) |The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
+|[MMM-vcf-Birthdays](https://github.com/Falconnetz/MMM-vcf-Birthdays) |Falconnetz |Displays a birthday list generated from a .vcf contact file. |
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 |[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
