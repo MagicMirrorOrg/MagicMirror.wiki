@@ -566,6 +566,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GConnect](https://github.com/tderflinger/MMM-GConnect) |[td](https://github.com/tderflinger) |Display sports data from your Garmin Connect(tm) account. |
 |[MMM-GHIN](https://github.com/C-Deck/MMM-GHIN) |[C-Deck](https://github.com/C-Deck) |Display your official USGA Ghin handicap. |
 |[MMM-Handball-Netz](https://github.com/tschumel/MMM-handball-netz) |[tschumel](https://github.com/tschumel) |Display results and standings of your favorite German handball league. Supporting all leagues from amateur up to HBL. |
+|[MMM-IMSA](https://github.com/skylinrcr01/MMM-IMSA) |[skylinrcr01](https://github.com/skylinrcr01) |Shows the upcoming IMSA endurance races, along with expanded data on the next race|
 |[MMM-Liquipedia-Matches](https://github.com/buxxi/MMM-Liquipedia-Matches) |buxxi |Displays current and upcoming pro matches in different e-sport games from Liquipedia (dota2, cs, lol etc). |
 |[MMM-LOLESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-LOLESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league schedules. |
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings. |
