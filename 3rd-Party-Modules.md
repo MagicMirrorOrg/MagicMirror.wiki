@@ -44,7 +44,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Development / Core MagicMirror²
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[mmpm](https://github.com/Bee-Mar/mmpm) |[Bee-Mar](https://github.com/Bee-Mar) |An unofficial MagicMirror² 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror² modules. |
 |[MMM-Template](https://github.com/Dennis-Rosenbaum/MMM-Template) |Dennis-Rosenbaum |A template for creating new MagicMirror² modules. |
@@ -112,7 +112,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Cryptocurrency
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-bitcoin](https://github.com/valmassoi/MMM-bitcoin) |valmassoi |Display bitcoin ticker price. |
 |[MMM-bitcoin-portfolio](https://github.com/jeroenpeters1986/MMM-bitcoin-portfolio) |jeroenpeters1986 |Display bitcoin ticket price + worth of your own wallet/portfolio. |
@@ -135,7 +135,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Finance
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-Actual](https://github.com/trumpetx/MMM-Actual) |trumpetx |Display financial balances from Actual Budget. |
 |[MMM-AVStock](https://github.com/lavolp3/MMM-AVStock) |lavolp3 |Display stock prices and charts using Yahoo Finance API. |
@@ -160,7 +160,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### News / Information
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-AddressBook](https://github.com/Unclearogre/MMM-AddressBook) |[Uncle Roger](https://github.com/Unclearogre) |Display an Address Book type listing. It can be used as a simple address book or for any sort of data that can be fit into such a layout. |
 |[MMM-affluences](https://github.com/kahllenny/MMM-affluences) |kahllenny |Shows the occupancy rate of a place using affluences. |
@@ -211,7 +211,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Transport / Travel
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-AtbSanntid](https://github.com/Springvar/MMM-AtbSanntid) |Springvar |Unofficial module showing departure times from given stops for the public transport service in Trøndelag, Norway - AtB. |
 |[MMM-AT-Bus](https://github.com/byronxlg/MMM-AT-Bus) |byronxlg |Displays arrival time in minutes or scheduled arrival for a selected bus or stop in Auckland, NZ. |
@@ -382,7 +382,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Voice Control
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm |Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
 |[MMM-Assistant](https://github.com/rahil234/MMM-Assistant) |rahil234 |Modular, offline-first voice assistant for MagicMirror² processes the user input using AI running locally or cloud. |
@@ -403,7 +403,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Weather
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-2Day-NOAA-Forecast](https://github.com/jinserk/MMM-2Day-NOAA-Forecast) |jinserk |Show 4 consecutive 12-hr forecast, provided by [NOAA National Weather Service API](https://www.weather.gov/documentation/services-web-api). No user registration nor API-key required. |
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses WeatherAPI as Open Weather reduced the free service :( If you installed an older version ( < 6 May 2024 ), please update and get a new api key! |
@@ -526,7 +526,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Religion
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-BibleVerseClock](https://github.com/Tydyrium/MMM-BibleVerseClock) |Tydyrium |Display a new verse per minute corresonding to the current time, from <https://bible.helloao.org/docs/>. |
 |[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse) |Arthur Garza |Display the verse of the day from <www.biblegateway.com>. |
@@ -549,7 +549,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Sports
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings) |retroflex |Shows the current standings of Allsvenskan (the top Swedish football league). |
 |[MMM-Biathlon](https://github.com/2hdlockness/MMM-Biathlon) |[2hdlockness](https://github.com/2hdlockness/) |Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information. |
@@ -598,7 +598,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Utility / IoT / 3rd Party / Integration
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-mmpm](https://github.com/Bee-Mar/MMM-mmpm) |Bee-Mar |Companion module for MMPM to enable hiding/showing of MagicMirror² modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) |rubinho101 |Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
@@ -1032,7 +1032,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Entertainment / Misc
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-1-Second-A-Day](https://github.com/GaryLChew/MMM-1-Second-A-Day) |[GaryLChew](https://github.com/GaryLChew) and [Kyle-Stadelmann](https://github.com/Kyle-Stadelmann) |Record daily 1-second-clips and automatically generate a 1-second-a-day video of your life. |
 |[MM-Adventskalender](https://github.com/ChrisF1976/MMM-Adventskalender) |ChrisF1976 |Simple advent calendar. New in 2024. Will be updated in 2025. |
@@ -1281,7 +1281,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Health
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-ApothekenNotdienst](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst) |KristjanESPERANTO |Display pharmacies that are on emergency duty in Germany. |
 |[MMM-Breathwork](https://github.com/yashatgit/MMM-Breathwork) |Yash |Quick Breathing Exercise to calm you down. |
@@ -1302,7 +1302,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 ### Education
 
-|Title |Author |Description |
+|Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/dbeltjr/MMM-Canvas) |[Dale Belt](https://github.com/dbeltjr) |Display upcoming assignments from Canvas LMS platform. Fork from chase-cromwell/MMM-Canvas (no longer active). |
@@ -1325,7 +1325,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 List of modules that are abandoned, deprecated, not working, or that are obsolete.
 
-|Title |Author |Description |State |
+|Title |Maintainer |Description |State |
 |:-|:-:|:-|:-|
 |[MMM-Admin-Interface](https://github.com/ItayXD/MMM-Admin-Interface) |ItayXD |An interface to manage your MagicMirror. |Abandoned. No updates since years. But may still work. |
 |[MMM-AC-aseag](https://github.com/j-hiller/MMM-AC-aseag) |[j-hiller](https://github.com/j-hiller) |Displays departures for ASEAG busses in Aachen, Germany. |Deprecated. API seems not to work anymore, repository is unmaintained, old `request` dependency. |
