@@ -203,7 +203,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Pelletpreise](https://github.com/eckonator/MMM-Pelletpreise) |[Eckonator](https://github.com/eckonator) |The module displays pellet prices for the current year based on Chart.js and the API of heizpellets24.de. |
 |[MMM-Reddit-News-Ticker](https://github.com/hayseedbyte/MMM-Reddit-News-Ticker) |[hayseedbyte](https://github.com/hayseedbyte) |Horizontal scrolling news ticker using reddit r/news titles to avoid clickbait. |
 |[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) |[uncleLem](https://github.com/uncleLem) |The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
-|[MMM-vcf-Birthdays](https://github.com/Falconnetz/MMM-vcf-Birthdays) |Falconnetz |Displays a birthday list generated from a .vcf contact file. |
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 |[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
@@ -610,7 +609,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock) |fewieden |Alarm Clock Module (touch and non-touch). |
 |[MMM-AlphaESS](https://github.com/El-Chloro/MMM-AlphaESS) |El-Chloro |Displays key real-time and daily data from your AlphaESS energy storage system. |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) |[eric-h-st](https://github.com/eric-h-st) |Ambient brightness detection and Auto-Brightness of the mirror modules accordingly. |
-|[MMM-AnimatedCountdowns](https://github.com/ElliAndDad/MMM-AnimatedCountdowns) |[ElliAndDad](https://github.com/ElliAndDad) |Display animated countdown timers with celebration effects when your events arrive |
+|[MMM-AnimatedCountdowns](https://github.com/ElliAndDad/MMM-AnimatedCountdowns) |[ElliAndDad](https://github.com/ElliAndDad) |Display animated countdown timers with celebration effects when your events arrive. |
 |[MMM-Anycubic](https://github.com/balassy/MMM-Anycubic) |[balassy](https://github.com/balassy) |Displays the status of an Anycubic 3D printer. |
 |[MMM-AnyList](https://github.com/codetheweb/MMM-AnyList) |codetheweb |Display a list from the AnyList app. |
 |[MMM-AOE2-STATS](https://github.com/FabianNiehaus89/MMM-AOE2-STATS) |Fabian Niehaus |Display Age of Empire stats by player ID. |
