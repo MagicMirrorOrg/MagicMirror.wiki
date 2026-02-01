@@ -232,7 +232,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CoupEscooters](https://github.com/bogomips/MMM-CoupEscooters) |Bogomips |Display COUP e-scooters around you and sort them by distance. It works for Berlin and other cities. |
 |[MMM-CracowMPK](https://github.com/wkra/MMM-CracowMPK) |wkra |Real time tram departure from selected stop in Cracow (Poland). |
 |[MMM-CTA](https://github.com/NateDee/MMM-CTA) |[NateDee](https://github.com/NateDee) |Displays arrival times for the Chicago Transit Authority 'L' system buses and trains. |
-|[MMM-CTA](https://github.com/jhwelch/mmm-cta) |[JHWelch](https://github.com/jhwelch) |Arrival times for Chicago Transit Authority buses and trains. Supports multiple bus and/or train stops. |
+|[MMM-CTA](https://github.com/JHWelch/MMM-CTA) |[JHWelch](https://github.com/JHWelch) |Arrival times for Chicago Transit Authority buses and trains. Supports multiple bus and/or train stops. |
 |[MMM-Ctan](https://github.com/Infinitte/MMM-Ctan) |[Infinitte](https://github.com/Infinitte) |Arrival times for Andalusian Transport Consortium. |
 |[MMM-CuandoLlega](https://github.com/bibaldo/MMM-CuandoLlega) |bibaldo |Real time bus information from Rosario, Santa Fe, Argentina. |
 |[MMM-DBF](https://github.com/Helpi90/MMM-DBF) |Helpi90 |Display train arrivals/departures (unofficial frontend for db navigator) with details for Germany. |
