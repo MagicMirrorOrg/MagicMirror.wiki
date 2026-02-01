@@ -855,6 +855,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker). |
 |[MMM-Notification-To-Command](https://github.com/Tom-Hirschberger/MMM-Notification-To-Command) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Run shell commands based on notifications and use the name and/or payload of the notification as arguments (optional). |
 |[MMM-Notion](https://github.com/choffmann/MMM-Notion) |[choffmann](https://github.com/choffmann) |Display your Notion database. |
+|[MMM-NotionCalendar](https://github.com/JHWelch/MMM-NotionCalendar) |[JHWelch](https://github.com/JHWelch/MMM-NotionCalendar) |Create an iCalendar feed from a Notion Database for use in the `calendar` module. |
 |[MMM-ObjectBlocks](https://github.com/jimmykh/MMM-ObjectBlocks) |jimmykh |Talk to Arduino two-way via web-socket and ObjectBlocks platform. |
 |[octomirror-module](https://github.com/shbatm/octomirror-module) |shbatm |View & Control an OctoPrint 3d Printer Server Instance. |
 |[MMM-OctoMon](https://github.com/christopherpthomas/MMM-OctoMon) |ChrisThomas |Displays energy usage history for your Octopus Energy account. |
