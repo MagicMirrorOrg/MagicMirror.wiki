@@ -264,6 +264,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-google-route](https://github.com/mrdis/MMM-google-route) |mrdis |Displays the two best routes from an origin to a destination, using Google Directions API. |
 |[MMM-GoogleTrafficTimes](https://github.com/Jacopo1891/MMM-GoogleTrafficTimes) |[Jacopo1891](https://github.com/jacopo1891) |Lists travel times to requested locations taking into account Google traffic information with "classic view". |
 |[MMM-GyeonggiBus](https://github.com/iceship/MMM-GyeonggiBus) |iceship |Gyeonggi-Do, South Korea Bus Location ETA Time, Remaining Seat information. |
+|[MMM-GTAGasPrices](https://github.com/poonasor/MMM-GTAGasPrices) |[poonasor](https://github.com/poonasor) |Displays current and forecasted gas prices for the Greater Toronto Area (GTA) from CityNews. |
 |[MMM-HAEV](https://github.com/robotfishe/MMM-HAEV) |robotfishe |Pull charging and range data from your EV via Home Assistant. Configurable entities to work with any HA vehicle integration. |
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. |
 |[MMM-HK-Transport-ETA](https://github.com/winstonma/MMM-HK-Transport-ETA) |[winstonma](https://github.com/winstonma) |Display Estimated Time of Arrival (ETA) of Hong Kong public transport. |
