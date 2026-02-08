@@ -1160,6 +1160,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Mensamuc](https://github.com/wiesty/MMM-Mensamuc) |wiesty |Display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens. |
 |[MMM-Minigjenbruksstasjon](https://github.com/blixhavn/MMM-Minigjenbruksstasjon) |Blixhavn |Show opening hours for mobile recycling stations in Oslo, Norway. API free, so if it looks intresting, check to see if you can use it for your city too! |
 |[MMM-Mopidy-MPD](https://github.com/coderpussy/MMM-Mopidy-MPD) |c0d3rpu55y |Uses MPD to show the state and playlist of your music player. Fork of MMM-MPD but restyled and additional with volume level and played time. |
+|[MMM-MovingPortrait](https://github.com/fischi87/MMM-MovingPortrait) |fischi87 |Displays animated portrait videos with support for multiple portraits, rotation, smooth transitions, and customizable frame styles.<br>Perfect for creating a Hogwarts-style moving portrait gallery on your mirror! |
 |[MMM-MP3Player](https://github.com/x3mEr/MMM-MP3Player) |x3mEr |Play music from folder. It's a remade [asimhsidd's MMM-MP3Player module](https://github.com/asimhsidd/MMM-MP3Player). |
 |[MMM-MealieMenu](https://github.com/zanix/MMM-MealieMenu) |[zanix](https://github.com/zanix) |Displays a weekly meal menu from the [Mealie](https://mealie.io) recipe management app. |
 |[MMM-MealieShoppingList](https://github.com/btoconnor/MMM-MealieShoppingList) |btoconnor |Displays your [Mealie](https://mealie.io) shopping list. |
