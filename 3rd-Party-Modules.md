@@ -1059,6 +1059,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CalvinAndHobbes](https://github.com/rahultadak/MMM-CalvinAndHobbes) |rahultadak |Displays the daily Calvin and Hobbes comic. |
 |[MMM-Canteen](https://github.com/KristjanESPERANTO/MMM-Canteen) |KristjanESPERANTO |Show meals from canteens (Germany and Switzerland). |
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) |Nischi |Send Notification to this module to turn TV over HDMI on or off. |
+|[MMM-Chance](https://github.com/ryan-d-williams/MMM-Chance) |[Ryan Williams](https://github.com/ryan-d-williams) |Perform random chance actions (coin flips and dice rolls) on your magic mirror (with animations!). |
 |[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef) |Display your chess.com games on your mirror (chess skills optional!). |
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris) |[Todd Santoro](https://toddsantoro.com) |Displays a random Chuck Norris fact using a free public API. |
 |[MMM-Cinestar-FDW](https://github.com/LukasWestholt/MMM-Cinestar-FDW) |LukasWestholt |Displays "Film der Woche" of Cinestar cinemas in Germany. |
