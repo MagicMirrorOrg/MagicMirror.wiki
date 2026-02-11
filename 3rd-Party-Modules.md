@@ -1212,6 +1212,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Quotable](https://github.com/dfanica/MMM-Quotable) |dfanica |Display random quotes using the [Quotable API](https://github.com/lukePeavey/quotable). Filters quotes by max length and tags. |
 |[MagicMirror-QuoteCatalog](https://github.com/salpar/MagicMirror-QuoteCatalog) |salpar |Displays a random quote from various movies, books, and people. |
 |[MMM-RandomPhoto](https://github.com/skuethe/MMM-RandomPhoto) |skuethe |Load a random photo from picsum. Originally by diego-vieira, now with support for local paths and NextCloud shares. |
+|[MMM-NextcloudPhotos](https://github.com/bohemtucsok/MMM-NextcloudPhotos) |bohemtucsok |Display Nextcloud photos as fullscreen background with smooth crossfade transitions. OAuth2 authentication, smart image resizing with sharp, Raspberry Pi optimized. |
 |[MMM-RandomYouTubePlayer](https://github.com/justjim1220/MMM-RandomYouTubePlayer) |justjim1220 |Load a playlist into a YouTube player, AND shuffle the videos in the playlist. |
 |[MMM-Recyclecollection](https://github.com/dierckxtom/MMM-Recyclecollection) |Tom Dierckx |Display trashcollection days from DIFTAR service in Belgium. |
 |[MMM-Reddit](https://github.com/mumblebaj/MMM-Reddit) |mumblebaj |Displays top level content from Reddit in either headlines or image based display types. |
