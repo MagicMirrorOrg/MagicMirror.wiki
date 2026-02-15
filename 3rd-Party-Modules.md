@@ -388,7 +388,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm |Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
 |[MMM-Assistant](https://github.com/rahil234/MMM-Assistant) |rahil234 |Modular, offline-first voice assistant for MagicMirror² processes the user input using AI running locally or cloud. |
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE |Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
-|[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |
 |[MMM-Hive](https://github.com/NateBrownProjects/MMM-Hive) |NateBrownProjects |Implements H.I.V.E AI into your mirror. |
 |[MMM-Hotword2](https://github.com/MMRIZE/MMM-Hotword2) |MMRIZE |Hotword detector / Voice Commander / Utterance recorder with Picovoice. |
 |[MMM-kalliope](https://github.com/kalliope-project/MMM-kalliope) |sispheor |Control MM from Kalliope assistant. |
@@ -595,7 +594,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SoccerLiveScore](https://github.com/0m4r/MMM-SoccerLiveScore) |0m4r |Display live scores of your favorite football leagues/competitions. |
 |[MMM-soccer](https://github.com/fewieden/MMM-soccer) |fewieden |Display standings from European Soccer (Football) leagues (optional voice-control). |
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose) |Display the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa). |
-|[MMM-VALORANTESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-VALORANTESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display Valorant Esports league schedules on your magic mirror. |
+|[MMM-VALORANTESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-VALORANTESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display Valorant Esports league schedules. |
 
 ### Utility / IoT / 3rd Party / Integration
 
@@ -1059,7 +1058,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CalvinAndHobbes](https://github.com/rahultadak/MMM-CalvinAndHobbes) |rahultadak |Displays the daily Calvin and Hobbes comic. |
 |[MMM-Canteen](https://github.com/KristjanESPERANTO/MMM-Canteen) |KristjanESPERANTO |Show meals from canteens (Germany and Switzerland). |
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) |Nischi |Send Notification to this module to turn TV over HDMI on or off. |
-|[MMM-Chance](https://github.com/ryan-d-williams/MMM-Chance) |[ryan-d-williams](https://github.com/ryan-d-williams) |Perform random chance actions (coin flips and dice rolls) on your magic mirror (with animations!). |
+|[MMM-Chance](https://github.com/ryan-d-williams/MMM-Chance) |[ryan-d-williams](https://github.com/ryan-d-williams) |Perform random chance actions (coin flips and dice rolls) - with animations! |
 |[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef) |Display your chess.com games on your mirror (chess skills optional!). |
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris) |[Todd Santoro](https://toddsantoro.com) |Displays a random Chuck Norris fact using a free public API. |
 |[MMM-Cinestar-FDW](https://github.com/LukasWestholt/MMM-Cinestar-FDW) |LukasWestholt |Displays "Film der Woche" of Cinestar cinemas in Germany. |
@@ -1390,6 +1389,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-GoogleShoppingList](https://github.com/Gismo150/MMM-GoogleShoppingList) |Gismo150 |Display a Google shoppinglist items. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-GPSWeather](https://github.com/mochman/MMM-GPSWeather) |mochman |Display weather from a self-updated GPS Location. |Abandoned. Repo has been archived at 2022-02-27. |
 |[Hello-Lucy](https://github.com/mykle1/Hello-Lucy) |Mykle1 |Hide/Show individual modules and pages of modules with custom audio responses that you create. |Abandoned. No reactions to issues since years. The installation instructions do not work with up-to-date systems. |
+|[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[mm-hide-all](https://github.com/masters1222/mm-hide-all) |masters1222 |Hide all modules on your screen. |Abandoned. No updates since years. But may still work. |
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-iFrame](https://github.com/alberttwong/MMM-iFrame) |alberttwong |A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more. |Abandoned. Repo has been archived at 2024-18-24. |
