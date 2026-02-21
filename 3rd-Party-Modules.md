@@ -263,6 +263,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleMapsTraffic](https://github.com/ChrisF1976/MMM-GoogleMapsTraffic) |ChrisF1976 |Displays a Google map, centred at provided coordinates, with traffic information. |
 |[MMM-google-route](https://github.com/mrdis/MMM-google-route) |mrdis |Displays the two best routes from an origin to a destination, using Google Directions API. |
 |[MMM-GoogleTrafficTimes](https://github.com/Jacopo1891/MMM-GoogleTrafficTimes) |[Jacopo1891](https://github.com/jacopo1891) |Lists travel times to requested locations taking into account Google traffic information with "classic view". |
+|[MMM-gvb](https://github.com/TheAlexLichter/MMM-gvb) | [TheAlexLichter](https://github.com/TheAlexLichter) | Display real-time departure times for GVB (Amsterdam public transport) stops. |
 |[MMM-GyeonggiBus](https://github.com/iceship/MMM-GyeonggiBus) |iceship |Gyeonggi-Do, South Korea Bus Location ETA Time, Remaining Seat information. |
 |[MMM-GTAGasPrices](https://github.com/poonasor/MMM-GTAGasPrices) |[poonasor](https://github.com/poonasor) |Displays current and forecasted gas prices for the Greater Toronto Area (GTA) from CityNews. |
 |[MMM-HAEV](https://github.com/robotfishe/MMM-HAEV) |robotfishe |Pull charging and range data from your EV via Home Assistant. Configurable entities to work with any HA vehicle integration. |
