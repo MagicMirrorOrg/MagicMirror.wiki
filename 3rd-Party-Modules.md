@@ -1059,7 +1059,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Canteen](https://github.com/KristjanESPERANTO/MMM-Canteen) |KristjanESPERANTO |Show meals from canteens (Germany and Switzerland). |
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) |Nischi |Send Notification to this module to turn TV over HDMI on or off. |
 |[MMM-Chance](https://github.com/ryan-d-williams/MMM-Chance) |[ryan-d-williams](https://github.com/ryan-d-williams) |Perform random chance actions (coin flips and dice rolls) - with animations! |
-|[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef) |Display your chess.com games on your mirror (chess skills optional!). |
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris) |[Todd Santoro](https://toddsantoro.com) |Displays a random Chuck Norris fact using a free public API. |
 |[MMM-Cinestar-FDW](https://github.com/LukasWestholt/MMM-Cinestar-FDW) |LukasWestholt |Displays "Film der Woche" of Cinestar cinemas in Germany. |
 |[MMM-CivitAI](https://github.com/Andoramb/MMM-CivitAI) |andoramb |Display AI generated images from CivitAI. |
@@ -1350,6 +1349,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly/) |KirAsh4 |Display a compact monthly calendar view. |Abandoned. No updates since years. But may still work. |
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100. |Abandoned. The API endpoint changed. There is a PR to fix that, but the author is inactive. |
+|[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef) |Display your chess.com games on your mirror (chess skills optional!). |Abandoned. Repo has been archived at 2026-02-14. |
 |[MMM-chuck-joke](https://github.com/bunnymc/MMM-chuck-joke) |bunnymc |A module that displays randomly one of ~600 Chuck Norris jokes. |Abandoned. No updates since years. But may still work. |
 |[MMM-Climacell-Hourly](https://github.com/mykle1/MMM-Climacell-Hourly) |Mykle1 |Hourly weather designed for bottom bar position using the Climacell API. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Cocktails](https://github.com/mykle1/MMM-Cocktails) |Mykle1 |How to make all kinds of mixed drinks - Instructions, ingredients and images. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
