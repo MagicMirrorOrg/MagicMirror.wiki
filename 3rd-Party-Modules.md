@@ -1099,6 +1099,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Fireworks](https://github.com/ChrisF1976/MMM-Fireworks) |ChrisF1976 |Shows a firework animation on your Mirror. |
 |[MMM-FMI](https://github.com/mykle1/MMM-FMI) |Mykle1 |Find My iPhone tells you the location of your iPhone and sends loud, beeping tones, even when muted. |
 |[MMM-Face-Reco-DNN](https://github.com/nischi/MMM-Face-Reco-DNN) |Nischi |All new version of Face Recognition with Open CV 4.1 and Deep Neural Network. |
+|[MMM-SynologyPhotos](https://github.com/zarif98/MMM-SynologyPhotos) |zarif98 |Display photos from your Synology library as a slideshow. Supports personal Space, albums, folders, size presets, and auto refreshes |
 |[MMM-Faces](https://github.com/njwilliams/MMM-Faces) |njwilliams |Yet Another Facial Recognition system, with admin tooling to make all the AI/ML easy to maintain and supporting hardware acceleration. |
 |[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI) |[EbenKouao](https://github.com/EbenKouao) |This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, or lights based on an individual's face profile being recognized. |
 |[MMM-Facial-Recognition](https://github.com/JonasGoebel/MMM-Facial-Recognition) |PaViRo |Facial recognition and module swapping based on the current user. |
