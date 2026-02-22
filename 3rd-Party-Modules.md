@@ -263,7 +263,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleMapsTraffic](https://github.com/ChrisF1976/MMM-GoogleMapsTraffic) |ChrisF1976 |Displays a Google map, centred at provided coordinates, with traffic information. |
 |[MMM-google-route](https://github.com/mrdis/MMM-google-route) |mrdis |Displays the two best routes from an origin to a destination, using Google Directions API. |
 |[MMM-GoogleTrafficTimes](https://github.com/Jacopo1891/MMM-GoogleTrafficTimes) |[Jacopo1891](https://github.com/jacopo1891) |Lists travel times to requested locations taking into account Google traffic information with "classic view". |
-|[MMM-gvb](https://github.com/TheAlexLichter/MMM-gvb) | [TheAlexLichter](https://github.com/TheAlexLichter) | Display real-time departure times for GVB (Amsterdam public transport) stops. |
+|[MMM-gvb](https://github.com/TheAlexLichter/MMM-gvb) |[TheAlexLichter](https://github.com/TheAlexLichter) |Display real-time departure times for GVB (Amsterdam public transport) stops. |
 |[MMM-GyeonggiBus](https://github.com/iceship/MMM-GyeonggiBus) |iceship |Gyeonggi-Do, South Korea Bus Location ETA Time, Remaining Seat information. |
 |[MMM-GTAGasPrices](https://github.com/poonasor/MMM-GTAGasPrices) |[poonasor](https://github.com/poonasor) |Displays current and forecasted gas prices for the Greater Toronto Area (GTA) from CityNews. |
 |[MMM-HAEV](https://github.com/robotfishe/MMM-HAEV) |robotfishe |Pull charging and range data from your EV via Home Assistant. Configurable entities to work with any HA vehicle integration. |
@@ -485,7 +485,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-rain-forecast](https://github.com/spoturdeal/MMM-rain-forecast) |Carl |Graphical rain forecast for the Netherlands. Superfast with scalable vector graphics in desired color. |
 |[MMM-RAIN-MAP](https://github.com/jalibu/MMM-RAIN-MAP) |jalibu & KristjanESPERANTO |A rain radar map based on OpenStreetMap. Multiple location markers, option for alternating positions and zoom levels. |
 |[MMM-RainForecast-FR](https://github.com/tttooommm56/MMM-RainForecast-FR) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual rain forecast for France. |
-|[MMM-RAIN-RADAR](https://github.com/jojoduquartier/MMM-RAIN-RADAR) |jojoDuQuartier |Displays a Precipitation Radar for your location. |
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state. |
 |[MMM-Regenradar](https://github.com/Linas1234/MMM-Regenradar) |Linas1234 |Rain radar for locations in Germany. The weather dates were provided by [Morgenwirdes](https://morgenwirdes.de). |
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature) |[balassy](https://github.com/balassy) |Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON. |
@@ -1100,7 +1099,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Fireworks](https://github.com/ChrisF1976/MMM-Fireworks) |ChrisF1976 |Shows a firework animation on your Mirror. |
 |[MMM-FMI](https://github.com/mykle1/MMM-FMI) |Mykle1 |Find My iPhone tells you the location of your iPhone and sends loud, beeping tones, even when muted. |
 |[MMM-Face-Reco-DNN](https://github.com/nischi/MMM-Face-Reco-DNN) |Nischi |All new version of Face Recognition with Open CV 4.1 and Deep Neural Network. |
-|[MMM-SynologyPhotos](https://github.com/zarif98/MMM-SynologyPhotos) |zarif98 |Display photos from your Synology library as a slideshow. Supports personal Space, albums, folders, size presets, and auto refreshes |
 |[MMM-Faces](https://github.com/njwilliams/MMM-Faces) |njwilliams |Yet Another Facial Recognition system, with admin tooling to make all the AI/ML easy to maintain and supporting hardware acceleration. |
 |[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI) |[EbenKouao](https://github.com/EbenKouao) |This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, or lights based on an individual's face profile being recognized. |
 |[MMM-Facial-Recognition](https://github.com/JonasGoebel/MMM-Facial-Recognition) |PaViRo |Facial recognition and module swapping based on the current user. |
@@ -1244,6 +1242,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime) |buxxi |Displays time spent on games on Steam for a specific user. |
 |[MMM-SpotifyReleases](https://github.com/Ruud14/MMM-SpotifyReleases) |[Ruud14](https://github.com/Ruud14) |Displays the latest releases from your favorite spotify artists. |
 |[MMM-stoic-quotes](https://github.com/pal-thomassen/MMM-stoic-quotes) |pal-thomassen |Display a stoic quote at a given interval or time of day. |
+|[MMM-SynologyPhotos](https://github.com/zarif98/MMM-SynologyPhotos) |zarif98 |Display photos from your Synology library as a slideshow. Supports personal Space, albums, folders, size presets, and auto refreshes. |
 |[MMM-SynPhotoSlideshow](https://github.com/spydersoft-consulting/MMM-SynPhotoSlideshow) |spydersoft-consulting | Show full screen slideshow in background using images from Synology Photos. |
 |[MMM-TautulliActivity](https://github.com/derekn/MMM-TautulliActivity) |derekn |Displays the currently playing Plex stream activity from [Tautulli](https://tautulli.com). |
 |[MMM-text-clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text. |
@@ -1437,6 +1436,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-PIR-Sensor-Lite](https://github.com/grenagit/MMM-PIR-Sensor-Lite) |Grena |Managing monitor with PIR motion sensor (automatic standby when presence isn't detected). |Abandoned. Repo has been archived at 2024-01-10. There seems to be [an active fork](https://github.com/hervidero/MMM-PIR-Sensor-Lite), but the clone command has not yet been adapted. |
 |[MMM-PIR-Sensor](https://github.com/MarcLandis/MMM-PIR-Sensor) |MarcLandis |This module can monitor a PIR motion sensor and put your mirror to sleep if nobody uses it. |Deprecated. The author no longer works on it. Try [MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) instead. |
 |[MMM-PVoutput](https://github.com/mrvanes/MMM-PVoutput) |mrvanes |Display Solar PV generation and consumption data based on pvoutput.org API.|Abandoned. No updates since years. But may still work. |
+|[MMM-RAIN-RADAR](https://github.com/jojoduquartier/MMM-RAIN-RADAR) |jojoDuQuartier |Displays a Precipitation Radar for your location. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-Remote-Control-Repository](https://github.com/MMRIZE/MMM-Remote-Control-Repository) |MMRIZE |Plugin for `MMM-Remote-Control` to update installable modules automatically. |Obsolete. MMM-Remote-Control now updates it's modules.json itself. |
 |[MMM-Ring](https://github.com/DustinBryant/MMM-Ring) |DustinBryant |Displays a video stream of your Ring doorbell when someone rings your doorbell. |Abandoned. Repo has been archived at 2022-08-25. |
 |[MMM-RKI-Covid19](https://github.com/fhinder/MMM-RKI-Covid19) |fhinder |RKI-Covid19 data for German counties. |Obsolete, no new data. |
