@@ -304,6 +304,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB) |ottopaulsen |Show how many minutes until the next bus(es) goes from given bus stops. |
 |[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network. |
 |[MMM-NextTrains](https://github.com/CptMeetKat/MMM-NextTrains) |[CptMeetKat](https://github.com/CptMeetKat) |Display departures from Sydney train stations in NSW, Australia. |
+|[MMM-NLDepartureTimes](https://github.com/vpilo/MMM-NLDepartureTimes) |vpilo |Shows departure times and delays of Dutch public transport in a configurable way. |
 |[MMM-NMBS-Connection](https://github.com/Jan-Bart/MMM-NMBS-Connection) |Jan-Bart |Display upcoming trains between 2 NMBS/SNCB stations (Belgium). |
 |[MMM-NsInfo](https://github.com/ItsCrotix/MMM-NsInfo) |ItsCrotix |Shows Dutch train departures from the NS (Dutch railways), based on a configurable train station. |
 |[MMM-nstreinen](https://github.com/qistoph/MMM-nstreinen) |qistoph |Shows information on trains departuring a configurable Dutch trainstation. |
@@ -1419,7 +1420,6 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-nasaastropic](https://github.com/nebulx29/MMM-nasaastropic) |nebulx29 |Display NASA's astronomy picture of the day. |Abandoned. No reactions to issues and PRs since years. Uses deprecated package 'request'. Use MMM-APOD instead. |
 |[MMM-Netatmo-Thermostat](https://github.com/overflOw11/MMM-Netatmo-Thermostat) |overflOw11 |Netatmo thermostat module. |Abandoned. No reactions to issues since years. API change and the author no longer has a Netatmo thermostat. |
 |[MMM-NEO](https://github.com/mykle1/MMM-NEO) |Mykle1 |Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid! |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
-|[MMM-NLDepartureTimes](https://github.com/Travelbacon/MMM-NLDepartureTimes) |Travelbacon |Shows departure times of Dutch public transport. Where you can sort on destination and group stops in one stop. Good for hubs where multiple lines and authorities merge, so yo have one stop instead of multiple. |Abandoned. Repo has been archived at 2024-10-14. |
 |[MMM-NowPlayingOnAIMP](https://github.com/jesmak/MMM-NowPlayingOnAIMP) |jesmak |Display the song you are currently listening to on AIMP. |Abandoned. Repo has been archived at 2024-01-22. |
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) |raywo |Display the song you are currently listening to on Spotify. |Abandoned. No reactions to issues since years. Depends on deprecated modules. MMM-OnSpotify is an alternative. |
 |[MMM-NiceHash](https://github.com/mlbonniec/MMM-NiceHash) |mlbonniec |Display your NiceHash projected income and rigs highest temperature. |Abandoned. Repo has been archived at 2023-07-23. |
