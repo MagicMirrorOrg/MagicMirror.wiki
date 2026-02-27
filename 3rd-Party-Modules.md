@@ -533,6 +533,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-BibleVerseClock](https://github.com/Tydyrium/MMM-BibleVerseClock) |Tydyrium |Display a new verse per minute corresonding to the current time, from <https://bible.helloao.org/docs/>. |
 |[MMM-DailyBibleVerse](https://github.com/arthurgarzajr/MMM-DailyBibleVerse) |Arthur Garza |Display the verse of the day from <www.biblegateway.com>. |
 |[MMM-DailyBuddhismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham |Display a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home". |
+|[MMM-DailyLDSVerse](https://github.com/bccmba/MMM-DailyLDSVerse) |bccmba |Displays daily verse from one of the four LDS scriptures. |
 |[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |Display the bible verse of the day from [DailyPower](https://dailypower.oemel09.de). |
 |[MMM-DailyUnreachedPeopleGroup](https://github.com/MStoltzfus/MMM-DailyUnreachedPeopleGroup) |[MStoltzfus](https://github.com/MStoltzfus) |Display the "Unreached of the Day" data from [Joshua Project](www.joshuaproject.net/pray/unreachedoftheday/today). |
 |[MMM-DagelijksWoord](https://github.com/wctimmer/MMM-DagelijksWoord) |Wim Timmer |Display the **dutch** verse of the day from <www.dagelijkswoord.nl>. |
@@ -548,7 +549,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ShulSchedule](https://github.com/supermem613/MMM-ShulSchedule) |supermem613 |Displays a Shul's schedule from ShulCloud. |
 |[MMM-Yahrzeit](https://github.com/supermem613/MMM-Yahrzeit) |supermem613 |Displays Yahrzeit (anniversary of a death according to the Jewish calendar). |
 |[MMM-Zmanim](https://github.com/supermem613/MMM-Zmanim) |supermem613 |Displays Zmanim (Jewish calendar information). |
-|[MMM-DailyLDSVerse](https://github.com/bccmba/MMM-DailyLDSVerse) |bccmba |Displays daily verse from one of the four LDS scriptures. |
 
 ### Sports
 
@@ -836,7 +836,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyGarbage](https://github.com/htilburgs/MMM-MyGarbage) |HTilburgs |Displays your Custom Garbage Calendar based on a CSV file or ICAL link. |
 |[MMM-MyHomeWizard](https://github.com/htilburgs/MMM-MyHomeWizard) |HTilburgs |Displays HomeWizard P1 Meter and/or Water Meter information. |
 |[MMM-MyMonthlyCalendar](https://github.com/htilburgs/MMM-MyMonthlyCalendar) |HTilburgs |Display a compact monthly calendar view. |
-|[MMM-MyTado](https://github.com/htilburgs/MMM-MyTado) |HTilburgs |Advanced Tado Thermostat module for MagicMirror |
+|[MMM-MyTado](https://github.com/htilburgs/MMM-MyTado) |HTilburgs |Advanced Tado Thermostat module. |
 |[MMM-MyTasklist](https://github.com/htilburgs/MMM-MyTasklist) |HTilburgs |Simple task list, adding tasks through webpage. |
 |[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more. |
 |[MMM-myStrom](https://github.com/ch1ledbe/MMM-myStrom) |Bernie |Monitoring [myStrom](https://mystrom.ch/) smart home devices (Switch, Bulb, PIR). |
@@ -1114,7 +1114,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh |Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
 |[MMM-germanwordclock](https://github.com/princemaxwell/MMM-germanwordclock) |princemaxwell |Displays a Word Clock written in German. |
 |[MMM-Globe](https://github.com/Eunanibus/MMM-Globe) |Eunanibus |Displays a rotating globe constructed of Hexadecimal shapes specifically formatted to look great on a MagicMirror. |
-|[MMM-Globe](https://github.com/LukeSkywalker92/MMM-Globe) |LukeSkywalker92 |Displays live image of our planet. |
+|[MMM-Globe](https://github.com/rkorell/MMM-Globe) |rkorell |Displays live image of our planet. |
 |[MMM-GoogleDriveSlideShow](https://github.com/clegallic/MMM-GoogleDriveSlideShow) |clegallic |Slideshow of photos stored in Google Drive. |
 |[MMM-GooglePhotos](https://github.com/hermanho/MMM-GooglePhotos) |[hermanho](https://github.com/hermanho) |Image gallery or wallpaper with your Google Photos account. |
 |[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga |See what's playing in your Google Cast device. |
