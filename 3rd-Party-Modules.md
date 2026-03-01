@@ -598,6 +598,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-soccer](https://github.com/fewieden/MMM-soccer) |fewieden |Display standings from European Soccer (Football) leagues (optional voice-control). |
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose) |Display the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa). |
 |[MMM-VALORANTESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-VALORANTESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display Valorant Esports league schedules. |
+|[MMM-VALORANTE-BANNER](https://github.com/FabienBounoir/MMM-VALORANT-BANNER) |[fabienbounoir](https://github.com/FabienBounoir) |A sleek MagicMirror² module that displays Valorant Esports matches in a continuous scrolling ticker with live scores and schedules. |
 
 ### Utility / IoT / 3rd Party / Integration
 
