@@ -597,8 +597,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SoccerLiveScore](https://github.com/0m4r/MMM-SoccerLiveScore) |0m4r |Display live scores of your favorite football leagues/competitions. |
 |[MMM-soccer](https://github.com/fewieden/MMM-soccer) |fewieden |Display standings from European Soccer (Football) leagues (optional voice-control). |
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose) |Display the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa). |
+|[MMM-VALORANTE-BANNER](https://github.com/FabienBounoir/MMM-VALORANT-BANNER) |[fabienbounoir](https://github.com/FabienBounoir) |Displays Valorant Esports matches in a continuous scrolling ticker with live scores and schedules. |
 |[MMM-VALORANTESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-VALORANTESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display Valorant Esports league schedules. |
-|[MMM-VALORANTE-BANNER](https://github.com/FabienBounoir/MMM-VALORANT-BANNER) |[fabienbounoir](https://github.com/FabienBounoir) |A sleek MagicMirror² module that displays Valorant Esports matches in a continuous scrolling ticker with live scores and schedules. |
 
 ### Utility / IoT / 3rd Party / Integration
 
@@ -1128,7 +1128,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-HumanClock](https://github.com/mykle1/MMM-HumanClock) |Mykle1 |A different kind of clock. |
 |[MMM-Insults](https://github.com/mykle1/MMM-Insults) |Mykle1 |Alternative to the compliments module. |
 |[MMM-IronManGIF](https://github.com/2hdlockness/MMM-IronManGIF) |[2hdlockness](https://github.com/2hdlockness) |Nice gifs on the theme of "IronMan". |
-|[MMM-ISS-Live](https://github.com/KristjanESPERANTO/MMM-ISS-Live) |KristjanESPERANTO |Displays live video from the International Space Station. |
 |[MMM-ISS-Map](https://gitlab.com/khassel/MMM-ISS-Map) |[karsten13](https://gitlab.com/karsten13) |Displays current position of the International Space Station on a map. |
 |[MMM-ISS](https://github.com/daterrell/MMM-ISS) |daterrell |Display International Space Station fly-overs in your area. |
 |[MMM-ITCH-IO](https://github.com/Xanthus1/MMM-ITCH-IO) |Xanthus1 |Displays recently featured and highly rated free games from <https://itch.io>. |
@@ -1400,11 +1399,12 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[mm-hide-all](https://github.com/masters1222/mm-hide-all) |masters1222 |Hide all modules on your screen. |Abandoned. No updates since years. But may still work. |
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
+|[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. |Abandoned. Repo has been archived at 2019-03-08. |
 |[MMM-iFrame](https://github.com/alberttwong/MMM-iFrame) |alberttwong |A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more. |Abandoned. Repo has been archived at 2024-18-24. |
 |[MMM-Instagram](https://github.com/kapsolas/MMM-Instagram) |kapsolas |Load the images from a users Instagram feed. The images are displayed on the mirror and animated. API key required. |Deprecated. Doesn't work anymore. Checkout issue 17. |
 |[MMM-ISS](https://github.com/mykle1/MMM-ISS) |Mykle1 |Know when the International Space Station is visible from your location. Can be seen with the naked eye. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
+|[MMM-ISS-Live](https://github.com/KristjanESPERANTO/MMM-ISS-Live) |KristjanESPERANTO |Displays live video from the International Space Station. |Not working anymore. YouTube has made it more difficult to embed their videos, and we don't have a solution for this yet. We haven't found any other usable streams from the ISS yet.|
 |[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |Display data from any JSON source. |Deprecated. Repo has been archived at 2020-08-03. |
-|[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. |Abandoned. Repo has been archived at 2019-03-08. |
 |[MMM-Koket-by-Sodexo](https://github.com/Alvinger/MMM-Koket-by-Sodexo) |Alvinger |Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus). |Abandoned. Repo has been archived at 2020-12-10. |
 |[MMM-Launch](https://github.com/mykle1/MMM-Launch) |Mykle1 |Ever wonder just how often mankind is launching things into space? Once a year? Twice? WRONG! On a daily basis. Often, several times a day! Don’t believe it? Neither did I. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-LibrespotJava](https://github.com/l3d00m/MMM-LibrespotJava) |l3d00m |Display the song you are currently streaming on your [Librespot Java](https://github.com/librespot-org/librespot-java) Spotify Speaker. |Abandoned. Repo has been archived at 2023-10-01. |
