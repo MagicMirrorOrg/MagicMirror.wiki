@@ -599,6 +599,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose) |Display the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa). |
 |[MMM-VALORANTE-BANNER](https://github.com/FabienBounoir/MMM-VALORANT-BANNER) |[fabienbounoir](https://github.com/FabienBounoir) |Displays Valorant Esports matches in a continuous scrolling ticker with live scores and schedules. |
 |[MMM-VALORANTESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-VALORANTESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display Valorant Esports league schedules. |
+|[MMM-GENTLEMATE-ESPORT](https://github.com/FabienBounoir/MMM-GENTLEMATE-ESPORT) |[fabienbounoir](https://github.com/FabienBounoir) |Displays the upcoming matches for the Esport Gentlemate team |
 
 ### Utility / IoT / 3rd Party / Integration
 
