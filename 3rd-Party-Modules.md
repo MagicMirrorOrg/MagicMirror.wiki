@@ -150,6 +150,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MktIndex](https://github.com/thess/MMM-MktIndex) |thess |Display market indices using (free) Yahoo Finance API. |
 |[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections) |TemianMihai |Display details about a NFT collection. |
 |[MMM-Nordic-Electrical-Spot-Prices](https://github.com/cSharpBastard/mmm-nordic-electrical-spot-prices) |[cSharpBastard](https://github.com/cSharpBastard) |Display current electrical spot prices in northern Europe (also works in Germany). |
+|[MMM-Polymarket](https://github.com/ItsMeBrille/MMM-Polymarket) |[ItsMeBrille](https://github.com/ItsMeBrille) |Displays top Polymarket events from a chosen tag in a nice card |
 |[MMM-PreciousMetals](https://github.com/Fifteen15Studios/MMM-PreciousMetals) |Fifteen15Studios |Displays prices of select precious metals and commodities, like gold and silver. Retrieves information from API provided by [api.metals.live](https://api.metals.live). |
 |[MMM-Questrade](https://github.com/Daniel1145/MMM-Questrade) |Daniel1145 |Displays your Questrade positions. |
 |[MMM-Sbanken](https://github.com/reidarw/MMM-Sbanken) |reidarw |Displaying transactions and account balance from Sbanken (Norway). |
@@ -442,7 +443,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FHEM](https://github.com/BenRoe/MMM-FHEM) |BenRoe |Display Readings/Values from your FHEM device like temperature or humidity. |
 |[MMM-FloGraph](https://github.com/kagjerde/MMM-FloGraph) |KAG |Displays tide graph for Norway. |
 |[MMM-Flo](https://github.com/kagjerde/MMM-Flo) |KAG |Displays tide table for Norway. |
-|[MMM-FOSHKplugin-PWS-Observations](https://github.com/git-olicat/MMM-FOSHKplugin-PWS-Observations) |[olicat](https://github.com/git-olicat/) |Display local current weather data from your PWS via [FOSHKplugin](https://foshkplugin.phantasoft.de/generic) (Ecowitt, Wunderground). |
+|[MMM-FOSHKplugin-PWS-Observations](https://github.com/git-olicat/MMM-FOSHKplugin-PWS-Observations) |[olicat](https://github.com/git-olicat) |Display local current weather data from your PWS via [FOSHKplugin](https://foshkplugin.phantasoft.de/generic) (Ecowitt, Wunderground). |
 |[MMM-GameOfLife](https://github.com/raywo/MMM-GameOfLife) |raywo |Displays a grid simulating the [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). |
 |[MMM-GPollen](https://github.com/martijndoes/MMM-GPollen) |[martijndoes](https://github.com/martijndoes) |Displays the pollen information (in table or map form) for your location based on the Google API. |
 |[MMM-HDC1080](https://github.com/MichiMich/MMM-HDC1080) |MichiMich |Display the temperature and humidity of the I2C-based HDC1080-sensor. |
@@ -521,7 +522,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeatherHourlyByDay](https://github.com/dWoolridge/MMM-WeatherHourlyByDay) |[dWoolridge](https://github.com/dWoolridge) |Displays an hourly forecast table for multiple days. Allows you to specify what hours of the day to include and which forecast components will be displayed. |
 |[MMM-WetterOnline](https://github.com/bogenpirat/MMM-WetterOnline) |bogenpirat |Display weather data from WetterOnline. |
 |[MMM-WH2600](https://github.com/st3v0rr/MMM-WH2600) |[st3v0rr](https://github.com/st3v0rr) |This module integrates a WH2600 System to display several statistics like temperature and humidity for all registered sensors, wind data, UV index and rain data. |
-|[MMM-WindyV3](https://github.com/jhogendorn/MMM-WindyV3/) |jhogendorn |Adds the windy weather map which covers the whole screen. |
+|[MMM-WindyV3](https://github.com/jhogendorn/MMM-WindyV3) |jhogendorn |Adds the windy weather map which covers the whole screen. |
 |[MMM-WorldTides](https://github.com/yawnsde/MMM-WorldTides) |yawns |Displays low and high water time predictions for a given tide station, derived from worldtides.info. |
 |[MMM-YrMeteogram](https://github.com/andreakn/MMM-YrMeteogram) |andreakn |Displays weather forecast from [Yr](https://www.yr.no). in image form (SVG) Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](https://www.yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
@@ -556,7 +557,7 @@ The following modules are maintained by their respective authors. If you have a 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings) |retroflex |Shows the current standings of Allsvenskan (the top Swedish football league). |
-|[MMM-Biathlon](https://github.com/2hdlockness/MMM-Biathlon) |[2hdlockness](https://github.com/2hdlockness/) |Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information. |
+|[MMM-Biathlon](https://github.com/2hdlockness/MMM-Biathlon) |[2hdlockness](https://github.com/2hdlockness) |Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information. |
 |[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |Display the current biathlon results (World Cup and IBU Cup). |
 |[MMM-CHAMPIONSQUEUE-LEADERBOARD](https://github.com/xadamxk/MMM-CHAMPIONSQUEUE-LEADERBOARD) |[xadamxk](https://github.com/xadamxk) |Displays LOL Champions Queue standings. |
 |[MMM-Celtic-OnThisDay](https://github.com/gitgitaway/MMM-Celtic-OnThisDay) |[gitgitaway](https://.github.com/gitgitaway) |Shows a ticker tape banner at the bottom of the mirror detailing historical events in Celtic Fc`s history which occured on this day. |
@@ -564,6 +565,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CricketScores](https://github.com/dsouzadrian/MMM-CricketScores) |[dsouzadrian](https://github.com/dsouzadrian) |Display cricket scores for ongoing live cricket matches. |
 |[MMM-Cricket-Scores](https://github.com/Dennis-Rosenbaum/MMM-Cricket-Scores) |[Dennis-Rosenbaum](https://github.com/Dennis-Rosenbaum) and [GertperdZA](https://github.com/gertperdZA) |Display cricket scores and automatically loop through them. |
 |[MMM-Cricket-Live-Score](https://github.com/souravj96/MMM-Cricket-Live-Score) |[souravj96](https://github.com/souravj96) |Display live cricket scores with team logos in a beautiful scoreboard format using Cricbuzz RapidAPI. |
+
+|[MMM-euro2024](https://github.com/ItsMeBrille/MMM-CTFd) |[ItsMeBrille](https://github.com/ItsMeBrille) |Display live scoreboard and team standings from CTFd leaderboards. |
+
 |[MMM-euro2024](https://github.com/0m4r/MMM-euro2024) |0m4r |Display live scores of Euro 2024 football games. |
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |Display the driver standings from the current Formula 1 season. |
 |[MMM-F1](https://github.com/jupadin/MMM-F1) |[jupadin](https://github.com/jupadin) |Displays the current driver standings of the current Formula 1 season. |
@@ -587,11 +591,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NBA](https://github.com/jupadin/MMM-NBA) |[jupadin](https://github.com/jupadin) |Display scores of National Basketball Association. |
 |[MMM-NFL](https://github.com/fewieden/MMM-NFL) |fewieden |Display scores of National Football League (optional voice-control). |
 |[MMM-NHL](https://github.com/parnic/MMM-NHL) |parnic |Display scores of National Hockey League. |
-|[MMM-NRL](https://github.com/EwwYumYuck/MMM-NRL/) |ewwyumyuck |Displays NRL (National Rugby League) match scores and information. |
+|[MMM-NRL](https://github.com/EwwYumYuck/MMM-NRL) |ewwyumyuck |Displays NRL (National Rugby League) match scores and information. |
 |[MMM-OlympicGames](https://github.com/fewieden/MMM-OlympicGames) |fewieden |Displays the medals for olympic games. |
 |[MMM-OLYMPIC-MEDALS](https://github.com/taylornoss/MMM-OLYMPIC-MEDALS) |[taylornoss](https://github.com/taylornoss) |Displays the medals for the Olympic games. Works for both summer and winter Olympics. |
 |[MMM-PGA](https://github.com/dathbe/MMM-PGA) |[dathbe](https://github.com/dathbe) |Displays PGA leaderboards, tournaments, and rankings. |
-|[MMM-Promiedos](https://github.com/matiasmtl/MMM-promiedos) |[matiasmtl](https://github.com/matiasmtl/) |Displays Argentinian main soccer league (LPF) rankings for both zones, A and B. |
+|[MMM-Promiedos](https://github.com/matiasmtl/MMM-promiedos) |[matiasmtl](https://github.com/matiasmtl) |Displays Argentinian main soccer league (LPF) rankings for both zones, A and B. |
 |[MMM-Rugby](https://github.com/mumblebaj/MMM-Rugby) |mumblebaj |Display Rugby World Rankings and Upcoming Matches and results. |
 |[MMM-SHL](https://github.com/bureus/MMM-SHL) |bureus |Display stands of Svenska Hockey Ligan (SHL). |
 |[MMM-SleeperNFL](https://github.com/jackmeyer/MMM-SleeperNFL) |jackmeyer |Displays your [Sleeper](https://sleeper.com) fantasy football matchup with live updating scores. |
@@ -787,8 +791,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) |MJØD |Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the "q" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content. |
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control). |
 |[MMM-LEDStripControl](https://github.com/Tom-Hirschberger/MMM-LEDStripControl) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Control the color (and pong game parameters) of led strips via MQTT. |
-|[MMM-Linky](https://github.com/2hdlockness/MMM-Linky) |[2hdlockness](https://github.com/2hdlockness/) |A module to retrieve and display Linky consumption data using CONSO API. Intended for French users.|
-|[MMM-LINQConnectCalendar](https://github.com/dathbe/MMM-LINQConnectCalendar) |[dathbe](https://github.com/dathbe/) |A module to display school calendars provided by LINQConnect.|
+|[MMM-Linky](https://github.com/2hdlockness/MMM-Linky) |[2hdlockness](https://github.com/2hdlockness) |A module to retrieve and display Linky consumption data using CONSO API. Intended for French users.|
+|[MMM-LINQConnectCalendar](https://github.com/dathbe/MMM-LINQConnectCalendar) |[dathbe](https://github.com/dathbe) |A module to display school calendars provided by LINQConnect.|
 |[MMM-LittleBockFermentationLog](https://github.com/SBrendan/MMM-LittleBockFermentationLog) |[SBrendan](https://github.com/SBrendan) |🍺 Display beer fermentation log from [LittleBock](https://www.littlebock.fr) API. |
 |[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh) |Display HLS live feeds with Arduino powered channel changing. |
 |[MMM-LKY-TIC](https://github.com/djey47/MMM-LKY-TIC) |djey47 |Display info about home power supply - FRANCE TELEINFO ENEDIS. |
@@ -1308,7 +1312,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Pregnancy](https://github.com/bibaldo/MMM-Pregnancy) |bibaldo |Allows you to get instant info of your developing pregnancy. |
 |[MMM-PregnancyTracker](https://github.com/gowthamravichandran/MMM-PregnancyTracker) |gowthamravichandran |Tracks pregnancy progress and displays fetus images based on the current week of pregnancy. |
 |[MMM-SkinAnalysis](https://github.com/syedali040205/MMM-SkinAnalysis) |[Saniya Afzali](https://github.com/SaniyaAfzali), [Krishnahitha Jagannatham](https://github.com/KrishnahithaJagannatham) |Performs skin analysis and detects skin defects like acne, pimples, and dark circles, then suggests relevant products and natural remedies. |
-|[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976/) |Helps you visualize your progress after quitting smoking. |
+|[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976) |Helps you visualize your progress after quitting smoking. |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie |Displays last reading from your Dexcom G6 via the share API. |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides |A simple Water Reminder Module. |
 
@@ -1353,7 +1357,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) |jannekalliola |Displays information about your BMW from the BMW Connected Drive API. |Abandoned. No longer works. Successor is MMM-MyBMW. Repo has been archived at 2024-04-05. |
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position. |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-BMW-OW](https://github.com/mykle1/MMM-BMW-OW) |Mykle1 |Weather designed for bottom bar position, now using the OpenWeather API. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
-|[calendar_monthly](https://github.com/KirAsh4/calendar_monthly/) |KirAsh4 |Display a compact monthly calendar view. |Abandoned. No updates since years. But may still work. |
+|[calendar_monthly](https://github.com/KirAsh4/calendar_monthly) |KirAsh4 |Display a compact monthly calendar view. |Abandoned. No updates since years. But may still work. |
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100. |Abandoned. The API endpoint changed. There is a PR to fix that, but the author is inactive. |
 |[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef) |Display your chess.com games on your mirror (chess skills optional!). |Abandoned. Repo has been archived at 2026-02-14. |
