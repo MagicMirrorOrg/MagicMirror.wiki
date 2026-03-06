@@ -565,9 +565,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CricketScores](https://github.com/dsouzadrian/MMM-CricketScores) |[dsouzadrian](https://github.com/dsouzadrian) |Display cricket scores for ongoing live cricket matches. |
 |[MMM-Cricket-Scores](https://github.com/Dennis-Rosenbaum/MMM-Cricket-Scores) |[Dennis-Rosenbaum](https://github.com/Dennis-Rosenbaum) and [GertperdZA](https://github.com/gertperdZA) |Display cricket scores and automatically loop through them. |
 |[MMM-Cricket-Live-Score](https://github.com/souravj96/MMM-Cricket-Live-Score) |[souravj96](https://github.com/souravj96) |Display live cricket scores with team logos in a beautiful scoreboard format using Cricbuzz RapidAPI. |
-
-|[MMM-euro2024](https://github.com/ItsMeBrille/MMM-CTFd) |[ItsMeBrille](https://github.com/ItsMeBrille) |Display live scoreboard and team standings from CTFd leaderboards. |
-
+|[MMM-CTFd](https://github.com/ItsMeBrille/MMM-CTFd) |[ItsMeBrille](https://github.com/ItsMeBrille) |Display live scoreboard and team standings from CTFd leaderboards. |
 |[MMM-euro2024](https://github.com/0m4r/MMM-euro2024) |0m4r |Display live scores of Euro 2024 football games. |
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |Display the driver standings from the current Formula 1 season. |
 |[MMM-F1](https://github.com/jupadin/MMM-F1) |[jupadin](https://github.com/jupadin) |Displays the current driver standings of the current Formula 1 season. |
