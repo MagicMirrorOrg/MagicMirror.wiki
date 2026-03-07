@@ -1,4 +1,4 @@
-## # - [Notes for Module Creators](#module-creators)
+- [Notes for Module Creators](#module-creators)
 - [Module List](#module-list) organized into categories
   - [Development / Core MagicMirror²](#development--core-magicmirror)
   - [Finance](#finance)
@@ -150,7 +150,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MktIndex](https://github.com/thess/MMM-MktIndex) |thess |Display market indices using (free) Yahoo Finance API. |
 |[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections) |TemianMihai |Display details about a NFT collection. |
 |[MMM-Nordic-Electrical-Spot-Prices](https://github.com/cSharpBastard/mmm-nordic-electrical-spot-prices) |[cSharpBastard](https://github.com/cSharpBastard) |Display current electrical spot prices in northern Europe (also works in Germany). |
-|[MMM-Polymarket](https://github.com/ItsMeBrille/MMM-Polymarket) |[ItsMeBrille](https://github.com/ItsMeBrille) |Displays top Polymarket events from a chosen tag in a nice card |
+|[MMM-Polymarket](https://github.com/ItsMeBrille/MMM-Polymarket) |[ItsMeBrille](https://github.com/ItsMeBrille) |Displays top Polymarket events from a chosen tag in a nice card. |
 |[MMM-PreciousMetals](https://github.com/Fifteen15Studios/MMM-PreciousMetals) |Fifteen15Studios |Displays prices of select precious metals and commodities, like gold and silver. Retrieves information from API provided by [api.metals.live](https://api.metals.live). |
 |[MMM-Questrade](https://github.com/Daniel1145/MMM-Questrade) |Daniel1145 |Displays your Questrade positions. |
 |[MMM-Sbanken](https://github.com/reidarw/MMM-Sbanken) |reidarw |Displaying transactions and account balance from Sbanken (Norway). |
@@ -204,7 +204,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PlaceInfo](https://github.com/njwilliams/MMM-PlaceInfo) |njwilliams |Displays brief information (flag, weather, exchange rate) about multiple locations at once. |
 |[MMM-Pelletpreise](https://github.com/eckonator/MMM-Pelletpreise) |[Eckonator](https://github.com/eckonator) |The module displays pellet prices for the current year based on Chart.js and the API of heizpellets24.de. |
 |[MMM-Reddit-News-Ticker](https://github.com/hayseedbyte/MMM-Reddit-News-Ticker) |[hayseedbyte](https://github.com/hayseedbyte) |Horizontal scrolling news ticker using reddit r/news titles to avoid clickbait. |
-|[MMM-Renergy](https://github.com/badubada/MMM-REnergy) |[badubada](https://github.com/badubada) | Renewable Energy statistics for EU. |
+|[MMM-Renergy](https://github.com/badubada/MMM-REnergy) |[badubada](https://github.com/badubada) |Renewable Energy statistics for EU. |
 |[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) |[uncleLem](https://github.com/uncleLem) |The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
@@ -571,6 +571,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-F1](https://github.com/jupadin/MMM-F1) |[jupadin](https://github.com/jupadin) |Displays the current driver standings of the current Formula 1 season. |
 |[MMM-FieldHockey-FFH](https://github.com/mmourcia/MMM-FieldHockey-FFH) |[mmourcia](https://github.com/mmourcia) |Display field hockey french rankings. |
 |[MMM-GConnect](https://github.com/tderflinger/MMM-GConnect) |[td](https://github.com/tderflinger) |Display sports data from your Garmin Connect(tm) account. |
+|[MMM-GENTLEMATE-ESPORT](https://github.com/FabienBounoir/MMM-GENTLEMATE-ESPORT) |fabienbounoir |Displays the upcoming matches for the Esport Gentlemate team. |
 |[MMM-GHIN](https://github.com/C-Deck/MMM-GHIN) |[C-Deck](https://github.com/C-Deck) |Display your official USGA Ghin handicap. |
 |[MMM-Handball-Netz](https://github.com/tschumel/MMM-handball-netz) |[tschumel](https://github.com/tschumel) |Display results and standings of your favorite German handball league. Supporting all leagues from amateur up to HBL. |
 |[MMM-IMSA](https://github.com/skylinrcr01/MMM-IMSA) |[skylinrcr01](https://github.com/skylinrcr01) |Shows the upcoming IMSA endurance races, along with expanded data on the next race. |
@@ -602,7 +603,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose) |Display the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa). |
 |[MMM-VALORANTE-BANNER](https://github.com/FabienBounoir/MMM-VALORANT-BANNER) |[fabienbounoir](https://github.com/FabienBounoir) |Displays Valorant Esports matches in a continuous scrolling ticker with live scores and schedules. |
 |[MMM-VALORANTESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-VALORANTESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display Valorant Esports league schedules. |
-|[MMM-GENTLEMATE-ESPORT](https://github.com/FabienBounoir/MMM-GENTLEMATE-ESPORT) |[fabienbounoir](https://github.com/FabienBounoir) |Displays the upcoming matches for the Esport Gentlemate team |
 
 ### Utility / IoT / 3rd Party / Integration
 
@@ -1132,8 +1132,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-HumanClock](https://github.com/mykle1/MMM-HumanClock) |Mykle1 |A different kind of clock. |
 |[MMM-Insults](https://github.com/mykle1/MMM-Insults) |Mykle1 |Alternative to the compliments module. |
 |[MMM-IronManGIF](https://github.com/2hdlockness/MMM-IronManGIF) |[2hdlockness](https://github.com/2hdlockness) |Nice gifs on the theme of "IronMan". |
-|[MMM-ISS-Map](https://gitlab.com/khassel/MMM-ISS-Map) |[karsten13](https://gitlab.com/karsten13) |Displays current position of the International Space Station on a map. |
 |[MMM-ISS](https://github.com/daterrell/MMM-ISS) |daterrell |Display International Space Station fly-overs in your area. |
+|[MMM-ISS-Map](https://gitlab.com/khassel/MMM-ISS-Map) |[karsten13](https://gitlab.com/karsten13) |Displays current position of the International Space Station on a map. |
+|[MMM-ISS-Live](https://github.com/KristjanESPERANTO/MMM-ISS-Live) |KristjanESPERANTO |Displays live video from the International Space Station. |
 |[MMM-ITCH-IO](https://github.com/Xanthus1/MMM-ITCH-IO) |Xanthus1 |Displays recently featured and highly rated free games from <https://itch.io>. |
 |[MMM-ImageFileWatcher](https://github.com/basknol/MMM-ImageFileWatcher) |basknol |Displays an image for a period of time when added/uploaded to a directory. |
 |[MMM-ImageSlideshow](https://github.com/mihanich/MMM-ImageSlideshow) |mihanich |Displays images one-at-a-time from local folders. |
@@ -1407,7 +1408,6 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-iFrame](https://github.com/alberttwong/MMM-iFrame) |alberttwong |A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more. |Abandoned. Repo has been archived at 2024-18-24. |
 |[MMM-Instagram](https://github.com/kapsolas/MMM-Instagram) |kapsolas |Load the images from a users Instagram feed. The images are displayed on the mirror and animated. API key required. |Deprecated. Doesn't work anymore. Checkout issue 17. |
 |[MMM-ISS](https://github.com/mykle1/MMM-ISS) |Mykle1 |Know when the International Space Station is visible from your location. Can be seen with the naked eye. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
-|[MMM-ISS-Live](https://github.com/KristjanESPERANTO/MMM-ISS-Live) |KristjanESPERANTO |Displays live video from the International Space Station. |Not working anymore. YouTube has made it more difficult to embed their videos, and we don't have a solution for this yet. We haven't found any other usable streams from the ISS yet.|
 |[MMM-json-feed](https://github.com/amcolash/MMM-json-feed) |amcolash |Display data from any JSON source. |Deprecated. Repo has been archived at 2020-08-03. |
 |[MMM-Koket-by-Sodexo](https://github.com/Alvinger/MMM-Koket-by-Sodexo) |Alvinger |Replaced by MMM-Mashie-Skolmat! Show school lunch menus from Köket by Sodexo (based on MMM-Skolmaten with different source for menus). |Abandoned. Repo has been archived at 2020-12-10. |
 |[MMM-Launch](https://github.com/mykle1/MMM-Launch) |Mykle1 |Ever wonder just how often mankind is launching things into space? Once a year? Twice? WRONG! On a daily basis. Often, several times a day! Don’t believe it? Neither did I. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
