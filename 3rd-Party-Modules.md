@@ -210,6 +210,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 |[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
 |[MMM-SchoolLunch](https://github.com/SWhardfish/MMM-SchoolLunch) |SWhardfish|A [MagicMirror²](https://magicmirror.builders/) module that displays today’s school lunch menu from [Matilda Platform](https://menu.matildaplatform.com/) for schools in Sweden. |
+| [MMM-RedAlert](https://github.com/Moran-k/MMM-RedAlert) | [Moran-k](https://github.com/Moran-k) | Displays Israeli missile alerts (Tzeva Adom / צבע אדום) as a full-screen overlay using the official Pikud HaOref API. Filters by location and alert category. Auto-dismisses after 90 seconds. |
 
 ### Transport / Travel
 
