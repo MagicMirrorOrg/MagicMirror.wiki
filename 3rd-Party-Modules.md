@@ -844,6 +844,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyMonthlyCalendar](https://github.com/htilburgs/MMM-MyMonthlyCalendar) |HTilburgs |Display a compact monthly calendar view. |
 |[MMM-MyTado](https://github.com/htilburgs/MMM-MyTado) |HTilburgs |Advanced Tado Thermostat module. |
 |[MMM-MyTasklist](https://github.com/htilburgs/MMM-MyTasklist) |HTilburgs |Simple task list, adding tasks through webpage. |
+|[MMM-MySystem](https://github.com/htilburgs/MMM-MySystem) |HTilburgs |Show your System Information, like CPU Load, CPU Temp, free Memory, Uptime, IP Addresses and more.
 |[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more. |
 |[MMM-myStrom](https://github.com/ch1ledbe/MMM-myStrom) |Bernie |Monitoring [myStrom](https://mystrom.ch/) smart home devices (Switch, Bulb, PIR). |
 |[MMM-MysqlData](https://github.com/tabsl/MMM-MySQLData) |tabsl |Connect to a MySQL database, run a select query (one value) and display the result. |
