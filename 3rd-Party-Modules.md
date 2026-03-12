@@ -733,6 +733,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-hass](https://github.com/aserramonner/MMM-HASS) |aserramonner |An alternate home-assistant integration. |
 |[MMM-HebrewCalendar](https://github.com/neshkoli/MMM-HebrewCalendar) |neshkoli |Hebrew calendar in monthly view. |
 |[MMM-HideAll](https://github.com/Snille/MMM-HideAll) |[Snille](https://github.com/Snille) |Hide everything on screen. With a lot of features and customizations. |
+|[MMM-HideModulesOnSpotify](https://github.com/htilburgs/MMM-HideModulesOnSpotify)|HTilburgs |This is a small module that can hide one ore more modules when MMM-OnSpotify starts. |
 |[MMM-Hive](https://github.com/flick116/MMM-Hive) |flick116 |Displays Hive (British Gas) inside / outside temperature. |
 |[MMM-HolidayCountdown](https://github.com/TouaregWarrior/MMM-HolidayCountdown) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays the number of days until a Holiday/Trip. Displays the next 4 trips from a configured list. |
 |[MMM-HomeAssistant](https://github.com/ambarusa/MMM-HomeAssistant) |[ambarusa](https://github.com/ambarusa) |Turn your MagicMirror² into a MQTT device with Home Assistant autodiscovery. |
