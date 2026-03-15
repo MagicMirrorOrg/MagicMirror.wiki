@@ -1249,6 +1249,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information. |
 |[MMM-SpotifyHelper](https://github.com/victor-paumier/MMM-SpotifyHelper) |victor-paumier |Add events to MMM-Spotify to manage volume and playlists. |
 |[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime) |buxxi |Displays time spent on games on Steam for a specific user. |
+|[MMM-SteamDeals](https://github.com/badubada/MMM-SteamDeals) |badubada |Displays current Steam deals. Companion to MMM-SteamUpcoming |
+|[MMM-SteamUpcoming](https://github.com/badubada/MMM-SteamUpcoming) |badubada |Displays upcoming Steam games. Companion to MMM-SteamDeals |
 |[MMM-SpotifyReleases](https://github.com/Ruud14/MMM-SpotifyReleases) |[Ruud14](https://github.com/Ruud14) |Displays the latest releases from your favorite spotify artists. |
 |[MMM-stoic-quotes](https://github.com/pal-thomassen/MMM-stoic-quotes) |pal-thomassen |Display a stoic quote at a given interval or time of day. |
 |[MMM-SynologyPhotos](https://github.com/zarif98/MMM-SynologyPhotos) |zarif98 |Display photos from your Synology library as a slideshow. Supports personal Space, albums, folders, size presets, and auto refreshes. |
