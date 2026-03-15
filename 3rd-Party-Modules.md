@@ -298,7 +298,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MVVWiesty](https://github.com/wiesty/MMM-MVVWiesty) |wiesty |Display public transport 🚐 from Munich in Germany. |
 |[MMM-MyBMW](https://github.com/Jargendas/MMM-MyBMW) |Jargendas |Display data from MyBMW for your car. |
 |[MMM-MyCommute](https://github.com/qistoph/MMM-MyCommute) |Jeff Clarke |Displays your commute times to several destinations. Highly configurable. |
-|[MMM-MyTraffic](https://github.com/htilburgs/MMM-MyTraffic) |HTilburgs |Real Time Dutch traffic information from the ANWB. Module is dead for now (there is a PR which seems to fix it). |
 |[MMM-MyTransitTime](https://github.com/SageBrushes/MMM-MyTransitTime) |SageBrushes |Display step by step directions to a location and provide an estimated time of arrival using Google Maps API. |
 |[MMM-MyTTC](https://github.com/jclarke0000/MMM-MyTTC) |Jeff Clarke |Displays Toronto Transit schedule for your selected routes and stops. |
 |[MMM-MyVolvo](https://github.com/mazim-co/MMM-MyVolvo) |[mazim](https://github.com/mazim-co) |Displays information about your Volvo from the Volvo Connect API. |
