@@ -338,6 +338,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Skyss](https://github.com/PabloDons/MMM-Skyss) |PabloDons |Based on MMM-Ruter, but for the municipality of Hordaland in Norway. |
 |[MMM-SL-PublicTransport](https://github.com/ulrichwisser/MMM-SL-PublicTransport) |ulrichwisser |Display public transport in Stockholm in Sweden. Updated to use latest API (mandatory from April 2024)! |
 |[MMM-SNCF](https://github.com/tsoonav/MMM-SNCF) |tsoonav |Display upcoming trains between 2 SNCF stations (France). |
+|[MMM-SNCF-Station-Board](https://github.com/Kamasoutra/MMM-SNCF-Station-Board) | [Kamasoutra](https://github.com/Kamasoutra) |Displays upcoming SNCF departures and arrivals for a station. No API token required — scrapes ter.sncf.com via FlareSolverr. |
 |[MMM-socialbicycles](https://github.com/0lek/MMM-socialbicycles) |0lek |Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland. |
 |[MMM-Star-Metro](https://github.com/alexandreLavenant/MMM-Star-Metro) |alexandreLavenant |Display upcoming metros in Rennes (France). |
 |[MMM-stib2](https://github.com/bendardenne/MMM-stib2) |bendardenne |STIB waiting times. Re-write of danito's MMM-stib, using the official STIB API and no XML parsing. |
