@@ -228,7 +228,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Bluelinky2](https://github.com/ilenhart/MMM-Bluelinky2) |ilenhart |Displays some of your Hyundai's data on your mirror. |
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi) |[balassy](https://github.com/balassy) |Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi). |
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes) |cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops. |
-|[MMM-NL-Busses](https://github.com/CE-Timmer/MMM-NL-Busses) |[CE-Timmer](https://github.com/CE-Timmer) |Display information about departures, trip duration and arrival times for Dutch  pubic transport. (excluding trains) |
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel) |[JonasTriki](https://github.com/JonasTriki) |Display the availability of the city bikes around in Norway from A to B. |
 |[MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) |efritz09 |Caltrain (San Francisco Bay Area) status monitoring. |
 |[MMM-Caltrain](https://github.com/zzflops/MMM-Caltrain) |zzflops |Display departure times or estimated time to departure for the selected Caltrain station. |
@@ -307,6 +306,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB) |ottopaulsen |Show how many minutes until the next bus(es) goes from given bus stops. |
 |[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network. |
 |[MMM-NextTrains](https://github.com/CptMeetKat/MMM-NextTrains) |[CptMeetKat](https://github.com/CptMeetKat) |Display departures from Sydney train stations in NSW, Australia. |
+|[MMM-NL-Busses](https://github.com/CE-Timmer/MMM-NL-Busses) |CE-Timmer |Display information about departures, trip duration and arrival times for Dutch pubic transport (excluding trains). |
 |[MMM-NLDepartureTimes](https://github.com/vpilo/MMM-NLDepartureTimes) |vpilo |Shows departure times and delays of Dutch public transport in a configurable way. |
 |[MMM-NMBS-Connection](https://github.com/Jan-Bart/MMM-NMBS-Connection) |Jan-Bart |Display upcoming trains between 2 NMBS/SNCB stations (Belgium). |
 |[MMM-NsInfo](https://github.com/ItsCrotix/MMM-NsInfo) |ItsCrotix |Shows Dutch train departures from the NS (Dutch railways), based on a configurable train station. |
@@ -350,7 +350,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Tankerkoenig](https://github.com/wiesty/MMM-Tankerkoenig) |[wiesty](https://github.com/wiesty) |Display the local gas prices in Germany (Tankstellen-Preise). |
 |[MMM-Tesla](https://github.com/mattdy/MMM-Tesla) |mattdy |Display Tesla data from either [TeslaFi](https://teslafi.com) or [Tessie](https://www.tessie.com). |
 |[MMM-Tesla3](https://github.com/usncahill/MMM-Tesla3) |usncahill |Display Tesla data directly from Tesla API. Customizable GUI based on [MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate). |
-|[MMM-TeslaLogger](https://github.com/spitzlbergerj/MMM-TeslaLogger) |[spitzlbergerj](https://github.com/spitzlbergerj) |Displays data from [TeslaLogger](https://github.com/bassmaster187/TeslaLogger) or/and [TeslaMate](https://github.com/adriankumpf/teslamate) via MQTT. |
 |[MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate) |denverquane |Display live Tesla status using the Teslamate self-hosted monitoring system and MQTT Broker. |
 |[MMM-TeslaStatus](https://github.com/aduyng/MMM-TeslaStatus) |aduyng |Display my tesla status using data from firebase realtime database. |
 |[MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) |emanuele-albini |Status board for TFL (Transport For London) lines including London Tube, Elizabeth line, Tram, DLR, Bus, River Coach. |
