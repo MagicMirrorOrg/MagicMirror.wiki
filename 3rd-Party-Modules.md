@@ -228,6 +228,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Bluelinky2](https://github.com/ilenhart/MMM-Bluelinky2) |ilenhart |Displays some of your Hyundai's data on your mirror. |
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi) |[balassy](https://github.com/balassy) |Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi). |
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes) |cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops. |
+|[MMM-NL-Busses](https://github.com/CE-Timmer/MMM-NL-Busses) |CE-Timmer |Display information about departures, trip duration and arrival times for Dutch  pubic transport. (excluding trains) |
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel) |[JonasTriki](https://github.com/JonasTriki) |Display the availability of the city bikes around in Norway from A to B. |
 |[MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) |efritz09 |Caltrain (San Francisco Bay Area) status monitoring. |
 |[MMM-Caltrain](https://github.com/zzflops/MMM-Caltrain) |zzflops |Display departure times or estimated time to departure for the selected Caltrain station. |
