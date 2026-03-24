@@ -798,6 +798,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LittleBockFermentationLog](https://github.com/SBrendan/MMM-LittleBockFermentationLog) |[SBrendan](https://github.com/SBrendan) |🍺 Display beer fermentation log from [LittleBock](https://www.littlebock.fr) API. |
 |[MMM-Live-Stream-TV](https://github.com/mcintyrehh/MMM-Live-Stream-TV) |[mcintyrehh](https://github.com/mcintyrehh) |Display HLS live feeds with Arduino powered channel changing. |
 |[MMM-LKY-TIC](https://github.com/djey47/MMM-LKY-TIC) |djey47 |Display info about home power supply - FRANCE TELEINFO ENEDIS. |
+|[MMM-LLM-Summary](https://github.com/garethsprice/MMM-LLM-Summary) |garethsprice |Uses an LLM to summarize other dashboard modules. Supports OpenAI, Anthropic, and any OpenAI-compatible API (Ollama, LM Studio). Features smart change detection, diff-based prompts, quiet hours, and adaptive polling. |
 |[MMM-Local-Starlink-Status-Graph](https://github.com/jboucly/MMM-Local-Starlink-Status-Graph) |[jboucly](https://github.com/jboucly) |Displays your local connection of your starlink in a graph. |
 |[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer) |RayTCosgrove |A lightweight local video player. |
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) |idoodler |MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
