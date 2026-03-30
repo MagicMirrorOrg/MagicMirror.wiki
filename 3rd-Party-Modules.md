@@ -411,6 +411,9 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
+
+
+|[MMM-AIWallpaper](https://github.com/AJOCHAM/MMM-AIWallpaper) |[ajocham](https://github.com/AJOCHAM) |Weather aware background image generator using a free AI service, which is highly configureable |
 |[MMM-2Day-NOAA-Forecast](https://github.com/jinserk/MMM-2Day-NOAA-Forecast) |jinserk |Show 4 consecutive 12-hr forecast, provided by [NOAA National Weather Service API](https://www.weather.gov/documentation/services-web-api). No user registration nor API-key required. |
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses WeatherAPI as Open Weather reduced the free service :( If you installed an older version ( < 6 May 2024 ), please update and get a new api key! |
 |[MMM-AareGuru](https://github.com/buge/MMM-AareGuru) |[buge](https://github.com/buge) |Displays the temperature from [aare.guru](https://aare.guru) for the river Aare in Switzerland (in Brienz, Interlaken, Thun, Bern, Hagneck, Biel or Brugg). |
