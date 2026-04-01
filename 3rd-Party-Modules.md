@@ -491,6 +491,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-rainfc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar. |
 |[MMM-RainForecast-FR](https://github.com/tttooommm56/MMM-RainForecast-FR) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual rain forecast for France. |
 |[MMM-RainForecast](https://github.com/jupadin/MMM-RainForecast) |jupadin |Show rain forecast weather maps based on OpenStreeMap. Highlight multiple points of interest with colored markers. |
+|[MMM-RainRadarDWD](https://github.com/realoliwer/MMM-RainRadarDWD) |Oliwer |Rain radar map for Germany, based on data from DWD, Openstreet Map and Bright Sky |
 |[MMM-RBB-Weather](https://github.com/nkl-kst/MMM-RBB-Weather) |nkl-kst |Display RBB weather data. |
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state. |
 |[MMM-Regenradar](https://github.com/Linas1234/MMM-Regenradar) |Linas1234 |Rain radar for locations in Germany. The weather dates were provided by [Morgenwirdes](https://morgenwirdes.de). |
