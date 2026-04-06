@@ -1267,6 +1267,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SynologyPhotos](https://github.com/zarif98/MMM-SynologyPhotos) |zarif98 |Display photos from your Synology library as a slideshow. Supports personal Space, albums, folders, size presets, and auto refreshes. |
 |[MMM-SynPhotoSlideshow](https://github.com/spydersoft-consulting/MMM-SynPhotoSlideshow) |spydersoft-consulting | Show full screen slideshow in background using images from Synology Photos. |
 |[MMM-TautulliActivity](https://github.com/derekn/MMM-TautulliActivity) |derekn |Displays the currently playing Plex stream activity from [Tautulli](https://tautulli.com). |
+|[MMM-TautulliLatest](https://github.com/Snille/MMM-TautulliLatest) |[Snille](https://github.com/Snille) |Show the latest added Movies and TV-Series Episodes from Tautulli (Plex). |
 |[MMM-text-clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text. |
 |[MMM-TextPerWeek](https://github.com/retroflex/MMM-TextPerWeek) |retroflex |Shows a different text each week. |
 |[MMM-TheSpaceDevs](https://github.com/AlexMNet/MMM-TheSpaceDevs) |[AlexMNet](https://github.com/AlexMNet) |Display upcoming rocket launch data from TheSpaceDevs API in a table or detail view. |
