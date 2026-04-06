@@ -544,6 +544,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DailyBuddhismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham |Display a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home". |
 |[MMM-DailyLDSVerse](https://github.com/bccmba/MMM-DailyLDSVerse) |bccmba |Displays daily verse from one of the four LDS scriptures. |
 |[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |Display the bible verse of the day from [DailyPower](https://dailypower.oemel09.de). |
+|[MMM-DailyReminder](https://github.com/mbkabir/MMM-DailyReminder) |mbkabir |Displays daily reminder from https://reminder.dev/api. Includes Hadith, Quran Verse, Name and Reflection. |
 |[MMM-DailyUnreachedPeopleGroup](https://github.com/MStoltzfus/MMM-DailyUnreachedPeopleGroup) |[MStoltzfus](https://github.com/MStoltzfus) |Display the "Unreached of the Day" data from [Joshua Project](www.joshuaproject.net/pray/unreachedoftheday/today). |
 |[MMM-DagelijksWoord](https://github.com/wctimmer/MMM-DagelijksWoord) |Wim Timmer |Display the **dutch** verse of the day from <www.dagelijkswoord.nl>. |
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London. |
