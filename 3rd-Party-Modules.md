@@ -49,7 +49,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[mmpm](https://github.com/Bee-Mar/mmpm) |[Bee-Mar](https://github.com/Bee-Mar) |An unofficial MagicMirror² 3rd Party Package Manager. Automates searching, installation, removal, updating, and upgrading of MagicMirror² modules. |
 |[MMM-Template](https://github.com/Dennis-Rosenbaum/MMM-Template) |Dennis-Rosenbaum |A template for creating new MagicMirror² modules. |
 |[MMM-AlertExt](https://github.com/MMRIZE/MMM-AlertExt) |MMRIZE |Alternative programmable alert/notification presenter. |
-|[MMM-Art](https://github.com/christian-klein/MMM-Art)|christian-klein|A [MagicMirror²](https://magicmirror.builders/) module that transforms your mirror into a digital art gallery.|
+|[MMM-Art](https://github.com/christian-klein/MMM-Art)|christian-klein |Transforms your mirror into a digital art gallery. |
 |[MMM-AutoDimmer](https://github.com/Fifteen15Studios/MMM-AutoDimmer) |[Fifteen15Studios](https://github.com/Fifteen15Studios) |Set 1 or more schedules to dim and brighten your screen at specific times. |
 |[MMM-Bash](https://github.com/mathew-fleisch/MMM-Bash) |draxiom |A simple module to run a bash/terminal command on a loop, displaying stdout/stderr to screen. |
 |[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) |werthdavid |Flicker the whole screen to prevent a burn-in effect on your display. |
@@ -167,8 +167,10 @@ The following modules are maintained by their respective authors. If you have a 
 |:-|:-:|:-|
 |[MMM-AddressBook](https://github.com/Unclearogre/MMM-AddressBook) |[Uncle Roger](https://github.com/Unclearogre) |Display an Address Book type listing. It can be used as a simple address book or for any sort of data that can be fit into such a layout. |
 |[MMM-affluences](https://github.com/kahllenny/MMM-affluences) |kahllenny |Shows the occupancy rate of a place using affluences. |
+|[MMM-AINews](https://github.com/supermem613/MMM-AINews)|supermem613 |Fetches RSS feeds and displays AI-generated summaries using the GitHub Copilot API. |
 |[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MagicMirror-air-raid-monitor-ua) |PavlenkoM |Shows the current status of air raid sirens in Ukraine. |
 |[MMM-anotherNewsFeed](https://github.com/MMRIZE/MMM-anotherNewsFeed) |MMRIZE |Modified version of the default newsfeed module. |
+|[MMM-APSystemsEZ1](https://github.com/yourdawi/MMM-APSystemsEZ1) |Dawi |Local monitoring of your APsystems EZ1 microinverter. |
 |[MMM-Blitzer](https://github.com/yourdawi/MMM-Blitzer) |[Dawi](https://github.com/yourdawi) |Show radar traps around based on blitzer.de. |
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |[Qunu](https://github.com/qunu) |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
 |[MMM-CrisisInformationSweden](https://github.com/Pejjo/MMM-CrisisInformationSweden) |Pejjo |News feed from the **Swedish** Government Crisis Information (krisinformation.se). |
@@ -181,11 +183,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne |Displays the tree counter from [Ecosia](https://ecosia.org). |
 |[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual informations from [Ecowatt](https://www.monecowatt.fr). |
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com). |
-|[MMM-APSystemsEZ1](https://github.com/yourdawi/MMM-APSystemsEZ1) |[Dawi](https://github.com/yourdawi) |Local monitoring of your APsystems EZ1 microinverter. |
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27 |Displays information from the [flatastic](https://www.flatastic-app.com) commune management app. |
 |[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror². Currently only in French. |
 |[MMM-FoodTrucks](https://github.com/st3v0rr/MMM-FoodTrucks) |[st3v0rr](https://github.com/st3v0rr) |Integrates the [Craftplaces API](https://api.craftplaces.com) to show Foodtrucks in a surrounding area. |
 |[MMM-GoogleCalendar](https://github.com/randomBrainstormer/MMM-GoogleCalendar) |[randomBrainstormer](https://github.com/randomBrainstormer) |Get your Google Calendars in the shape of MagicMirror's default calendar. |
+|[MMM-GoogleSheetToTable](https://github.com/supermem613/MMM-GoogleSheetToTable)|supermem613 |Fetches a public Google Sheet and displays a filtered table of matching entries |
 |[MMM-HLTV](https://github.com/Helpi90/MMM-HLTV) |Helpi90 |Show CS:GO matches provided by HLTV. |
 |[JIR-Tarifa-luz](https://github.com/jirsis/JIR-tarifa-luz) |[jirsis](https://github.com/jirsis) |Shows the different ranges of electricity prices in Spain during the day. |
 |[MMM-IsraelNews](https://github.com/neshkoli/MMM-IsraelNews) |[neshkoli](https://github.com/neshkoli) |Displays latest news headlines from RSS feeds and presenting it with a vertical scrolling. |
@@ -212,8 +214,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 |[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
-|[MMM-AINews](https://github.com/supermem613/MMM-AINews)|supermem613 |Fetches RSS feeds and displays AI-generated summaries using the GitHub Copilot API. |
-|[MMM-GoogleSheetToTable](https://github.com/supermem613/MMM-GoogleSheetToTable)|supermem613 |Fetches a public Google Sheet and displays a filtered table of matching entries |
 
 ### Transport / Travel
 
@@ -546,7 +546,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DailyBuddhismWisdom](https://github.com/anthpham/MMM-DailyBuddhismWisdom) |anthpham |Display a daily bit of Buddhist wisdom from Thich Nhat Hanh's "Your True Home". |
 |[MMM-DailyLDSVerse](https://github.com/bccmba/MMM-DailyLDSVerse) |bccmba |Displays daily verse from one of the four LDS scriptures. |
 |[MMM-DailyPower](https://github.com/oemel09/MMM-DailyPower) |oemel09 |Display the bible verse of the day from [DailyPower](https://dailypower.oemel09.de). |
-|[MMM-DailyReminder](https://github.com/mbkabir/MMM-DailyReminder) |mbkabir |Displays daily reminder from https://reminder.dev/api. Includes Hadith, Quran Verse, Name and Reflection. |
 |[MMM-DailyUnreachedPeopleGroup](https://github.com/MStoltzfus/MMM-DailyUnreachedPeopleGroup) |[MStoltzfus](https://github.com/MStoltzfus) |Display the "Unreached of the Day" data from [Joshua Project](www.joshuaproject.net/pray/unreachedoftheday/today). |
 |[MMM-DagelijksWoord](https://github.com/wctimmer/MMM-DagelijksWoord) |Wim Timmer |Display the **dutch** verse of the day from <www.dagelijkswoord.nl>. |
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London. |
