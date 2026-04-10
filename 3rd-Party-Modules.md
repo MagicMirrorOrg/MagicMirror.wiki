@@ -213,6 +213,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 |[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
 |[MMM-AINews](https://github.com/supermem613/MMM-AINews)|supermem613 |Fetches RSS feeds and displays AI-generated summaries using the GitHub Copilot API. |
+|[MMM-GoogleSheetToTable](https://github.com/supermem613/MMM-GoogleSheetToTable)|supermem613 |Fetches a public Google Sheet and displays a filtered table of matching entries |
 
 ### Transport / Travel
 
