@@ -390,6 +390,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WMATA](https://github.com/btoconnor/MMM-WMATA) |[btoconnor](https://github.com/btoconnor) |Display WMATA Bus and Train arrival times. Rewritten version from MMM-DCMetroTimes and MMM-DCMetroTrainTimes. |
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) |DimmanT |Displays car routes on the map, using Yandex.Maps API. |
 |[MMM-ZAPTEC](https://github.com/PierreGode/MMM-ZAPTEC) |PierreGode |Display ZAPTEC charging API. |
+|[MMM-FuelNorway](https://github.com/matskkolstad/MMM-FuelNorway) |matskkolstad |Display Norwegian fuel prices using the Drivstoff App API. |
 
 ### Voice Control
 
