@@ -568,6 +568,7 @@ The following modules are maintained by their respective authors. If you have a 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings) |retroflex |Shows the current standings of Allsvenskan (the top Swedish football league). |
+| [MMM-AFL](https://github.com/jlcloudtea/MMM-AFL) | jlcloudtea | Displays Australian Football League (AFL) scores, fixtures, and upcoming games. |
 |[MMM-Biathlon](https://github.com/2hdlockness/MMM-Biathlon) |[2hdlockness](https://github.com/2hdlockness) |Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information. |
 |[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |Display the current biathlon results (World Cup and IBU Cup). |
 |[MMM-CHAMPIONSQUEUE-LEADERBOARD](https://github.com/xadamxk/MMM-CHAMPIONSQUEUE-LEADERBOARD) |[xadamxk](https://github.com/xadamxk) |Displays LOL Champions Queue standings. |
