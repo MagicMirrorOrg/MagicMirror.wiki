@@ -262,6 +262,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Flights](https://gitlab.com/khassel/MMM-Flights) |[karsten13](https://gitlab.com/karsten13) |Displays current flights in a defined area with a map containing the plane positions. |
 |[MMM-FlightsAbove](https://github.com/E3V3A/MMM-FlightsAbove) |[E:V:A](https://github.com/E3V3A) |A flight radar that display airplane/flight details of what is currently flying in the airspace above some location. |
 |[MMM-FlightTracker](https://github.com/tbouron/MMM-FlightTracker) |[tbouron](https://github.com/tbouron) |Use ADS-B systems to track and display nearby planes. |
+|[MMM-FlightsOverhead](https://github.com/Jcurrie314/MMM-FlightsOverhead) |[Jcurrie314](https://github.com/Jcurrie314) |Shows flights overhead using OpenSky api |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display gas station prices. |
 |[MMM-FuelNorway](https://github.com/matskkolstad/MMM-FuelNorway) |matskkolstad |Display Norwegian fuel prices using the Drivstoff App API. |
 |[MMM-Fuel-NSW](https://github.com/bughaver/MMM-Fuel-NSW) |[bughaver](https://github.com/bughaver) |Get real-time fuel prices from over 800 NSW service stations. |
