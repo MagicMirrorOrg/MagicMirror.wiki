@@ -1069,6 +1069,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information. |
 |[MMM-YouTubeWebView](https://gitlab.com/doctorfree/MMM-YouTubeWebView) |[doctorfree](https://github.com/doctorfree) |Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe. |
 |[mmm-zabbix-alerts](https://github.com/spectroman/mmm-zabbix-alerts) |Spectroman |Show the status of triggers from Zabbix via API calls. |
+|[MMM-UniFiProtect](https://github.com/awestley/MMM-UniFiProtect) |awestley |UniFi Protect: live camera video (fMP4/MSE), motion and doorbell alerts, smart (AI) detection events. Auth, WebSockets, and streaming run in node_helper.js on the mirror; the browser gets video segments, snapshots, and notifications. |
+
 
 ### Entertainment / Misc
 
