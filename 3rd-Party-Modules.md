@@ -245,7 +245,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CuandoLlega](https://github.com/bibaldo/MMM-CuandoLlega) |bibaldo |Real time bus information from Rosario, Santa Fe, Argentina. |
 |[MMM-DBF](https://github.com/Helpi90/MMM-DBF) |Helpi90 |Display train arrivals/departures (unofficial frontend for db navigator) with details for Germany. |
 |[MMM-DBF-Navigator](https://github.com/Pascal-nie/MMM-DBF-Navigator) |[Paschke](https://github.com/Pascal-nie) |Display real time Deutsche Bahn train departures, including delays, from one or more selected stations. |
-|[MMM-DCMetroTrains](https://github.com/rroach3753/MMM-DCMetroTrains) |[Rickey Roach](https://github.com/rroach3753) |A full-featured MagicMirror2 module for live Washington DC Metro train arrivals (and MetroBus too!) and active service alerts using the WMATA API.
+|[MMM-DCMetroTrains](https://github.com/rroach3753/MMM-DCMetroTrains) |[Rickey Roach](https://github.com/rroach3753) |Displays live Washington DC Metro train arrivals (and MetroBus too!) and active service alerts using the WMATA API.
 |[MMM-DCMetroTimes](https://github.com/kyle-kelly/MMM-DCMetroTimes) |[Kyle Kelly](https://github.com/kyle-kelly) |A fork of [MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) (above) that also displays arrival times for buses. |
 |[MMM-DCMetroTrainTimes](https://github.com/AdamMoses-GitHub/MMM-DCMetroTrainTimes) |AdamMoses-GitHub |Displays the arrival time of trains to any station in the Washington DC subway metro system (WMATA) as well as incidents reported for any of the line colors. |
 |[MMM-DeLijn](https://github.com/wouter-heerwegh/MMM-DeLijn) |[wouter-heerwegh](https://github.com/wouter-heerwegh) |Retrieves live timings of busses for a specific bus stop. |
@@ -262,7 +262,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Flights](https://gitlab.com/khassel/MMM-Flights) |[karsten13](https://gitlab.com/karsten13) |Displays current flights in a defined area with a map containing the plane positions. |
 |[MMM-FlightsAbove](https://github.com/E3V3A/MMM-FlightsAbove) |[E:V:A](https://github.com/E3V3A) |A flight radar that display airplane/flight details of what is currently flying in the airspace above some location. |
 |[MMM-FlightTracker](https://github.com/tbouron/MMM-FlightTracker) |[tbouron](https://github.com/tbouron) |Use ADS-B systems to track and display nearby planes. |
-|[MMM-FlightsOverhead](https://github.com/Jcurrie314/MMM-FlightsOverhead) |[Jcurrie314](https://github.com/Jcurrie314) |Shows flights overhead using OpenSky api |
+|[MMM-FlightsOverhead](https://github.com/Jcurrie314/MMM-FlightsOverhead) |[Jcurrie314](https://github.com/Jcurrie314) |Shows flights overhead using OpenSky API. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display gas station prices. |
 |[MMM-FuelNorway](https://github.com/matskkolstad/MMM-FuelNorway) |matskkolstad |Display Norwegian fuel prices using the Drivstoff App API. |
 |[MMM-Fuel-NSW](https://github.com/bughaver/MMM-Fuel-NSW) |[bughaver](https://github.com/bughaver) |Get real-time fuel prices from over 800 NSW service stations. |
@@ -634,7 +634,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AlphaESS](https://github.com/El-Chloro/MMM-AlphaESS) |El-Chloro |Displays key real-time and daily data from your AlphaESS energy storage system. |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) |[eric-h-st](https://github.com/eric-h-st) |Ambient brightness detection and Auto-Brightness of the mirror modules accordingly. |
 |[MMM-AnimatedCountdowns](https://github.com/ElliAndDad/MMM-AnimatedCountdowns) |[ElliAndDad](https://github.com/ElliAndDad) |Display animated countdown timers with celebration effects when your events arrive. |
-|[MMM-AnthropicUsage](https://github.com/Jcurrie314/MMM-AnthropicUsage) |[Jcurrie314](https://github.com/Jcurrie314) |Displays your current Anthropic plan usage |
+|[MMM-AnthropicUsage](https://github.com/Jcurrie314/MMM-AnthropicUsage) |[Jcurrie314](https://github.com/Jcurrie314) |Displays your current Anthropic plan usage. |
 |[MMM-Anycubic](https://github.com/balassy/MMM-Anycubic) |[balassy](https://github.com/balassy) |Displays the status of an Anycubic 3D printer. |
 |[MMM-AnyList](https://github.com/codetheweb/MMM-AnyList) |codetheweb |Display a list from the AnyList app. |
 |[MMM-AOE2-STATS](https://github.com/FabianNiehaus89/MMM-AOE2-STATS) |Fabian Niehaus |Display Age of Empire stats by player ID. |
@@ -660,14 +660,14 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) |[awitwicki](https://github.com/awitwicki) |Display temperature, humidity, and pressure readings from BME280 I2C sensor. |
 |[MMM-CalDAV](https://github.com/MMRIZE/MMM-CalDAV) |MMRIZE |CalDav Parser to convert to iCal format. |
 |[MMM-CalDAV-Tasks](https://github.com/Coernel82/MMM-CalDAV-Tasks) |Coernel82 |Displays ToDo list(s) from NextCloud Tasks app and other ical / CalDav sources. Task can be toggled and sent back to the server, styling options and more filter options. Formerly this module was called MMM-Nextcloud-Tasks. |
-|[MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2) |klaernie & KristjanESPERANTO |Extended calendar with 10+ view types (agenda, timeline, upcoming, current events), attendee display, and extensive customization options. |
+|[MMM-CalendarExt2](https://github.com/MagicMirrorModules/MMM-CalendarExt2) |klaernie & KristjanESPERANTO |Extended calendar with 10+ view types (agenda, timeline, upcoming, current events), attendee display, and extensive customization options. |
 |[MMM-CalendarExt3](https://github.com/MMRIZE/MMM-CalendarExt3) |MMRIZE |Lightweight calendar with week/month views, weather integration, and interactive popovers. |
 |[MMM-CalendarExt3Agenda](https://github.com/MMRIZE/MMM-CalendarExt3Agenda) |MMRIZE |Extended calendar and event view. Show calendar as agenda. |
 |[MMM-CalendarExt3Journal](https://github.com/MMRIZE/MMM-CalendarExt3Journal) |MMRIZE |Presenting events as daily/weekly journal style. |
 |[MMM-CalendarExt3Timeline](https://github.com/MMRIZE/MMM-CalendarExt3Timeline) |MMRIZE |Extended calendar and event view. Show calendar timeline. |
-|[MMM-CalendarExtTimeline](https://github.com/MMM-CalendarExt2/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt2`. |
-|[MMM-CalendarExtMinimonth](https://github.com/MMM-CalendarExt2/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
-|[MMM-CalendarExtPlan](https://github.com/MMM-CalendarExt2/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
+|[MMM-CalendarExtTimeline](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt2`. |
+|[MMM-CalendarExtMinimonth](https://github.com/MagicMirrorModules/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
+|[MMM-CalendarExtPlan](https://github.com/MagicMirrorModules/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarLegend](https://github.com/ex247/MMM-CalendarLegend) |ex247 |Displays a clean legend/key for your configured calendar feeds. |
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) |heskja |Display a weekly (n days) calendar view. |
 |[MMM-Callmonitor-Current-Call](https://github.com/armybean/MMM-Callmonitor-Current-Call) |armybean |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor). Displays the currently active call. |
@@ -884,7 +884,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NetworkScanner](https://github.com/nsprawling/MMM-NetworkScanner) |[nsprawling](https://github.com/nsprawling) |Display the status of devices on the network based on their MAC address with nice columnview. |
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels. |
 |[MMM-Nextcloud-Calendar](https://github.com/ndp15/MMM-Nextcloud-Calendar) |ndp15 |A module to display, manage and edit Nextcloud calendar events. |
-|[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MMM-CalendarExt2/MMM-CalendarExt2). |
+|[MMM-NextEvent](https://github.com/cure/MMM-NextEvent) |cure |Display a count down to the next event from [MMM-CalendarExt2](https://github.com/MagicMirrorModules/MMM-CalendarExt2). |
 |[next-train-transilien](https://github.com/trizome/next-train-transilien) |[trizome](https://github.com/trizome) |Next trains / RER transilien (SNCF) Ile-de-France from a station. |
 |[MMM-NoteTaker](https://github.com/joanaz/MMM-NoteTaker) |joanaz |Display your notes stored by Alexa skill [Note Taker](https://github.com/joanaz/AS-NoteTaker). |
 |[MMM-Notification-To-Command](https://github.com/Tom-Hirschberger/MMM-Notification-To-Command) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Run shell commands based on notifications and use the name and/or payload of the notification as arguments (optional). |
