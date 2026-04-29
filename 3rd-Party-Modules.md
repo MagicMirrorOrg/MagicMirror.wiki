@@ -1039,6 +1039,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Transmission](https://github.com/nikxif/MMM-Transmission) |[nikxif](https://github.com/nikxif) |Connect to the Transmission BitTorrent client and display current torrent list information. |
 |[MMM-Timetagger](https://github.com/tderflinger/MMM-Timetagger) |TD |Shows the latest hours tracked by the time tracking application Timetagger. |
 |[MMM-UniFi-Voucher](https://github.com/bacherd/MMM-UniFi-Voucher) |bacherd |Displays UniFi hotspot vouchers. |
+|[MMM-UniFiHotspotVouchers](https://github.com/rroach3753/MMM-UniFiHotspotVouchers) |[Rickey Roach](https://github.com/rroach3753) |Display UniFi Hotspot Vouchers For UniFi Hotspot Portal Access. |
 |[MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) |[karsten13](https://gitlab.com/karsten13) |A simple PIR motion sensor module where you can specify your own commands for controlling gpio and screen. |
 |[unRAID-MMM](https://github.com/artificialai223/unRAID-MMM) |artificialai223 |Displays live system statistics from your unRAID server using its GraphQL API. |
 |[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01). |
