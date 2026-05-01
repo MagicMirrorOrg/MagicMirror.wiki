@@ -1237,6 +1237,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-parrot-or-gif](https://github.com/tjmnmk/MMM-parrot-or-gif) |[tjmnmk](https://github.com/tjmnmk) |Displays a parrot GIF or any other GIF on the screen. The GIF can be shown continuously or at specific intervals.|
 |[MMM-PenPlotter](https://github.com/jbamford/MMM-PenPlotter) |[jbamford](https://github.com/jbamford) |Render mesmerizing line animations on your mirror. |
 |[MMM-PetFinder](https://github.com/PhantomOffKanagawa/MMM-PetFinder) |PhantomOffKanagawa |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard. |
+|[MMM-PhotoStack](https://github.com/Skarabaeus/MMM-PhotoStack) | [Skarabaeus](https://github.com/Skarabaeus) | Displays your photos as a stack of overlapping, slightly-rotated polaroid-style cards. |
 |[MMM-Photoprism](https://github.com/Brtrnd/MMM-Photoprism) |Brtrnd |Show pictures from Photoprism (local photo gallery). |
 |[MMM-Photoprism2](https://github.com/HeikoGr/MMM-Photoprism2) |HeikoGr |Show pictures from Photoprism (local photo gallery). Adds Thumbnail API support and optimized resource management, such as a suspend feature, for improved performance. |
 |[MMM-piwigo-photo-wheel](https://github.com/nsieg/MMM-piwigo-photo-wheel) |[nsieg](https://github.com/nsieg) |Display photos downloaded from a [Piwigo](https://piwigo.org) photo library instance. |
