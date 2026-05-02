@@ -231,7 +231,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Bluebikes](https://github.com/jschless/MMM-Bluebikes) |[jschless](https://github.com/jschless) |Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes). |
 |[MMM-Bluelinky2](https://github.com/ilenhart/MMM-Bluelinky2) |ilenhart |Displays some of your Hyundai's data on your mirror. |
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi) |[balassy](https://github.com/balassy) |Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi). |
-|[MMM-BMWCD](https://github.com/wiesty/MMM-BMWCD) |[wiesty](https://github.com/wiesty) |Displays live BMW 🚗 vehicle data (mileage, range, fuel, battery, tyre pressure, charging status) via a bmw-cardata-bridge instance. |
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes) |cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops. |
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel) |[JonasTriki](https://github.com/JonasTriki) |Display the availability of the city bikes around in Norway from A to B. |
 |[MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) |efritz09 |Caltrain (San Francisco Bay Area) status monitoring. |
