@@ -311,7 +311,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyVolvo](https://github.com/mazim-co/MMM-MyVolvo) |[mazim](https://github.com/mazim-co) |Displays information about your Volvo from the Volvo Connect API. |
 |[MMM-Nantes-TAN](https://github.com/normyx/MMM-Nantes-TAN) |normyx |time to the next buses, tramways or navibus from a list of stations / lines for Nantes (TAN). |
 |[MMM-NCTtimes](https://gitlab.com/dnmmrdr1/MMM-NCTtimes) |dnmmrdr |Displays bus information for the Nottingham bus company, NCT. |
-|[MMM-NesteBussAtB](https://github.com/ottopaulsen/MMM-NesteBussAtB) |ottopaulsen |Show how many minutes until the next bus(es) goes from given bus stops. |
+|[MMM-NesteBuss](https://github.com/ottopaulsen/MMM-NesteBuss) |ottopaulsen |Show how many minutes until the next bus(es) goes from given bus stops. |
 |[MMM-nextbike](https://github.com/yo-less/MMM-nextbike) |yo-less |Station monitor for the nextbike bike-sharing network. |
 |[MMM-NextTrains](https://github.com/CptMeetKat/MMM-NextTrains) |[CptMeetKat](https://github.com/CptMeetKat) |Display departures from Sydney train stations in NSW, Australia. |
 |[MMM-NL-Busses](https://github.com/CE-Timmer/MMM-NL-Busses) |CE-Timmer |Display information about departures, trip duration and arrival times for Dutch pubic transport (excluding trains). |
