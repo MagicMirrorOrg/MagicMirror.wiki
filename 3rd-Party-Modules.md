@@ -1103,6 +1103,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Canteen](https://github.com/KristjanESPERANTO/MMM-Canteen) |KristjanESPERANTO |Show meals from canteens (Germany and Switzerland). |
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) |Nischi |Send Notification to this module to turn TV over HDMI on or off. |
 |[MMM-Chance](https://github.com/ryan-d-williams/MMM-Chance) |[ryan-d-williams](https://github.com/ryan-d-williams) |Perform random chance actions (coin flips and dice rolls) - with animations! |
+|[MMM-Charms](https://github.com/testingonlypi/MMM-Charms) | [testingonlypi](https://github.com/testingonlypi) | Displays rotating quote, affirmation, family prompt, reminder, or themed charm packs on your MagicMirror², with local/remote packs, timed sets, and optional on-screen controls. |
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris) |[Todd Santoro](https://toddsantoro.com) |Displays a random Chuck Norris fact using a free public API. |
 |[MMM-Cinestar-FDW](https://github.com/LukasWestholt/MMM-Cinestar-FDW) |LukasWestholt |Displays "Film der Woche" of Cinestar cinemas in Germany. |
 |[MMM-CivitAI](https://github.com/Andoramb/MMM-CivitAI) |andoramb |Display AI generated images from CivitAI. |
