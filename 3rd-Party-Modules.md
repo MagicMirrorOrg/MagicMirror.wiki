@@ -565,6 +565,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ShulSchedule](https://github.com/supermem613/MMM-ShulSchedule) |supermem613 |Displays a Shul's schedule from ShulCloud. |
 |[MMM-Yahrzeit](https://github.com/supermem613/MMM-Yahrzeit) |supermem613 |Displays Yahrzeit (anniversary of a death according to the Jewish calendar). |
 |[MMM-Zmanim](https://github.com/supermem613/MMM-Zmanim) |supermem613 |Displays Zmanim (Jewish calendar information). |
+|[MMM-Moed](https://github.com/supermem613/MMM-Moed) |supermem613 |MagicMirror module for a compact moed agenda. |
 
 ### Sports
 
