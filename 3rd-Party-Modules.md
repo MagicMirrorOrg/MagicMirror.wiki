@@ -233,6 +233,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi) |[balassy](https://github.com/balassy) |Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi). |
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes) |cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops. |
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel) |[JonasTriki](https://github.com/JonasTriki) |Display the availability of the city bikes around in Norway from A to B. |
+|[MMM-BMWCarData](https://github.com/hamsil/MMM-BMWCarData) |[hamsil](https://github.com/hamsil) |Display data and map with position and most recent route for your BMW or MINI|
 |[MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) |efritz09 |Caltrain (San Francisco Bay Area) status monitoring. |
 |[MMM-Caltrain](https://github.com/zzflops/MMM-Caltrain) |zzflops |Display departure times or estimated time to departure for the selected Caltrain station. |
 |[MMM-ClosestFlight](https://github.com/rc7/MMM-ClosestFlight) |RC7 |Displays the closest aircraft's callsign and altitude using ADS-B data. |
