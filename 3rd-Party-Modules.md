@@ -230,10 +230,10 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Bixi](https://github.com/nictruong/MMM-Bixi) |[Nicolas Truong](https://github.com/nictruong) |Displays the number of available bikes and electric bikes on any Bixi stations in Montreal. |
 |[MMM-Bluebikes](https://github.com/jschless/MMM-Bluebikes) |[jschless](https://github.com/jschless) |Displays the number of available bikes at selected stations of the Boston public bike system (Bluebikes). |
 |[MMM-Bluelinky2](https://github.com/ilenhart/MMM-Bluelinky2) |ilenhart |Displays some of your Hyundai's data on your mirror. |
+|[MMM-BMWCarData](https://github.com/hamsil/MMM-BMWCarData) |hamsil |Display data and map with position and most recent route for your BMW or MINI. |
 |[MMM-Bubi](https://github.com/balassy/MMM-Bubi) |[balassy](https://github.com/balassy) |Displays the number of available bikes on the selected stations of the Budapest public bike system (aka MOL Bubi). |
 |[MMM-bustimes](https://github.com/73cirdan/MMM-bustimes) |cirdan |Display Dutch bus and some other public transports for a targeted set of bus stops. |
 |[MMM-Bysykkel](https://github.com/JonasTriki/MMM-Bysykkel) |[JonasTriki](https://github.com/JonasTriki) |Display the availability of the city bikes around in Norway from A to B. |
-|[MMM-BMWCarData](https://github.com/hamsil/MMM-BMWCarData) |[hamsil](https://github.com/hamsil) |Display data and map with position and most recent route for your BMW or MINI|
 |[MMM-Caltrain](https://github.com/efritz09/MMM-Caltrain) |efritz09 |Caltrain (San Francisco Bay Area) status monitoring. |
 |[MMM-Caltrain](https://github.com/zzflops/MMM-Caltrain) |zzflops |Display departure times or estimated time to departure for the selected Caltrain station. |
 |[MMM-ClosestFlight](https://github.com/rc7/MMM-ClosestFlight) |RC7 |Displays the closest aircraft's callsign and altitude using ADS-B data. |
@@ -281,11 +281,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-HH-LocalTransport](https://github.com/skuethe/MMM-HH-LocalTransport) |skuethe |Display local transport in Hamburg/Germany. |
 |[MMM-HK-Transport-ETA](https://github.com/winstonma/MMM-HK-Transport-ETA) |[winstonma](https://github.com/winstonma) |Display Estimated Time of Arrival (ETA) of Hong Kong public transport. |
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) |ZakarFin |Display departures for public transport in Helsinki region - Finland. |
+|[MMM-iAmGoingThere](https://github.com/gitgitaway/MMM-iAmGoingThere) |gitgitaway |Designed for travelers and flight enthusiasts to track upcoming trips and visualize their past travel history, uses amChart5. |
 |[MMM-IDF-LOCALTRANSPORT](https://github.com/djey47/MMM-IDF-LOCALTRANSPORT) |[djey47](https://github.com/djey47) |Local transport in IDF (STIF) module based on [MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG). |
 |[MMM-IdF-Transport](https://github.com/FalseIlyu/MMM-IdF-Transport) |[FalseIlyu](https://github.com/FalseIlyu) |Display next bus/tramway/metro/train in the Paris/Ile-de-France region in France using IDFM API. |
 |[MMM-idos](https://github.com/soyrubio/MMM-idos) |[soyrubio](https://github.com/soyrubio) |Display estimated departures for public transport stops in the Czech Republic. |
 |[MMM-iHaveBeenThere](https://github.com/basti0001/MMM-iHaveBeenThere) |basti0001 |Visualizes the places where you have been traveled or intend to go. |
-|[MMM-iAmGoingThere](https://github.com/gitgitaway/MMM-iAmGoingThere) |gitgitaway |MM module designed for travelers and flight enthusiasts to track upcoming trips and visualize their past travel history, uses amChart5. |
 |[MMM-Ilevia-Lille](https://github.com/Jilano5/MMM-Ilevia-Lille) |Jilano5 |Time to the next buses, tramways from a list of stations / lines for Lille (Ilevia). |
 |[MMM-imhdsk](https://github.com/Adman/MMM-imhdsk) |[Adman](https://github.com/Adman) |Display real-time estimations for public transport stops in Bratislava, Slovakia. |
 |[MMM-JNV](https://github.com/michgue/MMM-JNV) |michgue |Station monitor for the Jena/Germany local transport (JNV) bus and tram. |
@@ -559,6 +559,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-IPT](https://github.com/uok825/MMM-IPT) |uok825 |Displays Islamic Prayer Times for the place you want. |
 |[MMM-Losung](https://github.com/Dobherrmann/MMM-Losung) |Dobherrmann |Displays the daily bible verse from ther german “Losungstext” and the additional teaching text. |
 |[MMM-MataChuan](https://github.com/Hcreak/MMM-MataChuan) |Hcreak |Chinese online godfather NM$L Sun Xiaochuan. |
+|[MMM-Moed](https://github.com/supermem613/MMM-Moed) |supermem613 |A compact moed agenda. |
 |[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |HTilburgs |MyPrayerTimes is a simple module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API. |
 |[MMM-PrayerTime](https://github.com/slametps/MMM-PrayerTime) |[Slamet PS](https://github.com/slametps) |Displays moslem praying time with Adhan recital. |
 |[MMM-RandomQuranAyah](https://github.com/slametps/MMM-RandomQuranAyah) |[Slamet PS](https://github.com/slametps) |Display ayah/verse of Qur'an randomly. |
@@ -566,7 +567,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ShulSchedule](https://github.com/supermem613/MMM-ShulSchedule) |supermem613 |Displays a Shul's schedule from ShulCloud. |
 |[MMM-Yahrzeit](https://github.com/supermem613/MMM-Yahrzeit) |supermem613 |Displays Yahrzeit (anniversary of a death according to the Jewish calendar). |
 |[MMM-Zmanim](https://github.com/supermem613/MMM-Zmanim) |supermem613 |Displays Zmanim (Jewish calendar information). |
-|[MMM-Moed](https://github.com/supermem613/MMM-Moed) |supermem613 |MagicMirror module for a compact moed agenda. |
 
 ### Sports
 
@@ -1041,10 +1041,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Transmission](https://github.com/nikxif/MMM-Transmission) |[nikxif](https://github.com/nikxif) |Connect to the Transmission BitTorrent client and display current torrent list information. |
 |[MMM-Timetagger](https://github.com/tderflinger/MMM-Timetagger) |TD |Shows the latest hours tracked by the time tracking application Timetagger. |
 |[MMM-UniFi-Voucher](https://github.com/bacherd/MMM-UniFi-Voucher) |bacherd |Displays UniFi hotspot vouchers. |
-|[MMM-UniFiHotspotVouchers](https://github.com/rroach3753/MMM-UniFiHotspotVouchers) |[Rickey Roach](https://github.com/rroach3753) |Display UniFi Hotspot Vouchers for UniFi Hotspot Portal Access.
-|[MMM-GoveeSmartHomeStatus](https://github.com/rroach3753/MMM-GoveeSmartHomeStatus) |[Rickey Roach](https://github.com/rroach3753) |A module that displays your Govee Smart Devices. |
-|[MMM-UniFiGuestWiFi](https://github.com/rroach3753/MMM-UniFiGuestWiFi) |[Rickey Roach](https://github.com/rroach3753) |A module that displays a qr code to scan to connect along with voucher code or portal password to a UniFi Guest WiFi network making use of the Hotspot Portal Feature. |
+|[MMM-UniFiHotspotVouchers](https://github.com/rroach3753/MMM-UniFiHotspotVouchers) |[Rickey Roach](https://github.com/rroach3753) |Display UniFi Hotspot Vouchers for UniFi Hotspot Portal Access. |
+|[MMM-GoveeSmartHomeStatus](https://github.com/rroach3753/MMM-GoveeSmartHomeStatus) |[Rickey Roach](https://github.com/rroach3753) |Displays your Govee Smart Devices. |
+|[MMM-UniFiGuestWiFi](https://github.com/rroach3753/MMM-UniFiGuestWiFi) |[Rickey Roach](https://github.com/rroach3753) |Displays a qr code to scan to connect along with voucher code or portal password to a UniFi Guest WiFi network making use of the Hotspot Portal Feature. |
 |[MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) |[karsten13](https://gitlab.com/karsten13) |A simple PIR motion sensor module where you can specify your own commands for controlling gpio and screen. |
+|[MMM-UniFiProtect](https://github.com/awestley/MMM-UniFiProtect) |awestley |UniFi Protect: live camera video (fMP4/MSE), motion and doorbell alerts, smart (AI) detection events. Auth, WebSockets, and streaming run in node_helper.js on the mirror; the browser gets video segments, snapshots, and notifications. |
 |[unRAID-MMM](https://github.com/artificialai223/unRAID-MMM) |artificialai223 |Displays live system statistics from your unRAID server using its GraphQL API. |
 |[MMM-updateFromStdOut](https://github.com/msteinkogler/MMM-updateFromStdOut) |msteinkogler |Display temperature readings from a USB DVB-T stick acting as a 433Mhz SDR, receiving input from a cheap wireless weather sensor (GT-WT-01). |
 |[MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) |mrVragec |Display monitor data (online/offline detection) from <https://uptimerobot.com/>. |
@@ -1074,8 +1075,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information. |
 |[MMM-YouTubeWebView](https://gitlab.com/doctorfree/MMM-YouTubeWebView) |[doctorfree](https://github.com/doctorfree) |Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe. |
 |[mmm-zabbix-alerts](https://github.com/spectroman/mmm-zabbix-alerts) |Spectroman |Show the status of triggers from Zabbix via API calls. |
-|[MMM-UniFiProtect](https://github.com/awestley/MMM-UniFiProtect) |awestley |UniFi Protect: live camera video (fMP4/MSE), motion and doorbell alerts, smart (AI) detection events. Auth, WebSockets, and streaming run in node_helper.js on the mirror; the browser gets video segments, snapshots, and notifications. |
-
 
 ### Entertainment / Misc
 
@@ -1104,7 +1103,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Canteen](https://github.com/KristjanESPERANTO/MMM-Canteen) |KristjanESPERANTO |Show meals from canteens (Germany and Switzerland). |
 |[MMM-CECControl](https://github.com/nischi/MMM-CECControl) |Nischi |Send Notification to this module to turn TV over HDMI on or off. |
 |[MMM-Chance](https://github.com/ryan-d-williams/MMM-Chance) |[ryan-d-williams](https://github.com/ryan-d-williams) |Perform random chance actions (coin flips and dice rolls) - with animations! |
-|[MMM-Charms](https://github.com/testingonlypi/MMM-Charms) | [testingonlypi](https://github.com/testingonlypi) | Displays rotating quote, affirmation, family prompt, reminder, or themed charm packs on your MagicMirror², with local/remote packs, timed sets, and optional on-screen controls. |
+|[MMM-Charms](https://github.com/testingonlypi/MMM-Charms) |[testingonlypi](https://github.com/testingonlypi) |Displays rotating quote, affirmation, family prompt, reminder, or themed charm packs, with local/remote packs, timed sets, and optional on-screen controls. |
 |[MMM-Chuck-Norris](https://github.com/toddsantoro/MMM-Chuck-Norris) |[Todd Santoro](https://toddsantoro.com) |Displays a random Chuck Norris fact using a free public API. |
 |[MMM-Cinestar-FDW](https://github.com/LukasWestholt/MMM-Cinestar-FDW) |LukasWestholt |Displays "Film der Woche" of Cinestar cinemas in Germany. |
 |[MMM-CivitAI](https://github.com/Andoramb/MMM-CivitAI) |andoramb |Display AI generated images from CivitAI. |
@@ -1241,9 +1240,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-parrot-or-gif](https://github.com/tjmnmk/MMM-parrot-or-gif) |[tjmnmk](https://github.com/tjmnmk) |Displays a parrot GIF or any other GIF on the screen. The GIF can be shown continuously or at specific intervals.|
 |[MMM-PenPlotter](https://github.com/jbamford/MMM-PenPlotter) |[jbamford](https://github.com/jbamford) |Render mesmerizing line animations on your mirror. |
 |[MMM-PetFinder](https://github.com/PhantomOffKanagawa/MMM-PetFinder) |PhantomOffKanagawa |All types of pets for adoption. Cat, dog, bird, horse, rabbit, reptile, smallfurry, barnyard. |
-|[MMM-PhotoStack](https://github.com/Skarabaeus/MMM-PhotoStack) | [Skarabaeus](https://github.com/Skarabaeus) | Displays your photos as a stack of overlapping, slightly-rotated polaroid-style cards. |
 |[MMM-Photoprism](https://github.com/Brtrnd/MMM-Photoprism) |Brtrnd |Show pictures from Photoprism (local photo gallery). |
 |[MMM-Photoprism2](https://github.com/HeikoGr/MMM-Photoprism2) |HeikoGr |Show pictures from Photoprism (local photo gallery). Adds Thumbnail API support and optimized resource management, such as a suspend feature, for improved performance. |
+|[MMM-PhotoStack](https://github.com/Skarabaeus/MMM-PhotoStack) |Skarabaeus |Displays your photos as a stack of overlapping, slightly-rotated polaroid-style cards. |
 |[MMM-piwigo-photo-wheel](https://github.com/nsieg/MMM-piwigo-photo-wheel) |[nsieg](https://github.com/nsieg) |Display photos downloaded from a [Piwigo](https://piwigo.org) photo library instance. |
 |[MMM-PlexNowPlaying](https://github.com/glitch452/MMM-PlexNowPlaying) |glitch452 |Displays the list of playback sessions for a Plex Media Server. |
 |[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets. |
