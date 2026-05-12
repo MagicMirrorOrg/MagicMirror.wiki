@@ -1340,6 +1340,7 @@ The following modules are maintained by their respective authors. If you have a 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-ApothekenNotdienst](https://github.com/KristjanESPERANTO/MMM-ApothekenNotdienst) |KristjanESPERANTO |Display pharmacies that are on emergency duty in Germany. |
+|[MMM-BabyBuddy](https://github.com/jualfoar/MMM-BabyBuddy) |[jualfoar](https://github.com/jualfoar) |Displays real-time baby tracking data from Baby Buddy: last feeding, sleep, diaper changes, and active timers. Supports multiple children with an auto-cycling carousel. |
 |[MMM-Breathwork](https://github.com/yashatgit/MMM-Breathwork) |Yash |Quick Breathing Exercise to calm you down. |
 |[MMM-DailyJuice](https://github.com/BerkSmash1984/MMM-DailyJuice) |BerkSmash1984 |Displays a random juice recipe daily, including the image, title, and ingredients. |
 |[MMM-GoogleFit](https://github.com/fry0815/MMM-GoogleFit) |fry0815 |Display google fit daily step count and weights. |
@@ -1355,6 +1356,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976) |Helps you visualize your progress after quitting smoking. |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie |Displays last reading from your Dexcom G6 via the share API. |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides |A simple Water Reminder Module. |
+
 
 ### Education
 
