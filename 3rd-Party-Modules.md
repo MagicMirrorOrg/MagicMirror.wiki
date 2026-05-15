@@ -937,6 +937,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions. |
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |[Snille](https://github.com/Snille) |Adding a background picture to the current profile. |
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
+|[MMM-Puck](https://github.com/themox/MMM-Puck)|[themox](https://github.com/themox) | Basic [Puck.js](https://www.puck-js.com/) bluetooth button integration with your mirror.|
 |[MMM-PVoutput](https://github.com/mw46d/MMM-PVoutput) |mw46d |Display Solar PV generation and consumption data based on pvoutput.org API.|
 |[MMM-QRCode](https://github.com/uxigene/MMM-QRCode) |uxigene |Show QRCode image of encoded text. |
 |[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link) |Roger Poore |Display a QR code with a link to a local module. |
@@ -1134,7 +1135,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DropboxPictures](https://github.com/MMRIZE/MMM-DropboxPictures) |MMRIZE |Presenting Pictures from Dropbox (Successor of MMM-DropboxWallpaper). |
 |[MMM-EasyPix](https://github.com/KristjanESPERANTO/MMM-EasyPix) |KristjanESPERANTO |The easiest way to show pictures on your mirror. |
 |[MMM-EventHorizon](https://github.com/mykle1/MMM-EventHorizon) |Mykle1 |Simple countdown timer for events. Birthdays, weddings, anniversaries, vacations, etc. |
-|[MMM-EveryNews](https://github.com/themox/MMM-EveryNews) |themox |Over 30,000 News sources! Up to 10 at once. Simplified addition to your config entry. |
+|[MMM-EveryNews](https://github.com/themox/MMM-EveryNews) |[themox](https://github.com/themox) |Over 30,000 News sources! Up to 10 at once. Simplified addition to your config entry. |
 |[MMM-EventSearch](https://github.com/ChrisF1976/MMM-EventSearch) |ChrisF1976 |Fetches and displays event information using the SerpAPI to search for events based on a given query. |
 |[MMM-EyeCandy](https://github.com/mykle1/MMM-EyeCandy) |Mykle1 |Add some EyeCandy to your mirror. You can even choose your own local images or internet images. |
 |[MMM-FF-digital-rain](https://github.com/shin10/MMM-FF-digital-rain) |shin10 |Wake up, $USER... A module giving you the cyberpunk feeling in the morning that you deserve. The Matrix has you... |
