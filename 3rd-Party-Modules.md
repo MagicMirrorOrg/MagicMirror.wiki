@@ -805,7 +805,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-json](https://github.com/DanielHabenicht/MMM-json) |danielhabenicht |Display data from any JSON source. |
 |[MMM-JsonValue](https://github.com/c-klinger/MMM-JsonValue) |c-klinger |Display data from any Web/REST API that return JSON. |
 |[MMM-JSONStatusChecker](https://github.com/shbatm/MMM-JSONStatusChecker) |shbatm |Display a True/False status from any JSON source (e.g. VPN Connected/Disconnected). |
-|[MMM-Jeedom](https://github.com/prysme01/MMM-Jeedom) |prysme |Display values from Home automation software [JEEDOM](https://www.jeedom.com). |
+|[MMM-Jeedom](https://github.com/tttooommm56/MMM-Jeedom) |tttooommm56 |Display values from Home automation software [JEEDOM](https://www.jeedom.com). |
 |[MMM-jitsi](https://github.com/nomis6432/MMM-jitsi) |[nomis6432](https://github.com/nomis6432) |Jitsi meet IFrame integration. |
 |[MMM-JsonGraph](https://github.com/timdows/MMM-JsonGraph) |Timdows |Creates a SVG bar chart based on a list gathered from a JSON request. |
 |[MMM-JsonTable](https://github.com/timdows/MMM-JsonTable) |Timdows |Creates a table filled by a list gathered from a JSON request, and puts all variables of the object in its own table column. |
