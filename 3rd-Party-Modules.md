@@ -649,7 +649,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ArlaRandomMeal](https://github.com/dentrass/MMM-ArlaRandomMeal) |dentrass |Shows a random Arla recipe with QR code and cooking time. |
 |[MMM-August-Lock](https://github.com/relm923/MMM-August-Lock) |relm923 |This module pulls data (lock and door status) from August Locks connected to the configured account using august-connect. |
 |[MMM-AuthenticatedUptimeKuma](https://github.com/totoluto/MMM-AuthenticatedUptimeKuma) |[totoluto](https://github.com/totoluto) |Display monitor data from selfhosted <https://github.com/louislam/uptime-kuma>. Uses token authentication and does not need a public status page like MMM-uptimekuma. There are also more styling options and different values can be displayed. |
-|[MMM-Bambulink](https://github.com/TAGinside/MMM-Bambulink) |[TAGinside](https://github.com/TAGinside) |Provides real-time status updates from your Bambu Lab printer and AMS. |
+|[MMM-Bambulink](https://github.com/TAGinside/MMM-Bambulink) |[TAGinside](https://github.com/TAGinside) |Provides real-time status updates from your Bambulab printer and AMS. |
 |[MMM-BambuLabNotify](https://github.com/LuckyDuckTx/MMM-BambuLabNotify) |[LuckyDuckTx](https://github.com/LuckyDuckTx) |Provides real-time notifications and status updates from your Bambu Lab printer. |
 |[MMM-birthdays](https://github.com/amitchone/MMM-birthdays) |[amitchone](https://github.com/amitchone) |A simple, lightweight birthday reminder - specified either via simple JSON file or in `config.js`. Supports multiple languages. |
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) |vincep5 |Display Ecobee runtime data from beestat.io API. |
