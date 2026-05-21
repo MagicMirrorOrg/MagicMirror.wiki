@@ -508,6 +508,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RunningForecast](https://github.com/supermem613/MMM-RunningForecast) |supermem613 |Displays running forecasts from weather.com. |
 |[MMM-SevereWeatherAlerts](https://github.com/syntosys-101/MMM-SevereWeatherAlerts) |syntosys-101 |Displays forecast for today and 3 days with added severe weather warnings. |
 |[MMM-SnowDay](https://github.com/matthew-burley/MMM-SnowDay) |mat |Displays the percentage chance of getting a snow day tomorrow for a provided postal code. |
+|[MMM-SOPFEU](https://github.com/BEAUHARNOISIT/MMM-SOPFEU)|Community |Fire danger index based on SOPFEU public data (Canada / Quebec). |
 |[MMM-SwissAlpLakes](https://github.com/lbartk/MMM-SwissAlpLakes) |[lbartk](https://github.com/lbartk) |Customized module for displaying water temperature in Swiss lakes based on updated API. |
 |[MMM-SwissLakeTemperature](https://github.com/roufri/MMM-SwissLakeTemperature) |[roufri](https://github.com/roufri) |Display the water temperature of a Swiss lake at a given point. |
 |[MMM-SwissSmartUrbanHeatMap](https://github.com/git-pesche/MMM-SwissSmartUrbanHeatMap) |git-pesche |Allows you to view climatic data from stations of the measuring network [Smart Urban Heat Map Bern](https://smart-urban-heat-map.ch) (temperature & humidity). |
@@ -542,7 +543,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YrMeteogram](https://github.com/andreakn/MMM-YrMeteogram) |andreakn |Displays weather forecast from [Yr](https://www.yr.no). in image form (SVG) Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](https://www.yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](https://www.yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
-|[MMM-SOPFEU](https://github.com/BEAUHARNOISIT/MMM-SOPFEU)|Community|Fire danger index based on SOPFEU public data (Canada / Quebec)|
 
 ### Religion
 
@@ -649,8 +649,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ArlaRandomMeal](https://github.com/dentrass/MMM-ArlaRandomMeal) |dentrass |Shows a random Arla recipe with QR code and cooking time. |
 |[MMM-August-Lock](https://github.com/relm923/MMM-August-Lock) |relm923 |This module pulls data (lock and door status) from August Locks connected to the configured account using august-connect. |
 |[MMM-AuthenticatedUptimeKuma](https://github.com/totoluto/MMM-AuthenticatedUptimeKuma) |[totoluto](https://github.com/totoluto) |Display monitor data from selfhosted <https://github.com/louislam/uptime-kuma>. Uses token authentication and does not need a public status page like MMM-uptimekuma. There are also more styling options and different values can be displayed. |
-|[MMM-Bambulink](https://github.com/TAGinside/MMM-Bambulink) |[TAGinside](https://github.com/TAGinside) |Provides real-time status updates from your Bambulab printer and AMS. |
 |[MMM-BambuLabNotify](https://github.com/LuckyDuckTx/MMM-BambuLabNotify) |[LuckyDuckTx](https://github.com/LuckyDuckTx) |Provides real-time notifications and status updates from your Bambu Lab printer. |
+|[MMM-Bambulink](https://github.com/TAGinside/MMM-Bambulink) |[TAGinside](https://github.com/TAGinside) |Provides real-time status updates from your Bambulab printer and AMS. |
 |[MMM-birthdays](https://github.com/amitchone/MMM-birthdays) |[amitchone](https://github.com/amitchone) |A simple, lightweight birthday reminder - specified either via simple JSON file or in `config.js`. Supports multiple languages. |
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) |vincep5 |Display Ecobee runtime data from beestat.io API. |
 |[MMM-Block](https://github.com/BKeyport/MMM-Block) |[BKeyport](https://github.com/BKeyport) |Quick Module to easily move modules up or down for blank space. |
@@ -840,7 +840,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo) |thobach |Displays your Microsoft To Do tasks on your mirror. |
 |[MMM-MieleAtHome](https://github.com/SAR71/MMM-MieleAtHome) |ViDiBi |Displays the status of you Miele@Home Devices. |
 |[MMM-MinecraftServer](https://github.com/ItsMeBrille/MMm-MinecraftServer) |[ItsMeBrille](https://github.com/ItsMeBrille) |Display Minecraft server status and shows list of active players. |
-|[MMM-ValheimServer](https://github.com/Gregoid88/MMM-ValheimServer) |[Gregoid88](https://github.com/Gregoid88) |Display live Valheim dedicated server status via A2S query — online/offline, player count, and world name. No external APIs, no npm install required. |
 |[MMM-ModInstall](https://gitlab.com/khassel/MMM-ModInstall) |[karsten13](https://gitlab.com/karsten13) |Simplifies module installation in MagicMirror. |
 |[MMM-Modulebar](https://github.com/Snille/MMM-Modulebar) |[Snille](https://github.com/Snille) |Add touch buttons for showing/hiding other modules. |
 |[MMM-ModuleHandler](https://github.com/ahmedwab/MMM-ModuleHandler) |[ahmedwab](https://github.com/ahmedwab) |An application that adds and removes any desired modules found on this website. |
@@ -938,8 +937,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PrometheusAlerts](https://github.com/spydersoft-consulting/MMM-PrometheusAlerts) |[SpyderSoft Consulting](https://github.com/spydersoft-consulting) |Display Prometheus Alerts. |
 |[MMM-Property-Managed](https://github.com/stewartmckee/MMM-Property-managed) |Property Managed |Integrates with landlord management site Property Managed to display upcoming actions. |
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |[Snille](https://github.com/Snille) |Adding a background picture to the current profile. |
+|[MMM-Puck](https://github.com/themox/MMM-Puck)|themox |Basic [Puck.js](https://www.puck-js.com/) bluetooth button integration with your mirror.|
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
-|[MMM-Puck](https://github.com/themox/MMM-Puck)|[themox](https://github.com/themox) | Basic [Puck.js](https://www.puck-js.com/) bluetooth button integration with your mirror.|
 |[MMM-PVoutput](https://github.com/mw46d/MMM-PVoutput) |mw46d |Display Solar PV generation and consumption data based on pvoutput.org API.|
 |[MMM-QRCode](https://github.com/uxigene/MMM-QRCode) |uxigene |Show QRCode image of encoded text. |
 |[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link) |Roger Poore |Display a QR code with a link to a local module. |
@@ -1057,8 +1056,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-UptimeRobot-Modern](https://github.com/kaczmar986/MMM-UptimeRobot-Modern) |kaczmar986 |Display monitor data (online/offline detection) from <https://uptimerobot.com/>. Fork of [MMM-uptimerobot](https://github.com/mrVragec/MMM-uptimerobot) using `fetch` instead of `request`|
 |[MMM-uptimekuma](https://github.com/MikeBishop/MMM-uptimekuma) |MikeBishop |Display monitor data (online/offline detection) from selfhosted <https://github.com/louislam/uptime-kuma>. |
 |[MMM-UserPresenceToMQTT](https://github.com/olexs/MMM-UserPresenceToMQTT) |olexs |Publish USER_PRESENCE from PIR or motion detector modules to MQTT, allowing to use the mirror as a smart home presence sensor. |
-|[MMM-VartaESS](https://github.com/deg0nz/MMM-VartaESS) |deg0nz |Displays data from Varta Energy Storage Systems and can be used as data source for [MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor). |
+|[MMM-ValheimServer](https://github.com/Gregoid88/MMM-ValheimServer) |Gregoid88 |Display live Valheim dedicated server status via A2S query — online/offline, player count, and world name. No external APIs, no npm install required. |
 |[MMM-ValuesByNotification](https://github.com/Tom-Hirschberger/MMM-ValuesByNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display the values of messages of notifications. Titles, icons, reformatting and parsing are supported. |
+|[MMM-VartaESS](https://github.com/deg0nz/MMM-VartaESS) |deg0nz |Displays data from Varta Energy Storage Systems and can be used as data source for [MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor). |
 |[MMM-vCard2Calendar](https://github.com/n-gao/MMM-vCard2Calendar) |[n-gao](https://github.com/n-gao) |Enables you to display birthdays from a contacts via a vCard. |
 |[MMM-VietNamEventsCalendar](https://github.com/phungorquan/MMM-VietNamEventsCalendar) |[phungorquan](https://github.com/phungorquan) |Display your google calendar, VietNam or your country events and your personal events. |
 |[MMM-VinylCollection](https://github.com/dentrass/MMM-VinylCollection) |dentrass |Displays your Discogs vinyl collection with stats and random albums. |
@@ -1361,7 +1361,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976) |Helps you visualize your progress after quitting smoking. |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie |Displays last reading from your Dexcom G6 via the share API. |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides |A simple Water Reminder Module. |
-
 
 ### Education
 
