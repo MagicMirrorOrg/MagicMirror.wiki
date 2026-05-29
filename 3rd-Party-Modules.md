@@ -1300,6 +1300,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-text-clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text. |
 |[MMM-TextPerWeek](https://github.com/retroflex/MMM-TextPerWeek) |retroflex |Shows a different text each week. |
 |[MMM-TheSpaceDevs](https://github.com/AlexMNet/MMM-TheSpaceDevs) |[AlexMNet](https://github.com/AlexMNet) |Display upcoming rocket launch data from TheSpaceDevs API in a table or detail view. |
+|[MMM-TicketEvents](https://github.com/frankhu-2021/MMM-TicketEvents) |frankhu-2021|Shows your TicketMaster events in your area. |
 |[MMM-TimeTreeEvent](https://github.com/sabo10o29/MMM-TimeTreeEvent) |sabo10o29|Shows your TimeTree event. |
 |[MMM-Trakt](https://github.com/Kiina/MMM-trakt) |Kiina |Display your upcoming Shows from your [trakt.tv](https://trakt.tv) account. |
 |[MMM-TriviaQOTD](https://github.com/GeeYouEss/MMM-TriviaQOTD) |GeeYouEss |Displays daily trivia questions from Ivy Tech's educational website with an interactive toggle to reveal/hide answers. Auto-hides answer after 10 seconds. |
