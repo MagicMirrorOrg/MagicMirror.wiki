@@ -636,6 +636,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AlphaESS](https://github.com/El-Chloro/MMM-AlphaESS) |El-Chloro |Displays key real-time and daily data from your AlphaESS energy storage system. |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) |[eric-h-st](https://github.com/eric-h-st) |Ambient brightness detection and Auto-Brightness of the mirror modules accordingly. |
 |[MMM-AnimatedCountdowns](https://github.com/ElliAndDad/MMM-AnimatedCountdowns) |[ElliAndDad](https://github.com/ElliAndDad) |Display animated countdown timers with celebration effects when your events arrive. |
+|[MMM-AnkerSolixMQTT](https://github.com/utzl/MMM-AnkerSolixMQTT) |utzl |Display data from Anker Solix Powerbank 3 battery and Anker Solix Smart Meter. |
 |[MMM-AnthropicUsage](https://github.com/Jcurrie314/MMM-AnthropicUsage) |[Jcurrie314](https://github.com/Jcurrie314) |Displays your current Anthropic plan usage. |
 |[MMM-Anycubic](https://github.com/balassy/MMM-Anycubic) |[balassy](https://github.com/balassy) |Displays the status of an Anycubic 3D printer. |
 |[MMM-AnyList](https://github.com/codetheweb/MMM-AnyList) |codetheweb |Display a list from the AnyList app. |
