@@ -655,7 +655,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) |vincep5 |Display Ecobee runtime data from beestat.io API. |
 |[MMM-Block](https://github.com/BKeyport/MMM-Block) |[BKeyport](https://github.com/BKeyport) |Quick Module to easily move modules up or down for blank space. |
 |[MMM-BluetoothDevices](https://github.com/timodejong95/MMM-BluetoothDevices) |[timodejong95](https://github.com/timodejong95) |Connecting Bluetooth devices, currently only Oral-B toothbrushes. |
-|[MMM-Blynk](https://github.com/kritch83/MMM-Blynk) |[kritch83](https://github.com/kritch83) |Displays Blynk values(datastreams). Supports multiple devices/pins but only receives data to display... for now. |
+|[MMM-Blynk](https://github.com/kritch83/MMM-Blynk) |[kritch83](https://github.com/kritch83) |Displays Blynk values (datastreams). Supports multiple devices/pins but only receives data to display... for now. |
 |[MMM-BoschSmartHome](https://github.com/jalibu/MMM-BoschSmartHome) |jalibu & KristjanESPERANTO |A client interface for the Bosch Smart Home System. Supports rooms, Window/Door contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge. |
 |[MMM-BornBeforeDate](https://github.com/justjim1220/MMM-BornBeforeDate) |justjim1220 |Show the date you must be born before to enter premises. |
 |[MMM-Bose-Soundtouch](https://github.com/spoturdeal/MMM-Bose-Soundtouch) |Carl |Shows the music that plays on your Soundtouch. |
@@ -1222,7 +1222,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MplayerRadio](https://github.com/Tom-Hirschberger/MMM-MplayerRadio) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Play m3u radio streams. Controllable by touch and notification. |
 |[MMM-MPRIS2-WebSocket](https://github.com/buxxi/MMM-MPRIS2-WebSocket) |buxxi |Displays current playing media on a remote machine with a MPRIS2 capable player. |
 |[MMM-mumble](https://github.com/ThePirateWhoSmellsOfSunflowers/MMM-mumble) |TPWSOS |Display users currently connected on the mumble server (murmur). |
-[MMM-MusicAssistant](https://github.com/egeekial/MMM-MusicAssistant) | [egeekial](https://github.com/egeekial) | Now-playing display (artist, album, song, progress, album art) for a Music Assistant server. |
+|[MMM-MusicAssistant](https://github.com/egeekial/MMM-MusicAssistant) |[egeekial](https://github.com/egeekial) |Now-playing display (artist, album, song, progress, album art) for a Music Assistant server. |
 |[MMM-MusicButler](https://github.com/jrettsch/MMM-MusicButler) |jrettsch |Displays new music releases from tracked artists on musicbutler.io. |
 |[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft) |[framboise-pi](https://github.com/framboise-pi) |Displays Minecraft server(s) informations. |
 |[MMM-MyPlex](https://github.com/KunkmasterFlex/MMM-MyPlex) |KunkmasterFlex |A module that displays recently added and now streaming content straight from your Plex Media Server, beautifully formatted as rotating cards. |
@@ -1303,7 +1303,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-text-clock](https://github.com/ngnijland/MMM-text-clock) |[ngnijland](https://github.com/ngnijland) |A clock which shows the time as text. |
 |[MMM-TextPerWeek](https://github.com/retroflex/MMM-TextPerWeek) |retroflex |Shows a different text each week. |
 |[MMM-TheSpaceDevs](https://github.com/AlexMNet/MMM-TheSpaceDevs) |[AlexMNet](https://github.com/AlexMNet) |Display upcoming rocket launch data from TheSpaceDevs API in a table or detail view. |
-|[MMM-TicketEvents](https://github.com/frankhu-2021/MMM-TicketEvents) |frankhu-2021|Shows your TicketMaster events in your area. |
+|[MMM-TicketEvents](https://github.com/frankhu-2021/MMM-TicketEvents) |frankhu-2021 |Shows your TicketMaster events in your area. |
 |[MMM-TimeTreeEvent](https://github.com/sabo10o29/MMM-TimeTreeEvent) |sabo10o29|Shows your TimeTree event. |
 |[MMM-Trakt](https://github.com/Kiina/MMM-trakt) |Kiina |Display your upcoming Shows from your [trakt.tv](https://trakt.tv) account. |
 |[MMM-TriviaQOTD](https://github.com/GeeYouEss/MMM-TriviaQOTD) |GeeYouEss |Displays daily trivia questions from Ivy Tech's educational website with an interactive toggle to reveal/hide answers. Auto-hides answer after 10 seconds. |
