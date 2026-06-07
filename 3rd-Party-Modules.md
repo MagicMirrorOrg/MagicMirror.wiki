@@ -1004,7 +1004,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Sonos](https://github.com/matskkolstad/MMM-Sonos) |[matskkolstad](https://github.com/matskkolstad) |Automatically discovers your Sonos groups and shows rich now-playing cards with album art, grouping, and layout controls. |
 |[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep |Uses SNMP to display bandwidth usage from a network device interface. |
 |[MMM-SpaceLaunch](https://github.com/TouaregWarrior/MMM-SpaceLaunch) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays the next scheduled spacecraft launch - Global launches. |
-| [MMM-SpinTheWheel](https://github.com/dentrass/MMM-SpinTheWheel) | [dentrass](https://github.com/dentrass) | Spin a random record from your Discogs collection with a realistic vinyl wheel and mobile remote interface. |
 |[MMM-StatusPageIo](https://github.com/spydersoft-consulting/MMM-StatusPageIo) |[Spydersoft Consulting](https://github.com/spydersoft-consulting) |Display incidents and component status from a StatusPage.io site. |
 |[MMM-StopwatchTimer](https://github.com/Klettner/MMM-StopwatchTimer) |[Klettner](https://github.com/Klettner) |Display an alert-style timer or stopwatch. Controllable via notifications or the [MM-Remote](https://github.com/Klettner/MM-Remote) android app. |
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app. |
@@ -1289,6 +1288,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Solarwatt](https://github.com/wiiare/MMM-Solarwatt) |wiiare |Displays live data, battery status and cumulative daily values for Solarwatt PV systems. |
 |[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules. |
 |[MMM-SpaceX](https://github.com/koxm/MMM-SpaceX) |koxm |Show the previous and upcoming launches of SpaceX rockets. |
+| [MMM-SpinTheWheel](https://github.com/dentrass/MMM-SpinTheWheel) | [dentrass](https://github.com/dentrass) | Spin a random record from your Discogs collection with a realistic vinyl wheel and mobile remote interface. |
 |[MMM-Spotify](https://github.com/skuethe/MMM-Spotify) |skuethe |Spotify Controller - with device and account switch buttons, easy volume change via touch and much more. |
 |[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information. |
 |[MMM-SpotifyHelper](https://github.com/victor-paumier/MMM-SpotifyHelper) |victor-paumier |Add events to MMM-Spotify to manage volume and playlists. |
