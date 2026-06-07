@@ -1004,6 +1004,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Sonos](https://github.com/matskkolstad/MMM-Sonos) |[matskkolstad](https://github.com/matskkolstad) |Automatically discovers your Sonos groups and shows rich now-playing cards with album art, grouping, and layout controls. |
 |[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep |Uses SNMP to display bandwidth usage from a network device interface. |
 |[MMM-SpaceLaunch](https://github.com/TouaregWarrior/MMM-SpaceLaunch) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays the next scheduled spacecraft launch - Global launches. |
+| [MMM-SpinTheWheel](https://github.com/dentrass/MMM-SpinTheWheel) | [dentrass](https://github.com/dentrass) | Spin a random record from your Discogs collection with a realistic vinyl wheel and mobile remote interface. |
 |[MMM-StatusPageIo](https://github.com/spydersoft-consulting/MMM-StatusPageIo) |[Spydersoft Consulting](https://github.com/spydersoft-consulting) |Display incidents and component status from a StatusPage.io site. |
 |[MMM-StopwatchTimer](https://github.com/Klettner/MMM-StopwatchTimer) |[Klettner](https://github.com/Klettner) |Display an alert-style timer or stopwatch. Controllable via notifications or the [MM-Remote](https://github.com/Klettner/MM-Remote) android app. |
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app. |
