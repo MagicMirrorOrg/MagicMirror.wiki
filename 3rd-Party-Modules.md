@@ -941,6 +941,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Puck](https://github.com/themox/MMM-Puck)|themox |Basic [Puck.js](https://www.puck-js.com/) bluetooth button integration with your mirror.|
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
 |[MMM-PVoutput](https://github.com/mw46d/MMM-PVoutput) |mw46d |Display Solar PV generation and consumption data based on pvoutput.org API.|
+|[MMM-QBittorrent](https://github.com/th3pajay/MMM-QBittorrent) |th3pajay |Display QBittorrent overall and per torrent progress and transfer details. |
 |[MMM-QRCode](https://github.com/uxigene/MMM-QRCode) |uxigene |Show QRCode image of encoded text. |
 |[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link) |Roger Poore |Display a QR code with a link to a local module. |
 |[MMM-Radarr](https://github.com/gravitykillseverything/MMM-Radarr) |gravitykillseverything |Displays recent downloads and upcoming monitored movies from Radarr. |
@@ -1292,6 +1293,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Spotify](https://github.com/skuethe/MMM-Spotify) |skuethe |Spotify Controller - with device and account switch buttons, easy volume change via touch and much more. |
 |[MMM-SpotifyConnectUI](https://github.com/CatoAntonsen/MMM-SpotifyConnectUI) |CatoAntonsen |Display information from Spotify Connect e.g. cover, artist and track information. |
 |[MMM-SpotifyHelper](https://github.com/victor-paumier/MMM-SpotifyHelper) |victor-paumier |Add events to MMM-Spotify to manage volume and playlists. |
+|[MMM-SteamFriends](https://github.com/th3pajay/MMM-SteamFriends) |th3pajay |Displays steam friends, statuses, games in-progress with rating and time played. |
 |[MMM-SteamPlaytime](https://github.com/buxxi/MMM-SteamPlaytime) |buxxi |Displays time spent on games on Steam for a specific user. |
 |[MMM-SteamDeals](https://github.com/badubada/MMM-SteamDeals) |badubada |Displays current Steam deals. Companion to MMM-SteamUpcoming |
 |[MMM-SteamUpcoming](https://github.com/badubada/MMM-SteamUpcoming) |badubada |Displays upcoming Steam games. Companion to MMM-SteamDeals |
