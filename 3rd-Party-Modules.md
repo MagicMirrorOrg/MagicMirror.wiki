@@ -816,6 +816,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Keypress](https://github.com/ItsMeBrille/MMM-Keypress) |[ItsMeBrille](https://github.com/ItsMeBrille) |Sending notifications to other modules based on keys pressed. |
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) |MJØD |Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the "q" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content. |
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control). |
+|[MMM-LeanRSS](https://github.com/th3pajay/MMM-LeanRSS) |th3pajay |Lightweight MagicMirror RSS module. |
 |[MMM-LEDStripControl](https://github.com/Tom-Hirschberger/MMM-LEDStripControl) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Control the color (and pong game parameters) of led strips via MQTT. |
 |[MMM-Linky](https://github.com/2hdlockness/MMM-Linky) |[2hdlockness](https://github.com/2hdlockness) |A module to retrieve and display Linky consumption data using CONSO API. Intended for French users.|
 |[MMM-LINQConnectCalendar](https://github.com/dathbe/MMM-LINQConnectCalendar) |[dathbe](https://github.com/dathbe) |A module to display school calendars provided by LINQConnect.|
