@@ -704,6 +704,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DoomsdayClock](https://github.com/crimsonclyde/MMM-DoomsdayClock) |CrimsonClyde |Sarcastic way to display the current Doomsday clock. |
 |[MMM-DriveImages](https://github.com/Dresch360/MMM-DriveImages) |Dresch360 |Displays images from a Google Drive folder as a slideshow. |
 |[MMM-DriveVideos](https://github.com/Dresch360/MMM-DriveVideos) |Dresch360 |Displays and plays videos from a Google Drive folder as a looping video slideshow. |
+|[MMM-Dtu](https://github.com/pixxelfriend/MMM-Dtu) |[pixxelfriend](https://github.com/pixxelfriend) |Displays data from your Hoymiles solar inverter collected by AhoiDTU. |
 |[MMM-Ecobee](https://github.com/parnic/MMM-Ecobee) |Parnic |Display data from ecobee thermostats and remote sensors. |
 |[MMM-edgerouter-throughput](https://github.com/mscharl/MMM-edgerouter-throughput) |Michael Scharl |Show the interface throughput of an Ubiquity EdgeRouter. |
 |[MMM-EmbedURL](https://github.com/Tom-Hirschberger/MMM-EmbedURL) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Embed one or multiple websites with there URL. |
