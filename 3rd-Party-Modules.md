@@ -183,6 +183,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne |Displays the tree counter from [Ecosia](https://ecosia.org). |
 |[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual informations from [Ecowatt](https://www.monecowatt.fr). |
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com). |
+|[MMM-FamilyWeekCalendar](https://github.com/pixxelfriend/MMM-FamilyWeekCalendar) |[pixxelfriend](https://github.com/pixxelfriend) |A fork of the default MagicMirror² calendar module that displays multiple calendars in a weekly table view. Designed for family planning with 2–4 calendars side by side for a quick shared overview. |
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27 |Displays information from the [flatastic](https://www.flatastic-app.com) commune management app. |
 |[MMM-FrenchHoroscope](https://github.com/Amand-M/MMM-FrenchHoroscope) |Amand-M |Show your horoscope of the day, the week or the month on your MagicMirror². Currently only in French. |
 |[MMM-FoodTrucks](https://github.com/st3v0rr/MMM-FoodTrucks) |[st3v0rr](https://github.com/st3v0rr) |Integrates the [Craftplaces API](https://api.craftplaces.com) to show Foodtrucks in a surrounding area. |
