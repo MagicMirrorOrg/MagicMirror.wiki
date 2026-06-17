@@ -1369,6 +1369,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SkinAnalysis](https://github.com/syedali040205/MMM-SkinAnalysis) |[Saniya Afzali](https://github.com/SaniyaAfzali), [Krishnahitha Jagannatham](https://github.com/KrishnahithaJagannatham) |Performs skin analysis and detects skin defects like acne, pimples, and dark circles, then suggests relevant products and natural remedies. |
 |[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976) |Helps you visualize your progress after quitting smoking. |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie |Displays last reading from your Dexcom G6 via the share API. |
+|[MMM-TickRisk](https://github.com/Fleker/MMM-TickRisk) | fleker | Fetches and displays the Fordham Tri-State Tick Risk. |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides |A simple Water Reminder Module. |
 
 ### Education
@@ -1396,7 +1397,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
 |[MMM-wordnik](https://github.com/SVendittelli/MMM-wordnik) |Vendittelli |Get the word of the day, its definition, and origin. |
 |[MMM-WOTD](https://github.com/mumblebaj/MMM-WOTD) |mumblebaj |Yet another word of the day module. The special feature is that you can select multiple languages and it will display as a carousel. |
-|[MMM-TickRisk](https://github.com/Fleker/MMM-TickRisk) | fleker | Fetches and displays the Fordham Tri-State Tick Risk. |
 
 ### Outdated Modules
 
