@@ -1396,6 +1396,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WordOfTheDay](https://github.com/jmwyds/MMM-WordOfTheDay) |jmwyds |Displays the Merriam-Webster word of the day along with its part of speech, pronunciation, definition, and an example. |
 |[MMM-wordnik](https://github.com/SVendittelli/MMM-wordnik) |Vendittelli |Get the word of the day, its definition, and origin. |
 |[MMM-WOTD](https://github.com/mumblebaj/MMM-WOTD) |mumblebaj |Yet another word of the day module. The special feature is that you can select multiple languages and it will display as a carousel. |
+|[MMM-TickRisk](https://github.com/Fleker/MMM-TickRisk) | fleker | Fetches and displays the Fordham Tri-State Tick Risk. |
 
 ### Outdated Modules
 
