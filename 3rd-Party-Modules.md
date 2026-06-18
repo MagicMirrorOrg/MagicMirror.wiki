@@ -182,6 +182,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-EarthquakeMonitor](https://github.com/rcollie/MMM-EarthquakeMonitor) |rcollie |This module allows you to display global earthquake data from the USGS. |
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne |Displays the tree counter from [Ecosia](https://ecosia.org). |
 |[MMM-Ecowatt](https://github.com/tttooommm56/MMM-Ecowatt) |[tttooommm56](https://github.com/tttooommm56) |Graphical and textual informations from [Ecowatt](https://www.monecowatt.fr). |
+|[MMM-eshopspecials](https://github.com/mariosgouros/MMM-eshopspecials) |MSg |Display the daily special deal from [eshopspecials.gr](https://www.eshopspecials.gr/) — including the product image, price, and description. |
 |[MMM-Ethos](https://github.com/Helpi90/MMM-Ethos) |Helpi90 |Displays the rig infos from [Ethos API](http://ethosdistro.com). |
 |[MMM-FamilyWeekCalendar](https://github.com/pixxelfriend/MMM-FamilyWeekCalendar) |[pixxelfriend](https://github.com/pixxelfriend) |A fork of the default MagicMirror² calendar module that displays multiple calendars in a weekly table view. Designed for family planning with 2–4 calendars side by side for a quick shared overview. |
 |[MMM-Flatastic](https://github.com/joschi27/MMM-Flatastic) |joschi27 |Displays information from the [flatastic](https://www.flatastic-app.com) commune management app. |
