@@ -1387,6 +1387,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Facts](https://github.com/alanshen111/MMM-Facts) |[Alan Shen](https://github.com/alanshen111) |Displays some interesting facts! Makes your mirror look like an RPG loading screen. |
 |[MMM-FF-cht-sh](https://github.com/shin10/MMM-FF-cht-sh) |shin10 |Display random or your most treasured [cheat sheets](https://cht.sh) and learn something new while you have your cup of coffee. |
 |[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi) |TD |Learn Chinese Hanzi characters directly on your MagicMirror². This module rotates between a configurable number of characters. |
+|[MMM-LibraryMonitor](https://github.com/HeikoGr/MMM-LibraryMonitor) |HeikoGr |module to show which media are currently borrowed from the local library (via OPAC account) and when they are due. |
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium) |MMRIZE |Make your mirror to a Planetarium. |
 |[MMM-phase6](https://github.com/ms-zone-41/MMM-phase6) |[ms-zone-41](https://github.com/ms-zone-41) |Display [phase6](https://www.phase-6.de/) vocabulary learning statistics (last learned, due count, learning streak) for one or more family profiles. |
 |[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish word of the day with examples and the English translations. |
