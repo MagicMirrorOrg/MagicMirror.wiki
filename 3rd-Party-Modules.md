@@ -6,7 +6,7 @@
   - [Transport / Travel](#transport--travel)
   - [Voice Control](#voice-control)
   - [Weather](#weather)
-    - [Weather Themes](#weather--themes)
+    - [Weather Themes](#weather-themes)
   - [Religion](#religion)
   - [Sports](#sports)
   - [Utility / IoT / 3rd Party / Integration](#utility--iot--3rd-party--integration)
