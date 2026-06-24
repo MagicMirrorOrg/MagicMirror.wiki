@@ -552,7 +552,8 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-|[MMT-WeatherSkycons](https://gitlab.com/khassel/MMT-WeatherSkycons) |khassel |Weather module theme which uses [skycons](https://github.com/maxdow/skycons) |
+|[MMT-WeatherOneTheme](https://github.com/KristjanESPERANTO/MMT-WeatherOneTheme) |KristjanESPERANTO |Weather module theme which adds a compact badge-based style and enables multiple icon sets. |
+|[MMT-WeatherSkycons](https://gitlab.com/khassel/MMT-WeatherSkycons) |khassel |Weather module theme which uses [skycons](https://github.com/maxdow/skycons). |
 
 ### Religion
 
