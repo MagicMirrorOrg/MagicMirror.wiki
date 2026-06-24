@@ -545,6 +545,14 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](https://www.yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](https://www.yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 
+### Weather Themes
+
+Beginning with MagicMirror² v2.35.0, we can create and use themes for the weather module. This is a major advantage for developers who only want to customize the design of existing modules: they can focus on design instead of building a new module and handling provider fetching/implementation. Since the core already includes many providers, creating a theme is often the better option than creating a new module. 
+
+|Title |Maintainer |Description |
+|:-|:-:|:-|
+|[MMT-WeatherSkycons](https://gitlab.com/khassel/MMT-WeatherSkycons) |khassel |Weather module theme which uses [skycons](https://github.com/maxdow/skycons) |
+
 ### Religion
 
 |Title |Maintainer |Description |
