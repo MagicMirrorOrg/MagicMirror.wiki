@@ -152,6 +152,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MktIndex](https://github.com/thess/MMM-MktIndex) |thess |Display market indices using (free) Yahoo Finance API. |
 |[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections) |TemianMihai |Display details about a NFT collection. |
 |[MMM-Nordic-Electrical-Spot-Prices](https://github.com/cSharpBastard/mmm-nordic-electrical-spot-prices) |[cSharpBastard](https://github.com/cSharpBastard) |Display current electrical spot prices in northern Europe (also works in Germany). |
+|[MMM-Parqet](https://github.com/Scet972/MMM-Parqet) |Scet972 |Display portfolio performance from Parqet using the Parqet Connect API. Supports multiple portfolios with daily gain/loss tracking. |
 |[MMM-Polymarket](https://github.com/ItsMeBrille/MMM-Polymarket) |[ItsMeBrille](https://github.com/ItsMeBrille) |Displays top Polymarket events from a chosen tag in a nice card. |
 |[MMM-PreciousMetals](https://github.com/Fifteen15Studios/MMM-PreciousMetals) |Fifteen15Studios |Displays prices of select precious metals and commodities, like gold and silver. Retrieves information from API provided by [api.metals.live](https://api.metals.live). |
 |[MMM-Questrade](https://github.com/Daniel1145/MMM-Questrade) |Daniel1145 |Displays your Questrade positions. |
