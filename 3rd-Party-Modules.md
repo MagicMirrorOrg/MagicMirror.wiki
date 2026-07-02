@@ -685,7 +685,6 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-CalendarExtMinimonth](https://github.com/MagicMirrorModules/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtPlan](https://github.com/MagicMirrorModules/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarLegend](https://github.com/ex247/MMM-CalendarLegend) |ex247 |Displays a clean legend/key for your configured calendar feeds. |
-|[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) |heskja |Display a weekly (n days) calendar view. |
 |[MMM-Callmonitor-Current-Call](https://github.com/armybean/MMM-Callmonitor-Current-Call) |armybean |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor). Displays the currently active call. |
 |[camera](https://github.com/Rallymen007/camera) |Rallymen007 |Display a webcamera video feed. |
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) |Ulrich Wisser |Birthday calendar from your CardDav contacts. |
@@ -1436,6 +1435,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position. |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-BMW-OW](https://github.com/mykle1/MMM-BMW-OW) |Mykle1 |Weather designed for bottom bar position, now using the OpenWeather API. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly) |KirAsh4 |Display a compact monthly calendar view. |Abandoned. No updates since years. But may still work. |
+|[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) |heskja |Display a weekly (n days) calendar view. |Abandoned. Developer is no longer active. Doesn't work anymore. |
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-Census](https://github.com/mykle1/MMM-Census) |Mykle1 |World Population and demographics, by age and sex, or by individual country. 1950 - 2100. |Abandoned. The API endpoint changed. There is a PR to fix that, but the author is inactive. |
 |[MMM-Chess-Daily](https://github.com/nout-kleef/MMM-Chess-Daily) |[nout-kleef](https://github.com/nout-kleef) |Display your chess.com games on your mirror (chess skills optional!). |Abandoned. Repo has been archived at 2026-02-14. |
