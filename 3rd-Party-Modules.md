@@ -254,7 +254,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DeLijn](https://github.com/wouter-heerwegh/MMM-DeLijn) |[wouter-heerwegh](https://github.com/wouter-heerwegh) |Retrieves live timings of busses for a specific bus stop. |
 |[MMM-DisneyWaitTimes](https://github.com/gberg927/MMM-DisneyWaitTimes) |[gberg927](https://github.com/gberg927) |Displays ride wait times at the Disney World Parks. |
 |[MMM-Dorba-Trails](https://github.com/drventure/MMM-Dorba-Trails) |[drventure](https://github.com/drventure) |Display status of mountain bike trails via the trailforks.com website. |
-|[MMM-DublinRTPI](https://github.com/galaktor/MMM-DublinRTPI) |[galaktor](https://github.com/galaktor) |Customisable real-time stop data for Dublin Bus, Luas and IrishRail stops. |
 |[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system. |
 |[DWD-RealtimeIrishRail](https://github.com/DavidLSmyth/DWD-RealtimeIrishRail) |DavidLSmyth |Display Realtime Irish Rail data for a targeted station. |
 |[MMM-EFA-departures](https://github.com/sourceforge807/MMM-EFA-departures) |sourceforge807 |Station monitor for local transport companies using the EFA system. |
@@ -1460,6 +1459,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Dreambox](https://github.com/Ax-LED/MMM-Dreambox) |Ax-LED |Connect a Dreambox or a Enigma2 Receiver (like VU or VU+) to MagicMirror² and stream stations via omxplayer. |omxplayer has been deprecated since 2020. |
 |[MMM-Dribbble](https://github.com/marcobiedermann/MMM-dribbble) |marcobiedermann |Display the latest popular [dribbble](https://dribbble.com) shots. |Abandoned. Repo has been archived at 2023-10-24. |
 |[MMM-DropboxWallpaper](https://github.com/Mong-ni/MMM-DropboxWallpaper) |Mong-ni |Show photos from `Dropbox` as wallpaper. |Successor is MMM-DropboxPictures. |
+|[MMM-DublinRTPI](https://github.com/galaktor/MMM-DublinRTPI) |[galaktor](https://github.com/galaktor) |Customisable real-time stop data for Dublin Bus, Luas and IrishRail stops. |Abandoned. Developer is no longer active. Doesn't work anymore. |
 |[MMM-EARTH](https://github.com/mykle1/MMM-EARTH) |Mykle1 |Watch the sunlit side of Earth as it rotates. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-EARTH-Live](https://github.com/mykle1/MMM-EARTH-Live) |Mykle1 |Live video of the Earth from the International Space Station. |Abandoned. The URL to fetch the video doesn't work anymore. The author is inactive. |
 |[MMM-Earthquake](https://github.com/mykle1/MMM-Earthquake) |Mykle1 |The probability of an earthquake in your city. You'll be surprised! |Deprecated. API is disabled. |
