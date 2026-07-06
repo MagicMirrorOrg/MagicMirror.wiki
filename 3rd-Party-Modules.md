@@ -497,6 +497,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Pollen](https://github.com/vincep5/MMM-Pollen) |vincep5 |Display pollen.com information for your US zipcode. |
 |[MMM-ProfileAndWeatherAlerts](https://github.com/kurtern84/MMM-ProfileAndWeatherAlerts) |[Kurtern84](https://github.com/kurtern84) |A module  that shows profile picture (optional), name (optional) and shows extream weather warnings from metalerts 2.0 (Yr.no.). |
 |[MMM-PurpleAir](https://github.com/ajones/MMM-PurpleAir) |[ajones](https://github.com/ajones) |Display air quality sensor data from [Purple Air](https://www2.purpleair.com). |
+|[MMM-PWSWeather](https://github.com/msimon360/MMM-PWSWeather) |msimon360 |A Weather module and standalone provider for a Personal Weather Station at [Weather Underground](https://www.wunderground.com). |
 |[MMM-rain-forecast](https://github.com/spoturdeal/MMM-rain-forecast) |Carl |Graphical rain forecast for the Netherlands. Superfast with scalable vector graphics in desired color. |
 |[MMM-RAIN-MAP](https://github.com/jalibu/MMM-RAIN-MAP) |jalibu & KristjanESPERANTO |A rain radar map based on OpenStreetMap. Multiple location markers, option for alternating positions and zoom levels. |
 |[MMM-rainfc](https://github.com/73cirdan/MMM-rainfc) |cirdan |2 hour Dutch rain forecast graph based on Buienradar. |
@@ -544,7 +545,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YrMeteogram](https://github.com/andreakn/MMM-YrMeteogram) |andreakn |Displays weather forecast from [Yr](https://www.yr.no). in image form (SVG) Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](https://www.yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](https://www.yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
-|[MMM-PWSWeather](https://github.com/msimon360/MMM-PWSWeather) |[Mark Simon](https://github.com/msimon360)|A Weather module and standalone Provider for a Personal Weather Station at [Weather Underground](https://www.wunderground.com) . |
 
 ### Weather Themes
 
@@ -599,6 +599,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |Display the driver standings from the current Formula 1 season. |
 |[MMM-F1](https://github.com/jupadin/MMM-F1) |[jupadin](https://github.com/jupadin) |Displays the current driver standings of the current Formula 1 season. |
 |[MMM-FieldHockey-FFH](https://github.com/mmourcia/MMM-FieldHockey-FFH) |[mmourcia](https://github.com/mmourcia) |Display field hockey french rankings. |
+|[MMM-FIFAWorldCup](https://github.com/msimon360/MMM-FIFAWorldCup) |msimon360 |Displays the FIFA World Cup Bracket - live. |
 |[MMM-GConnect](https://github.com/tderflinger/MMM-GConnect) |[td](https://github.com/tderflinger) |Display sports data from your Garmin Connect(tm) account. |
 |[MMM-GENTLEMATE-ESPORT](https://github.com/FabienBounoir/MMM-GENTLEMATE-ESPORT) |fabienbounoir |Displays the upcoming matches for the Esport Gentlemate team. |
 |[MMM-GHIN](https://github.com/C-Deck/MMM-GHIN) |[C-Deck](https://github.com/C-Deck) |Display your official USGA Ghin handicap. |
@@ -632,7 +633,6 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose) |Display the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa). |
 |[MMM-VALORANTE-BANNER](https://github.com/FabienBounoir/MMM-VALORANT-BANNER) |[fabienbounoir](https://github.com/FabienBounoir) |Displays Valorant Esports matches in a continuous scrolling ticker with live scores and schedules. |
 |[MMM-VALORANTESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-VALORANTESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display Valorant Esports league schedules. |
-|[MMM-FIFAWorldCup](https://github.com/msimon360/MMM-FIFAWorldCup) |[Mark Simon](https://github.com/msimon360) |Displays the FIFA World Cup Bracket - Live.|
 
 ### Utility / IoT / 3rd Party / Integration
 
@@ -683,7 +683,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-CalendarExt3Agenda](https://github.com/MMRIZE/MMM-CalendarExt3Agenda) |MMRIZE |Extended calendar and event view. Show calendar as agenda. |
 |[MMM-CalendarExt3Journal](https://github.com/MMRIZE/MMM-CalendarExt3Journal) |MMRIZE |Presenting events as daily/weekly journal style. |
 |[MMM-CalendarExt3Timeline](https://github.com/MMRIZE/MMM-CalendarExt3Timeline) |MMRIZE |Extended calendar and event view. Show calendar timeline. |
-|[MMM-CalendarExtTimeline](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. This is a plugin module for `MMM-CalendarExt2`. |
+|[MMM-CalendarExtTimeline](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. Works with the built-in `calendar` module or `MMM-CalendarExt2`. |
 |[MMM-CalendarExtMinimonth](https://github.com/MagicMirrorModules/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtPlan](https://github.com/MagicMirrorModules/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarLegend](https://github.com/ex247/MMM-CalendarLegend) |ex247 |Displays a clean legend/key for your configured calendar feeds. |
