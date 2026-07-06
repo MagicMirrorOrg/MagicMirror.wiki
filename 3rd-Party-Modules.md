@@ -684,7 +684,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-CalendarExt3Journal](https://github.com/MMRIZE/MMM-CalendarExt3Journal) |MMRIZE |Presenting events as daily/weekly journal style. |
 |[MMM-CalendarExt3Timeline](https://github.com/MMRIZE/MMM-CalendarExt3Timeline) |MMRIZE |Extended calendar and event view. Show calendar timeline. |
 |[MMM-CalendarExtTimeline](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. Works with the built-in `calendar` module or `MMM-CalendarExt2`. |
-|[MMM-CalendarExtMinimonth](https://github.com/MagicMirrorModules/MMM-CalendarExtMinimonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
+|[MMM-CalendarExtMiniMonth](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth) |klaernie |Display mini month calendar. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtPlan](https://github.com/MagicMirrorModules/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarLegend](https://github.com/ex247/MMM-CalendarLegend) |ex247 |Displays a clean legend/key for your configured calendar feeds. |
 |[MMM-Callmonitor-Current-Call](https://github.com/armybean/MMM-Callmonitor-Current-Call) |armybean |Extension for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor). Displays the currently active call. |
