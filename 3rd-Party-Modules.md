@@ -672,7 +672,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-BoschSmartHome](https://github.com/jalibu/MMM-BoschSmartHome) |jalibu & KristjanESPERANTO |A client interface for the Bosch Smart Home System. Supports rooms, Window/Door contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge. |
 |[MMM-BornBeforeDate](https://github.com/justjim1220/MMM-BornBeforeDate) |justjim1220 |Show the date you must be born before to enter premises. |
 |[MMM-Bose-Soundtouch](https://github.com/spoturdeal/MMM-Bose-Soundtouch) |Carl |Shows the music that plays on your Soundtouch. |
-|[MMM-Bring](https://github.com/werthdavid/MMM-Bring) |werthdavid |Display a Bring! shopping list in a flexible view and touch support. |
+|[MMM-Bring](https://github.com/rkorell/MMM-Bring) |rkorell |Display a Bring! shopping list in a flexible view and touch support. |
 |[MMM-BringList](https://github.com/rseidt/MMM-bringList) |rseidt |Display a Bring! shopping list in a tabular view. |
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) |da4throux |Dynamic compliments leveraging Google Tasks. |
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) |[awitwicki](https://github.com/awitwicki) |Display temperature, humidity, and pressure readings from BME280 I2C sensor. |
