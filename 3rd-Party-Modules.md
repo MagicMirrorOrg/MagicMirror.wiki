@@ -1220,6 +1220,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-learnlanguage](https://github.com/thekampany/MMM-learnlanguage) |theKampany |Learn a (new foreign language) word every time you look in the mirror. |
 |[MMM-Letterboxd](https://github.com/tristanburke/MMM-Letterboxd) |tristanburke |Display recent Letterbox reviews from a list of users. |
 |[MMM-lichess-daily](https://github.com/tonymorris-MM/MMM-lichess-daily) |tonymorris-MM |The lichess.org daily puzzle. |
+|[MMM-lichess-tv-live](https://github.com/andyklimczak/MMM-lichess-tv-live) |[andyklimczak](https://github.com/andyklimczak) |Watch the top live games on lichess. |
 |[MMM-LiveLyrics](https://github.com/Fabrizz/MMM-LiveLyrics) |[Fabrizz](https://github.com/Fabrizz) |Show the lyrics of your current Spotify track. Connects to [MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify), customizable everything! |
 |[MMM-LocalEvents](https://github.com/dwoolridge/MMM-LocalEvents) |dwoolridge |Upcoming events in your city from G**gle. Could be an update to the "Eventful API". Modular so additional event providers can be added. |
 |[MMM-LOTR-Quotes](https://github.com/jaylingelbach/MMM-LOTR-Quotes) |[Jay Lingelbach](https://github.com/jaylingelbach) |Displays random Lord of the rings quotes. |
