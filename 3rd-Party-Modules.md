@@ -588,6 +588,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 | [MMM-AFL](https://github.com/jlcloudtea/MMM-AFL) | jlcloudtea | Displays Australian Football League (AFL) scores, fixtures, and upcoming games. |
 |[MMM-Biathlon](https://github.com/2hdlockness/MMM-Biathlon) |[2hdlockness](https://github.com/2hdlockness) |Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information. |
 |[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |Display the current biathlon results (World Cup and IBU Cup). |
+|[MMM-BracketEngine](https://github.com/msimon360/MMM-BracketEngine)|msimon360 |Displays a mirrored knockout tournament bracket for any sport. |
 |[MMM-CHAMPIONSQUEUE-LEADERBOARD](https://github.com/xadamxk/MMM-CHAMPIONSQUEUE-LEADERBOARD) |[xadamxk](https://github.com/xadamxk) |Displays LOL Champions Queue standings. |
 |[MMM-Celtic-OnThisDay](https://github.com/gitgitaway/MMM-Celtic-OnThisDay) |[gitgitaway](https://.github.com/gitgitaway) |Shows a ticker tape banner at the bottom of the mirror detailing historical events in Celtic Fc`s history which occured on this day. |
 |[MMM-CollegeFootballTop25](https://github.com/AdamMoses-GitHub/MMM-CollegeFootballTop25) |AdamMoses-GitHub |Displays the Top 25 College Football Teams (USA) based on the Associated Press Polling. |
@@ -633,7 +634,6 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose) |Display the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa). |
 |[MMM-VALORANTE-BANNER](https://github.com/FabienBounoir/MMM-VALORANT-BANNER) |[fabienbounoir](https://github.com/FabienBounoir) |Displays Valorant Esports matches in a continuous scrolling ticker with live scores and schedules. |
 |[MMM-VALORANTESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-VALORANTESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display Valorant Esports league schedules. |
-|[MMM-BracketEngine ](https://github.com/msimon360/MMM-BracketEngine)|msimon360|Displays a mirrored knockout tournament bracket for any sport|
 
 ### Utility / IoT / 3rd Party / Integration
 
