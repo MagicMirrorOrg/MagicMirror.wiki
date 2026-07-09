@@ -633,6 +633,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Speedway](https://github.com/LukasKlose/MMM-Speedway) |[LukasKlose](https://github.com/LukasKlose) |Display the tables of the Polish Speedway Leagues (PGE Ekstraliga, I. Liga Żużlowa , II. Liga Żużlowa). |
 |[MMM-VALORANTE-BANNER](https://github.com/FabienBounoir/MMM-VALORANT-BANNER) |[fabienbounoir](https://github.com/FabienBounoir) |Displays Valorant Esports matches in a continuous scrolling ticker with live scores and schedules. |
 |[MMM-VALORANTESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-VALORANTESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display Valorant Esports league schedules. |
+|[MMM-BracketEngine ](https://github.com/msimon360/MMM-BracketEngine)|msimon360|Displays a mirrored knockout tournament bracket for any sport|
 
 ### Utility / IoT / 3rd Party / Integration
 
