@@ -412,7 +412,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-OTIS](https://github.com/RaxoCoding/MMM-OTIS) |RaxoCoding |Machine learning AI to take input and pass it through the AI to get an answer, best use is when combined with other modules to have full control over MagicMirror² with voice. |
 |[MMM-Polly](https://github.com/dgburr/MMM-Polly) |dgburr |Text-to-Speech using Amazon Polly. |
 |[MMM-TTS](https://github.com/fewieden/MMM-TTS) |fewieden |Offline Text-To-Speech based on festival. |
-|[MMM-voice](https://github.com/fewieden/MMM-voice) |fewieden |Offline Voice Recognition Module, with ability to control other modules, based on pocketsphinx. |
 |[MMM-Voice-Commands](https://github.com/Veldrovive/MMM-Voice-Commands) |Veldrovive |Highly configurable voice control based on annyang. |
 |[MMM-Voice-Control](https://github.com/dr4ke616/MMM-Voice-Control) |dr4ke616 |Voice control based on annyang. |
 |[MMM-WhisperGPT](https://github.com/Nikro/MMM-WhisperGPT) |Nikro |Adds a personal ChatGPT (3.5) voice-controlled (through PicoVoice, Whisper, Mimic3) assistant. |
@@ -1551,6 +1550,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[mmm-udr](https://github.com/crimsonclyde/mmm-udr) |CrimsonClyde |Display own events in default compliments module style. |Deprecated. |
 |[mmm-uk-pollen-forecast](https://github.com/szech/mmm-uk-pollen-forecast) |szech |Displays pollen forecast for your area in the UK. |Abandoned. No reactions to issues for a long time. Seems not to work anymore. |
 |[voicecontrol](https://github.com/alexyak/voicecontrol) |alexyak |Abandoned. Repo has been archived at 2024-05-16. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
+|[MMM-voice](https://github.com/fewieden/MMM-voice) |fewieden |Offline Voice Recognition Module, with ability to control other modules, based on pocketsphinx. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[MMM-VolvoOnCall](https://github.com/eouia/MMM-VolvoOnCall) |eouia |Display Volvo car status and trip information by VolvoOnCall. |Abandoned. Repo has been archived at 2022-03-28. |
 |[MMM-VUB-Resto](https://github.com/OscarVsp/MMM-VUB-Resto) |Oscar Vsp |Get the menu of day of the VUB restaurant (Vrije Universiteit Brussel). Based on MMM-json. |Abandoned. Repo has been archived at 2023-09-20. |
 |[MMM-weatherforecast](https://github.com/jharttech/MMM-weatherforecast) |jharttech |This is a new version of the weather forecast module. This one does not come as a default module. This version has been edited to allow the days of the week to span left to right, each with its own weather icon and details. Uses openweathermap.org API Key. |Abandoned. The author no longer maintains this module. |
