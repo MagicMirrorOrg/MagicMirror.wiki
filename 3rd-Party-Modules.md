@@ -1276,8 +1276,9 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Photoprism2](https://github.com/HeikoGr/MMM-Photoprism2) |HeikoGr |Show pictures from Photoprism (local photo gallery). Adds Thumbnail API support and optimized resource management, such as a suspend feature, for improved performance. |
 |[MMM-PhotoStack](https://github.com/Skarabaeus/MMM-PhotoStack) |Skarabaeus |Displays your photos as a stack of overlapping, slightly-rotated polaroid-style cards. |
 |[MMM-piwigo-photo-wheel](https://github.com/nsieg/MMM-piwigo-photo-wheel) |[nsieg](https://github.com/nsieg) |Display photos downloaded from a [Piwigo](https://piwigo.org) photo library instance. |
+|[MMM-Planet3D](https://github.com/Andoramb/MMM-Planet3D) | AndorAmb| Renders a rotating, photorealistic 3D planet using three-globe and Three.js |
+|[planetrise](https://github.com/croxis/planetrise) | croxis |Display the rise and set times of the planets. |
 |[MMM-PlexNowPlaying](https://github.com/glitch452/MMM-PlexNowPlaying) |glitch452 |Displays the list of playback sessions for a Plex Media Server. |
-|[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets. |
 |[MMM-PlexSlideshow](https://github.com/PjTewkesbury/MMM-PlexSlideshow) |PJTewkesbury-GitHub |Displays images in the background one at a time, pulling the images from a PLEX Media Server. |
 |[MMM-PopulationClock](https://github.com/mykle1/MMM-PopulationClock) |Mykle1 |Live World Population Clock. |
 |[MMM-PokemonGOEvents](https://github.com/bigfoott/MMM-PokemonGOEvents) |[bigfoott](https://github.com/bigfoott) |Displays current or upcoming Pokemon GO Events. Event data is scraped from [LeekDuck](https://www.leekduck.com/events). |
