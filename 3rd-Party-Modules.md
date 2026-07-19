@@ -134,7 +134,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NounsTimeline](https://github.com/XppaiCyberr/MMM-NounsTimeline) |XppaiCyberr |Displays a timeline of casts from Nouns Warpcast Channel. |
 |[MMM-NounsStream](https://github.com/XppaiCyberr/MMM-NounsStream) |XppaiCyberr |Displays Payroll Stream from Nouns DAO. |
 |[MMM-NounishReminder](https://github.com/xppaicyberr/MMM-NounishReminder) |XppaiCyberr |Displays Nounish Events. |
-
+|[MMM-Gamma601](https://github.com/ASteinsdoerfer/MMM-Gamma601) |ASteinsdoerfer |A MagicMirror² module to display the current status of a BitAXE OS open source bitcoin miner |
 ### Finance
 
 |Title |Maintainer |Description |
