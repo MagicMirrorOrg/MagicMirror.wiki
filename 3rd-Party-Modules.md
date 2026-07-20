@@ -126,6 +126,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CryptoPortfolio](https://github.com/DzMassi/MMM-CryptoPortfolio) |DzMassi |Displays real-time performance and balance of your cryptocurrency portfolio. |
 |[MMM-ethereum](https://github.com/hansman84/MMM-ethereum) |hansman84 |Display ethereum ticker. |
 |[MMM-Ethermine](https://github.com/alex-grindrod/MMM-ethermine) |alex-grindrod |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool. |
+|[MMM-Gamma601](https://github.com/ASteinsdoerfer/MMM-Gamma601) |ASteinsdoerfer |Display the current status of a BitAXE OS open source bitcoin miner. |
 |[MMM-LilNounsTreasury](https://github.com/XppaiCyberr/MMM-LilNounsTreasury) |XppaiCyberr |Displays the current value of the Lil Nouns Treasury. |
 |[MMM-NouncilVotes](https://github.com/XppaiCyberr/MMM-NouncilVotes) |XppaiCyberr |Displays Nouncil voting participation data. |
 |[MMM-NounsAuction](https://github.com/XppaiCyberr/MMM-NounsAuction) |XppaiCyberr |Displays real-time Nouns auction status. |
@@ -134,7 +135,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NounsTimeline](https://github.com/XppaiCyberr/MMM-NounsTimeline) |XppaiCyberr |Displays a timeline of casts from Nouns Warpcast Channel. |
 |[MMM-NounsStream](https://github.com/XppaiCyberr/MMM-NounsStream) |XppaiCyberr |Displays Payroll Stream from Nouns DAO. |
 |[MMM-NounishReminder](https://github.com/xppaicyberr/MMM-NounishReminder) |XppaiCyberr |Displays Nounish Events. |
-|[MMM-Gamma601](https://github.com/ASteinsdoerfer/MMM-Gamma601) |ASteinsdoerfer |A MagicMirror² module to display the current status of a BitAXE OS open source bitcoin miner |
+
 ### Finance
 
 |Title |Maintainer |Description |
@@ -642,6 +643,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) |rubinho101 |Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle). |
 |[MMM-Afvalwijzer](https://github.com/gertperdZA/MMM-Afvalwijzer) |gertperdZA |Display trashcollection days of the Afvalwijzer service in the Netherlands. |
+|[MMM-AhaAbfuhr](https://github.com/ehrenberg/MMM-AhaAbfuhr) |ehrenberg |Display upcoming collection dates from the official garbage collection of AHA (Zweckverband Abfallwirtschaft Region Hannover/Germany). |
 |[MMM-AirbarHelper](https://github.com/ryanzor/MMM-AirbarHelper) |Ryan Cooke |Add touch input to your mirror using a ~$50 USB plug and play sensor. |
 |[MMM-SenseHat](https://github.com/GEmanuel2558/MMM-SenseHat) |GEmanuel2558 |Integrates the official Raspberry Pi Sense HAT: shows temperature, humidity, pressure, optional orientation, and can control the 8×8 LED matrix (status colors or scrolling text). |
 |[MMM-Airtable](https://github.com/yashatgit/MMM-Airtable) |Yash |Display tables from Airtable. |
@@ -1087,7 +1089,6 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-VietNamEventsCalendar](https://github.com/phungorquan/MMM-VietNamEventsCalendar) |[phungorquan](https://github.com/phungorquan) |Display your google calendar, VietNam or your country events and your personal events. |
 |[MMM-VinylCollection](https://github.com/dentrass/MMM-VinylCollection) |dentrass |Displays your Discogs vinyl collection with stats and random albums. |
 |[MMM-WasteCollectionWuerzburg](https://github.com/mercredo/MMM-WasteCollectionWuerzburg) |[mercredo](https://github.com/mercredo) |Keep track of Würzburg (and surrounding areas) waste collection dates so you know when to put your garbage out. |
-|[MMM-AhaAbfuhr](https://github.com/ehrenberg/MMM-AhaAbfuhr) |[ehrenberg](https://github.com/ehrenberg) | Module showing upcoming collection dates from the official garbage collection of AHA (Zweckverband Abfallwirtschaft Region Hannover/Germany). |
 |[MMM-WatchDog](https://github.com/MichMich/MMM-WatchDog) |MichMich |Keeps an eye on your UI and quits app in case the UI crashes. If you combine this with the PM2 process manager, MM2 will automaticly restart after a UI failure. |
 |[MMM-Wattvision](https://github.com/vincep5/MMM-Wattvision) |vincep5 |Displays energy consumption from Wattvision. |
 |[MMM-WeeksCalendar](https://github.com/arnaudsnomsed/MMM-WeeksCalendar) |arnaudsnomsed |Calendar of current month with weeks numbers. |
@@ -1276,8 +1277,8 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Photoprism2](https://github.com/HeikoGr/MMM-Photoprism2) |HeikoGr |Show pictures from Photoprism (local photo gallery). Adds Thumbnail API support and optimized resource management, such as a suspend feature, for improved performance. |
 |[MMM-PhotoStack](https://github.com/Skarabaeus/MMM-PhotoStack) |Skarabaeus |Displays your photos as a stack of overlapping, slightly-rotated polaroid-style cards. |
 |[MMM-piwigo-photo-wheel](https://github.com/nsieg/MMM-piwigo-photo-wheel) |[nsieg](https://github.com/nsieg) |Display photos downloaded from a [Piwigo](https://piwigo.org) photo library instance. |
-|[MMM-Planet3D](https://github.com/Andoramb/MMM-Planet3D) | AndorAmb| Renders a rotating, photorealistic 3D planet using three-globe and Three.js |
-|[planetrise](https://github.com/croxis/planetrise) | croxis |Display the rise and set times of the planets. |
+|[MMM-Planet3D](https://github.com/Andoramb/MMM-Planet3D) |AndorAmb |Renders a rotating, photorealistic 3D planet using three-globe and Three.js. |
+|[planetrise](https://github.com/croxis/planetrise) |croxis |Display the rise and set times of the planets. |
 |[MMM-PlexNowPlaying](https://github.com/glitch452/MMM-PlexNowPlaying) |glitch452 |Displays the list of playback sessions for a Plex Media Server. |
 |[MMM-PlexSlideshow](https://github.com/PjTewkesbury/MMM-PlexSlideshow) |PJTewkesbury-GitHub |Displays images in the background one at a time, pulling the images from a PLEX Media Server. |
 |[MMM-PopulationClock](https://github.com/mykle1/MMM-PopulationClock) |Mykle1 |Live World Population Clock. |
