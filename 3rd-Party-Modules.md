@@ -301,7 +301,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Luxembourg-Public-Transport](https://github.com/uxigene/MMM-Luxembourg-Public-Transport) |uxigene |Luxembourg public transport departures in real time. |
 |[MMM-lyft](https://github.com/kyle-kelly/MMM-lyft) |kyle-kelly |Estimated arrival times for lyft. |
 |[MMM-MBTA](https://github.com/edward-shen/MMM-MBTA) |edward-shen |Displays information about a Massachusetts Bay Transportation Authority (MBTA) station, including upcoming arrivals and alerts and warnings. |
-|[MMM-metlinkBus](https://github.com/galaxatea/MMM-metlinkBus) | GalaxaTea | Displays live bus departure times for a specified stop within Wellington, New Zealand's Metlink public transport network. |
+|[MMM-metlinkBus](https://github.com/galaxatea/MMM-metlinkBus) |GalaxaTea |Displays live bus departure times for a specified stop within Wellington, New Zealand's Metlink public transport network. |
 |[mmm-miami-transit](https://github.com/istvanfedak/mmm-miami-transit) |[istvanfedak](https://github.com/istvanfedak) |Displays the Miami Metrorail times for a given train station. |
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) |bibaldo |Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI). |
 |[MMM-MPKLodz](https://github.com/Xioner19/MMM-MPKLodz) |[Xioner19](https://github.com/Xioner19) |Displays real-time bus and tram departures for Łódź public transport (MPK Łódź). |
@@ -587,7 +587,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings) |retroflex |Shows the current standings of Allsvenskan (the top Swedish football league). |
-| [MMM-AFL](https://github.com/jlcloudtea/MMM-AFL) | jlcloudtea | Displays Australian Football League (AFL) scores, fixtures, and upcoming games. |
+| [MMM-AFL](https://github.com/jlcloudtea/MMM-AFL) | jlcloudtea |Displays Australian Football League (AFL) scores, fixtures, and upcoming games. |
 |[MMM-Biathlon](https://github.com/2hdlockness/MMM-Biathlon) |[2hdlockness](https://github.com/2hdlockness) |Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information. |
 |[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |Display the current biathlon results (World Cup and IBU Cup). |
 |[MMM-BracketEngine](https://github.com/msimon360/MMM-BracketEngine)|msimon360 |Displays a mirrored knockout tournament bracket for any sport. |
@@ -833,6 +833,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Keyboard](https://github.com/lavolp3/MMM-Keyboard) |lavolp3 |Creates a virtual keyboard to be used to send commands or text to other modules. |
 |[MMM-Keypress](https://github.com/ItsMeBrille/MMM-Keypress) |[ItsMeBrille](https://github.com/ItsMeBrille) |Sending notifications to other modules based on keys pressed. |
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) |MJØD |Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the "q" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content. |
+|[MMM-KitchenTimer](https://github.com/bwente/MMM-KitchenTimer) |bwente |A responsive, touch-friendly countdown timer with quick presets, pause/resume controls, reliable background timing, and a notification API. |
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control). |
 |[MMM-LeanRSS](https://github.com/th3pajay/MMM-LeanRSS) |th3pajay |Lightweight RSS module. |
 |[MMM-LEDStripControl](https://github.com/Tom-Hirschberger/MMM-LEDStripControl) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Control the color (and pong game parameters) of led strips via MQTT. |
@@ -925,7 +926,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-OctoMonV2](https://github.com/TouaregWarrior/MMM-OctoMonV2) |[TouaregWarrior](https://github.com/TouaregWarrior) |A modified version of Chris Thomas (christopherpthomas)'s Octopus Energy module. This version has added functionality to include an extra column data to show exported energy calculations. |
 |[MMM-OctoGo](https://github.com/TouaregWarrior/MMM-OctoGo) |[TouaregWarrior](https://github.com/TouaregWarrior) |A highly modified version of Chris Thomas (christopherpthomas)'s Octopus Energy module. This version has added functionality to support the Octopus Go import, Solar Export and Fixed Gas Tariffs. |
 |[MMM-octoprint](https://github.com/btastic/MMM-octoprint) |[btastic](https://github.com/btastic) |Octoprint API integration. |
-|[MMM-OllamaHostMonitor](https://github.com/coreycaverly/MMM-OllamaHostMonitor) |[Corey Caverly](https://github.com/coreycaverly) | Displays the live health of the host running your local LLMs — GPU utilization & power, unified memory, [Ollama](https://ollama.com/) resident models + VRAM, and [Hermes](https://github.com/NousResearch/hermes-agent) process status.|
+|[MMM-OllamaHostMonitor](https://github.com/coreycaverly/MMM-OllamaHostMonitor) |[Corey Caverly](https://github.com/coreycaverly) |Displays the live health of the host running your local LLMs — GPU utilization & power, unified memory, [Ollama](https://ollama.com/) resident models + VRAM, and [Hermes](https://github.com/NousResearch/hermes-agent) process status. |
 |[MMM-Online-State](https://github.com/Legion2/MMM-Online-State) |Legion2 |Displays the network connection availability of the browser. |
 |[MMM-OneTracker](https://github.com/seeshaughnessy/MMM-OneTracker) |seeshaughnessy |Use OneTracker app to deliveries/packages by forwarding from any email address. |
 |[MMM-OnSpotify](https://github.com/Fabrizz/MMM-OnSpotify) |[Fabrizz](https://github.com/Fabrizz) |Highly customizable module that displays what you are listening to in Spotify. Works with [MMM-LiveLyrics](https://github.com/Fabrizz/MMM-LiveLyrics) and allows theming other modules! |
