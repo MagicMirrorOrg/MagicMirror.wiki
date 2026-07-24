@@ -641,7 +641,6 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-|[MMM-E3DC-Custom](https://github.com/daniel-beglau-schmitz/MMM-E3DC-Custom) | Daniel Beglau-Schmitz | Visualisiert den Energiefluss eines E3/DC S10 Hauskraftwerks inkl. Autarkie Anzeige mit animierten Lichtpunkten (Modbus/TCP). |
 |[MMM-mmpm](https://github.com/Bee-Mar/MMM-mmpm) |Bee-Mar |Companion module for MMPM to enable hiding/showing of MagicMirror² modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) |rubinho101 |Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle). |
