@@ -1106,6 +1106,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-WebView](https://github.com/Iketaki/MMM-WebView) |[Iketaki](https://github.com/Iketaki) |Embed any web pages by using a webview instead of an iframe. |
 |[MMM-Whoshome](https://github.com/yedidiaklein/MMM-whoshome) |YedidiaKlein |Get info about who is home, based on ping to cell phone. Like Mrs. Weasley clock. |
 |[MMM-Widget](https://github.com/ulrichwisser/MMM-Widget) |ulrichwisser |Inserting, evaluating, excuting external web widgets on MM. |
+|[MMM-WifiLink](https://github.com/ago1776/MMM-WifiLink) |ago1776 |iOS-style Wi-Fi signal bars coloured by link quality, read from iw (real dBm). Linux only, no API key. |
 |[MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) |TeraTech |Displays WiFi password and QRCode. |
 |[MMM-WootDeals](https://github.com/AdamKogut/MMM-WootDeals) |AdamKogut |Displays Woot! featured daily deals in a carousel like grid. |
 |[MMM-WS281X-Server](https://github.com/coderpussy/MMM-WS281X-Server) |c0d3rpu55y |Have ws2812 LEDs on your mirror with [RPI-WS2812-Server](https://github.com/tom-2015/rpi-ws2812-server). |
