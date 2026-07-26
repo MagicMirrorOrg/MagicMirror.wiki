@@ -476,6 +476,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Metar](https://github.com/calonmerc/MMM-Metar) |[calonmerc](https://github.com/calonmerc) |Display METAR data for airports world-wide. (optionally no formatting) |
 |[MMM-meteoblueCurrent](https://github.com/Bangee44/MMM-meteoblueCurrent) |Bangee44 |Display current weather based on the Meteoblue.com API. |
 |[MMM-Moon](https://github.com/EnderFlop/MMM-Moon) |EnderFlop |Displays moonrise, moonset, and an image of the moon using AstronomyAPI. |
+|[MMM-MoonClear](https://github.com/ago1776/MMM-MoonClear) |ago1776 |Weekly school timetable — active day shown in full (colour blocks, times, breaks as gaps), other days compact. Configurable subjects/days/locale. |
 |[MMM-MoonPhase](https://github.com/NolanKingdon/MMM-MoonPhase) |Nolan Kingdon |Presents the real-time moon phase. |
 |[MMM-MyDutchWeather](https://github.com/htilburgs/MMM-MyDutchWeather) |HTilburgs |Displays local Dutch weather from the KNMI 10-minutes netwerk. |
 |[MMM-MyWeather](https://github.com/martinkooij/MMM-MyWeather) |Martin Kooij |Weather module based on the Weatherbit API. |
@@ -730,7 +731,9 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor) |deg0nz |Visualizes production and consumption of electrical energy in your home. Is meant to be used with solar energy converters and (optional) energy storage systems. |
 |[MMM-EnphaseSolar](https://github.com/matt-thurling/MMM-EnphaseSolar) |matt-thurling |Display live data and cumulative daily totals of energy produced from an Enphase Solar system by reading data from the local Enphase gateway (firmware 7.0+). |
 |[MMM-EskomSePush](https://github.com/mumblebaj/MMM-EskomSePush) |[mumblebaj](https://github.com/mumblebaj) |Display loadshedding schedule data for the South African users. |
+|[MMM-FamilyAgenda](https://github.com/ago1776/MMM-FamilyAgenda) |ago1776 |Compact family agenda on top of the default calendar module — events grouped by day with semantic emojis, participant avatars and optional per-event weather (needs an OpenWeather API key). |
 |[MMM-FamilyChores](https://github.com/jonyo/MMM-FamilyChores) |[jonyo](https://github.com/jonyo) |Track family chores with personal tasks, rotating daily assignments that cycle through family members on completion, configurable family-wide summary and per-person views, interactive on-mirror checkboxes, and a web-based admin panel with activity history and optional PIN protection. |
+|[MMM-FamilyPresence](https://github.com/ago1776/MMM-FamilyPresence) |ago1776 |Single-row household presence (home/away) from a presence JSON and/or calendar events. No API key. |
 |[MMM-FastNotes](https://github.com/polarbearjngl/MMM-FastNotes) |polarbearjngl |Can be used for adding notes using fast and easy web interface. |
 |[MMM-FF-process-stats](https://github.com/shin10/MMM-FF-process-stats) |shin10 |Display electron process information. |
 |[MMM-FF-StatsJS](https://github.com/shin10/MMM-FF-StatsJS) |shin10 |Inject Ricardo Cabello's ([mrdoob](https://github.com/mrdoob)) [stats.js](https://github.com/mrdoob/stats.js) to display FPS, MS and MEM consumption. |
@@ -979,6 +982,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-RTSPtoWeb](https://github.com/shbatm/MMM-RTSPtoWeb) |shbatm |Viewing IP cameras RTSP stream in real time using WebRTC technology. |
 |[MMM-RemoteCompliments](https://github.com/mitchelltmarino/MMM-RemoteCompliments) |mitchelltmarino |Provides seamless integration with Google Drive™ to display compliments and images from Drive. |
 |[MMM-RemoteYoutube](https://github.com/DreamyChloe/MMM-RemoteYoutube) |DreamyChloe |Allows you to play YouTube videos and playlists using notifications. |
+|[MMM-REnergy](https://github.com/badubada/MMM-REnergy) |badubada |Display current renewable energy statistics for the EU in beautiful panels. |
 |[MMM-RepoStats](https://gitlab.com/khassel/MMM-RepoStats) |[karsten13](https://gitlab.com/karsten13) |Shows repository statistics for DockerHub, GitHub and GitLab. |
 |[MMM-RepRapFirmware](https://github.com/arirobinson/MMM-RepRapFirmware) |[arirobinson](https://github.com/arirobinson) |Display live info from your 3D printer running [RepRapFirmware](https://github.com/dc42/RepRapFirmware). This firmware is mainly used on [Duet3D control boards (Duet Wifi & Ethernet)](https://www.duet3d.com). |
 |[MMM-RescueTime](https://github.com/Duske/MMM-RescueTime) |Duske |Show your daily time spent using your digital devices with [RescueTime](https://www.rescuetime.com). |
@@ -1064,6 +1068,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Todoist](https://github.com/cbrooker/MMM-Todoist) |CBrooker |Displays your todos from Todoist. |
 |[MMM-TodoList](https://github.com/tomoki13/MMM-TodoList) |tomoki13 |Create To do list tasks with touch screen interface. |
 |[MMM-toggle-by-mqtt](https://github.com/moejetz/mmm-toggle-by-mqtt) |moejetz |Shows/hides modules and turns on/off hdmi display based on mqtt command. |
+|[MMM-TokenUsage](https://github.com/ago1776/MMM-TokenUsage) |ago1776 |Daily AI token usage as stacked gradient bars (e.g. Claude + OpenAI) rendered from a data.json you feed it. No API key. |
 |[MMM-Toon](https://github.com/MichMich/MMM-Toon) |MichMich |Disply information from the Toon Thermostat. |
 |[MMM-Touch](https://github.com/gfischershaw/MMM-Touch) |gfischershaw |Universal touch gesture commander using touchscreen. |
 |[MMM-TouchButton](https://github.com/Tom-Hirschberger/MMM-TouchButton) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Add clickable buttons to send notifications or run commands. |
@@ -1416,7 +1421,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium) |MMRIZE |Make your mirror to a Planetarium. |
 |[MMM-phase6](https://github.com/ms-zone-41/MMM-phase6) |[ms-zone-41](https://github.com/ms-zone-41) |Display [phase6](https://www.phase-6.de/) vocabulary learning statistics (last learned, due count, learning streak) for one or more family profiles. |
 |[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish word of the day with examples and the English translations. |
-|[MMM-REnergy](https://github.com/badubada/MMM-REnergy) |[badubada](https://github.com/badubada) |Display current renewable energy statistics for the EU in beautiful panels. |
+|[MMM-SchoolWeek](https://github.com/ago1776/MMM-SchoolWeek) |ago1776 |Weekly school timetable — active day shown in full (colour blocks, times, breaks as gaps), other days compact. Configurable subjects/days/locale. |
 |[MMM-Skola24](https://github.com/retroflex/MMM-Skola24) |retroflex |Shows this week's school timetable from the Swedish school system Skola24. |
 |[MMM-Stundenplan](https://github.com/AJOCHAM/MMM-Stundenplan) |AJocham |A simple timetable module for MagicMirror. Configuration exclusively via config.js. Supports iCal holiday calendars, multiple children, colors, times, and rooms. |
 |[MMM-Webuntis](https://github.com/HeikoGr/MMM-Webuntis) |HeikoGr |It allows you to display your kids' canceled and irregular lessons for schools using [Untis](https://www.untis.at) software to organize school's timetables. |
