@@ -389,6 +389,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |Displays LIVE UK information about a specific bus stop and the routes that serve it. |
 |[MMM-UKLiveTrainDepartures](https://github.com/XBCreepinJesus/MMM-UKLiveTrainDepartures) |XBCreepinJesus |Show live train departure/arrival times for the UK's National Rail network. |
 |[MMM-UKNationalRail](https://github.com/mattdy/MMM-UKNationalRail) |mattdy |Displays LIVE UK National Rail train arrivals & departures from a specified station. |
+|[MMM-UKNationalRailDarwin](https://github.com/Tea-4-Two/MMM-UKNationalRailDarwin) |Tea-4-Two | Displays a live train timetable from a specific station updated to support the newest api.|
 |[MMM-Vasttrafik-PublicTransport](https://github.com/Xkhi/MMM-Vasttrafik-PublicTransport) |Xkhi |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. This version is updated to support multi-filtering and Vasttrafik's API version 4. |
 |[MMM-VAG](https://github.com/wiesty/MMM-VAG) |Wiesty |Module to display public transport from Nürnberg in Germany. |
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |Klizzy |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA). |
