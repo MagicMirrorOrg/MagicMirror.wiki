@@ -589,7 +589,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |Title |Maintainer |Description |
 |:-|:-:|:-|
 |[MMM-AllsvenskanStandings](https://github.com/retroflex/MMM-AllsvenskanStandings) |retroflex |Shows the current standings of Allsvenskan (the top Swedish football league). |
-| [MMM-AFL](https://github.com/jlcloudtea/MMM-AFL) | jlcloudtea |Displays Australian Football League (AFL) scores, fixtures, and upcoming games. |
+|[MMM-AFL](https://github.com/jlcloudtea/MMM-AFL) |jlcloudtea |Displays Australian Football League (AFL) scores, fixtures, and upcoming games. |
 |[MMM-Biathlon](https://github.com/2hdlockness/MMM-Biathlon) |[2hdlockness](https://github.com/2hdlockness) |Displays biathlon race results and upcoming events. It relies on the official biathlon API to provide up-to-date information. |
 |[MMM-BiathlonResults](https://github.com/grenagit/MMM-BiathlonResults) |Grena |Display the current biathlon results (World Cup and IBU Cup). |
 |[MMM-BracketEngine](https://github.com/msimon360/MMM-BracketEngine)|msimon360 |Displays a mirrored knockout tournament bracket for any sport. |
@@ -611,6 +611,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Handball-Netz](https://github.com/tschumel/MMM-handball-netz) |[tschumel](https://github.com/tschumel) |Display results and standings of your favorite German handball league. Supporting all leagues from amateur up to HBL. |
 |[MMM-IMSA](https://github.com/skylinrcr01/MMM-IMSA) |[skylinrcr01](https://github.com/skylinrcr01) |Shows the upcoming IMSA endurance races, along with expanded data on the next race. |
 |[MMM-Liquipedia-Matches](https://github.com/buxxi/MMM-Liquipedia-Matches) |buxxi |Displays current and upcoming pro matches in different e-sport games from Liquipedia (dota2, cs, lol etc). |
+|[MMM-LiveTennis](https://github.com/livetennisapi/MMM-LiveTennis) |livetennisapi |Displays live ATP/WTA tennis scores — sets, games, current points and who is serving — plus upcoming matches. Powered by the Live Tennis API; a free key (1,000 requests/day, no card) is available. |
 |[MMM-LOLESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-LOLESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league schedules. |
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings. |
 |[MMM-MLB-Scoreboard](https://github.com/jclarke54/MMM-MLB-Scoreboard) |[jclarke54](https://github.com/jclarke54) |Display the days Major League Baseball games. |
