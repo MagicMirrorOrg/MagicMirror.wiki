@@ -515,6 +515,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RunningForecast](https://github.com/supermem613/MMM-RunningForecast) |supermem613 |Displays running forecasts from weather.com. |
 |[MMM-SevereWeatherAlerts](https://github.com/syntosys-101/MMM-SevereWeatherAlerts) |syntosys-101 |Displays forecast for today and 3 days with added severe weather warnings. |
 |[MMM-SnowDay](https://github.com/matthew-burley/MMM-SnowDay) |mat |Displays the percentage chance of getting a snow day tomorrow for a provided postal code. |
+|[MMM-SnowForecast](https://github.com/howardctrichards/MMM-SnowForecast) |howard3718 |Display snow-forecast.com or mountain-forecast.com forecasts. |
 |[MMM-SwissAlpLakes](https://github.com/lbartk/MMM-SwissAlpLakes) |[lbartk](https://github.com/lbartk) |Customized module for displaying water temperature in Swiss lakes based on updated API. |
 |[MMM-SwissLakeTemperature](https://github.com/roufri/MMM-SwissLakeTemperature) |[roufri](https://github.com/roufri) |Display the water temperature of a Swiss lake at a given point. |
 |[MMM-SwissSmartUrbanHeatMap](https://github.com/git-pesche/MMM-SwissSmartUrbanHeatMap) |git-pesche |Allows you to view climatic data from stations of the measuring network [Smart Urban Heat Map Bern](https://smart-urban-heat-map.ch) (temperature & humidity). |
