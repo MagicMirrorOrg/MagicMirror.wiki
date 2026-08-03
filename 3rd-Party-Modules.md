@@ -1263,6 +1263,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-MPRIS2-WebSocket](https://github.com/buxxi/MMM-MPRIS2-WebSocket) |buxxi |Displays current playing media on a remote machine with a MPRIS2 capable player. |
 |[MMM-mumble](https://github.com/ThePirateWhoSmellsOfSunflowers/MMM-mumble) |TPWSOS |Display users currently connected on the mumble server (murmur). |
 |[MMM-MusicAssistant](https://github.com/egeekial/MMM-MusicAssistant) |[egeekial](https://github.com/egeekial) |Now-playing display (artist, album, song, progress, album art) for a Music Assistant server. |
+|[MMM-MusicAssistant-Controller](https://github.com/bwente/MMM-MusicAssistant-Controller) |[bwente](https://github.com/bwente) |Displays the active queue, provides touch-enabled playback controls, switches between players, and launches configured playlists. |
 |[MMM-MusicButler](https://github.com/jrettsch/MMM-MusicButler) |jrettsch |Displays new music releases from tracked artists on musicbutler.io. |
 |[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft) |[framboise-pi](https://github.com/framboise-pi) |Displays Minecraft server(s) informations. |
 |[MMM-MyPlex](https://github.com/KunkmasterFlex/MMM-MyPlex) |KunkmasterFlex |A module that displays recently added and now streaming content straight from your Plex Media Server, beautifully formatted as rotating cards. |
