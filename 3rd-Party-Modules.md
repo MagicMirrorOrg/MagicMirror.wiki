@@ -851,7 +851,6 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-LKY-TIC](https://github.com/djey47/MMM-LKY-TIC) |djey47 |Display info about home power supply - FRANCE TELEINFO ENEDIS. |
 |[MMM-LLM-Summary](https://github.com/garethsprice/MMM-LLM-Summary) |[garethsprice](https://github.com/garethsprice) |Uses an LLM to summarize other dashboard modules. Supports OpenAI, Anthropic, and any OpenAI-compatible API (Ollama, LM Studio). Features smart change detection, diff-based prompts, quiet hours, and adaptive polling. |
 |[MMM-Local-Starlink-Status-Graph](https://github.com/jboucly/MMM-Local-Starlink-Status-Graph) |[jboucly](https://github.com/jboucly) |Displays your local connection of your starlink in a graph. |
-|[MMM-LocalVideoPlayer](https://github.com/RayTCosgrove/MMM-LocalVideoPlayer) |RayTCosgrove |A lightweight local video player. |
 |[MMM-Loxone](https://github.com/idoodler/MMM-Loxone) |idoodler |MMM-Loxone connects to your Loxone Miniserver and lets it communicate to your MagicMirror². |
 |[MMM-Lyrion](https://github.com/barnosch/MMM-Lyrion) |barnosch |Shows the current song and player from your Lyrion Music / Logitech Media / LMS Server. |
 |[MMM-MacAddressScan](https://github.com/doctorfree/MMM-MacAddressScan) |doctorfree |Determine the status of devices on the network based on their MAC address. It can also look up devices by IP addresses or hostnames. This module is an enhanced clone of the excellent MMM-NetworkScanner module by [Ian Perrin](https://github.com/ianperrin). |
