@@ -148,7 +148,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-eToro](https://github.com/owensy/MMM-eToro) |Owensy |Display your eToro portfolio summary, including total equity, current profit/loss, and percentage gains in real-time. |
 |[MMM-EUElectricityPrice](https://github.com/late4marshmellow/MMM-EUElectricityPrice) |late4marshmellow |Display EU electricity prices from Nord Pool. |
 |[MMM-FamZoo](https://github.com/trumpetx/MMM-FamZoo) |trumpetx |Display FamZoo balances. |
-|[MMM-FearAndGreedIndex](https://github.com/Pip1405/MMM-FearAndGreedIndex) |Pip1405 |Displays color-coded Fear & Greed Index Values from CNBC for Stocks and from Alternative.me for Crypto. |
 |[MMM-Helium-Wallet](https://github.com/hayseedbyte/MMM-Helium-Wallet) |hayseedbyte |Display your helium wallet balance and value (in your chosen currency). |
 |[MMM-Jast](https://github.com/jalibu/MMM-Jast) |jalibu & KristjanESPERANTO |A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API. Supports international stocks, crypto currencies and index symbols. No API key required. |
 |[MMM-MktIndex](https://github.com/thess/MMM-MktIndex) |thess |Display market indices using (free) Yahoo Finance API. |
