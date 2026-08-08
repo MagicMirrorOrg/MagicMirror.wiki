@@ -223,7 +223,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-|[MMM-DSBDepartures(https://github.com/SyS64760/MMM-DSBDepartures) | sys64738 | Danish public transport departures (Rejseplanen API) |
+|[MMM-DSBDepartures](https://github.com/SyS64760/MMM-DSBDepartures) | sys64738 | Danish public transport departures (Rejseplanen API) |
 |[MMM-AtbSanntid](https://github.com/Springvar/MMM-AtbSanntid) |Springvar |Unofficial module showing departure times from given stops for the public transport service in Trøndelag, Norway - AtB. |
 |[MMM-AT-Bus](https://github.com/byronxlg/MMM-AT-Bus) |byronxlg |Displays arrival time in minutes or scheduled arrival for a selected bus or stop in Auckland, NZ. |
 |[MMM-Autobahn](https://github.com/JockeyDoe/MMM-Autobahn) |JockeyDoe |Traffic warnings for the German Autobahn. |
