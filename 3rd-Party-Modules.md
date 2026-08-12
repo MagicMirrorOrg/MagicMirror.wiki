@@ -533,7 +533,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Weather-SMHI-Hourly](https://github.com/Menturan/MMM-Weather-SMHI-Hourly) |[Menturan](https://github.com/Menturan) |Displays weather from Swedish SMHI hourly. |
 |[MMM-WeatherAlerts](https://github.com/gjonesme/MMM-WeatherAlerts) |gjonesme |Displays active weather alerts provided by [OpenWeatherMap's onecall API](https://openweathermap.org/api/one-call-3#listsource). |
 |[MMM-WeatherBackground](https://github.com/BrianHepler/MMM-WeatherBackground) |[Brian Hepler](https://github.com/BrianHepler) |Dynamically loaded weather image background from Unsplash. This is a plugin of other weather modules. |
-|[MMM-WeatherBridge](https://gitlab.com/khassel/MMM-WeatherBridge) |[karsten13](https://gitlab.com/karsten13) |Uses the default weather module as data provider with own njk templates and animated weather icons. |
 |[MMM-WeatherChart](https://github.com/mtatsuma/MMM-WeatherChart) |[mtatsuma](https://github.com/mtatsuma) |Display a weather forecast chart using [OpenWeather](https://openweathermap.org) API and [Chart.js](https://www.chartjs.org), an open-source library to plot data on charts. |
 |[mmm-weatherchart](https://github.com/paphko/mmm-weatherchart) |paphko |Display a weather diagram provided by yr.no. |
 |[MMM-WeatherDependentClothes](https://github.com/fruestueck/MMM-WeatherDependentClothes) |[fruestueck](https://github.com/fruestueck) |Display clothing depending on the weather forecast and your personal preferences. |
