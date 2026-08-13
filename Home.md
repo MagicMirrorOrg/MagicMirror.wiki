@@ -5,13 +5,13 @@ Check the [documentation website](https://docs.magicmirror.builders/) to find ou
 ## Default modules
 
 The following modules are installed by default.
-- [**Alert**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/alert)
-- [**Calendar**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/calendar)
-- [**Clock**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/clock)
-- [**Compliments**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/compliments)
-- [**Hello World**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/helloworld)
-- [**News Feed**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/newsfeed)
-- [**Weather**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/modules/default/weather)
+- [**Alert**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/defaultmodules/alert)
+- [**Calendar**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/defaultmodules/calendar)
+- [**Clock**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/defaultmodules/clock)
+- [**Compliments**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/defaultmodules/compliments)
+- [**Hello World**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/defaultmodules/helloworld)
+- [**News Feed**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/defaultmodules/newsfeed)
+- [**Weather**](https://github.com/MagicMirrorOrg/MagicMirror/tree/develop/defaultmodules/weather)
 
 ## Optional Modules
 
