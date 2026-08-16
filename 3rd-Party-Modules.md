@@ -396,6 +396,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live) |nigel-daniels |Display the live arrival times at a stop on the VTA light rail system. |
 |[MMM-vvsDeparture](https://github.com/fhinder/MMM-vvsDeparture) |[Fabian Hinder](https://github.com/fhinder) |Display departures for public transport in Stuttgart (Covers VVS Area). |
 |[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) |[Brian Hepler](https://github.com/BrianHepler) |Displays a clock that shows your family's location via OwnTracks. |
+|[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) |ottopaulsen |Show status of your pre-ID eGolf or other VW |
 |[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) |NikolasRupp |Shows Status of your VW ID Car based on We Connect. |
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria. |
 |[MMM-WMATA](https://github.com/btoconnor/MMM-WMATA) |[btoconnor](https://github.com/btoconnor) |Display WMATA Bus and Train arrival times. Rewritten version from MMM-DCMetroTimes and MMM-DCMetroTrainTimes. |
