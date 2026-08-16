@@ -681,7 +681,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-BornBeforeDate](https://github.com/justjim1220/MMM-BornBeforeDate) |justjim1220 |Show the date you must be born before to enter premises. |
 |[MMM-BoschSmartHome](https://github.com/jalibu/MMM-BoschSmartHome) |jalibu |A client interface for the Bosch Smart Home System. Supports rooms, Window/Door contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge. |
 |[MMM-Bose-Soundtouch](https://github.com/spoturdeal/MMM-Bose-Soundtouch) |Carl |Shows the music that plays on your Soundtouch. |
-|[MMM-Bring](https://github.com/rkorell/MMM-Bring) |rkorell |Display a Bring! shopping list in a flexible view and touch support. |
+|[MMM-Bring](https://github.com/rkorell/MMM-Bring) |[Dr. Ralf Korell](https://github.com/rkorell/) |Display a Bring! shopping list in a flexible view and touch support. |
 |[MMM-BringList](https://github.com/rseidt/MMM-bringList) |rseidt |Display a Bring! shopping list in a tabular view. |
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) |da4throux |Dynamic compliments leveraging Google Tasks. |
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) |[awitwicki](https://github.com/awitwicki) |Display temperature, humidity, and pressure readings from BME280 I2C sensor. |
@@ -880,7 +880,9 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Motion-Camera](https://github.com/yusinv/MMM-Motion-Camera) |yusinv |Show video from motion camera feed. |
 |[MMM-MPlayer](https://github.com/evroom/MMM-MPlayer) |evroom |Uses MPlayer to display various video files and RTSP streams. |
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons). |
-|[MMM-NowPlayingOnSpotify](https://github.com/rkorell/MMM-NowPlayingOnSpotify) |rkorell |Display the song you are currently listening to on Spotify. |
+|[MMM-NowPlayingOnSpotify](https://github.com/rkorell/MMM-NowPlayingOnSpotify) |[Dr. Ralf Korell](https://github.com/rkorell/) |Display the song you are currently listening to on Spotify. |
+|[MMM-NowPlayingOnVolumio](https://github.com/rkorell/MMM-NowPlayingOnVolumio) |[Dr. Ralf Korell](https://github.com/rkorell/) |Display the song you are currently Playing on your Volumio. |
+
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS. |
 |[MMM-MQTTbridge](https://github.com/Tom-Hirschberger/MMM-MQTTbridge) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |A powerful module that subscribes to MQTT broker and read/send MQTT messages and MM Notifications with a lot of individual setup/rules. Allows you to integrate MM into smart home like Home Assistant. Powerful automation with structured Noti and MQTT dictionaries rules (e.g. one mqtt message could trigger many predefined noti, and one mm-noti could trigger different predefined mqtt messages). |
 |[MMM-MQTT](https://github.com/ottopaulsen/MMM-MQTT) |ottopaulsen |Subscribe topics from MQTT message queues, and displays the payload values in a table, with configurable labels. |
@@ -965,7 +967,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of your services with opened/closed ports. |
 |[MMM-PostDelivery-Norway](https://github.com/reidarw/MMM-PostDelivery-Norway) |[reidarw](https://github.com/reidarw) |Show the next post delivery day for your zip code in Norway. |
 |[MMM-Postnord](https://github.com/bureus/MMM-Postnord) |bureus |Automatically track and trace PostNords letters, parcels and pallets with your phone number or email. |
-|[MMM-PresenceScreenControl](https://github.com/rkorell/MMM-PresenceScreenControl) |Dr. Ralf Korell |Combined Presence Detection: MQTT and PIR sensor in parallel. |
+|[MMM-PresenceScreenControl](https://github.com/rkorell/MMM-PresenceScreenControl) |[Dr. Ralf Korell](https://github.com/rkorell/)  |Combined Presence Detection: MQTT and PIR sensor in parallel. |
 |[MMM-Powerwall](https://github.com/MikeBishop/MMM-Powerwall) |MikeBishop |Display status of Tesla Powerwall & Tesla vehicle charging. |
 |[PiDisplaySleep](https://github.com/RpDp-git/PiDisplaySleep) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network. |
 |[MMM-PrometheusAlerts](https://github.com/spydersoft-consulting/MMM-PrometheusAlerts) |[SpyderSoft Consulting](https://github.com/spydersoft-consulting) |Display Prometheus Alerts. |
@@ -1200,7 +1202,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh |Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
 |[MMM-germanwordclock](https://github.com/princemaxwell/MMM-germanwordclock) |princemaxwell |Displays a Word Clock written in German. |
 |[MMM-Globe](https://github.com/Eunanibus/MMM-Globe) |Eunanibus |Displays a rotating globe constructed of Hexadecimal shapes specifically formatted to look great on a MagicMirror. |
-|[MMM-Globe](https://github.com/rkorell/MMM-Globe) |rkorell |Displays live image of our planet. |
+|[MMM-Globe](https://github.com/rkorell/MMM-Globe) |[Dr. Ralf Korell](https://github.com/rkorell/) |Displays live image of our planet. |
 |[MMM-GoogleDriveSlideShow](https://github.com/clegallic/MMM-GoogleDriveSlideShow) |clegallic |Slideshow of photos stored in Google Drive. |
 |[MMM-GooglePhotos](https://github.com/hermanho/MMM-GooglePhotos) |[hermanho](https://github.com/hermanho) |Image gallery or wallpaper with your Google Photos account. |
 |[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga |See what's playing in your Google Cast device. |
