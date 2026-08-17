@@ -223,7 +223,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-|[MMM-DSBDepartures](https://github.com/SyS64760/MMM-DSBDepartures) | sys64760 | Danish public transport departures (Rejseplanen API) |
 |[MMM-AtbSanntid](https://github.com/Springvar/MMM-AtbSanntid) |Springvar |Unofficial module showing departure times from given stops for the public transport service in Trøndelag, Norway - AtB. |
 |[MMM-AT-Bus](https://github.com/byronxlg/MMM-AT-Bus) |byronxlg |Displays arrival time in minutes or scheduled arrival for a selected bus or stop in Auckland, NZ. |
 |[MMM-Autobahn](https://github.com/JockeyDoe/MMM-Autobahn) |JockeyDoe |Traffic warnings for the German Autobahn. |
@@ -256,6 +255,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DeLijn](https://github.com/wouter-heerwegh/MMM-DeLijn) |[wouter-heerwegh](https://github.com/wouter-heerwegh) |Retrieves live timings of busses for a specific bus stop. |
 |[MMM-DisneyWaitTimes](https://github.com/gberg927/MMM-DisneyWaitTimes) |[gberg927](https://github.com/gberg927) |Displays ride wait times at the Disney World Parks. |
 |[MMM-Dorba-Trails](https://github.com/drventure/MMM-Dorba-Trails) |[drventure](https://github.com/drventure) |Display status of mountain bike trails via the trailforks.com website. |
+|[MMM-DSBDepartures](https://github.com/SyS64760/MMM-DSBDepartures) |sys64760 | Danish public transport departures (Rejseplanen API). |
 |[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system. |
 |[DWD-RealtimeIrishRail](https://github.com/DavidLSmyth/DWD-RealtimeIrishRail) |DavidLSmyth |Display Realtime Irish Rail data for a targeted station. |
 |[MMM-EFA-departures](https://github.com/sourceforge807/MMM-EFA-departures) |sourceforge807 |Station monitor for local transport companies using the EFA system. |
@@ -396,7 +396,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live) |nigel-daniels |Display the live arrival times at a stop on the VTA light rail system. |
 |[MMM-vvsDeparture](https://github.com/fhinder/MMM-vvsDeparture) |[Fabian Hinder](https://github.com/fhinder) |Display departures for public transport in Stuttgart (Covers VVS Area). |
 |[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) |[Brian Hepler](https://github.com/BrianHepler) |Displays a clock that shows your family's location via OwnTracks. |
-|[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) |ottopaulsen |Show status of your pre-ID eGolf or other VW |
+|[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) |ottopaulsen |Show status of your pre-ID eGolf or other VW. |
 |[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) |NikolasRupp |Shows Status of your VW ID Car based on We Connect. |
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria. |
 |[MMM-WMATA](https://github.com/btoconnor/MMM-WMATA) |[btoconnor](https://github.com/btoconnor) |Display WMATA Bus and Train arrival times. Rewritten version from MMM-DCMetroTimes and MMM-DCMetroTrainTimes. |
