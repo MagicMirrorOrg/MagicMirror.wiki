@@ -478,7 +478,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Metar](https://github.com/calonmerc/MMM-Metar) |[calonmerc](https://github.com/calonmerc) |Display METAR data for airports world-wide. (optionally no formatting) |
 |[MMM-meteoblueCurrent](https://github.com/Bangee44/MMM-meteoblueCurrent) |Bangee44 |Display current weather based on the Meteoblue.com API. |
 |[MMM-Moon](https://github.com/EnderFlop/MMM-Moon) |EnderFlop |Displays moonrise, moonset, and an image of the moon using AstronomyAPI. |
-|[MMM-MoonClear](https://github.com/ago1776/MMM-MoonClear) |ago1776 |Weekly school timetable — active day shown in full (colour blocks, times, breaks as gaps), other days compact. Configurable subjects/days/locale. |
+|[MMM-MoonClear](https://github.com/ago1776/MMM-MoonClear) |ago1776 |Clean comic moon phase with sunrise/sunset flanking the moon (SunCalc, no API key). |
 |[MMM-MoonPhase](https://github.com/NolanKingdon/MMM-MoonPhase) |Nolan Kingdon |Presents the real-time moon phase. |
 |[MMM-MyDutchWeather](https://github.com/htilburgs/MMM-MyDutchWeather) |HTilburgs |Displays local Dutch weather from the KNMI 10-minutes netwerk. |
 |[MMM-MyWeather](https://github.com/martinkooij/MMM-MyWeather) |Martin Kooij |Weather module based on the Weatherbit API. |
