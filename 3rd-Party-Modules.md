@@ -523,6 +523,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TAF](https://github.com/imperian/MMM-TAF) |imperian |Display METAR and TAF data for airports world-wide. |
 |[MMM-Temperature](https://github.com/Tom-Hirschberger/MMM-Temperature) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display tempature, humdity, and more of DHT11, DHT22, BMT280, HTU21, DS18B20 or other sensors. |
 |[MMM-TemperatureRadar](https://github.com/sanghviharshit/MMM-TemperatureRadar) |[sanghviharshit](https://github.com/sanghviharshit) |Displays temperature readings from multiple rooms in a radar chart. Integrates with Home Assistant to show real-time temperature data. |
+|[MMM-TempestWeather](https://github.com/dwburger/MMM-TempestWeather) |[D.W. Burger](https://github.com/dwburger) |Displays real-time weather observations and a five-day forecast from a WeatherFlow Tempest personal weather station. |
 |[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings) |maloakes |Display weather warnings for the UK issued by UK Met Office. |
 |[MMM-UKTide](https://github.com/Captsi/MMM-UKTide) |Captsi |Display tidal data in British Isles with free data from UKHO/Admiralty. |
 |[MMM-uv-index](https://github.com/thariq-shanavas/MMM-uv-index) |thariq-shanavas |Displays UV Index from openweathermap.org OneCall API 3.0. |
