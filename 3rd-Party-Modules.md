@@ -143,7 +143,6 @@ The following modules are maintained by their respective authors. If you have a 
 |:-|:-:|:-|
 |[MMM-Actual](https://github.com/trumpetx/MMM-Actual) |trumpetx |Display financial balances from Actual Budget. |
 |[MMM-AVStock](https://github.com/lavolp3/MMM-AVStock) |lavolp3 |Display stock prices and charts using Yahoo Finance API. |
-|[MMM-bunq](https://github.com/choffmann/MMM-bunq) |choffmann |Display your bunq account balance. |
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg) |consus2903 |Display the dollar price in real time. |
 |[MMM-eToro](https://github.com/owensy/MMM-eToro) |Owensy |Display your eToro portfolio summary, including total equity, current profit/loss, and percentage gains in real-time. |
 |[MMM-EUElectricityPrice](https://github.com/late4marshmellow/MMM-EUElectricityPrice) |late4marshmellow |Display EU electricity prices from Nord Pool. |
@@ -301,7 +300,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Luxembourg-Public-Transport](https://github.com/uxigene/MMM-Luxembourg-Public-Transport) |uxigene |Luxembourg public transport departures in real time. |
 |[MMM-lyft](https://github.com/kyle-kelly/MMM-lyft) |kyle-kelly |Estimated arrival times for lyft. |
 |[MMM-MBTA](https://github.com/edward-shen/MMM-MBTA) |edward-shen |Displays information about a Massachusetts Bay Transportation Authority (MBTA) station, including upcoming arrivals and alerts and warnings. |
-|[MMM-metlinkBus](https://github.com/blueberryeggtart88/MMM-metlinkBus) |BlueberryEggTart |Displays live bus departure times for a specified stop within Wellington, New Zealand's Metlink public transport network. |
+|[MMM-metlinkBus](https://github.com/BlueberryEggTart88/MMM-metlinkBus) |BlueberryEggTart |Displays live bus departure times for a specified stop within Wellington, New Zealand's Metlink public transport network. |
 |[mmm-miami-transit](https://github.com/istvanfedak/mmm-miami-transit) |[istvanfedak](https://github.com/istvanfedak) |Displays the Miami Metrorail times for a given train station. |
 |[MMM-MiBiciTuBici](https://github.com/bibaldo/MMM-MiBiciTuBici) |bibaldo |Displays the number of available bikes on the selected stations of Rosario, Santa Fe, Argentina public bike system (aka MOVI). |
 |[MMM-MPKLodz](https://github.com/Xioner19/MMM-MPKLodz) |[Xioner19](https://github.com/Xioner19) |Displays real-time bus and tram departures for Łódź public transport (MPK Łódź). |
@@ -818,6 +817,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-ICA](https://github.com/PierreGode/MMM-ICA) |[Pierre Gode](https://github.com/PierreGode) |List information from swedish food grocery ICA. |
 |[MMM-iCal-ToDo](https://github.com/nixnuex/MMM-iCal-ToDo) |nixnuex |Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud. |
 |[MMM-iCloud-Client](https://github.com/bitte-ein-bit/MMM-iCloud-Client) |Bitte-ein-Bit |Load iCloud addressbook and provide birthday iCal feed for calendar module and addressbook for [MMM-FRITZ-Box-Callmonitor](https://github.com/paviro/MMM-FRITZ-Box-Callmonitor). |
+|[MMM-iCloudPhotos](https://github.com/msimon360/MMM-iCloudPhotos) |[Mark Simon](https://github.com/msimon360) |Utility module that does a one-way sync of an iCloud Photos album onto your device. |
 |[MMM-IconDisplayer](https://github.com/wiedsee/MMM-IconDisplayer) |wiedsee |Show an icon according to a MagicMirror² notification. |
 |[MMM-iframes](https://github.com/mathew-fleisch/MMM-iframes) |draxiom |A simple way to cycle through a list of iframe sources. Example shows live video sources from YouTube and other webcam sources. |
 |[MMM-iFrame-GSlides](https://github.com/jharttech/MMM-iFrame-GSlides) |jharttech |Add an iFrame of a published Google Slides Presentation. |
@@ -1123,7 +1123,6 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-YouLess](https://github.com/QNimbus/MMM-YouLess) |QNimbus |This module reads from a YouLess energy meter in your network to display realtime energy usage information. |
 |[MMM-YouTubeWebView](https://gitlab.com/doctorfree/MMM-YouTubeWebView) |[doctorfree](https://github.com/doctorfree) |Embed YouTube videos and playlists using the Electron webview tag rather than an iframe. May assist access to YouTube videos blocked in an iframe. |
 |[mmm-zabbix-alerts](https://github.com/spectroman/mmm-zabbix-alerts) |Spectroman |Show the status of triggers from Zabbix via API calls. |
-|[MMM-iCloudPhotos](https://github.com/msimon360/MMM-iCloudPhotos) |[Mark Simon](https://github.com/msimon360) |Utility module that does a one-way sync of an iCloud Photos album onto your device. |
 
 ### Entertainment / Misc
 
@@ -1457,6 +1456,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Astronauts](https://github.com/mykle1/MMM-Astronauts) |Mykle1 |A rotation of astronauts that are currently in space and the spacecraft they are on. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-ATM](https://github.com/mykle1/MMM-ATM) |Mykle1 |Another Trivia Module? Really? |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa". |Abandoned. No reactions to issues since years. The documentation currently available does not work any more ([#3398](https://github.com/MagicMirrorOrg/MagicMirror/issues/3398)). |
+|[MMM-bunq](https://github.com/choffmann/MMM-bunq) |choffmann |Display your bunq account balance. |Abandoned. No reaction to PRs since years. |
 |[MMM-BMI](https://github.com/mykle1/MMM-BMI) |Mykle1 |Body Mass Index Calculator. For those seeking separation or divorce. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-BMW-CC](https://github.com/mykle1/MMM-BMW-CC) |Mykle1 |Weather designed for bottom bar position, now using the ClimaCell API. |Abandoned. The API endpoint changed. This module needs updated, but the author is inactive. |
 |[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) |jannekalliola |Displays information about your BMW from the BMW Connected Drive API. |Abandoned. No longer works. Successor is MMM-MyBMW. Repo has been archived at 2024-04-05. |
