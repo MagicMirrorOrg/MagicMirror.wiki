@@ -1203,6 +1203,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-FSAPI](https://github.com/MarcLandis/MMM-FSAPI) |MarcLandis |Show what is playing on your Frontier Silicon powered radio. |
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh |Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
 |[MMM-germanwordclock](https://github.com/princemaxwell/MMM-germanwordclock) |princemaxwell |Displays a Word Clock written in German. |
+|[MMM-GIFDisplayer](https://github.com/calicopizzadelivery/MMM-GIFDisplayer) |[calicopizzadelivery](https://github.com/calicopizzadelivery) |Display a single GIF (animated, transparent-background friendly) at a fixed size and position on your mirror. |
 |[MMM-Globe](https://github.com/Eunanibus/MMM-Globe) |Eunanibus |Displays a rotating globe constructed of Hexadecimal shapes specifically formatted to look great on a MagicMirror. |
 |[MMM-Globe](https://github.com/rkorell/MMM-Globe) |[Dr. Ralf Korell](https://github.com/rkorell/) |Displays live image of our planet. |
 |[MMM-GoogleDriveSlideShow](https://github.com/clegallic/MMM-GoogleDriveSlideShow) |clegallic |Slideshow of photos stored in Google Drive. |
