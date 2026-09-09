@@ -470,7 +470,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LaMeteoAgricole](https://github.com/Kamasoutra/MMM-LaMeteoAgricole) |[Kamasoutra](https://github.com/Kamasoutra) |Display French agricultural weather from lameteoagricole.net. No API key required — data is scraped directly. Shows current conditions, hourly and 10-day forecast, rain by the minute. | 
 |[MMM-LocalTemperature](https://github.com/glitch452/MMM-LocalTemperature) |glitch452 |Show the temperature and/or humidity from a DHT11, DHT22, or AM2302 sensor. |
 |[MMM-loldht22](https://github.com/cslev/MMM-loldht22) |cslev |Show the temperature and humidity from a DHT22 sensor. This module uses the loldht_22 library and can work inside a docker container, i.e., when your Magicmirror² is inside a docker. Lot of settings can be made for how the temperature/humidity data are shown. Change colors, icons, layout, as well as, define threshold values when icons/colors should change according to the temperature. |
-|[MMM-Looko2-aq](https://github.com/marska/MMM-Looko2-aq) |marska |Display the air quality index from [looko2](https://looko2.pl) sensor. |
 |[MMM-Luftdaten](https://github.com/pixxelfriend/MMM-Luftdaten) |[pixxelfriend](https://github.com/pixxelfriend) |Displays data (particulate matter PM2.5/PM10, temperature, pressure) from air quality sensors, connected to [sensor.community](https://sensor.community) or local wifi. |
 |[MMM-MarineWeather](https://github.com/grenagit/MMM-MarineWeather) |Grena |Display the current marine weather (water and air temperatures, wind and wave conditions). |
 |[MMM-MarsWeather](https://github.com/rcollie/MMM-MarsWeather) |rcollie |Display current weather on Mars as provided by The {MAAS} API. |
@@ -1042,8 +1041,8 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Sonos](https://github.com/matskkolstad/MMM-Sonos) |[matskkolstad](https://github.com/matskkolstad) |Automatically discovers your Sonos groups and shows rich now-playing cards with album art, grouping, and layout controls. |
 |[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep |Uses SNMP to display bandwidth usage from a network device interface. |
 |[MMM-SpaceLaunch](https://github.com/TouaregWarrior/MMM-SpaceLaunch) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays the next scheduled spacecraft launch - Global launches. |
+|[MMM-StarfieldSaver](https://github.com/calicopizzadelivery/MMM-StarfieldSaver) |calicopizzadelivery |Idle-triggered screensaver with a Windows-3D-Starfield-style animation and a drifting digital clock, to reduce burn-in on always-on displays. Dismisses on any touch/mouse/keyboard activity. |
 |[MMM-StatusPageIo](https://github.com/spydersoft-consulting/MMM-StatusPageIo) |[Spydersoft Consulting](https://github.com/spydersoft-consulting) |Display incidents and component status from a StatusPage.io site. |
-|[MMM-StarfieldSaver](https://github.com/calicopizzadelivery/MMM-StarfieldSaver) |[calicopizzadelivery](https://github.com/calicopizzadelivery) |Idle-triggered screensaver with a Windows-3D-Starfield-style animation and a drifting digital clock, to reduce burn-in on always-on displays. Dismisses on any touch/mouse/keyboard activity. |
 |[MMM-StopwatchTimer](https://github.com/Klettner/MMM-StopwatchTimer) |[Klettner](https://github.com/Klettner) |Display an alert-style timer or stopwatch. Controllable via notifications or the [MM-Remote](https://github.com/Klettner/MM-Remote) android app. |
 |[MMM-StorH](https://github.com/SkogDev/MMM-StorH) |SkogDev |A shopping list module for users of the StorH app. |
 |[MMM-Strava](https://github.com/ianperrin/MMM-Strava) |ianperrin |Display your activity data from [Strava.com](https://www.strava.com). |
@@ -1384,8 +1383,8 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-WebHookAlerts](https://github.com/PjTewkesbury/MMM-WebHookAlerts) |PJTewkesbury-GitHub |Displays HTTP POST webhook notifications on screen and supports templates for alert message formatting. |
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit. |
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
-|[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. Fully supported and updated.|
-|[MMM-WorldClockMap](https://github.com/bwente/MMM-WorldClockMap)|bwente|Display clocks for multiple time zones with an optional real-time day/night world map.|
+|[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. |
+|[MMM-WorldClockMap](https://github.com/bwente/MMM-WorldClockMap)|bwente |Display clocks for multiple time zones with an optional real-time day/night world map. |
 |[MMM-XboxFriends](https://github.com/iamktothek/MMM-XboxFriends) |iamktothek |See your online xbox friends, and their games and party status. |
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge |Instead of default compliments with classical poems, just supports Chinese. 随机产生一句古诗词。. |
