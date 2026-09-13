@@ -741,7 +741,6 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-FF-process-stats](https://github.com/shin10/MMM-FF-process-stats) |shin10 |Display electron process information. |
 |[MMM-FF-StatsJS](https://github.com/shin10/MMM-FF-StatsJS) |shin10 |Inject Ricardo Cabello's ([mrdoob](https://github.com/mrdoob)) [stats.js](https://github.com/mrdoob/stats.js) to display FPS, MS and MEM consumption. |
 |[MMM-FilterMonitor](https://github.com/ChrisF1976/MMM-FilterMonitor) |[ChrisF1976](https://github.com/ChrisF1976) |Monitors filter status via Shelly device power consumption. |
-|[MMM-fitbit](https://github.com/SVendittelli/MMM-fitbit) |SVendittelli |Display your Fitbit statistics. |
 |[MMM-FitbitAir](https://github.com/Hkattelu/MMM-FitbitAir) |Hkattelu |Shows last night's sleep from a Google Fitbit Air, or any device that syncs sleep to Google Health, using the Google Health API that replaces the retiring Fitbit Web API. Displays a donut chart of the sleep stages with each stage checked against typical adult ranges. |
 |[MMM-flicio](https://github.com/nomis6432/MMM-flicio) |[nomis6432](https://github.com/nomis6432) |Send notifications to other modules with flic.io buttons. |
 |[MMM-FortniteStats](https://github.com/yourdawi/MMM-FortniteStats) |[Dawi](https://github.com/yourdawi) |Display Fortnite Stats. |
@@ -1502,6 +1501,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-fbPageCounter](https://github.com/eouia/MMM-fbPageCounter) |eouia |'Likes' counter of Facebook page. |Abandoned. Repo has been archived at 2022-06-20. |
 |[MMM-FiElectricityPrice](https://github.com/jannekalliola/MMM-FiElectricityPrice) |jannekalliola |Display Finnish electricity prices from Nord Pool. |Deprecated. Use MMM-EUElectricityPrice instead. Repo has been archived at 2024-10-30. |
 |[MMM-FinParcel](https://github.com/jesmak/MMM-FinParcel) |[jesmak](https://github.com/jesmak) |Track packages from Finnish Posti and/or Matkahuolto. |Abandoned. Repo has been archived at 2024-01-22. |
+|[MMM-fitbit](https://github.com/SVendittelli/MMM-fitbit) |SVendittelli |Display your Fitbit statistics. |Abandoned. Repo has been archived at 2026-08-21. |
 |[MMM-FlightRadarTracker](https://github.com/jesmak/MMM-FlightRadarTracker) |jesmak |Track nearby planes based on Flightradar24 data. |Abandoned. Repo has been archived at 2024-01-22. |
 |[mmm-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu. |Deprecated. food2fork API isn't reachable anymore. |
 |[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API (DarkSky). |Deprecated. DarkSky API no longer works since 2023-03-31. |
