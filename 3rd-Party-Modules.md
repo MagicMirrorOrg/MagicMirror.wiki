@@ -1275,6 +1275,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-NameDay](https://github.com/richardfous/MMM-NameDay) |richardfous |Nameday module (multiple countries). |
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag) |[Menturan](https://github.com/Menturan) |Displays Swedish name of the day. |
 |[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar) |Mykle1|Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages. |
+|[MMM-Neko](https://github.com/bwente/MMM-Neko)|[bwente](https://github.com/bwente)|A classic animated cat for your mirror.|
 |[MMM-Nextcloud](https://github.com/schlomm/MMM-Nextcloud) |schlomm |Displayg random photos from your Nextcloud instance. |
 |[MMM-next-episode](https://github.com/PierreGode/MMM-next-episode) |[Pierre Gode](https://github.com/PierreGode) |Display your upcomming show's and movies from your next-episode account. |
 |[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix |Simple virtual Nixie Clock. |
