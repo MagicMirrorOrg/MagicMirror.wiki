@@ -1187,7 +1187,6 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-FF-tenor-gif](https://github.com/shin10/MMM-FF-tenor-gif) |shin10 |Display random gifs by topic from [tenor](https://tenor.com). API key required. |
 |[MMM-FF-XKCD](https://github.com/shin10/MMM-FF-XKCD) |shin10 |Show latest, random or your favourite [XKCD](https://xkcd.com) comic. Navigate by events and read on where you left yesterday. |
 |[MMM-Fireworks](https://github.com/ChrisF1976/MMM-Fireworks) |ChrisF1976 |Shows a firework animation on your Mirror. |
-|[MMM-FMI](https://github.com/mykle1/MMM-FMI) |Mykle1 |Find My iPhone tells you the location of your iPhone and sends loud, beeping tones, even when muted. |
 |[MMM-Face-Reco-DNN](https://github.com/nischi/MMM-Face-Reco-DNN) |Nischi |All new version of Face Recognition with Open CV 4.1 and Deep Neural Network. |
 |[MMM-Faces](https://github.com/njwilliams/MMM-Faces) |njwilliams |Yet Another Facial Recognition system, with admin tooling to make all the AI/ML easy to maintain and supporting hardware acceleration. |
 |[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI) |[EbenKouao](https://github.com/EbenKouao) |This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, or lights based on an individual's face profile being recognized. |
@@ -1501,6 +1500,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-FinParcel](https://github.com/jesmak/MMM-FinParcel) |[jesmak](https://github.com/jesmak) |Track packages from Finnish Posti and/or Matkahuolto. |Abandoned. Repo has been archived at 2024-01-22. |
 |[MMM-fitbit](https://github.com/SVendittelli/MMM-fitbit) |SVendittelli |Display your Fitbit statistics. |Abandoned. Repo has been archived at 2026-08-21. |
 |[MMM-FlightRadarTracker](https://github.com/jesmak/MMM-FlightRadarTracker) |jesmak |Track nearby planes based on Flightradar24 data. |Abandoned. Repo has been archived at 2024-01-22. |
+|[MMM-FMI](https://github.com/mykle1/MMM-FMI) |Mykle1 |Find My iPhone tells you the location of your iPhone and sends loud, beeping tones, even when muted. |Deprecated and abandoned. Doesn't work with currunt devices and maintainer isn't active anymore. |
 |[mmm-food2fork-recipes](https://github.com/spectroman/mmm-food2fork-recipes) |Spectroman |Fetches one recipe type per day from food2fork API and display as a small menu. |Deprecated. food2fork API isn't reachable anymore. |
 |[MMM-forecast-io](https://github.com/dmcinnes/MMM-forecast-io) |dmcinnes |Display weather based on forecast API (DarkSky). |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-GoogleAssistant](https://github.com/gauravsacc/MMM-GoogleAssistant) |gauravsacc |Google Assistant integration using python library. Activated using hotword 'Ok Google'. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
