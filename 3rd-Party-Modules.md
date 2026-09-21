@@ -342,8 +342,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RATP](https://gitlab.com/closingin/mmm-ratp) |[closingin](https://gitlab.com/closingin) |Display next passing times and traffic information from the RATP for Metros, RERs, and Tramways of Paris, France. Fully featured. |
 |[MMM-ResRobot](https://github.com/Alvinger/MMM-ResRobot) |Alvinger |Public transport information for Sweden. |
 |[MMM-RMV](https://github.com/Com-Lum/MMM-RMV) |Com-Lum |Rhein-Main local transport system (RMV) - Departure Monitor. |
-|[MMM-RNV](https://github.com/jalibu/MMM-RNV) |jalibu & KristjanESPERANTO |A departure monitor for stations within the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
-|[MMM-RNV](https://github.com/jupadin/MMM-RNV) |[jupadin](https://github.com/jupadin) |Departure Monitor for stations in the Rhein-Neckar-Verkehr (RNV) public traffic network using the new API. |
+|[MMM-RNV](https://github.com/jalibu/MMM-RNV) |jalibu & KristjanESPERANTO |A departure monitor for stations within the Rhein-Neckar-Verkehr (RNV) public traffic network. |
+|[MMM-RNV](https://github.com/jupadin/MMM-RNV) |[jupadin](https://github.com/jupadin) |Departure Monitor for stations in the Rhein-Neckar-Verkehr (RNV) public traffic network. |
 |[MMM-RNV](https://github.com/bogenpirat/MMM-RNV) |bogenpirat |Monitor a given station in the RNV traffic network. |
 |[MMM-RVV](https://github.com/sebikolon/MMM-RVV) |[sebikolon](https://github.com/sebikolon/MMM-RVV "github.com/sebikolon") |Departure monitor for the RVV (Regensburger Verkehrsverbund) public transport (bus) system (Bavaria/Germany). |
 |[MMM-SeawayLockTraffic](https://github.com/ProfKP/MMM-SeawayLockTraffic) |ProfKP |Display order of turn information for ships transiting the St Lawrence Seaway Locks. |
@@ -644,9 +644,9 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |:-|:-:|:-|
 |[MMM-mmpm](https://github.com/Bee-Mar/MMM-mmpm) |Bee-Mar |Companion module for MMPM to enable hiding/showing of MagicMirror² modules. |
 |[MMM-01ZM](https://github.com/rubinho101/MMM-01ZM) |rubinho101 |Display Xiaomi LYWSDCGQ 01ZM Temperature and Humidity sensor values directly AND Nova SDS011 PM Air Quality sensor data. |
-|[MMM-AgileGlance](https://github.com/bdavj/MMM-AgileGlance) |bdavj |Display current and upcoming Octopus Agile electricity prices, with alerts when power is free or unusually expensive. |
 |[MMM-Advent](https://github.com/Jopyth/MMM-Advent) |Jopyth |Display a candle burning down towards a specific date (e.g. an advent candle). |
 |[MMM-Afvalwijzer](https://github.com/gertperdZA/MMM-Afvalwijzer) |gertperdZA |Display trashcollection days of the Afvalwijzer service in the Netherlands. |
+|[MMM-AgileGlance](https://github.com/bdavj/MMM-AgileGlance) |bdavj |Display current and upcoming Octopus Agile electricity prices, with alerts when power is free or unusually expensive. |
 |[MMM-AhaAbfuhr](https://github.com/ehrenberg/MMM-AhaAbfuhr) |ehrenberg |Display upcoming collection dates from the official garbage collection of AHA (Zweckverband Abfallwirtschaft Region Hannover/Germany). |
 |[MMM-AirbarHelper](https://github.com/ryanzor/MMM-AirbarHelper) |Ryan Cooke |Add touch input to your mirror using a ~$50 USB plug and play sensor. |
 |[MMM-SenseHat](https://github.com/GEmanuel2558/MMM-SenseHat) |GEmanuel2558 |Integrates the official Raspberry Pi Sense HAT: shows temperature, humidity, pressure, optional orientation, and can control the 8×8 LED matrix (status colors or scrolling text). |
@@ -1024,6 +1024,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-SleepWake](https://github.com/sdetweil/MMM-SleepWake) |sdetweil |Use an external source for motion detection, like a web camera. |
 |[MMM-Smappee](https://github.com/CFenner/MMM-Smappee) |CFenner |Integrate [Smappee](https://www.smappee.com)s smart home energy consumption monitor. |
 |[MMM-SmartWebDisplay](https://github.com/ItsMeBrille/MMM-SmartWebDisplay) |ItsMeBrille |An iFrame module to display web content (including YouTube, IP cameras, etc.). Several rotating URL, autorefresh and remote control of the URL to display, Next/Prev/Play/Stop. [MMM-SmartWebDisplay forum](https://forum.magicmirror.builders/topic/9750/mmm-smartwebdisplay-display-web-contents-including-youtube-on-your-mm). |
+|[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep |Uses SNMP to display bandwidth usage from a network device interface. |
 |[MMM-Solar](https://github.com/tkrywit/MMM-Solar) |tkrywit |Display statistics from your Enphase Energy microinverter PV system. |
 |[MMM-SolarEdge](https://github.com/st3v0rr/MMM-SolarEdge) |[st3v0rr](https://github.com/st3v0rr) |Display live data and statistics from your SolarEdge inverter system. PV and optional battery support. |
 |[MMM-SolarEdge](https://github.com/bertieuk/MMM-SolarEdge) |bertieuk |Display statistics from your SolarEdge PV inverter system. |
@@ -1036,8 +1037,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Sonos](https://github.com/CFenner/MMM-Sonos) |CFenner |Display the currently playing track of your Sonos system. |
 |[MMM-Sonos](https://github.com/tbouron/MMM-Sonos) |[tbouron](https://github.com/tbouron) |Display playing tracks on your Sonos network. |
 |[MMM-Sonos](https://github.com/matskkolstad/MMM-Sonos) |[matskkolstad](https://github.com/matskkolstad) |Automatically discovers your Sonos groups and shows rich now-playing cards with album art, grouping, and layout controls. |
-|[MMM-Spotify-Sonos](https://github.com/AndreasHagman/MMM-Spotify-Sonos) |AndreasHagman|Search Spotify for tracks and playlists, play them now or add them to the queue, and choose which Sonos speaker or speaker group they play on — controlled directly over your local network |
-|[MMM-SnmpIntSpeed](https://github.com/irsheep/MMM-SnmpIntSpeed) |irsheep |Uses SNMP to display bandwidth usage from a network device interface. |
+|[MMM-Spotify-Sonos](https://github.com/AndreasHagman/MMM-Spotify-Sonos) |AndreasHagman |Search Spotify for tracks and playlists, play them now or add them to the queue, and choose which Sonos speaker or speaker group they play on — controlled directly over your local network. |
 |[MMM-SpaceLaunch](https://github.com/TouaregWarrior/MMM-SpaceLaunch) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays the next scheduled spacecraft launch - Global launches. |
 |[MMM-StarfieldSaver](https://github.com/calicopizzadelivery/MMM-StarfieldSaver) |calicopizzadelivery |Idle-triggered screensaver with a Windows-3D-Starfield-style animation and a drifting digital clock, to reduce burn-in on always-on displays. Dismisses on any touch/mouse/keyboard activity. |
 |[MMM-StatusPageIo](https://github.com/spydersoft-consulting/MMM-StatusPageIo) |[Spydersoft Consulting](https://github.com/spydersoft-consulting) |Display incidents and component status from a StatusPage.io site. |
@@ -1275,8 +1275,8 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-MyVideoPlayer](https://github.com/justjim1220/MMM-MyVideoPlayer) |justjim1220|A video player with buttons to select a video to play. |
 |[MMM-NameDay](https://github.com/richardfous/MMM-NameDay) |richardfous |Nameday module (multiple countries). |
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag) |[Menturan](https://github.com/Menturan) |Displays Swedish name of the day. |
-|[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar) |Mykle1|Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages. |
-|[MMM-Neko](https://github.com/bwente/MMM-Neko)|[bwente](https://github.com/bwente)|A classic animated cat for your mirror.|
+|[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar) |Mykle1 |Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages. |
+|[MMM-Neko](https://github.com/bwente/MMM-Neko) |[bwente](https://github.com/bwente) |A classic animated cat for your mirror. |
 |[MMM-Nextcloud](https://github.com/schlomm/MMM-Nextcloud) |schlomm |Displayg random photos from your Nextcloud instance. |
 |[MMM-next-episode](https://github.com/PierreGode/MMM-next-episode) |[Pierre Gode](https://github.com/PierreGode) |Display your upcomming show's and movies from your next-episode account. |
 |[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix |Simple virtual Nixie Clock. |
