@@ -697,6 +697,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) |Ulrich Wisser |Birthday calendar from your CardDav contacts. |
 |[MMM-Chart](https://github.com/uxigene/MMM-Chart) |uxigene |Chart module. This is a simple wrapper for [Chart.js](https://www.chartjs.org). |
 |[MMM-Chores](https://github.com/PierreGode/MMM-Chores) |PierreGode |Manage and keep track of your household chores. |
+|[MMM-ChoresMachine](https://github.com/Jhonte/MMM-ChoresMachine) |[Jhonte](https://github.com/Jhonte) |Shows what's due today in your [Chores Machine](https://choresmachine.com) lists, with whose turn it is, and stays quiet when nothing is. Needs Chores Machine Pro. |
 |[MMM-chromecast](https://github.com/flo80/MMM-chromecast) |flo80 |Directly cast from the MagicMirror² server to a chromecast. |
 |[MMM-CommandToNotification](https://github.com/Tom-Hirschberger/MMM-CommandToNotification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Calls configurable scripts periodically and send the output as notification(s). |
 |[MMM-ComplimentsManager](https://github.com/Kamasoutra/MMM-ComplimentsManager) | [Kamasoutra](https://github.com/Kamasoutra) | Web UI to manage the built-in compliments module directly in config.js. Supports quote/plain text modes, pause (commented out in config), category management, and module settings. |
