@@ -838,7 +838,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Keyboard](https://github.com/lavolp3/MMM-Keyboard) |lavolp3 |Creates a virtual keyboard to be used to send commands or text to other modules. |
 |[MMM-Keypress](https://github.com/ItsMeBrille/MMM-Keypress) |[ItsMeBrille](https://github.com/ItsMeBrille) |Sending notifications to other modules based on keys pressed. |
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) |MJØD |Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the "q" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content. |
-|[MMM-KitchenTimer](https://github.com/bwente/MMM-KitchenTimer) |bwente |A responsive, touch-friendly countdown timer with quick presets, pause/resume controls, reliable background timing, and a notification API. |
+|[MMM-KitchenTimer](https://github.com/bwente/MMM-KitchenTimer) |[bwente](https://github.com/bwente)  |A responsive, touch-friendly countdown timer with quick presets, pause/resume controls, reliable background timing, and a notification API. |
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control). |
 |[MMM-LeanRSS](https://github.com/th3pajay/MMM-LeanRSS) |th3pajay |Lightweight RSS module. |
 |[MMM-LEDStripControl](https://github.com/Tom-Hirschberger/MMM-LEDStripControl) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Control the color (and pong game parameters) of led strips via MQTT. |
@@ -1380,7 +1380,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit. |
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
 |[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. |
-|[MMM-WorldClockMap](https://github.com/bwente/MMM-WorldClockMap)|bwente |Display clocks for multiple time zones with an optional real-time day/night world map. |
+|[MMM-WorldClockMap](https://github.com/bwente/MMM-WorldClockMap)|[bwente](https://github.com/bwente)  |Display clocks for multiple time zones with an optional real-time day/night world map. |
 |[MMM-XboxFriends](https://github.com/iamktothek/MMM-XboxFriends) |iamktothek |See your online xbox friends, and their games and party status. |
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge |Instead of default compliments with classical poems, just supports Chinese. 随机产生一句古诗词。. |
@@ -1430,7 +1430,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium) |MMRIZE |Make your mirror to a Planetarium. |
 |[MMM-phase6](https://github.com/ms-zone-41/MMM-phase6) |[ms-zone-41](https://github.com/ms-zone-41) |Display [phase6](https://www.phase-6.de/) vocabulary learning statistics (last learned, due count, learning streak) for one or more family profiles. |
 |[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish word of the day with examples and the English translations. |
-|[MMM-Rehearsal](https://github.com/bwente/MMM-Rehearsal) |bwente |A phone-controlled teleprompter for rehearsing speeches on your mirror, with voice tracking, automatic pacing, and private local scoring. |
+|[MMM-Rehearsal](https://github.com/bwente/MMM-Rehearsal) |[bwente](https://github.com/bwente) |A phone-controlled teleprompter for rehearsing speeches on your mirror, with voice tracking, automatic pacing, and private local scoring. |
 |[MMM-SchoolWeek](https://github.com/ago1776/MMM-SchoolWeek) |ago1776 |Weekly school timetable — active day shown in full (colour blocks, times, breaks as gaps), other days compact. Configurable subjects/days/locale. |
 |[MMM-Skola24](https://github.com/retroflex/MMM-Skola24) |retroflex |Shows this week's school timetable from the Swedish school system Skola24. |
 |[MMM-Stundenplan](https://github.com/AJOCHAM/MMM-Stundenplan) |AJocham |A simple timetable module for MagicMirror. Configuration exclusively via config.js. Supports iCal holiday calendars, multiple children, colors, times, and rooms. |
