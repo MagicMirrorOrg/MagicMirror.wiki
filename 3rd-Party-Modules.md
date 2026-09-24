@@ -404,7 +404,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-|[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm |Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |
 |[MMM-Assistant](https://github.com/rahil234/MMM-Assistant) |rahil234 |Modular, offline-first voice assistant for MagicMirror² processes the user input using AI running locally or cloud. |
 |[MMM-GoogleTTS](https://github.com/MMRIZE/MMM-GoogleTTS) |MMRIZE |Text-to-Speech module with Google Cloud TTS API. Give a voice to your Mirror. |
 |[MMM-Hive](https://github.com/NateBrownProjects/MMM-Hive) |NateBrownProjects |Implements H.I.V.E AI into your mirror. |
@@ -838,7 +837,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Keyboard](https://github.com/lavolp3/MMM-Keyboard) |lavolp3 |Creates a virtual keyboard to be used to send commands or text to other modules. |
 |[MMM-Keypress](https://github.com/ItsMeBrille/MMM-Keypress) |[ItsMeBrille](https://github.com/ItsMeBrille) |Sending notifications to other modules based on keys pressed. |
 |[KeyDisplayed](https://github.com/l0b5ter/KeyDisplayed) |MJØD |Use the keyboard to open and close a popupwindow in the MagicMirror². Like lets say using the "q" key will open a popupwindow on MagicMirror's webpage. Using the iFrame to display web content. |
-|[MMM-KitchenTimer](https://github.com/bwente/MMM-KitchenTimer) |[bwente](https://github.com/bwente)  |A responsive, touch-friendly countdown timer with quick presets, pause/resume controls, reliable background timing, and a notification API. |
+|[MMM-KitchenTimer](https://github.com/bwente/MMM-KitchenTimer) |[bwente](https://github.com/bwente) |A responsive, touch-friendly countdown timer with quick presets, pause/resume controls, reliable background timing, and a notification API. |
 |[MMM-LCDControl](https://github.com/Txukie/MMM-LCDControl) |Txukie |Turns on or off a device connected to GPIO (in my case, an LCD screen) based on the input of a PIR device. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control). |
 |[MMM-LeanRSS](https://github.com/th3pajay/MMM-LeanRSS) |th3pajay |Lightweight RSS module. |
 |[MMM-LEDStripControl](https://github.com/Tom-Hirschberger/MMM-LEDStripControl) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Control the color (and pong game parameters) of led strips via MQTT. |
@@ -964,7 +963,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-portscan](https://github.com/Wanztwurst/MMM-portscan) |Wanztwurst |Track the status of your services with opened/closed ports. |
 |[MMM-PostDelivery-Norway](https://github.com/reidarw/MMM-PostDelivery-Norway) |[reidarw](https://github.com/reidarw) |Show the next post delivery day for your zip code in Norway. |
 |[MMM-Postnord](https://github.com/bureus/MMM-Postnord) |bureus |Automatically track and trace PostNords letters, parcels and pallets with your phone number or email. |
-|[MMM-PresenceScreenControl](https://github.com/rkorell/MMM-PresenceScreenControl) |[Dr. Ralf Korell](https://github.com/rkorell/)  |Combined Presence Detection: MQTT and PIR sensor in parallel. |
+|[MMM-PresenceScreenControl](https://github.com/rkorell/MMM-PresenceScreenControl) |[Dr. Ralf Korell](https://github.com/rkorell/) |Combined Presence Detection: MQTT and PIR sensor in parallel. |
 |[MMM-Powerwall](https://github.com/MikeBishop/MMM-Powerwall) |MikeBishop |Display status of Tesla Powerwall & Tesla vehicle charging. |
 |[PiDisplaySleep](https://github.com/RpDp-git/PiDisplaySleep) |RpDp-git |A python script that puts your display to sleep, if your smartphone/smartwatch is not connected to the WiFi network. |
 |[MMM-PrometheusAlerts](https://github.com/spydersoft-consulting/MMM-PrometheusAlerts) |[SpyderSoft Consulting](https://github.com/spydersoft-consulting) |Display Prometheus Alerts. |
@@ -1380,7 +1379,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Wallpaper](https://github.com/kolbyjack/MMM-Wallpaper) |kolbyjack |Rotates through wallpapers from Bing or Reddit. |
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
 |[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. |
-|[MMM-WorldClockMap](https://github.com/bwente/MMM-WorldClockMap)|[bwente](https://github.com/bwente)  |Display clocks for multiple time zones with an optional real-time day/night world map. |
+|[MMM-WorldClockMap](https://github.com/bwente/MMM-WorldClockMap)|[bwente](https://github.com/bwente) |Display clocks for multiple time zones with an optional real-time day/night world map. |
 |[MMM-XboxFriends](https://github.com/iamktothek/MMM-XboxFriends) |iamktothek |See your online xbox friends, and their games and party status. |
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge |Instead of default compliments with classical poems, just supports Chinese. 随机产生一句古诗词。. |
@@ -1452,6 +1451,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-alertRsensoralerts](https://github.com/sqall01/MMM-alertRsensoralerts) |sqall01 |Displays alertR sensor alerts on the mirror. |Abandoned. No updates since years. But may still work. |
 |[MMM-alexa](https://github.com/sakirtemel/MMM-alexa) |sakirtemel |Amazon Alexa integration with using JavaScript only. |Abandoned. No longer works, no reactions to issues and no updates since years. |
 |[MMM-AlexaControl](https://github.com/JosefJantzen/MMM-AlexaControl) |JosefJantzen |The MMM-AlexaControl module allows you to control your Mirror with Alexa (every device that support Wemos devices). You can turn it on and off, change the page and send notifications to other modules. |Abandoned. No longer works. Repo has been archived at 2025-07-15. |
+|[MMM-AlexaOnOff](https://github.com/shbatm/MMM-AlexaOnOff) |shbatm |Simple Mirror Control from External Home Assistant (Alexa/Google Home/HASS.io). |Abandoned. Doesn't work anymore. |
 |[MMM-Astronauts](https://github.com/mykle1/MMM-Astronauts) |Mykle1 |A rotation of astronauts that are currently in space and the spacecraft they are on. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-ATM](https://github.com/mykle1/MMM-ATM) |Mykle1 |Another Trivia Module? Really? |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
 |[MMM-awesome-alexa](https://github.com/dolanmiu/MMM-awesome-alexa) |dolanmiu |Easy, hands free Amazon Alexa integration; activated, simply by saying "Alexa". |Abandoned. No reactions to issues since years. The documentation currently available does not work any more ([#3398](https://github.com/MagicMirrorOrg/MagicMirror/issues/3398)). |
