@@ -388,7 +388,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-UKNationalRail](https://github.com/mattdy/MMM-UKNationalRail) |mattdy |Displays LIVE UK National Rail train arrivals & departures from a specified station. |
 |[MMM-UKNationalRailDarwin](https://github.com/Tea-4-Two/MMM-UKNationalRailDarwin) |Tea-4-Two |Displays a live train timetable from a specific station updated to support the newest API. |
 |[MMM-Vasttrafik-PublicTransport](https://github.com/Xkhi/MMM-Vasttrafik-PublicTransport) |Xkhi |Display public transport operated by Västtrafik for western part of Sweden, including Gothenburg. This version is updated to support multi-filtering and Vasttrafik's API version 4. |
-|[MMM-VAG](https://github.com/wiesty/MMM-VAG) |Wiesty |Module to display public transport from Nürnberg in Germany. |
+|[MMM-VAG](https://github.com/wiesty/MMM-VAG) |Wiesty |Displays public transport from Nürnberg in Germany. |
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |Klizzy |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA). |
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live) |nigel-daniels |Display the live arrival times at a stop on the VTA light rail system. |
 |[MMM-vvsDeparture](https://github.com/fhinder/MMM-vvsDeparture) |[Fabian Hinder](https://github.com/fhinder) |Display departures for public transport in Stuttgart (Covers VVS Area). |
@@ -1425,7 +1425,7 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 |[MMM-Facts](https://github.com/alanshen111/MMM-Facts) |[Alan Shen](https://github.com/alanshen111) |Displays some interesting facts! Makes your mirror look like an RPG loading screen. |
 |[MMM-FF-cht-sh](https://github.com/shin10/MMM-FF-cht-sh) |shin10 |Display random or your most treasured [cheat sheets](https://cht.sh) and learn something new while you have your cup of coffee. |
 |[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi) |TD |Learn Chinese Hanzi characters directly on your MagicMirror². This module rotates between a configurable number of characters. |
-|[MMM-LibraryMonitor](https://github.com/HeikoGr/MMM-LibraryMonitor) |HeikoGr |module to show which media are currently borrowed from the local library (via OPAC account) and when they are due. |
+|[MMM-LibraryMonitor](https://github.com/HeikoGr/MMM-LibraryMonitor) |HeikoGr |Shows which media are currently borrowed from the local library (via OPAC account) and when they are due. |
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium) |MMRIZE |Make your mirror to a Planetarium. |
 |[MMM-phase6](https://github.com/ms-zone-41/MMM-phase6) |[ms-zone-41](https://github.com/ms-zone-41) |Display [phase6](https://www.phase-6.de/) vocabulary learning statistics (last learned, due count, learning streak) for one or more family profiles. |
 |[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish word of the day with examples and the English translations. |
