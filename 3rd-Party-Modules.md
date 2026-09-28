@@ -1416,23 +1416,32 @@ Beginning with MagicMirror² v2.35.0, we can create and use themes for the weath
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
+|[MMM-Atom](https://github.com/charleswest775/MMM-Atom) |[Charles West](https://github.com/charleswest775) |A Bohr-style atom, element by element, with the story of its discovery, taking turns with hydrogen's quantum orbitals, measured dot by dot. |
 |[MMM-AtomVisualizer](https://github.com/KristjanESPERANTO/MMM-AtomVisualizer) |KristjanESPERANTO |Displays an animated atom in a Bohr-style model. |
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/dbeltjr/MMM-Canvas) |[Dale Belt](https://github.com/dbeltjr) |Display upcoming assignments from Canvas LMS platform. Fork from chase-cromwell/MMM-Canvas (no longer active). |
 |[MMM-CanvasCalendar](https://github.com/dbeltjr/MMM-CanvasCalendar) |[Dale Belt](https://github.com/dbeltjr) |Displays upcoming assignments from the Canvas LMS via the built-in iCal calendar feed. No API token is required. |
+|[MMM-ChaosTheory](https://github.com/charleswest775/MMM-ChaosTheory) |[Charles West](https://github.com/charleswest775) |Chaos theory in motion: the Lorenz attractor, diverging double pendulums, fractal basins, the three-body problem and more, physically correct, with their equations and live numbers. |
+|[MMM-Chladni](https://github.com/charleswest775/MMM-Chladni) |[Charles West](https://github.com/charleswest775) |Chladni figures: sand on a vibrating plate settles on its nodal lines; 49 modes, with the note a steel plate would sound. |
 |[MMM-duolingo-streak](https://github.com/thomaspich/MMM-duolingo-streak) |[thomaspich](https://github.com/thomaspich) |Display current Duolingo streak. |
 |[MMM-eswordoftheday](https://github.com/daniel-windsor/MMM-eswordoftheday) |[Dan Windsor](https://github.com/daniel-windsor) |Display a Spanish word of the day along with translations and example sentences. |
 |[MMM-Facts](https://github.com/alanshen111/MMM-Facts) |[Alan Shen](https://github.com/alanshen111) |Displays some interesting facts! Makes your mirror look like an RPG loading screen. |
 |[MMM-FF-cht-sh](https://github.com/shin10/MMM-FF-cht-sh) |shin10 |Display random or your most treasured [cheat sheets](https://cht.sh) and learn something new while you have your cup of coffee. |
+|[MMM-FractalZoom](https://github.com/charleswest775/MMM-FractalZoom) |[Charles West](https://github.com/charleswest775) |An infinite zoom into the Mandelbrot set and Julia sets, down to 10¹⁰×, rendered in web workers. |
 |[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi) |TD |Learn Chinese Hanzi characters directly on your MagicMirror². This module rotates between a configurable number of characters. |
 |[MMM-LibraryMonitor](https://github.com/HeikoGr/MMM-LibraryMonitor) |HeikoGr |Shows which media are currently borrowed from the local library (via OPAC account) and when they are due. |
+|[MMM-NightSky](https://github.com/charleswest775/MMM-NightSky) |[Charles West](https://github.com/charleswest775) |Tonight's sky over your mirror as a star chart: constellations, planets, the Moon in its phase, risings, and one star's story. |
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium) |MMRIZE |Make your mirror to a Planetarium. |
 |[MMM-phase6](https://github.com/ms-zone-41/MMM-phase6) |[ms-zone-41](https://github.com/ms-zone-41) |Display [phase6](https://www.phase-6.de/) vocabulary learning statistics (last learned, due count, learning streak) for one or more family profiles. |
 |[MMM-PL_WOTD](https://github.com/mjb527/MMM-PL_WOTD) |mjb527 |Displays a Polish word of the day with examples and the English translations. |
+|[MMM-PlanetsDance](https://github.com/charleswest775/MMM-PlanetsDance) |[Charles West](https://github.com/charleswest775) |Real orbits from today drawn as figures: Venus's five-petalled rose, the planets' loops, Jupiter and Saturn's great conjunctions. |
 |[MMM-Rehearsal](https://github.com/bwente/MMM-Rehearsal) |[bwente](https://github.com/bwente) |A phone-controlled teleprompter for rehearsing speeches on your mirror, with voice tracking, automatic pacing, and private local scoring. |
+|[MMM-SacredGeometry](https://github.com/charleswest775/MMM-SacredGeometry) |[Charles West](https://github.com/charleswest775) |A new sacred geometry figure each time (Flower of Life, Metatron's Cube, star polygons…), drawn with compass and straightedge from the centre out. |
 |[MMM-SchoolWeek](https://github.com/ago1776/MMM-SchoolWeek) |ago1776 |Weekly school timetable — active day shown in full (colour blocks, times, breaks as gaps), other days compact. Configurable subjects/days/locale. |
 |[MMM-Skola24](https://github.com/retroflex/MMM-Skola24) |retroflex |Shows this week's school timetable from the Swedish school system Skola24. |
+|[MMM-SnowCrystal](https://github.com/charleswest775/MMM-SnowCrystal) |[Charles West](https://github.com/charleswest775) |A snow crystal grown live in Reiter's model, never the same twice, with the stories of Kepler, Bentley and Nakaya. |
 |[MMM-Stundenplan](https://github.com/AJOCHAM/MMM-Stundenplan) |AJocham |A simple timetable module for MagicMirror. Configuration exclusively via config.js. Supports iCal holiday calendars, multiple children, colors, times, and rooms. |
+|[MMM-Tilings](https://github.com/charleswest775/MMM-Tilings) |[Charles West](https://github.com/charleswest775) |Tilings that never repeat, laid tile by tile: Penrose, Ammann–Beenker, hyperbolic Circle Limits, and the hat. |
 |[MMM-Webuntis](https://github.com/HeikoGr/MMM-Webuntis) |HeikoGr |It allows you to display your kids' canceled and irregular lessons for schools using [Untis](https://www.untis.at) software to organize school's timetables. |
 |[MMM-Whoop](https://github.com/frankrenehan/MMM-Whoop) |frankrenehan |This module allows you to show your basic Whoop data with a comparison to the prior day along with today's activity. Multi-user support included.|
 |[MMM-WordGenius](https://github.com/drventure/MMM-WordGenius) |drventure |Displays the WordGenius.com word of the day along with its part of speech, pronunciation, definition, and occasionally, its origin. |
