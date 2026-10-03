@@ -877,6 +877,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) |[Brian Hepler](https://github.com/BrianHepler) |Displays a clock that shows your family's location via OwnTracks. |
 |[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) |ottopaulsen |Show status of your pre-ID eGolf or other VW. |
 |[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) |NikolasRupp |Shows Status of your VW ID Car based on We Connect. |
+|[MMM-weconnectid_MQTT](https://github.com/ChrisF1976/MMM-weconnectid_MQTT) |[ChrisF1976(https://github.com/ChrisF1976)|displays live vehicle data from Volkswagen Group cars (VW, Audi, SEAT, Škoda, Cupra) using the EU Data Act portal as data source. |
 |[MMM-WienerLinien](https://github.com/fewieden/MMM-WienerLinien) |fewieden |Display Public Transport timetable of Vienna/Austria. |
 |[MMM-WMATA](https://github.com/btoconnor/MMM-WMATA) |[btoconnor](https://github.com/btoconnor) |Display WMATA Bus and Train arrival times. Rewritten version from MMM-DCMetroTimes and MMM-DCMetroTrainTimes. |
 |[MMM-yandex-route](https://github.com/DimmanT/MMM-yandex-route) |DimmanT |Displays car routes on the map, using Yandex.Maps API. |
