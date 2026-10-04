@@ -178,7 +178,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-|[MMM-Atom](https://github.com/charleswest775/MMM-Atom) |[Charles West](https://github.com/charleswest775) |A Bohr-style atom, element by element, with the story of its discovery, taking turns with hydrogen's quantum orbitals, measured dot by dot. |
 |[MMM-AtomVisualizer](https://github.com/KristjanESPERANTO/MMM-AtomVisualizer) |KristjanESPERANTO |Displays an animated atom in a Bohr-style model. |
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/dbeltjr/MMM-Canvas) |[Dale Belt](https://github.com/dbeltjr) |Display upcoming assignments from Canvas LMS platform. Fork from chase-cromwell/MMM-Canvas (no longer active). |
