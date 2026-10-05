@@ -777,6 +777,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-KVV](https://github.com/yo-less/MMM-KVV) |yo-less |Station monitor for the Karlsruhe/Germany local transport (KVV) bus, tram and train system. |
 |[MMM-KVV-Trias](https://github.com/jkobber/MMM-KVV-Trias) |jkobber |Show Station Data for stations in the Karlsruhe Region pulled from the KVV Trias API. |
 |[MMM-LAMetro](https://github.com/pbuabthong/MMM-LAMetro) |[pbuabthong](https://github.com/pbuabthong) |Shows real-time departures for LA Metro (Los Angeles, CA). |
+|[MMM-Life360-Leaflet](https://github.com/DrWatson/MMM-Life360-Leaflet) |[DrWatson](https://github.com/DrWatson) |Displays every member of one Life360 circle on a map, with profile avatars, names, battery percentages, charging state, admin crowns, and the age of each location report.|
 |[MMM-LocalTransport](https://github.com/CFenner/MMM-LocalTransport) |CFenner |Display the next public transport connections for a certain route. |
 |[MMM-LothianBuses](https://github.com/tbouron/MMM-LothianBuses) |[tbouron](https://github.com/tbouron) |Display live timetables for specific bus stops of Lothian buses network. |
 |[MMM-Luxembourg-Public-Transport](https://github.com/uxigene/MMM-Luxembourg-Public-Transport) |uxigene |Luxembourg public transport departures in real time. |
