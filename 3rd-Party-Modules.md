@@ -1358,6 +1358,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AnimatedWeatherBackgrounds](https://github.com/hearter20176/MMM-AnimatedWeatherBackgrounds) |[hearter20176](https://github.com/hearter20176) |Full-screen looping video backdrops that change with the current weather condition and time of day. Meant to sit behind the other modules on a MagicMirror page. |
 |[MMM-AQI](https://github.com/ryck/MMM-AQI) |ryck |Get the Air Quality Index (AQI) using the World Air Quality Index project API. |
 |[MMM-aqicn](https://github.com/gpailler/MMM-aqicn) |[gpailler](https://github.com/gpailler) |Display the air quality index from [aqicn](https://aqicn.org) project. |
+|[MMM-AuroraForecast](https://github.com/damithsj/MMM-AuroraForecast) |damithsj |Displays aurora viewing probability for your location along with the 3-day Kp index forecast from NOAA. |
 |[MMM-AuroraWatchUK](https://github.com/AndyHazz/MMM-AuroraWatchUK) |AndyHazz |Display Aurora alerts when visibility is likely in the UK. |
 |[MMM-aviationwx](https://github.com/stuloh/MMM-aviationwx) |stuloh |Display aviation weather (METAR) and FAA delay data for continental U.S. airports. |
 |[MMM-bergfex](https://gitlab.com/MajorChris1983/MMM-bergfex) |MajorChris1983 |Displays snow reports from bergfex.at. Countries provided by bergfex.at can be configured and set.<br>This is a fork of [the unmaintained module from nebulux](https://github.com/nebulx29/MMM-bergfex). |
