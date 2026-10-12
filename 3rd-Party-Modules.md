@@ -381,7 +381,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-OnlineImagesViewer](https://github.com/NicholasRasi/MMM-OnlineImagesViewer) |[NicholasRasi](https://github.com/NicholasRasi) |Displays images from online URLs, useful for showing images from webcams. |
 |[MMM-OnSpotifyDude](https://github.com/mezderman/MMM-OnSpotifyDude) |[mezderman](https://github.com/mezderman) |The Dude from The Big Lebowski providing some laid-back commentary on the currently playing song on Spotify. Using OpenAI LLM. |
 |[MM-orrery](https://github.com/hoyski/MM-orrery) |[hoyski](https://github.com/hoyski) |Display all of the planets and their current positions relative to the sun. |
-|[MMM-OverlayEffects](https://github.com/bl8demast3r/MMM-OverlayEffects) |[bl8demast3r](https://github.com/bl8demast3r) |A lightweight holiday and seasonal overlay module for MagicMirror. |
+|[MMM-OverlayEffects](https://github.com/bl8demast3r/MMM-OverlayEffects) |[bl8demast3r](https://github.com/bl8demast3r) |It adds a seasonal overlay. |
 |[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex |Shows stats for Overwatch players. |
 |[MMM-PandorasMirror](https://github.com/spelinski/MMM-PandorasMirror) |spelinski |Streaming Pandora music. |
 |[MMM-PaprikaMenu](https://github.com/kaelspencer/MMM-PaprikaMenu) |[kaelspencer](https://github.com/kaelspencer) |Displays a weekly meal menu from the Paprika Recipe Manager app. |
@@ -673,7 +673,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Handball-Netz](https://github.com/tschumel/MMM-handball-netz) |[tschumel](https://github.com/tschumel) |Display results and standings of your favorite German handball league. Supporting all leagues from amateur up to HBL. |
 |[MMM-IMSA](https://github.com/skylinrcr01/MMM-IMSA) |[skylinrcr01](https://github.com/skylinrcr01) |Shows the upcoming IMSA endurance races, along with expanded data on the next race. |
 |[MMM-Liquipedia-Matches](https://github.com/buxxi/MMM-Liquipedia-Matches) |buxxi |Displays current and upcoming pro matches in different e-sport games from Liquipedia (dota2, cs, lol etc). |
-|[MMM-LiveTennis](https://github.com/livetennisapi/MMM-LiveTennis) |livetennisapi |Displays live ATP/WTA tennis scores — sets, games, current points and who is serving — plus upcoming matches. Powered by the Live Tennis API; a free key (1,000 requests/day, no card) is available. |
 |[MMM-LOLESPORTS-SCHEDULES](https://github.com/xadamxk/MMM-LOLESPORTS-SCHEDULES) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league schedules. |
 |[MMM-LOLESPORTS-STANDINGS](https://github.com/xadamxk/MMM-LOLESPORTS-STANDINGS) |[xadamxk](https://github.com/xadamxk) |Display League of Legends league standings. |
 |[MMM-MLB-Scoreboard](https://github.com/jclarke54/MMM-MLB-Scoreboard) |[jclarke54](https://github.com/jclarke54) |Display the days Major League Baseball games. |
