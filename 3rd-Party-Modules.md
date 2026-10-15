@@ -93,6 +93,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[coinsquaremodule](https://github.com/marcomerens/coinsquaremodule) |marcomerens |Displays cryptocurreency values and trends in different currencies based of COINSQUARE. |
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time. |
 |[MMM-CryptoPortfolio](https://github.com/DzMassi/MMM-CryptoPortfolio) |DzMassi |Displays real-time performance and balance of your cryptocurrency portfolio. |
+|[MMM-CryptoTicker](https://github.com/kritch83/MMM-CryptoTicker) |kritch83 |A simple horizontal or vertical scrolling cryptocurrency ticker that displays prices, 24hr change, 7day change, and vol via Kraken & other exchanges with 9 themes.|
 |[MMM-ethereum](https://github.com/hansman84/MMM-ethereum) |hansman84 |Display ethereum ticker. |
 |[MMM-Ethermine](https://github.com/alex-grindrod/MMM-ethermine) |alex-grindrod |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool. |
 |[MMM-Gamma601](https://github.com/ASteinsdoerfer/MMM-Gamma601) |ASteinsdoerfer |Display the current status of a BitAXE OS open source bitcoin miner. |
