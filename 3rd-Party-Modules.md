@@ -93,7 +93,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[coinsquaremodule](https://github.com/marcomerens/coinsquaremodule) |marcomerens |Displays cryptocurreency values and trends in different currencies based of COINSQUARE. |
 |[MMM-cryptocurrency](https://github.com/matteodanelli/MMM-cryptocurrency) |matteodanelli |Display cryptocurrencies ticker price, with graphs and changes over time. |
 |[MMM-CryptoPortfolio](https://github.com/DzMassi/MMM-CryptoPortfolio) |DzMassi |Displays real-time performance and balance of your cryptocurrency portfolio. |
-|[MMM-CryptoTicker](https://github.com/kritch83/MMM-CryptoTicker) |kritch83 |A simple horizontal or vertical scrolling cryptocurrency ticker that displays prices, 24hr change, 7day change, and vol via Kraken & other exchanges with 9 themes.|
+|[MMM-CryptoTicker](https://github.com/kritch83/MMM-CryptoTicker) |kritch83 |A simple horizontal or vertical scrolling cryptocurrency ticker that displays prices, 24hr change, 7day change, and vol via Kraken & other exchanges with 9 themes. |
 |[MMM-ethereum](https://github.com/hansman84/MMM-ethereum) |hansman84 |Display ethereum ticker. |
 |[MMM-Ethermine](https://github.com/alex-grindrod/MMM-ethermine) |alex-grindrod |Displays Ethereum miner rig statistics for miners on the ethermine.org mining pool. |
 |[MMM-Gamma601](https://github.com/ASteinsdoerfer/MMM-Gamma601) |ASteinsdoerfer |Display the current status of a BitAXE OS open source bitcoin miner. |
@@ -1152,7 +1152,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-openhabfloorplan](https://github.com/paphko/mmm-openhabfloorplan) |paphko |Show lights and window states on a floorplan of an openhab server. |
 |[MMM-OpenHAB-Items](https://github.com/hggh/MMM-OpenHAB-Items) |hggh |Show OpenHAB Items (label, values) in a list. Also supports touchscreen to toggle Switches or use RollerShutter items. |
 |[MMM-openhabQuickWatch](https://github.com/codingis-life/MMM-openhabQuickWatch) |codingis-life |Display item states from openhab. |
-|[MMM-OpenSprinkler](https://github.com/johnny-co/MMM-OpenSprinkler) |[johnny-co](https://github.com/johnny-co) |Display OpenSprinkler lawn care station and programs. |
 |[MMM-OpenTherm](https://github.com/RedNax67/MMM-OpenTherm) |RedNax67 |Display information from your OpenTherm gateway. |
 |[MMM-ovos-wakeword](https://github.com/smartgic/MMM-ovos-wakeword) |[Smart'Gic](https://github.com/smartgic) |When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears. |
 |[MMM-Packages](https://github.com/AliceNewsum/MMM-Packages) |AliceNewsum |Scans IMAP email accounts for shipping notifications from carriers like Amazon, UPS, FedEx, and USPS. Automatically detects carrier and delivery status (Shipped, Out for Delivery, Delivered) with item name extraction and deduplication. |
@@ -1581,6 +1580,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-NiceHash](https://github.com/mlbonniec/MMM-NiceHash) |mlbonniec |Display your NiceHash projected income and rigs highest temperature. |Abandoned. Repo has been archived at 2023-07-23. |
 |[MMM-NJTransit](https://github.com/dimitrystd/MMM-NJTransit) |dimitrystd |Real-time bus tracking for NJ Transit. |Deprecated. Old API doesn't work anymore. There is a new API, but it's not clear if keys are available. 2023-12-01. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock) |eouia |O-clock inspired by PolarClock Screensaver. |Abandoned. Repo has been archived at 2020-06-10. |
+|[MMM-OpenSprinkler](https://github.com/johnny-co/MMM-OpenSprinkler) |[johnny-co](https://github.com/johnny-co) |Display OpenSprinkler lawn care station and programs. |Abandoned. No reactions to PRs and issues since years. Missing instructions to install dependency 'request'. |
 |[MagicMirror-Olympia-Module](https://github.com/GHLasse/MagicMirror-Olympia-Module) |ghlasse |Display the medals for the summer olympics 2016. |Outdated: Only works for Rio 2016 Summer Olympics. |
 |[MMM-PilotWX](https://github.com/mykle1/MMM-PilotWX) |Mykle1 |Static or Rotating Weather for Pilots. International ICAO's. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-PLOW](https://github.com/mykle1/MMM-PLOW) |Mykle1 |Pig Latin On Weather! Multiple views in a single module. Driven by Darksky API. |Deprecated. DarkSky API no longer works since 2023-03-31. |
