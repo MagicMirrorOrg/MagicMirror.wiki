@@ -939,7 +939,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ComEdPrice](https://github.com/vincep5/MMM-ComEdPrice) |vincep5 |Displays ComEd Hourly Pricing. |
 |[MMM-ComEdPricing](https://github.com/skruglov2023/MMM-ComEdPricing) |skruglov2023 |Displays ComEd 5 Minute and Hourly Average, the other repo (MMM-ComEdPrice) has not been updated in a while. |
 |[MMM-Config](https://github.com/sdetweil/MMM-Config) |sdetweil |Form based (in browser) configuration for MagicMirror and modules. |
-|[MMM-ConfigEditor](https://github.com/Justin-Shultz/MMM-ConfigEditor) |Justin-Shultz | Settings page that edits config.js in place: only changes what you edit, keeps comments, validates before saving, backs up every change, and live-reloads custom.css. |
+|[MMM-ConfigEditor](https://github.com/Justin-Shultz/MMM-ConfigEditor) |Justin-Shultz |Settings page that edits config.js in place: only changes what you edit, keeps comments, validates before saving, backs up every change, and live-reloads custom.css. |
 |[MMM-CountDown](https://github.com/daterrell/MMM-CountDown) |daterrell |Count down to or up from a datetime. |
 |[MMM-CountEvents](https://github.com/MMRIZE/MMM-CountEvents) |MMRIZE |Countdown or countup for events. Revamped 2024. |
 |[MMM-Cursor](https://github.com/uxigene/MMM-Cursor) |uxigene |Display cursor when user moves mouse and hide after delay. |
@@ -1104,7 +1104,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Motion-Camera](https://github.com/yusinv/MMM-Motion-Camera) |yusinv |Show video from motion camera feed. |
 |[MMM-MPlayer](https://github.com/evroom/MMM-MPlayer) |evroom |Uses MPlayer to display various video files and RTSP streams. |
 |[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons). |
-|[MMM-NowPlayingOnVolumio](https://github.com/rkorell/MMM-NowPlayingOnVolumio) |[Dr. Ralf Korell](https://github.com/rkorell/) |Display the song you are currently Playing on your Volumio. |
+|[MMM-NowPlayingOnSpotify](https://github.com/rkorell/MMM-NowPlayingOnSpotify) |[Dr. Ralf Korell](https://github.com/rkorell/) |Display the song you are currently listening to on Spotify. |
+|[MMM-NowPlayingOnVolumio](https://github.com/raywo/MMM-NowPlayingOnVolumio) |raywo |Display the song you are currently Playing on your Volumio. |
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS. |
 |[MMM-MQTTbridge](https://github.com/Tom-Hirschberger/MMM-MQTTbridge) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |A powerful module that subscribes to MQTT broker and read/send MQTT messages and MM Notifications with a lot of individual setup/rules. Allows you to integrate MM into smart home like Home Assistant. Powerful automation with structured Noti and MQTT dictionaries rules (e.g. one mqtt message could trigger many predefined noti, and one mm-noti could trigger different predefined mqtt messages). |
 |[MMM-MQTT](https://github.com/ottopaulsen/MMM-MQTT) |ottopaulsen |Subscribe topics from MQTT message queues, and displays the payload values in a table, with configurable labels. |
