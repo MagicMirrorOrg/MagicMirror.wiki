@@ -295,6 +295,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Fortnite](https://github.com/retroflex/MMM-Fortnite) |retroflex |Shows Fortnite players' stats (score, matches played and kills). |
 |[MMM-FSAPI](https://github.com/MarcLandis/MMM-FSAPI) |MarcLandis |Show what is playing on your Frontier Silicon powered radio. |
 |[MMM-FunnyHolidays](https://github.com/mattileh/MMM-FunnyHolidays) |Mattileh |Shows Today's and Tomorrow's "funny" holidays around world (datasource <www.webcal.fi>). |
+|[MMM-GameOfLife](https://github.com/raywo/MMM-GameOfLife) |raywo |Displays a grid simulating the [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). |
 |[MMM-germanwordclock](https://github.com/princemaxwell/MMM-germanwordclock) |princemaxwell |Displays a Word Clock written in German. |
 |[MMM-GIFDisplayer](https://github.com/calicopizzadelivery/MMM-GIFDisplayer) |[calicopizzadelivery](https://github.com/calicopizzadelivery) |Display a single GIF (animated, transparent-background friendly) at a fixed size and position on your mirror. |
 |[MMM-GlassClock](https://github.com/hearter20176/MMM-GlassClock) |[hearter20176](https://github.com/hearter20176) |Displays a liquid glass clock. |
@@ -1385,7 +1386,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Flo](https://github.com/kagjerde/MMM-Flo) |KAG |Displays tide table for Norway. |
 |[MMM-FloGraph](https://github.com/kagjerde/MMM-FloGraph) |KAG |Displays tide graph for Norway. |
 |[MMM-FOSHKplugin-PWS-Observations](https://github.com/git-olicat/MMM-FOSHKplugin-PWS-Observations) |[olicat](https://github.com/git-olicat) |Display local current weather data from your PWS via [FOSHKplugin](https://foshkplugin.phantasoft.de/generic) (Ecowitt, Wunderground). |
-|[MMM-GameOfLife](https://github.com/raywo/MMM-GameOfLife) |raywo |Displays a grid simulating the [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). |
 |[MMM-GPollen](https://github.com/martijndoes/MMM-GPollen) |[martijndoes](https://github.com/martijndoes) |Displays the pollen information (in table or map form) for your location based on the Google API. |
 |[MMM-HDC1080](https://github.com/MichiMich/MMM-HDC1080) |MichiMich |Display the temperature and humidity of the I2C-based HDC1080-sensor. |
 |[MMM-HeatMaps](https://github.com/nonguyen1/MMM-HeatMaps) |nonguyen1 |Visualize data as heatmaps, charts, and more. A lightweight wrapper over Heat.js with live file updates. |
