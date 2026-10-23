@@ -639,7 +639,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ELMPrayerTime](https://github.com/moinahmed001/MMM-ELMPrayerTime) |Moin Ahmed |Displays praying times from East London Mosque in London. |
 |[MMM-hukamnama](https://github.com/harv-singh/MMM-hukamnama) |[harv-singh](https://github.com/harv-singh) |This module loads the latest Hukamnama from Sri Harmandir Sahib powered by the GurbaniNow API: <https://github.com/GurbaniNow/api>. |
 |[MMM-IPT](https://github.com/uok825/MMM-IPT) |uok825 |Displays Islamic Prayer Times for the place you want. |
-|[MMM-Losung](https://github.com/Dobherrmann/MMM-Losung) |Dobherrmann |Displays the daily bible verse from ther german “Losungstext” and the additional teaching text. |
+|[MMM-Losung](https://github.com/ms-zone-41/MMM-Losung) |[ms-zone-41](https://github.com/ms-zone-41) |Display the Losung and the Lehrtext of the day from [Die Losungen](https://www.losungen.de), the German daily Bible texts of the Herrnhuter Brüdergemeine. |
 |[MMM-MataChuan](https://github.com/Hcreak/MMM-MataChuan) |Hcreak |Chinese online godfather NM$L Sun Xiaochuan. |
 |[MMM-Moed](https://github.com/supermem613/MMM-Moed) |supermem613 |A compact moed agenda. |
 |[MMM-MyPrayerTimes](https://github.com/htilburgs/MMM-MyPrayerTimes) |HTilburgs |MyPrayerTimes is a simple module, that calculate prayer times for any location around the world, based on a variety of calculation methods currently used in Muslim communities using the Aladhan API. |
@@ -881,7 +881,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-VAG](https://github.com/wiesty/MMM-VAG) |Wiesty |Displays public transport from Nürnberg in Germany. |
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |Klizzy |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA). |
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live) |nigel-daniels |Display the live arrival times at a stop on the VTA light rail system. |
-|[MMM-vvsDeparture](https://github.com/ms-zone-41/MMM-vvsDeparture) |ms-zone-41 |Display departures for public transport in Stuttgart (Covers VVS Area). |
+|[MMM-vvsDeparture](https://github.com/ms-zone-41/MMM-vvsDeparture) |[ms-zone-41](https://github.com/ms-zone-41) |
+Display departures for public transport in Stuttgart (Covers VVS Area). |
 |[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) |[Brian Hepler](https://github.com/BrianHepler) |Displays a clock that shows your family's location via OwnTracks. |
 |[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) |ottopaulsen |Show status of your pre-ID eGolf or other VW. |
 |[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) |NikolasRupp |Shows Status of your VW ID Car based on We Connect. |
@@ -1137,7 +1138,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[mmm-nest-status](https://github.com/michael5r/mmm-nest-status) |[michael5r](https://github.com/michael5r) |Displays both your [Nest](https://www.nest.com) thermostats and protect smoke detectors. Supports multiple designs & sizes. |
 |[MMM-Nest-Camera-WebRTC](https://github.com/brandaorafael/MMM-Nest-Camera-WebRTC) |[brandaorafael](https://github.com/brandaorafael) |Display a live WebRTC stream from a Google Nest camera via the Device Access API. Includes an audio frequency visualizer synced to the camera audio. |
 |[MMM-Netatmo-Presence](https://github.com/AgP42/MMM-Netatmo-Presence) |[AgP42](https://github.com/AgP42) |Display live snapshot of Netatmo Presence and Welcome cameras and an events timeline of all your Netatmo Presence cameras. |
-|[MMM-NetworkScanner](https://github.com/ms-zone-41/MMM-NetworkScanner) |ms-zone-41 |Display the status of devices on the network based on their MAC address with nice columnview. |
+|[MMM-NetworkScanner](https://github.com/ms-zone-41/MMM-NetworkScanner) |[ms-zone-41](https://github.com/ms-zone-41) |Display the status of devices on the network based on their MAC address with nice columnview. |
 |[MMM-NewsFeedTicker](https://github.com/justjim1220/MMM-NewsFeedTicker) |justjim1220 |Mod of the default newsfeed module - shows the logo and scrolls the headlines and brief description across the screen like those seen on the news channels. |
 |[next-train-transilien](https://github.com/trizome/next-train-transilien) |[trizome](https://github.com/trizome) |Next trains / RER transilien (SNCF) Ile-de-France from a station. |
 |[MMM-Notification-To-Command](https://github.com/Tom-Hirschberger/MMM-Notification-To-Command) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Run shell commands based on notifications and use the name and/or payload of the notification as arguments (optional). |
