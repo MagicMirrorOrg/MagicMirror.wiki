@@ -881,8 +881,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-VAG](https://github.com/wiesty/MMM-VAG) |Wiesty |Displays public transport from Nürnberg in Germany. |
 |[MMM-Vrr](https://github.com/Klizzy/MMM-Vrr) |Klizzy |Easy configuration module to display bus and train arrivals/departures with different display types for Germany (VRR and more EFA). |
 |[MMM-VTA-Live](https://github.com/nigel-daniels/MMM-VTA-Live) |nigel-daniels |Display the live arrival times at a stop on the VTA light rail system. |
-|[MMM-vvsDeparture](https://github.com/ms-zone-41/MMM-vvsDeparture) |[ms-zone-41](https://github.com/ms-zone-41) |
-Display departures for public transport in Stuttgart (Covers VVS Area). |
+|[MMM-vvsDeparture](https://github.com/ms-zone-41/MMM-vvsDeparture) |[ms-zone-41](https://github.com/ms-zone-41) |Display departures for public transport in Stuttgart (Covers VVS Area). |
 |[MMM-WeasleyClock](https://github.com/BrianHepler/MMM-WeasleyClock) |[Brian Hepler](https://github.com/BrianHepler) |Displays a clock that shows your family's location via OwnTracks. |
 |[MMM-WeConnect](https://github.com/ottopaulsen/MMM-WeConnect) |ottopaulsen |Show status of your pre-ID eGolf or other VW. |
 |[MMM-weconnectid](https://github.com/NikolasRupp/MMM-weconnectid) |NikolasRupp |Shows Status of your VW ID Car based on We Connect. |
