@@ -709,6 +709,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
+|[mmm-abfahrten](https://github.com/luschmar/mmm-abfahrten) | luschmar | Unofficial module showing departure times from given stops for public transport service in Switzerland, this uses the unoffical [search.ch API](https://search.ch/timetable/api/help) |
 |[MMM-AtbSanntid](https://github.com/Springvar/MMM-AtbSanntid) |Springvar |Unofficial module showing departure times from given stops for the public transport service in Trøndelag, Norway - AtB. |
 |[MMM-AT-Bus](https://github.com/byronxlg/MMM-AT-Bus) |byronxlg |Displays arrival time in minutes or scheduled arrival for a selected bus or stop in Auckland, NZ. |
 |[MMM-Autobahn](https://github.com/JockeyDoe/MMM-Autobahn) |JockeyDoe |Traffic warnings for the German Autobahn. |
