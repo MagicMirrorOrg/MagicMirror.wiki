@@ -815,6 +815,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-nstreinen](https://github.com/qistoph/MMM-nstreinen) |qistoph |Shows information on trains departuring a configurable Dutch trainstation. |
 |[MMM-NexusMetroRTI](https://github.com/jcktwd/MMM-NexusMetroRTI) |jcktwd |Shows live estimates of train arrival times at stations along the Nexus Tyne and Wear Metro, located in the North-East of the UK. |
 |[MMM-nyc-transit](https://github.com/elaniobro/MMM-nyc-transit) |elaniobro |Real-time MTA subway countdown clock for stations you choose. Configurable for marquee and or list view. |
+|[MMM-OASABus](https://github.com/mariosgouros/MMM-OASABus) |MSg |Shows live bus and trolleybus arrival times for Athens public transport, powered by the [OASA Telematics API](https://oasa-telematics-api.readthedocs.io/en/latest/). |
 |[MMM-oebb-station-board](https://github.com/mscharl/MMM-oebb-station-board) |Michael Scharl |Shows trains and other public transports for a configured ÖBB-Station. |
 |[MMM-OneBusAway](https://github.com/jugler/MMM-OneBusAway) |Jesus Silva |Shows ETA for buses for a given stop using OneBusAway API. |
 |[MMM-OsloCityBike](https://github.com/TobbenTM/MMM-OsloCityBike) |TobbenTM |Shows nearby CityBike stations in Oslo, and the number of bikes available at each. |
