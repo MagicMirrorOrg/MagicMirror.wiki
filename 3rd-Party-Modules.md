@@ -606,6 +606,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleDocs-Notes](https://github.com/No3x/MMM-GoogleDocs-Notes) |No3x |Display notes from a Google Doc. |
 |[MMM-GoogleKeep](https://github.com/taxilof/MMM-GoogleKeep) |taxilof |Displays one list from Google Keep. |
 |[MMM-GoogleTasks](https://github.com/spydersoft-consulting/MMM-GoogleTasks) |Spydersoft Consulting |Display Google Tasks with Planned View. |
+|[MMM-HATodo](https://github.com/PeanutToes6/MMM-HATodo) |PeanutToes6 (https://github.com/PeanutToes6) |Displays a Home Assistant to-do list on your mirror and cycles through pages when the list is long. |
 |[MMM-iCal-ToDo](https://github.com/nixnuex/MMM-iCal-ToDo) |nixnuex |Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud. |
 |[MMM-Memo](https://github.com/schnibel/MMM-Memo) |schnibel |Add one to many memo notes ("post-it look & feel"). Content is manageable through HTTP get requests. |
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo) |thobach |Displays your Microsoft To Do tasks on your mirror. |
@@ -623,6 +624,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Todoist](https://github.com/cbrooker/MMM-Todoist) |CBrooker |Displays your todos from Todoist. |
 |[MMM-TodoList](https://github.com/tomoki13/MMM-TodoList) |tomoki13 |Create To do list tasks with touch screen interface. |
 |[MMM-Trello](https://github.com/benjaminflessner/MMM-Trello) |benjaminflessner |This module can show [Trello](https://trello.com) cards on your mirror. |
+
 
 ### Religion
 
@@ -1404,6 +1406,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MarineWeather](https://github.com/grenagit/MMM-MarineWeather) |Grena |Display the current marine weather (water and air temperatures, wind and wave conditions). |
 |[MMM-MarsWeather](https://github.com/rcollie/MMM-MarsWeather) |rcollie |Display current weather on Mars as provided by The {MAAS} API. |
 |[MMM-Metar](https://github.com/calonmerc/MMM-Metar) |[calonmerc](https://github.com/calonmerc) |Display METAR data for airports world-wide. (optionally no formatting) |
+|[MMM-MetarTaf](https://github.com/PeanutToes6/MMM-MetarTaf) | [PeanutToes6](https://github.com/PeanutToes6) | Displays decoded METAR observations and optional TAF forecasts for any airport with an ICAO code, with wind direction arrows and runway diagrams. No API key required. AI-assisted (written with Claude). |
 |[MMM-meteoblueCurrent](https://github.com/Bangee44/MMM-meteoblueCurrent) |Bangee44 |Display current weather based on the Meteoblue.com API. |
 |[MMM-Moon](https://github.com/EnderFlop/MMM-Moon) |EnderFlop |Displays moonrise, moonset, and an image of the moon using AstronomyAPI. |
 |[MMM-MoonClear](https://github.com/ago1776/MMM-MoonClear) |ago1776 |Clean comic moon phase with sunrise/sunset flanking the moon (SunCalc, no API key). |
@@ -1479,7 +1482,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YrMeteogram](https://github.com/andreakn/MMM-YrMeteogram) |andreakn |Displays weather forecast from [Yr](https://www.yr.no). in image form (SVG) Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](https://www.yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](https://www.yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
-| [MMM-MetarTaf](https://github.com/PeanutToes6/MMM-MetarTaf) | [PeanutToes6](https://github.com/PeanutToes6) | Displays decoded METAR observations and optional TAF forecasts for any airport with an ICAO code, with wind direction arrows and runway diagrams. No API key required. AI-assisted (written with Claude). |
+
 
 ### Weather Themes
 
