@@ -312,7 +312,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope) |MMM-horoscope |Displays Daily Horoscope. |
 |[MMM-HumanCalendar](https://github.com/mykle1/MMM-HumanCalendar) |Mykle1 |A different kind of calendar. |
 |[MMM-HumanClock](https://github.com/mykle1/MMM-HumanClock) |Mykle1 |A different kind of clock. |
-|[MMM-iCloudCalendar](https://github.com/bananaoverflow/MMM-iCloudCalendar) |BananaOverflow |Syncs private iCloud calendars via CalDAV to local .ics files. |
 |[MMM-Insults](https://github.com/mykle1/MMM-Insults) |Mykle1 |Alternative to the compliments module. |
 |[MMM-IronManGIF](https://github.com/2hdlockness/MMM-IronManGIF) |[2hdlockness](https://github.com/2hdlockness) |Nice gifs on the theme of "IronMan". |
 |[MMM-ISS](https://github.com/daterrell/MMM-ISS) |daterrell |Display International Space Station fly-overs in your area. |
