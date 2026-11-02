@@ -625,7 +625,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TodoList](https://github.com/tomoki13/MMM-TodoList) |tomoki13 |Create To do list tasks with touch screen interface. |
 |[MMM-Trello](https://github.com/benjaminflessner/MMM-Trello) |benjaminflessner |This module can show [Trello](https://trello.com) cards on your mirror. |
 
-
 ### Religion
 
 |Title |Maintainer |Description |
@@ -1408,7 +1407,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MarineWeather](https://github.com/grenagit/MMM-MarineWeather) |Grena |Display the current marine weather (water and air temperatures, wind and wave conditions). |
 |[MMM-MarsWeather](https://github.com/rcollie/MMM-MarsWeather) |rcollie |Display current weather on Mars as provided by The {MAAS} API. |
 |[MMM-Metar](https://github.com/calonmerc/MMM-Metar) |[calonmerc](https://github.com/calonmerc) |Display METAR data for airports world-wide. (optionally no formatting) |
-|[MMM-MetarTaf](https://github.com/PeanutToes6/MMM-MetarTaf) | [PeanutToes6](https://github.com/PeanutToes6) | Displays decoded METAR observations and optional TAF forecasts for any airport with an ICAO code, with wind direction arrows and runway diagrams. No API key required. AI-assisted (written with Claude). |
+|[MMM-MetarTaf](https://github.com/PeanutToes6/MMM-MetarTaf) |[PeanutToes6](https://github.com/PeanutToes6) |Displays decoded METAR observations and optional TAF forecasts for any airport with an ICAO code, with wind direction arrows and runway diagrams. No API key required. AI-assisted (written with Claude). |
 |[MMM-meteoblueCurrent](https://github.com/Bangee44/MMM-meteoblueCurrent) |Bangee44 |Display current weather based on the Meteoblue.com API. |
 |[MMM-Moon](https://github.com/EnderFlop/MMM-Moon) |EnderFlop |Displays moonrise, moonset, and an image of the moon using AstronomyAPI. |
 |[MMM-MoonClear](https://github.com/ago1776/MMM-MoonClear) |ago1776 |Clean comic moon phase with sunrise/sunset flanking the moon (SunCalc, no API key). |
@@ -1484,7 +1483,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-YrMeteogram](https://github.com/andreakn/MMM-YrMeteogram) |andreakn |Displays weather forecast from [Yr](https://www.yr.no). in image form (SVG) Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrNow](https://github.com/Yr/MMM-YrNow) |Yr |The official Yr Nowcast module for MagicMirror², which displays data from [Yr](https://www.yr.no). Nowcast data is only available for some Norwegian locations covered by the Norwegian weather radars. Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
 |[MMM-YrThen](https://github.com/fmandal/MMM-YrThen) |fmandal |Displays weather forecast from [Yr](https://www.yr.no). Yr is a weather service from the Norwegian Broadcasting Corporation and the Norwegian Meteorological Institute. |
-
 
 ### Weather Themes
 
