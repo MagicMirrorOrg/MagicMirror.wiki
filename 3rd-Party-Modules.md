@@ -1013,6 +1013,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt) |[mumblebaj](https://github.com/mumblebaj) |Display data from Growatt Inveter. Support multiple Growatt Inverter types. |
 |[MMM-Growatt](https://github.com/dekinet/MMM-Growatt) |dekinet |Simple display for data from a Growatt solar panel inverter. |
 |[MMM-Growatt-Stats](https://github.com/mumblebaj/MMM-Growatt-Stats) |[mumblebaj](https://github.com/mumblebaj) |Display status data from Growatt Inveter. Support multiple Growatt Inverter types. Made to work in conjunction with [MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt) or independently. |
+|[MMM-Dyness](https://github.com/mumblebaj/MMM-Dyness) |[mumblebaj](https://github.com/mumblebaj) |Display status data from Dyness Batteries.|
 |[MMM-HabiticaStats](https://github.com/delightedCrow/MMM-HabiticaStats) |delightedCrow, ArrayOfFrost |Display your an overview of your [Habitica](https://habitica.com) player stats. |
 |[MMM-hass](https://github.com/aserramonner/MMM-HASS) |aserramonner |An alternate home-assistant integration. |
 |[MMM-HebrewCalendar](https://github.com/neshkoli/MMM-HebrewCalendar) |neshkoli |Hebrew calendar in monthly view. |
