@@ -1203,7 +1203,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RouterClients](https://github.com/buxxi/MMM-RouterClients) |buxxi |Displays a list of clients connected to your router. |
 |[MMM-RPI-LED](https://github.com/idoodler/MMM-RPI-LED) |idoodler |Control the built in LEDs of your Raspberry Pi. |
 |[MMM-RSS-FEED](https://github.com/maxenxe/MMM-RSS-FEED) |maxenxe |Display any RSS feed. |
-|[MMM-Reolink](https://github.com/PixelSprinter/MMM-Reolink) |PixelSprinter |Local Reolink cameras and a PoE doorbell on MagicMirror². |
 |[MMM-RTSPStream](https://github.com/shbatm/MMM-RTSPStream) |shbatm & KristjanESPERANTO |Show RTSP video stream(s) from one or more security cameras. |
 |[MMM-RTSPtoWeb](https://github.com/shbatm/MMM-RTSPtoWeb) |shbatm |Viewing IP cameras RTSP stream in real time using WebRTC technology. |
 |[MMM-RemoteCompliments](https://github.com/mitchelltmarino/MMM-RemoteCompliments) |mitchelltmarino |Provides seamless integration with Google Drive™ to display compliments and images from Drive. |
