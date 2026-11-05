@@ -411,7 +411,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NextcloudPhotos](https://github.com/bohemtucsok/MMM-NextcloudPhotos) |bohemtucsok |Display Nextcloud photos as fullscreen background with smooth crossfade transitions. OAuth2 authentication, smart image resizing with sharp, Raspberry Pi optimized. |
 |[MMM-RandomYouTubePlayer](https://github.com/justjim1220/MMM-RandomYouTubePlayer) |justjim1220 |Load a playlist into a YouTube player, AND shuffle the videos in the playlist. |
 |[MMM-Recyclecollection](https://github.com/dierckxtom/MMM-Recyclecollection) |Tom Dierckx |Display trashcollection days from DIFTAR service in Belgium. |
-|[MMM-Reddit](https://github.com/mumblebaj/MMM-Reddit) |mumblebaj |Displays top level content from Reddit in either headlines or image based display types. |
 |[MMM-rbtv-sendeplan](https://github.com/juliankern/MMM-rbtv-sendeplan) |[juliankern](https://github.com/juliankern) |Displays the live timetable of the German pop culture TV/Streaming channel RocketBeansTV. |
 |[MMM-Recipe](https://github.com/cowboysdude/MMM-Recipe) |Cowboysdude |Displays a new recipe everyday. |
 |[MMM-Reddit](https://github.com/kjb085/MMM-Reddit) |kjb085 |Displays top level content from Reddit in either headlines or image based display types. |
