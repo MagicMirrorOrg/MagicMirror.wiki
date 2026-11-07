@@ -972,6 +972,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-EnergyMonitor](https://github.com/deg0nz/MMM-EnergyMonitor) |deg0nz |Visualizes production and consumption of electrical energy in your home. Is meant to be used with solar energy converters and (optional) energy storage systems. |
 |[MMM-EnphaseSolar](https://github.com/matt-thurling/MMM-EnphaseSolar) |matt-thurling |Display live data and cumulative daily totals of energy produced from an Enphase Solar system by reading data from the local Enphase gateway (firmware 7.0+). |
 |[MMM-EskomSePush](https://github.com/mumblebaj/MMM-EskomSePush) |[mumblebaj](https://github.com/mumblebaj) |Display loadshedding schedule data for the South African users. |
+|[MMM-EvccFlow](https://github.com/MagGyver-Ulm/MMM-EvccFlow) |[MagGyver-Ulm](https://github.com/MagGyver-Ulm) |Displays live solar, grid, home, battery and electric vehicle energy flows from [evcc](https://evcc.io/) with source-colored arrows, battery/vehicle SoC and English/German translations. |
 |[MMM-FamilyPresence](https://github.com/ago1776/MMM-FamilyPresence) |ago1776 |Single-row household presence (home/away) from a presence JSON and/or calendar events. No API key. |
 |[MMM-FF-process-stats](https://github.com/shin10/MMM-FF-process-stats) |shin10 |Display electron process information. |
 |[MMM-FF-StatsJS](https://github.com/shin10/MMM-FF-StatsJS) |shin10 |Inject Ricardo Cabello's ([mrdoob](https://github.com/mrdoob)) [stats.js](https://github.com/mrdoob/stats.js) to display FPS, MS and MEM consumption. |
