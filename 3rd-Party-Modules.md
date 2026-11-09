@@ -824,7 +824,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-pathtime](https://github.com/Comf0rTS1997/MMM-pathtime) |comf0rts |An unofficial module to show Port Autority Trans-Hudson(PATH) Train schedules. |
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań. |
 |[MMM-PGHBus](https://github.com/yuhanx0728/smart-mirror-bus-info) |yuhanx0728 |Real Time Pittsburgh bus information from Port Authority. |
-|[MMM-PID](https://github.com/lucasbotka/MMM-PID) |lucasbotka |Display real-time departures for public transport in Prague region - Czech Republic. Fetching data from [PID](https://pid.cz/). |
+|[MMM-PID](https://github.com/lucasbotka/MMM-PID) |lucasbotka |Displays real-time public transport departure boards from stops integrated into the PID (Prague Integrated Transport) system, using the free Golemio API. |
 |[MMM-Planefinder](https://github.com/kds54/MMM-Planefinder) |kds54 |Display of planes currently overhead. |
 |[MMM-PublicTransit](https://github.com/thariq-shanavas/MMM-PublicTransit) |thariq-shanavas |Public transit departure times from [Transit App](https://transitapp.com/), supporting 25 countries and 800+ cities. |
 |[MMM-PublicTransportBerlin](https://github.com/deg0nz/MMM-PublicTransportBerlin) |deg0nz |Display departures for public transport in Berlin and Brandenburg (Covers VBB Area). |
