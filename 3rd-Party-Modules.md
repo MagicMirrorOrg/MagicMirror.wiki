@@ -585,6 +585,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RedAlert](https://github.com/Moran-k/MMM-RedAlert) |Moran-k |Displays Israeli missile alerts (Tzeva Adom / צבע אדום) as a full-screen overlay using the official Pikud HaOref API. Filters by location and alert category. Auto-dismisses after 90 seconds. |
 |[MMM-Reddit-News-Ticker](https://github.com/hayseedbyte/MMM-Reddit-News-Ticker) |[hayseedbyte](https://github.com/hayseedbyte) |Horizontal scrolling news ticker using reddit r/news titles to avoid clickbait. |
 |[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) |[uncleLem](https://github.com/uncleLem) |The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
+|[MMM-WebKnox](https://github.com/webknox/MMM-WebKnox) |[webknox](https://github.com/webknox) |Shows WebKnox answer cards: the week's weather, sunrise and the moon, on this day in history, a joke, or the answer to an everyday question, in English, German, French, Spanish, Portuguese and Italian. Needs a free WebKnox API key (50 answers a day). |
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
 |[MMM-Year-Progress](https://github.com/ryck/MMM-Year-Progress) |ryck |Track the progress of the current year / month. |
