@@ -198,6 +198,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LibraryMonitor](https://github.com/HeikoGr/MMM-LibraryMonitor) |HeikoGr |Shows which media are currently borrowed from the local library (via OPAC account) and when they are due. |
 |[MMM-LogisticMap](https://github.com/charleswest775/MMM-LogisticMap) |[Charles West](https://github.com/charleswest775) |The road to chaos: the logistic map's bifurcation diagram paints itself, then a cobweb sweeps through period doubling into chaos. |
 |[MMM-LorenzAttractor](https://github.com/charleswest775/MMM-LorenzAttractor) |[Charles West](https://github.com/charleswest775) |The Lorenz attractor: three trajectories released 10⁻⁵ apart trace the butterfly as one, then split, while the view turns in 3D. |
+|[MMM-MCHF-Astra](https://github.com/FoggEyez/MMM-MCHF-Astra) |[FoggEyez](https://github.com/FoggEyez) |Offline star canopy with local astronomy and optional constellation lines. Public preview. |
 |[MMM-NightSky](https://github.com/charleswest775/MMM-NightSky) |[Charles West](https://github.com/charleswest775) |Tonight's sky over your mirror as a star chart: constellations, planets, the Moon in its phase, risings, and one star's story. |
 |[MMM-Planetarium](https://github.com/MMRIZE/MMM-Planetarium) |MMRIZE |Make your mirror to a Planetarium. |
 |[MMM-phase6](https://github.com/ms-zone-41/MMM-phase6) |[ms-zone-41](https://github.com/ms-zone-41) |Display [phase6](https://www.phase-6.de/) vocabulary learning statistics (last learned, due count, learning streak) for one or more family profiles. |
@@ -347,6 +348,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero) |Lavve |Shows super heroes on your mirror. |
 |[MMM-MarineTraffic](https://github.com/owenfromcanada/MMM-MarineTraffic) |[OwenFromCanada](https://owenfromcanada.com) |Displays marine traffic for a customized area. |
 |[MMM-MatrixRain](https://github.com/syntosys-101/MMM-MatrixRain) |syntosys-101 |Displays a fullscreen Matrix-style digital rain animation as a background layer behind all your other modules. |
+|[MMM-MCHF-Rite](https://github.com/FoggEyez/MMM-MCHF-Rite) |[FoggEyez](https://github.com/FoggEyez) |Customizable holiday scenes, fitted frost, a scene builder and personal occasions. Public preview. |
+|[MMM-MCHF-Wit](https://github.com/FoggEyez/MMM-MCHF-Wit) |[FoggEyez](https://github.com/FoggEyez) |Original offline humor, custom phrases and gentle text fades. Public preview. |
 |[MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) |AndreaGrandieri |Write Markdown. Render it on the MagicMirror². |
 |[MMM-MTG](https://github.com/crisvdn/MMM-MTG) |crisvdn |Fetches a random MTG card on a configured interval and displays this. |
 |[MMM-Mensamuc](https://github.com/wiesty/MMM-Mensamuc) |wiesty |Display daily menu 🍔🥕 information from the canteens of the Studierendenwerk München Oberbayern as well as some other canteens. |
@@ -500,6 +503,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FamZoo](https://github.com/trumpetx/MMM-FamZoo) |trumpetx |Display FamZoo balances. |
 |[MMM-Helium-Wallet](https://github.com/hayseedbyte/MMM-Helium-Wallet) |hayseedbyte |Display your helium wallet balance and value (in your chosen currency). |
 |[MMM-Jast](https://github.com/jalibu/MMM-Jast) |jalibu & KristjanESPERANTO |A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API. Supports international stocks, crypto currencies and index symbols. No API key required. |
+|[MMM-MCHF-Tide](https://github.com/FoggEyez/MMM-MCHF-Tide) |[FoggEyez](https://github.com/FoggEyez) |US economic releases via FRED with clear reporting periods; requires Python 3. Public preview. |
 |[MMM-MktIndex](https://github.com/thess/MMM-MktIndex) |thess |Display market indices using (free) Yahoo Finance API. |
 |[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections) |TemianMihai |Display details about a NFT collection. |
 |[MMM-Nordic-Electrical-Spot-Prices](https://github.com/cSharpBastard/mmm-nordic-electrical-spot-prices) |[cSharpBastard](https://github.com/cSharpBastard) |Display current electrical spot prices in northern Europe (also works in Germany). |
@@ -1097,6 +1101,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Mashie-Skolmat](https://github.com/Alvinger/MMM-Mashie-Skolmat) |Alvinger |Show school lunch menus from Mashie.com. (based on MMM-Skolmaten with different source for menus). |
 |[MMM-Mattermost](https://github.com/O5ten/MMM-Mattermost) |O5ten |Show specific messages from mattermost chat. (Similar to MMM-SlackAnnouncements, but not bound to a specific channel). |
 |[MMM-max](https://github.com/mirko3000/MMM-max) |mirko3000 |Displays the status of you MAX! radiator thermostats via the MAX! cube gateway. |
+|[MMM-MCHF-Haven](https://github.com/FoggEyez/MMM-MCHF-Haven) |[FoggEyez](https://github.com/FoggEyez) |HTTPS response history with optional private network snapshots. Public preview. |
+|[MMM-MCHF-Vigil](https://github.com/FoggEyez/MMM-MCHF-Vigil) |[FoggEyez](https://github.com/FoggEyez) |Local mirror health with optional external system checks. Public preview. |
 |[MMM-MealViewer](https://github.com/ElliAndDad/MMM-MealViewer) |ElliAndDad |Displays school breakfast and lunch menus from MealViewer. |
 |[MMM-MensaMax](https://github.com/fuerst/MMM-MensaMax) |[fuerst](https://github.com/fuerst) |Show the menu of german school lunch service provider MensaMax. |
 |[MMM-MessageCenter](https://github.com/bwente/MMM-MessageCenter) |[bwente](https://github.com/bwente) |A centralized notification inbox that normalizes, prioritizes, and displays messages from MagicMirror modules, REST webhooks, MQTT, Home Assistant, and local services. |
@@ -1411,6 +1417,9 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Luftdaten](https://github.com/pixxelfriend/MMM-Luftdaten) |[pixxelfriend](https://github.com/pixxelfriend) |Displays data (particulate matter PM2.5/PM10, temperature, pressure) from air quality sensors, connected to [sensor.community](https://sensor.community) or local wifi. |
 |[MMM-MarineWeather](https://github.com/grenagit/MMM-MarineWeather) |Grena |Display the current marine weather (water and air temperatures, wind and wave conditions). |
 |[MMM-MarsWeather](https://github.com/rcollie/MMM-MarsWeather) |rcollie |Display current weather on Mars as provided by The {MAAS} API. |
+|[MMM-MCHF-Air](https://github.com/FoggEyez/MMM-MCHF-Air) |[FoggEyez](https://github.com/FoggEyez) |Regional US AirNow observations and active National Weather Service alerts. Public preview. |
+|[MMM-MCHF-Atmos](https://github.com/FoggEyez/MMM-MCHF-Atmos) |[FoggEyez](https://github.com/FoggEyez) |Current-weather snow, frost, rain and heat effects; native weather or Open-Meteo. Public preview. |
+|[MMM-MCHF-Luna](https://github.com/FoggEyez/MMM-MCHF-Luna) |[FoggEyez](https://github.com/FoggEyez) |Offline NASA-textured Moon with continuously calculated phase lighting. Public preview. |
 |[MMM-Metar](https://github.com/calonmerc/MMM-Metar) |[calonmerc](https://github.com/calonmerc) |Display METAR data for airports world-wide. (optionally no formatting) |
 |[MMM-MetarTaf](https://github.com/PeanutToes6/MMM-MetarTaf) |[PeanutToes6](https://github.com/PeanutToes6) |Displays decoded METAR observations and optional TAF forecasts for any airport with an ICAO code, with wind direction arrows and runway diagrams. No API key required. AI-assisted (written with Claude). |
 |[MMM-meteoblueCurrent](https://github.com/Bangee44/MMM-meteoblueCurrent) |Bangee44 |Display current weather based on the Meteoblue.com API. |
