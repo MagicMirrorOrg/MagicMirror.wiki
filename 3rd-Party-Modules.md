@@ -858,6 +858,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SwissCommute](https://github.com/nixnuex/MMM-SwissCommute) |nixnuex |Display the next departures for your favorite (train) connection in Switzerland (SBB). |
 |[MMM-SwissStationboard](https://github.com/vanhoekd/MMM-SwissStationboard) |vanhoekd |Display the next departures in every direction for your favorite trainstation in Switzerland with delay information. |
 |[MMM-TakeAndDrive](https://github.com/sejka/MMM-TakeAndDrive) |sejka |Shows nearest scooters/cars/mopeds/bikes to rent in your area. Comes with direction and distance info. |
+|[MMM-TamTramBus](https://github.com/FabienBounoir/MMM-TamTramBus) |[FabienBounoir](https://github.com/FabienBounoir) |Montpellier (France) trams and buses (TaM): real-time departures with a picture of the vehicle coming, line disruptions, and saved journeys with the time to leave home. No API key, no dependencies. |
 |[MMM-Tankerkoenig](https://github.com/wiesty/MMM-Tankerkoenig) |[wiesty](https://github.com/wiesty) |Display the local gas prices in Germany (Tankstellen-Preise). |
 |[MMM-Tesla](https://github.com/mattdy/MMM-Tesla) |mattdy |Display Tesla data from either [TeslaFi](https://teslafi.com) or [Tessie](https://www.tessie.com). |
 |[MMM-Tesla3](https://github.com/usncahill/MMM-Tesla3) |usncahill |Display Tesla data directly from Tesla API. Customizable GUI based on [MMM-TeslaMate](https://github.com/denverquane/MMM-Teslamate). |
