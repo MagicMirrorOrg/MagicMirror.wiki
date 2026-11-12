@@ -411,6 +411,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Pure-Snow](https://github.com/ptornhult/MMM-Pure-Snow) |ptornhult |Another snow plugin to improve your winter experience. |
 |[MMM-Quiz](https://github.com/Dennis-Rosenbaum/MMM-Quiz) |[Dennis-Rosenbaum](https://github.com/Dennis-Rosenbaum) |Add a multiple choice quiz. Random questions are loaded using the [Trivia API](https://the-trivia-api.com). |
 |[MMM-Quotable](https://github.com/dfanica/MMM-Quotable) |dfanica |Display random quotes using the [Quotable API](https://github.com/lukePeavey/quotable). Filters quotes by max length and tags. |
+|[MMM-QuoteOuns](https://github.com/FabienBounoir/MMM-QuoteOuns) |[FabienBounoir](https://github.com/FabienBounoir) |Display rotating quotes in 14 languages from 250+ categories, with a layout that adapts to any region. Works offline from cache, no dependencies. [Online config generator](https://quote-ouns.vercel.app/magicmirror). |
 |[MagicMirror-QuoteCatalog](https://github.com/salpar/MagicMirror-QuoteCatalog) |salpar |Displays a random quote from various movies, books, and people. |
 |[MMM-RandomPhoto](https://github.com/skuethe/MMM-RandomPhoto) |skuethe |Load a random photo from picsum. Originally by diego-vieira, now with support for local paths and NextCloud shares. |
 |[MMM-NextcloudPhotos](https://github.com/bohemtucsok/MMM-NextcloudPhotos) |bohemtucsok |Display Nextcloud photos as fullscreen background with smooth crossfade transitions. OAuth2 authentication, smart image resizing with sharp, Raspberry Pi optimized. |
