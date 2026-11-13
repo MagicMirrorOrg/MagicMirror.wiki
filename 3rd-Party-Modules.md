@@ -519,6 +519,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker. |
 |[mmm-uah-currency](https://github.com/wzooff/mmm-uah-currency) |wzooff |Display UAH currency from bank.gov.ua. |
 |[MMM-YNAB](https://github.com/thesoftwarejedi/MMM-YNAB) |thesoftwarejedi |Displays categories of your choosing from your YNAB budget. |
+|[MMM-FlyBy](https://github.com/Thomas-Mildner/MMM-FlyBy) |Thomas-Mildner |A playful MagicMirror² module that animates custom images flying across your screen. |
 
 ### Health
 
