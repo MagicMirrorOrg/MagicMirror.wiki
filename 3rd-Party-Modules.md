@@ -375,6 +375,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft) |[framboise-pi](https://github.com/framboise-pi) |Displays Minecraft server(s) informations. |
 |[MMM-MyPlex](https://github.com/KunkmasterFlex/MMM-MyPlex) |KunkmasterFlex |A module that displays recently added and now streaming content straight from your Plex Media Server, beautifully formatted as rotating cards. |
 |[MMM-MyTraktSeries](https://github.com/TheVieiraAkA/MMM-MyTraktSeries) |TheVieiraAkA |Display your show's watch progress in a private list in your [trakt.tv](https://trakt.tv) account. |
+|[MMM-MyToyota](https://github.com/ottopaulsen/MMM-MyToyota) |ottopaulsen|Show status of your Toyota on the MM |
 |[MMM-MyVideoPlayer](https://github.com/justjim1220/MMM-MyVideoPlayer) |justjim1220|A video player with buttons to select a video to play. |
 |[MMM-NameDay](https://github.com/richardfous/MMM-NameDay) |richardfous |Nameday module (multiple countries). |
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag) |[Menturan](https://github.com/Menturan) |Displays Swedish name of the day. |
