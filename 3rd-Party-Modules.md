@@ -59,6 +59,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CalendarExtMiniMonth](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth) |klaernie |Display mini month calendar. Works with the default `calendar` module or `MMM-CalendarExt2`. |
 |[MMM-CalendarExtPlan](https://github.com/MagicMirrorModules/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtTimeline](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. Works with the default `calendar` module or `MMM-CalendarExt2`. |
+|[MMM-CalendarExtWeekly](https://github.com/[xtnh/MMM-CalendarExtWeekly](https://github.com/xtnh/MMM-CalendarExtWeekly)) |xtnh |Shows your calendar events in week columns (the current week and the following ones, side by side). Works with the default `calendar` module.|
 |[MMM-CalendarLegend](https://github.com/ex247/MMM-CalendarLegend) |ex247 |Displays a clean legend/key for your configured calendar feeds. |
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |qunu |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) |Ulrich Wisser |Birthday calendar from your CardDav contacts. |
