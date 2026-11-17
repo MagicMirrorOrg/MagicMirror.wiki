@@ -59,7 +59,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CalendarExtMiniMonth](https://github.com/MagicMirrorModules/MMM-CalendarExtMiniMonth) |klaernie |Display mini month calendar. Works with the default `calendar` module or `MMM-CalendarExt2`. |
 |[MMM-CalendarExtPlan](https://github.com/MagicMirrorModules/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtTimeline](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. Works with the default `calendar` module or `MMM-CalendarExt2`. |
-|[MMM-CalendarExtWeekly](https://github.com/xtnh/MMM-CalendarExtWeekly) |xtnh |Shows your calendar events in week columns (the current week and the following ones, side by side). Works with the default `calendar` module.|
+|[MMM-CalendarExtWeekly](https://github.com/xtnh/MMM-CalendarExtWeekly) |xtnh |Shows your calendar events in week columns (the current week and the following ones, side by side). Works with the default `calendar` module. |
 |[MMM-CalendarLegend](https://github.com/ex247/MMM-CalendarLegend) |ex247 |Displays a clean legend/key for your configured calendar feeds. |
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |qunu |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) |Ulrich Wisser |Birthday calendar from your CardDav contacts. |
@@ -377,7 +377,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft) |[framboise-pi](https://github.com/framboise-pi) |Displays Minecraft server(s) informations. |
 |[MMM-MyPlex](https://github.com/KunkmasterFlex/MMM-MyPlex) |KunkmasterFlex |A module that displays recently added and now streaming content straight from your Plex Media Server, beautifully formatted as rotating cards. |
 |[MMM-MyTraktSeries](https://github.com/TheVieiraAkA/MMM-MyTraktSeries) |TheVieiraAkA |Display your show's watch progress in a private list in your [trakt.tv](https://trakt.tv) account. |
-|[MMM-MyToyota](https://github.com/ottopaulsen/MMM-MyToyota) |ottopaulsen|Show status of your Toyota on the MM |
+|[MMM-MyToyota](https://github.com/ottopaulsen/MMM-MyToyota) |ottopaulsen |Show status of your Toyota. |
 |[MMM-MyVideoPlayer](https://github.com/justjim1220/MMM-MyVideoPlayer) |justjim1220|A video player with buttons to select a video to play. |
 |[MMM-NameDay](https://github.com/richardfous/MMM-NameDay) |richardfous |Nameday module (multiple countries). |
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag) |[Menturan](https://github.com/Menturan) |Displays Swedish name of the day. |
@@ -507,6 +507,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CurrencyArg](https://github.com/consus2903/MMM-CurrencyArg) |consus2903 |Display the dollar price in real time. |
 |[MMM-eToro](https://github.com/owensy/MMM-eToro) |Owensy |Display your eToro portfolio summary, including total equity, current profit/loss, and percentage gains in real-time. |
 |[MMM-FamZoo](https://github.com/trumpetx/MMM-FamZoo) |trumpetx |Display FamZoo balances. |
+|[MMM-FlyBy](https://github.com/Thomas-Mildner/MMM-FlyBy) |Thomas-Mildner |Animates custom images flying across your screen. |
 |[MMM-Helium-Wallet](https://github.com/hayseedbyte/MMM-Helium-Wallet) |hayseedbyte |Display your helium wallet balance and value (in your chosen currency). |
 |[MMM-Jast](https://github.com/jalibu/MMM-Jast) |jalibu & KristjanESPERANTO |A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API. Supports international stocks, crypto currencies and index symbols. No API key required. |
 |[MMM-MCHF-Tide](https://github.com/FoggEyez/MMM-MCHF-Tide) |[FoggEyez](https://github.com/FoggEyez) |US economic releases via FRED with clear reporting periods; requires Python 3. Public preview. |
@@ -522,7 +523,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker. |
 |[mmm-uah-currency](https://github.com/wzooff/mmm-uah-currency) |wzooff |Display UAH currency from bank.gov.ua. |
 |[MMM-YNAB](https://github.com/thesoftwarejedi/MMM-YNAB) |thesoftwarejedi |Displays categories of your choosing from your YNAB budget. |
-|[MMM-FlyBy](https://github.com/Thomas-Mildner/MMM-FlyBy) |Thomas-Mildner |A playful MagicMirror² module that animates custom images flying across your screen. |
 
 ### Health
 
@@ -979,6 +979,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DriveImages](https://github.com/Dresch360/MMM-DriveImages) |Dresch360 |Displays images from a Google Drive folder as a slideshow. |
 |[MMM-DriveVideos](https://github.com/Dresch360/MMM-DriveVideos) |Dresch360 |Displays and plays videos from a Google Drive folder as a looping video slideshow. |
 |[MMM-Dtu](https://github.com/pixxelfriend/MMM-Dtu) |[pixxelfriend](https://github.com/pixxelfriend) |Displays data from your Hoymiles solar inverter collected by AhoiDTU. |
+|[MMM-Dyness](https://github.com/mumblebaj/MMM-Dyness) |[mumblebaj](https://github.com/mumblebaj) |Display status data from Dyness Batteries. |
 |[MMM-Ecobee](https://github.com/parnic/MMM-Ecobee) |Parnic |Display data from ecobee thermostats and remote sensors. |
 |[MMM-edgerouter-throughput](https://github.com/mscharl/MMM-edgerouter-throughput) |Michael Scharl |Show the interface throughput of an Ubiquity EdgeRouter. |
 |[MMM-EmbedURL](https://github.com/Tom-Hirschberger/MMM-EmbedURL) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Embed one or multiple websites with there URL. |
@@ -1028,7 +1029,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt) |[mumblebaj](https://github.com/mumblebaj) |Display data from Growatt Inveter. Support multiple Growatt Inverter types. |
 |[MMM-Growatt](https://github.com/dekinet/MMM-Growatt) |dekinet |Simple display for data from a Growatt solar panel inverter. |
 |[MMM-Growatt-Stats](https://github.com/mumblebaj/MMM-Growatt-Stats) |[mumblebaj](https://github.com/mumblebaj) |Display status data from Growatt Inveter. Support multiple Growatt Inverter types. Made to work in conjunction with [MMM-Growatt](https://github.com/mumblebaj/MMM-Growatt) or independently. |
-|[MMM-Dyness](https://github.com/mumblebaj/MMM-Dyness) |[mumblebaj](https://github.com/mumblebaj) |Display status data from Dyness Batteries.|
 |[MMM-HabiticaStats](https://github.com/delightedCrow/MMM-HabiticaStats) |delightedCrow, ArrayOfFrost |Display your an overview of your [Habitica](https://habitica.com) player stats. |
 |[MMM-hass](https://github.com/aserramonner/MMM-HASS) |aserramonner |An alternate home-assistant integration. |
 |[MMM-HebrewCalendar](https://github.com/neshkoli/MMM-HebrewCalendar) |neshkoli |Hebrew calendar in monthly view. |
@@ -1211,7 +1211,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |[Snille](https://github.com/Snille) |Adding a background picture to the current profile. |
 |[MMM-Puck](https://github.com/themox/MMM-Puck)|themox |Basic [Puck.js](https://www.puck-js.com/) bluetooth button integration with your mirror.|
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
-| [MMM-PVForecast](https://github.com/ChrisF1976/MMM-PVForecast) | [ChrisF1976](https://github.com/ChrisF1976) | Displays PV forecasts, actual production, battery state and forecast comparison using Solcast, Forecast.Solar and Fronius GEN24 data. |
+| [MMM-PVForecast](https://github.com/ChrisF1976/MMM-PVForecast) | [ChrisF1976](https://github.com/ChrisF1976) |Displays PV forecasts, actual production, battery state and forecast comparison using Solcast, Forecast.Solar and Fronius GEN24 data. |
 |[MMM-PVoutput](https://github.com/mw46d/MMM-PVoutput) |mw46d |Display Solar PV generation and consumption data based on pvoutput.org API.|
 |[MMM-QBittorrent](https://github.com/th3pajay/MMM-QBittorrent) |th3pajay |Display QBittorrent overall and per torrent progress and transfer details. |
 |[MMM-QRCode](https://github.com/uxigene/MMM-QRCode) |uxigene |Show QRCode image of encoded text. |
