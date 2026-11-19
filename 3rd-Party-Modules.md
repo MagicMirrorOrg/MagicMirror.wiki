@@ -797,6 +797,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-LAMetro](https://github.com/pbuabthong/MMM-LAMetro) |[pbuabthong](https://github.com/pbuabthong) |Shows real-time departures for LA Metro (Los Angeles, CA). |
 |[MMM-Life360-Leaflet](https://github.com/DrWatson/MMM-Life360-Leaflet) |[DrWatson](https://github.com/DrWatson) |Displays every member of one Life360 circle on a map, with profile avatars, names, battery percentages, charging state, admin crowns, and the age of each location report.|
 |[MMM-LocalTransport](https://github.com/CFenner/MMM-LocalTransport) |CFenner |Display the next public transport connections for a certain route. |
+| [MMM-LiveRadar](https://github.com/Dresch360/MMM-LiveRadar) | [Dresch360](https://github.com/Dresch360) | Live aircraft and helicopter radar with portrait and landscape layouts, hover details and flight trails. No receiver or API key required. |
 |[MMM-LothianBuses](https://github.com/tbouron/MMM-LothianBuses) |[tbouron](https://github.com/tbouron) |Display live timetables for specific bus stops of Lothian buses network. |
 |[MMM-Luxembourg-Public-Transport](https://github.com/uxigene/MMM-Luxembourg-Public-Transport) |uxigene |Luxembourg public transport departures in real time. |
 |[MMM-lyft](https://github.com/kyle-kelly/MMM-lyft) |kyle-kelly |Estimated arrival times for lyft. |
