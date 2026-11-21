@@ -183,6 +183,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
+[MMM-History](https://github.com/cowboysdude/MMM-History) | Cowboysdude | This day in history module for MM2, Updated.
 |[MMM-AtomVisualizer](https://github.com/KristjanESPERANTO/MMM-AtomVisualizer) |KristjanESPERANTO |Displays an animated atom in a Bohr-style model. |
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/dbeltjr/MMM-Canvas) |[Dale Belt](https://github.com/dbeltjr) |Display upcoming assignments from Canvas LMS platform. Fork from chase-cromwell/MMM-Canvas (no longer active). |
