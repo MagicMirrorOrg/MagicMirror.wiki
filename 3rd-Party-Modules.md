@@ -49,6 +49,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
+|[MMM-Cal](https://github.com/cowboysdude/MMM-Cal) |Cowboysdude |US holidays and birthdays with day countdowns for MagicMirror2. No API key, no npm install.|
 |[MMM-CalDAV](https://github.com/MMRIZE/MMM-CalDAV) |MMRIZE |CalDav Parser to convert to iCal format. |
 |[MMM-CalendarAwareCountdown](https://github.com/spitzlbergerj/MMM-CalendarAwareCountdown) |[spitzlbergerj](https://github.com/spitzlbergerj) |Calendar-aware multi-countdowns with calendar days, regional working days, selected weekdays, public holidays, and configurable excluded dates. |
 |[MMM-CalendarExt2](https://github.com/MagicMirrorModules/MMM-CalendarExt2) |klaernie & KristjanESPERANTO |Extended calendar with 10+ view types (agenda, timeline, upcoming, current events), attendee display, and extensive customization options. |
