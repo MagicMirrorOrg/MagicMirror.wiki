@@ -49,7 +49,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-|[MMM-Cal](https://github.com/cowboysdude/MMM-Cal) |Cowboysdude |US holidays and birthdays with day countdowns for MagicMirror2. No API key, no npm install.|
+|[MMM-Cal](https://github.com/cowboysdude/MMM-Cal) |Cowboysdude |US holidays and birthdays with day countdowns. No API key, no npm install. |
 |[MMM-CalDAV](https://github.com/MMRIZE/MMM-CalDAV) |MMRIZE |CalDav Parser to convert to iCal format. |
 |[MMM-CalendarAwareCountdown](https://github.com/spitzlbergerj/MMM-CalendarAwareCountdown) |[spitzlbergerj](https://github.com/spitzlbergerj) |Calendar-aware multi-countdowns with calendar days, regional working days, selected weekdays, public holidays, and configurable excluded dates. |
 |[MMM-CalendarExt2](https://github.com/MagicMirrorModules/MMM-CalendarExt2) |klaernie & KristjanESPERANTO |Extended calendar with 10+ view types (agenda, timeline, upcoming, current events), attendee display, and extensive customization options. |
@@ -183,7 +183,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-[MMM-History](https://github.com/cowboysdude/MMM-History) | Cowboysdude | This day in history module for MM2, Updated.
 |[MMM-AtomVisualizer](https://github.com/KristjanESPERANTO/MMM-AtomVisualizer) |KristjanESPERANTO |Displays an animated atom in a Bohr-style model. |
 |[MMM-BirdNET](https://github.com/BrianHepler/MMM-BirdNET) |[Brian Hepler](https://github.com/BrianHepler) |Display submissions to BirdNET, Cornell University's machine learning project to identify birds by their song. |
 |[MMM-Canvas](https://github.com/dbeltjr/MMM-Canvas) |[Dale Belt](https://github.com/dbeltjr) |Display upcoming assignments from Canvas LMS platform. Fork from chase-cromwell/MMM-Canvas (no longer active). |
@@ -199,6 +198,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FractalBasins](https://github.com/charleswest775/MMM-FractalBasins) |[Charles West](https://github.com/charleswest775) |A pendulum over three magnets: each pixel coloured by the magnet it ends over, then a zoom into the fractal boundary between them. |
 |[MMM-FractalZoom](https://github.com/charleswest775/MMM-FractalZoom) |[Charles West](https://github.com/charleswest775) |An infinite zoom into the Mandelbrot set and Julia sets, down to 10¹⁰×, rendered in web workers. |
 |[MMM-Hanzi](https://github.com/tderflinger/MMM-Hanzi) |TD |Learn Chinese Hanzi characters directly on your MagicMirror². This module rotates between a configurable number of characters. |
+|[MMM-History](https://github.com/cowboysdude/MMM-History) |Cowboysdude |Displays History that happened on today's date. |
 |[MMM-LibraryMonitor](https://github.com/HeikoGr/MMM-LibraryMonitor) |HeikoGr |Shows which media are currently borrowed from the local library (via OPAC account) and when they are due. |
 |[MMM-LogisticMap](https://github.com/charleswest775/MMM-LogisticMap) |[Charles West](https://github.com/charleswest775) |The road to chaos: the logistic map's bifurcation diagram paints itself, then a cobweb sweeps through period doubling into chaos. |
 |[MMM-LorenzAttractor](https://github.com/charleswest775/MMM-LorenzAttractor) |[Charles West](https://github.com/charleswest775) |The Lorenz attractor: three trajectories released 10⁻⁵ apart trace the butterfly as one, then split, while the view turns in 3D. |
@@ -229,8 +229,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-[MMM-NEO](https://github.com/cowboysdude/MMM-NEO) | Mykle1  | Near Earth Objects passing by this week. Be afraid. Be VERY afraid! |
-[MMM-Comic](https://github.com/cowboysdude/MMM-Comic) |Cowboysdude | Calvin and Hobbes and Frazz comic strip for MM2 |
 |[MMM-1-Second-A-Day](https://github.com/GaryLChew/MMM-1-Second-A-Day) |[GaryLChew](https://github.com/GaryLChew) and [Kyle-Stadelmann](https://github.com/Kyle-Stadelmann) |Record daily 1-second-clips and automatically generate a 1-second-a-day video of your life. |
 |[MM-Adventskalender](https://github.com/ChrisF1976/MMM-Adventskalender) |ChrisF1976 |Simple advent calendar. New in 2024. Will be updated in 2025. |
 |[MMM-AmLich](https://github.com/diyeverythingvn/MMM-AmLich) |CuongNV |Am Lich - Lunar Date - Vietnamese Language. |
@@ -241,6 +239,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AvfallshentingOslo](https://github.com/blixhavn/MMM-AvfallshentingOslo) |Blixhavn |Show the next waste pickup dates for any address in Oslo, Norway. |
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
 |[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
+|[MMM-Comic](https://github.com/cowboysdude/MMM-Comic) |Cowboysdude | Calvin and Hobbes and Frazz comic strip. |
 |[MMM-MCHF-Echo](https://github.com/FoggEyez/MMM-MCHF-Echo) |[FoggEyez](https://github.com/FoggEyez) |Responsive Spotify display with intact artwork, ambient glow and stale-data fades; existing OnSpotify or independent setup. Public preview. |
 |[MMM-MCHF-Hora](https://github.com/FoggEyez/MMM-MCHF-Hora) |[FoggEyez](https://github.com/FoggEyez) |Offline observatory clock with adaptive dial faces, Gothic Flip digits and optional locally calculated daylight. Public preview. |
 |[MMM-WordClock-Native](https://github.com/frankturban/MMM-WordClock-Native) |frankturban |Native German WordClock module. |
@@ -316,7 +315,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga |See what's playing in your Google Cast device. |
 |[MMM-Halloween](https://github.com/SLFaleiro/MMM-Halloween) |[SLFaleiro](https://github.com/SLFaleiro) |🎃 Adds a spooky Halloween theme to your display by animating ghosts across the screen. |
 |[MMM-HappyHours](https://github.com/aleckeller/MMM-HappyHours) |aleckeller |Find and display local happy hours. |
-|[MMM-History](https://github.com/cowboysdude/MMM-History) |Cowboysdude |Displays History that happened on today's date. |
 |[MMM-HolidayLights](https://github.com/justjim1220/MMM-HolidayLights) |justjim1220 |Modified from cowboydude's MMM-Xmas for different holidays, events, et.al. |
 |[MMM-horoscope](https://github.com/morozgrafix/MMM-horoscope) |MMM-horoscope |Displays Daily Horoscope. |
 |[MMM-HumanCalendar](https://github.com/mykle1/MMM-HumanCalendar) |Mykle1 |A different kind of calendar. |
@@ -387,6 +385,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Namnsdag](https://github.com/Menturan/MMM-Namnsdag) |[Menturan](https://github.com/Menturan) |Displays Swedish name of the day. |
 |[MMM-NatureCalendar](https://github.com/mykle1/MMM-NatureCalendar) |Mykle1 |Simple calendar. Optional Rotating Nature Scenes. Optional color schemes. 17 different languages. |
 |[MMM-Neko](https://github.com/bwente/MMM-Neko) |[bwente](https://github.com/bwente) |A classic animated cat for your mirror. |
+|[MMM-NEO](https://github.com/cowboysdude/MMM-NEO) |cowboysdude  |Near Earth Objects passing by this week. Be afraid. Be VERY afraid! |
 |[MMM-Nextcloud](https://github.com/schlomm/MMM-Nextcloud) |schlomm |Displayg random photos from your Nextcloud instance. |
 |[MMM-next-episode](https://github.com/PierreGode/MMM-next-episode) |[Pierre Gode](https://github.com/PierreGode) |Display your upcomming show's and movies from your next-episode account. |
 |[MMM-Nixie-Clock](https://github.com/nikobix/MMM-Nixie-Clock) |Nikobix |Simple virtual Nixie Clock. |
@@ -556,7 +555,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-|[MMM-Ticknews](https://github.com/cowboysdude/MMM-Ticknews)  |Cowboysdude | A news ticker for [MagicMirror²](https://github.com/MagicMirrorOrg/MagicMirror). It shows one headline at a time from any news feeds you like, with how long ago it was posted and where it came from. On a touch mirror, tap a headline to read its summary.
 |[MMM-AddressBook](https://github.com/Unclearogre/MMM-AddressBook) |[Uncle Roger](https://github.com/Unclearogre) |Display an Address Book type listing. It can be used as a simple address book or for any sort of data that can be fit into such a layout. |
 |[MMM-affluences](https://github.com/kahllenny/MMM-affluences) |kahllenny |Shows the occupancy rate of a place using affluences. |
 |[MMM-AINews](https://github.com/supermem613/MMM-AINews)|supermem613 |Fetches RSS feeds and displays AI-generated summaries using the GitHub Copilot API. |
@@ -601,6 +599,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RedAlert](https://github.com/Moran-k/MMM-RedAlert) |Moran-k |Displays Israeli missile alerts (Tzeva Adom / צבע אדום) as a full-screen overlay using the official Pikud HaOref API. Filters by location and alert category. Auto-dismisses after 90 seconds. |
 |[MMM-Reddit-News-Ticker](https://github.com/hayseedbyte/MMM-Reddit-News-Ticker) |[hayseedbyte](https://github.com/hayseedbyte) |Horizontal scrolling news ticker using reddit r/news titles to avoid clickbait. |
 |[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) |[uncleLem](https://github.com/uncleLem) |The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
+|[MMM-Ticknews](https://github.com/cowboysdude/MMM-Ticknews) |Cowboysdude |A news ticker. It shows one headline at a time from any news feeds you like, with how long ago it was posted and where it came from. On a touch mirror, tap a headline to read its summary. |
 |[MMM-WebKnox](https://github.com/webknox/MMM-WebKnox) |[webknox](https://github.com/webknox) |Shows WebKnox answer cards: the week's weather, sunrise and the moon, on this day in history, a joke, or the answer to an everyday question, in English, German, French, Spanish, Portuguese and Italian. Needs a free WebKnox API key (50 answers a day). |
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
@@ -1381,7 +1380,6 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
-|[MMM-NOAAV4](https://github.com/cowboysdude/MMM-NOAAV4) | Cowboysdude | Dusted off and redone... this is V4 of one of the 1st weather modules on MagicMirror.  Weather, UV, air quality, moon phase and NWS alerts for MagicMirror2. v4 of MMM-NOAA3, rebuilt for MagicMirror 2.3x / Node 22+. |
 |[MMM-2Day-NOAA-Forecast](https://github.com/jinserk/MMM-2Day-NOAA-Forecast) |jinserk |Show 4 consecutive 12-hr forecast, provided by [NOAA National Weather Service API](https://www.weather.gov/documentation/services-web-api). No user registration nor API-key required. |
 |[MMM-3Day-Forecast](https://github.com/nigel-daniels/MMM-3Day-Forecast) |[nigel-daniels](https://github.com/nigel-daniels) |Simple display of today, tomorrow & next-day, designed to work with MMM-Weather-Now. Now uses WeatherAPI as Open Weather reduced the free service :( If you installed an older version ( < 6 May 2024 ), please update and get a new api key! |
 |[MMM-AareGuru](https://github.com/buge/MMM-AareGuru) |[buge](https://github.com/buge) |Displays the temperature from [aare.guru](https://aare.guru) for the river Aare in Switzerland (in Brienz, Interlaken, Thun, Bern, Hagneck, Biel or Brugg). |
@@ -1450,6 +1448,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Netatmo](https://github.com/CFenner/MMM-Netatmo) |CFenner |Display your Netatmo in/outdoor weather station data. |
 |[MMM-NL-rain-intensity](https://github.com/thekampany/MMM-NL-rain-intensity) |theKampany |Do I need an umbrella when i go out, or shall i take my chances? Shows rainintensity for a location in the Netherlands in the next hour. |
 |[MMM-NOAA3](https://github.com/mumblebaj/MMM-NOAA3) |mumblebaj |Different providers for users to choose from. Shows current plus 3 day forecast. Mouseover shows forecast, with Air, UV, Humidity, Sunrise and Set. |
+|[MMM-NOAAV4](https://github.com/cowboysdude/MMM-NOAAV4) |Cowboysdude |Dusted off and redone... this is V4 of one of the 1st weather modules on MagicMirror. Weather, UV, air quality, moon phase and NWS alerts. v4 of MMM-NOAA3, rebuilt for MagicMirror 2.3x / Node 22+. |
 |[MMM-NOAAAlerts](https://github.com/mmtsweng/MMM-NOAAAlerts) |[mmtsweng](https://github.com/mmtsweng) |Displays current local weather warning and alerts from NOAA's [free api](https://www.weather.gov/documentation/services-web-api). |
 |[MMM-NOAAForecast](https://github.com/supermem613/MMM-NOAAForecast) |supermem613 |Displays weather forecast information from NOAA for locations in the United States and its territories. Drop-in replacement for MMM-OpenWeatherForecast. (free, no API keys needed) |
 |[MMM-NOAATides](https://github.com/crice009/MMM-NOAATides) |[crice009](https://github.com/crice009) |Graph daily low and high tide predictions for a given NOAA tide station, and measured data as it is reported. Data is pulled from [NOAA-tidesandcurrents](https://tidesandcurrents.noaa.gov/map/index.html). Data is a free service - no API key. |
@@ -1616,7 +1615,6 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-nagios](https://github.com/qistoph/MMM-nagios) |qistoph |A MagicMirror² Module for Nagios. |Abandoned. Repo has been archived at 2023-03-09. |
 |[MMM-NASA](https://github.com/mykle1/MMM-NASA) |Mykle1 |Stunning imagery and information about your universe. Choose from a host of categories. Looks amazing on your mirror! |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-Netatmo-Thermostat](https://github.com/overflOw11/MMM-Netatmo-Thermostat) |overflOw11 |Netatmo thermostat module. |Abandoned. No reactions to issues since years. API change and the author no longer has a Netatmo thermostat. |
-|[MMM-NEO](https://github.com/mykle1/MMM-NEO) |Mykle1 |Near Earth Objects passing by our planet this week. Be afraid. Be VERY afraid! |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-NiceHash](https://github.com/mlbonniec/MMM-NiceHash) |mlbonniec |Display your NiceHash projected income and rigs highest temperature. |Abandoned. Repo has been archived at 2023-07-23. |
 |[MMM-NJTransit](https://github.com/dimitrystd/MMM-NJTransit) |dimitrystd |Real-time bus tracking for NJ Transit. |Deprecated. Old API doesn't work anymore. There is a new API, but it's not clear if keys are available. 2023-12-01. |
 |[MMM-OClock](https://github.com/eouia/MMM-OClock) |eouia |O-clock inspired by PolarClock Screensaver. |Abandoned. Repo has been archived at 2020-06-10. |
