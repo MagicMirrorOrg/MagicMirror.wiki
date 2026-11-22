@@ -239,10 +239,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AvfallshentingOslo](https://github.com/blixhavn/MMM-AvfallshentingOslo) |Blixhavn |Show the next waste pickup dates for any address in Oslo, Norway. |
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
 |[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
-|[MMM-Comic](https://github.com/cowboysdude/MMM-Comic) |Cowboysdude | Calvin and Hobbes and Frazz comic strip. |
-|[MMM-MCHF-Echo](https://github.com/FoggEyez/MMM-MCHF-Echo) |[FoggEyez](https://github.com/FoggEyez) |Responsive Spotify display with intact artwork, ambient glow and stale-data fades; existing OnSpotify or independent setup. Public preview. |
-|[MMM-MCHF-Hora](https://github.com/FoggEyez/MMM-MCHF-Hora) |[FoggEyez](https://github.com/FoggEyez) |Offline observatory clock with adaptive dial faces, Gothic Flip digits and optional locally calculated daylight. Public preview. |
-|[MMM-WordClock-Native](https://github.com/frankturban/MMM-WordClock-Native) |frankturban |Native German WordClock module. |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
 |[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. |
 |[MMM-Birthdays](https://github.com/dennisklad/MMM-Birthdays) |dennisklad |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
@@ -263,6 +259,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ClashRoyaleChests](https://github.com/chicohernando/MMM-ClashRoyaleChests) |[chicohernando](https://github.com/chicohernando) |This will show you your upcoming chests to open in ClashRoyale. |
 |[MMM-Clockinese](https://github.com/mykle1/MMM-Clockinese) |Mykle1 |A simple analog clock module using Chinese numbers. |
 |[MMM-CloneWarsQuotes](https://github.com/macd2point0/MMM-CloneWarsQuotes) |macd2point0 |Display a random intro quote from *The Clone Wars* television series, seasons 1-6. |
+|[MMM-Comic](https://github.com/cowboysdude/MMM-Comic) |Cowboysdude | Calvin and Hobbes and Frazz comic strip. |
 |[MM-concert-calendar](https://github.com/muilpp/MM-concert-calendar) |[muilpp](https://github.com/muilpp) |Shows concerts around you of the bands you listen to the most. |
 |[MMM-Confucius-say](https://github.com/jttaylor/MMM-Confucius-say) |[jttaylor](https://github.com/jttaylor) |Displays some funny Confucius say quotes. |
 |[MMM-Cookidoo](https://github.com/ChrisF1976/MMM-Cookidoo) |[ChrisF1976](https://github.com/ChrisF1976) |Displays recipes for the Thermomix. |
@@ -333,6 +330,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.me. |
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020) |[AlexanderSalter](https://github.com/AlexanderSalter) |Display your Instagram photos and comments. It makes use of the new Facebook Instagram Graph API. |
 |[MMM-InstagramView](https://gitlab.com/doctorfree/MMM-InstagramView) |doctorfree |Display your Instagram photos, videos, multiple media postings, and post description. Makes use of the Facebook Instagram Graph API. |
+|[MMM-Jellyfin](https://github.com/meni555/MMM-Jellyfin) |meni555 |Shows the latest movies and series of a Jellyfin server. |
 |[MMM-JellyfinNowPlaying](https://github.com/zanix/MMM-JellyfinNowPlaying) |[zanix](https://github.com/zanix) |Shows what is currently playing on your [Jellyfin](https://jellyfin.org) server. |
 |[MMM-JEOPARDY-Enhanced](https://github.com/fering3/MMM-JEOPARDY-Enhanced) |fering3 |Discover a treasure trove of over 156,800 meticulously crafted clues and answers from the show, ensuring endless entertainment and excitement. |
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn |Displays the current Jewish date. |
@@ -355,6 +353,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MagicSuperHero](https://github.com/Lavve/MMM-MagicSuperHero) |Lavve |Shows super heroes on your mirror. |
 |[MMM-MarineTraffic](https://github.com/owenfromcanada/MMM-MarineTraffic) |[OwenFromCanada](https://owenfromcanada.com) |Displays marine traffic for a customized area. |
 |[MMM-MatrixRain](https://github.com/syntosys-101/MMM-MatrixRain) |syntosys-101 |Displays a fullscreen Matrix-style digital rain animation as a background layer behind all your other modules. |
+|[MMM-MCHF-Echo](https://github.com/FoggEyez/MMM-MCHF-Echo) |[FoggEyez](https://github.com/FoggEyez) |Responsive Spotify display with intact artwork, ambient glow and stale-data fades; existing OnSpotify or independent setup. Public preview. |
+|[MMM-MCHF-Hora](https://github.com/FoggEyez/MMM-MCHF-Hora) |[FoggEyez](https://github.com/FoggEyez) |Offline observatory clock with adaptive dial faces, Gothic Flip digits and optional locally calculated daylight. Public preview. |
 |[MMM-MCHF-Rite](https://github.com/FoggEyez/MMM-MCHF-Rite) |[FoggEyez](https://github.com/FoggEyez) |Customizable holiday scenes, fitted frost, a scene builder and personal occasions. Public preview. |
 |[MMM-MCHF-Wit](https://github.com/FoggEyez/MMM-MCHF-Wit) |[FoggEyez](https://github.com/FoggEyez) |Original offline humor, custom phrases and gentle text fades. Public preview. |
 |[MMM-MD](https://github.com/AndreaGrandieri/MMM-MD) |AndreaGrandieri |Write Markdown. Render it on the MagicMirror². |
@@ -372,6 +372,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MovieInfo](https://github.com/fewieden/MMM-MovieInfo) |fewieden |Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters. |
 |[MMM-MovieListings](https://github.com/Tueti/MMM-MovieListings) |Tueti |Displays the currently airing top movies in theaters around you. |
 |[MMM-MplayerRadio](https://github.com/Tom-Hirschberger/MMM-MplayerRadio) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Play m3u radio streams. Controllable by touch and notification. |
+|[MMM-MplayerRadio-Advanced](https://github.com/meni555/MMM-MplayerRadio-Advanced) |meni555 |Radio with Spotify Connect and YouTube Music as entries in the station carousel. Fork of MMM-MplayerRadio. |
 |[MMM-MPRIS2-WebSocket](https://github.com/buxxi/MMM-MPRIS2-WebSocket) |buxxi |Displays current playing media on a remote machine with a MPRIS2 capable player. |
 |[MMM-mumble](https://github.com/ThePirateWhoSmellsOfSunflowers/MMM-mumble) |TPWSOS |Display users currently connected on the mumble server (murmur). |
 |[MMM-MusicAssistant](https://github.com/egeekial/MMM-MusicAssistant) |[egeekial](https://github.com/egeekial) |Now-playing display (artist, album, song, progress, album art) for a Music Assistant server. |
@@ -493,6 +494,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Wallpaper](https://github.com/jupadin/MMM-Wallpaper) |[jupadin](https://github.com/jupadin) |Display images from Unsplash as wallpapers. |
 |[MMM-Worldclock](https://github.com/ulrichwisser/MMM-Worldclock) |ulrichwisser |Display local time of several locations. |
 |[MMM-WorldClockMap](https://github.com/bwente/MMM-WorldClockMap)|[bwente](https://github.com/bwente) |Display clocks for multiple time zones with an optional real-time day/night world map. |
+|[MMM-WordClock-Native](https://github.com/frankturban/MMM-WordClock-Native) |frankturban |Native German WordClock module. |
 |[MMM-XboxFriends](https://github.com/iamktothek/MMM-XboxFriends) |iamktothek |See your online xbox friends, and their games and party status. |
 |[MMM-XKCD](https://github.com/jupadin/MMM-XKCD) |[jupadin](https://github.com/jupadin) |Displays either the daily XKCD comic or a random XKCD comic. |
 |[MMM-yijv](https://github.com/jdonge/MMM-yijv) |jdonge |Instead of default compliments with classical poems, just supports Chinese. 随机产生一句古诗词。. |
@@ -682,6 +684,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Cricket-Scores](https://github.com/Dennis-Rosenbaum/MMM-Cricket-Scores) |[Dennis-Rosenbaum](https://github.com/Dennis-Rosenbaum) and [GertperdZA](https://github.com/gertperdZA) |Display cricket scores and automatically loop through them. |
 |[MMM-Cricket-Live-Score](https://github.com/souravj96/MMM-Cricket-Live-Score) |[souravj96](https://github.com/souravj96) |Display live cricket scores with team logos in a beautiful scoreboard format using Cricbuzz RapidAPI. |
 |[MMM-CTFd](https://github.com/ItsMeBrille/MMM-CTFd) |[ItsMeBrille](https://github.com/ItsMeBrille) |Display live scoreboard and team standings from CTFd leaderboards. |
+|[MMM-DEL](https://github.com/meni555/MMM-DEL) |meni555 |German ice hockey league (DEL): schedule, live scores and playoff series. Based on MMM-NHL. |
 |[MMM-euro2024](https://github.com/0m4r/MMM-euro2024) |0m4r |Display live scores of Euro 2024 football games. |
 |[MMM-Formula1](https://github.com/ianperrin/MMM-Formula1) |ian |Display the driver standings from the current Formula 1 season. |
 |[MMM-F1](https://github.com/jupadin/MMM-F1) |[jupadin](https://github.com/jupadin) |Displays the current driver standings of the current Formula 1 season. |
@@ -763,6 +766,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DSBDepartures](https://github.com/SyS64760/MMM-DSBDepartures) |sys64760 | Danish public transport departures (Rejseplanen API). |
 |[MMM-DVB](https://github.com/skastenholz/MMM-DVB) |skastenholz |Station monitor for the Dresden/Germany local transport (DVB) bus, tram and train system. |
 |[DWD-RealtimeIrishRail](https://github.com/DavidLSmyth/DWD-RealtimeIrishRail) |DavidLSmyth |Display Realtime Irish Rail data for a targeted station. |
+|[MMM-EFA-Bayern](https://github.com/meni555/MMM-EFA-Bayern) |meni555 |Live public transport departures for Bavaria (AVV, MVV, VGN, ...) via the Bahnland Bayern EFA API. |
 |[MMM-EFA-departures](https://github.com/sourceforge807/MMM-EFA-departures) |sourceforge807 |Station monitor for local transport companies using the EFA system. |
 |[emt](https://github.com/jirsis/emt) |[jirsis](https://github.com/jirsis) |Estimated arrival time and distance Madrid buses. |
 |[MMM-Elvira](https://github.com/balassy/MMM-Elvira) |balassy |Displays Hungarian public train departure times using real-time data from the "Elvira" service provided by the Hungarian national railway company (MÁV). |
@@ -925,7 +929,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AgileGlance](https://github.com/bdavj/MMM-AgileGlance) |bdavj |Display current and upcoming Octopus Agile electricity prices, with alerts when power is free or unusually expensive. |
 |[MMM-AhaAbfuhr](https://github.com/ehrenberg/MMM-AhaAbfuhr) |ehrenberg |Display upcoming collection dates from the official garbage collection of AHA (Zweckverband Abfallwirtschaft Region Hannover/Germany). |
 |[MMM-AirbarHelper](https://github.com/ryanzor/MMM-AirbarHelper) |Ryan Cooke |Add touch input to your mirror using a ~$50 USB plug and play sensor. |
-|[MMM-SenseHat](https://github.com/GEmanuel2558/MMM-SenseHat) |GEmanuel2558 |Integrates the official Raspberry Pi Sense HAT: shows temperature, humidity, pressure, optional orientation, and can control the 8×8 LED matrix (status colors or scrolling text). |
+|[MMM-Crowdsec](https://github.com/meni555/MMM-Crowdsec) |meni555 |CrowdSec dashboard with attacker map, timeline, top countries and attack types. |
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock) |fewieden |Alarm Clock Module (touch and non-touch). |
 |[MMM-AlphaESS](https://github.com/El-Chloro/MMM-AlphaESS) |El-Chloro |Displays key real-time and daily data from your AlphaESS energy storage system. |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) |[eric-h-st](https://github.com/eric-h-st) |Ambient brightness detection and Auto-Brightness of the mirror modules accordingly. |
@@ -1243,6 +1247,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Scrapey](https://github.com/AndyHazz/MMM-Scrapey) |AndyHazz |Scrape a table from any webpage, choose which columns and rows you want and how often to refresh. |
 |[MMM-ScreenLogic](https://github.com/parnic/MMM-ScreenLogic) |Parnic |Read data from a Pentair ScreenLogic pool system. |
 |[MMM-Screen-Powersave-Notification](https://github.com/Tom-Hirschberger/MMM-Screen-Powersave-Notification) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Screensaver module which shuts the screen off if USER_PRESENCE is not received within specified timeout. Can be used as PIR module in combination with [MMM-GPIO-Notifications](https://github.com/Tom-Hirschberger/MMM-GPIO-Notifications). |
+|[MMM-SenseHat](https://github.com/GEmanuel2558/MMM-SenseHat) |GEmanuel2558 |Integrates the official Raspberry Pi Sense HAT: shows temperature, humidity, pressure, optional orientation, and can control the 8×8 LED matrix (status colors or scrolling text). |
 |[MMM-Sensibo](https://github.com/wlans/MMM-Sensibo) |wlans |Display real-time data from Sensibo thermostats. Features grid or list views, customizable room icons, dual temperature mode, and flexible configuration. Integrates with the Sensibo API for up-to-date thermostat information. |
 |[MMM-SE-Reputation](https://github.com/ChielChiel/MMM-SE-Reputation) |[ChielChiel](https://github.com/ChielChiel) |Display your reputation of a StackExchange site (such as StackOverflow). |
 |[MMM-Selfie](https://github.com/Txukie/MMM-Selfie) |Txukie |Takes a Selfie with an official Raspberry Pi Cam and can publish it to Facebook or Twitter. Needs API keys. Integrates nicely with MMM-Assistant (for voice control) and MMM-TelegramBot (for Telegram control). |
