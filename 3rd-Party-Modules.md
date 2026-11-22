@@ -333,7 +333,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Inspirobot](https://github.com/JonathanAndersonPE/MMM-inspirobot) |JonathanAndersonPE-GitHub |Displays AI generated inspirational images from Inspirobot.me. |
 |[MMM-Instagram2020](https://github.com/AlexanderSalter/MMM-Instagram2020) |[AlexanderSalter](https://github.com/AlexanderSalter) |Display your Instagram photos and comments. It makes use of the new Facebook Instagram Graph API. |
 |[MMM-InstagramView](https://gitlab.com/doctorfree/MMM-InstagramView) |doctorfree |Display your Instagram photos, videos, multiple media postings, and post description. Makes use of the Facebook Instagram Graph API. |
-|[MMM-JellyfinNowPlaying](https://github.com/zanix/MMM-JellyfinNowPlaying) |[zanix](https://github.com/zanix) |Shows what is currently playing on your [Jellyfin][https://jellyfin.org] server. |
+|[MMM-JellyfinNowPlaying](https://github.com/zanix/MMM-JellyfinNowPlaying) |[zanix](https://github.com/zanix) |Shows what is currently playing on your [Jellyfin](https://jellyfin.org) server. |
 |[MMM-JEOPARDY-Enhanced](https://github.com/fering3/MMM-JEOPARDY-Enhanced) |fering3 |Discover a treasure trove of over 156,800 meticulously crafted clues and answers from the show, ensuring endless entertainment and excitement. |
 |[MMM-JewishDate](https://github.com/yohaybn/MMM-JewishDate) |yohaybn |Displays the current Jewish date. |
 |[MMM-Jokes](https://github.com/n00b42/MMM-Jokes) |n00b42 |Load random jokes from the web (Fork of outdated aegis1980 MMM-jokes). |
