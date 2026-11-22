@@ -929,7 +929,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AgileGlance](https://github.com/bdavj/MMM-AgileGlance) |bdavj |Display current and upcoming Octopus Agile electricity prices, with alerts when power is free or unusually expensive. |
 |[MMM-AhaAbfuhr](https://github.com/ehrenberg/MMM-AhaAbfuhr) |ehrenberg |Display upcoming collection dates from the official garbage collection of AHA (Zweckverband Abfallwirtschaft Region Hannover/Germany). |
 |[MMM-AirbarHelper](https://github.com/ryanzor/MMM-AirbarHelper) |Ryan Cooke |Add touch input to your mirror using a ~$50 USB plug and play sensor. |
-|[MMM-Crowdsec](https://github.com/meni555/MMM-Crowdsec) |meni555 |CrowdSec dashboard with attacker map, timeline, top countries and attack types. |
 |[MMM-AlarmClock](https://github.com/fewieden/MMM-AlarmClock) |fewieden |Alarm Clock Module (touch and non-touch). |
 |[MMM-AlphaESS](https://github.com/El-Chloro/MMM-AlphaESS) |El-Chloro |Displays key real-time and daily data from your AlphaESS energy storage system. |
 |[MMM-AmbientBrightnessDetection](https://github.com/eric-h-st/MMM-AmbientBrightnessDetection) |[eric-h-st](https://github.com/eric-h-st) |Ambient brightness detection and Auto-Brightness of the mirror modules accordingly. |
@@ -971,6 +970,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ConfigEditor](https://github.com/Justin-Shultz/MMM-ConfigEditor) |Justin-Shultz |Settings page that edits config.js in place: only changes what you edit, keeps comments, validates before saving, backs up every change, and live-reloads custom.css. |
 |[MMM-CountDown](https://github.com/daterrell/MMM-CountDown) |daterrell |Count down to or up from a datetime. |
 |[MMM-CountEvents](https://github.com/MMRIZE/MMM-CountEvents) |MMRIZE |Countdown or countup for events. Revamped 2024. |
+|[MMM-Crowdsec](https://github.com/meni555/MMM-Crowdsec) |meni555 |CrowdSec dashboard with attacker map, timeline, top countries and attack types. |
 |[MMM-Cursor](https://github.com/uxigene/MMM-Cursor) |uxigene |Display cursor when user moves mouse and hide after delay. |
 |[MMM-CustomMessage](https://github.com/jpcaldwell30/MMM-CustomMessage) |jpcaldwell30 |Post a message to your mirror either by MagicMirror API post or manual update (entering text onscreen). |
 |[MMM-CustomText](https://github.com/dathbe/MMM-CustomText) |dathbe |Display a custom message on your mirror, updatable via notification.  Similar to MMM-CustomMessage, but allows multiple instances. |
