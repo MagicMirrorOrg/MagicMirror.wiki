@@ -259,7 +259,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ClashRoyaleChests](https://github.com/chicohernando/MMM-ClashRoyaleChests) |[chicohernando](https://github.com/chicohernando) |This will show you your upcoming chests to open in ClashRoyale. |
 |[MMM-Clockinese](https://github.com/mykle1/MMM-Clockinese) |Mykle1 |A simple analog clock module using Chinese numbers. |
 |[MMM-CloneWarsQuotes](https://github.com/macd2point0/MMM-CloneWarsQuotes) |macd2point0 |Display a random intro quote from *The Clone Wars* television series, seasons 1-6. |
-|[MMM-Comic](https://github.com/cowboysdude/MMM-Comic) |Cowboysdude | Calvin and Hobbes and Frazz comic strip. |
+|[MMM-Comic](https://github.com/cowboysdude/MMM-Comic) |Cowboysdude |Calvin and Hobbes and Frazz comic strip. |
 |[MM-concert-calendar](https://github.com/muilpp/MM-concert-calendar) |[muilpp](https://github.com/muilpp) |Shows concerts around you of the bands you listen to the most. |
 |[MMM-Confucius-say](https://github.com/jttaylor/MMM-Confucius-say) |[jttaylor](https://github.com/jttaylor) |Displays some funny Confucius say quotes. |
 |[MMM-Cookidoo](https://github.com/ChrisF1976/MMM-Cookidoo) |[ChrisF1976](https://github.com/ChrisF1976) |Displays recipes for the Thermomix. |
@@ -1491,7 +1491,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Temperature](https://github.com/Tom-Hirschberger/MMM-Temperature) |[Tom-Hirschberger](https://github.com/Tom-Hirschberger) |Display tempature, humdity, and more of DHT11, DHT22, BMT280, HTU21, DS18B20 or other sensors. |
 |[MMM-TemperatureRadar](https://github.com/sanghviharshit/MMM-TemperatureRadar) |[sanghviharshit](https://github.com/sanghviharshit) |Displays temperature readings from multiple rooms in a radar chart. Integrates with Home Assistant to show real-time temperature data. |
 |[MMM-TempestWeather](https://github.com/dwburger/MMM-TempestWeather) |[D.W. Burger](https://github.com/dwburger) |Displays real-time weather observations and a five-day forecast from a WeatherFlow Tempest personal weather station. |
-|[MMM-TideChartSVG](https://github.com/zchadick/MMM-TideChartSVG) |zchadick |Lightweight tide-charts based on NOAA data. Shows recent observations, astronomical forecasts, and potential surge-based predictions|
+|[MMM-TideChartSVG](https://github.com/zchadick/MMM-TideChartSVG) |zchadick |Lightweight tide-charts based on NOAA data. Shows recent observations, astronomical forecasts, and potential surge-based predictions. |
 |[MMM-UKMOWeatherWarnings](https://github.com/maloakes/MMM-UKMOWeatherWarnings) |maloakes |Display weather warnings for the UK issued by UK Met Office. |
 |[MMM-UKTide](https://github.com/Captsi/MMM-UKTide) |Captsi |Display tidal data in British Isles with free data from UKHO/Admiralty. |
 |[MMM-uv-index](https://github.com/thariq-shanavas/MMM-uv-index) |thariq-shanavas |Displays UV Index from openweathermap.org OneCall API 3.0. |
