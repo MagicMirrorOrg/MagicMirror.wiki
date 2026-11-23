@@ -1414,6 +1414,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DHT](https://github.com/ckoutavas/MMM-DHT) |ckoutavas |Reads the temperature and humidity from a DHT22 sensor and displays one or both with custom coloring based on a temperature/humidity range you specify. |
 |[MMM-DWD-Pollen](https://github.com/carstendirks/MMM-DWD-Pollen) |carstendirks |Displays Pollen data from DWD for Germany. |
 |[MMM-DWD-WarnWeather](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather) |LukeSkywalker92 |Displays weather warnings for Germany. |
+|[MMM-DWDWarnings](https://github.com/mazim-co/MMM-DWDWarnings) |mazim |Module shows official weather warnings from the German weather service (Deutscher Wetterdienst, DWD) for your region. |
 |[MMM-DynamicWeather](https://github.com/scottcl88/MMM-DynamicWeather) |scottcl88|A heavily configurable module to display different animations based on current weather and show customized event effects. |
 |[MMM-EnvCanada](https://github.com/CharlesMorris78/MMM-EnvCanada) |CharlesMorris78 |Display weather forecast information from Environment Canada. |
 |[MMM-evcc-SolarYield](https://github.com/Coernel82/MMM-evcc-SolarYield) |Coernel82 |Display the solar yield prognosis using the [evcc](https://evcc.io/)-Api |
