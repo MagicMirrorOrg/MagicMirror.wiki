@@ -703,7 +703,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MotoGPStandings](https://github.com/mariosgouros/MMM-MotoGPStandings) |[MSg](https://github.com/mariosgouros) |Display the current world championship standings for MotoGP, Moto2, Moto3 or MotoE. |
 |[MMM-MyScoreboard](https://github.com/dathbe/MMM-MyScoreboard) |dathbe |Display scores for your favorite teams from many major sports. |
 |[MMM-MyStandings](https://github.com/dathbe/MMM-MyStandings) |dathbe |Display standings and rankings for your favorite leagues and divisions from many major sports, including Olympics. |
-|[MMM-MyTeams-Adventskalender](https://github.com/gitgitaway/MMM-MyTeams-Adventskalender) |[gitgitaway](https://.github.com/gitgitaway) |Celtic FC themed advent calendar ( forked from the original MMM-Adventskalendar) that takes you on a journey through the clubs 138year history. easily customisable for other clubs/themes.|
+|[MMM-MyTeams-Adventskalender](https://github.com/gitgitaway/MMM-MyTeams-Adventskalender) |[gitgitaway](https://.github.com/gitgitaway) |Celtic FC themed advent calendar that takes you on a journey through the clubs 138year history. Easily customisable for other clubs/themes. |
 |[MMM-MyTeams-Clock](https://github.com/gitgitaway/MMM-MyTeams-Clock) |[gitgitaway](https://.github.com/gitgitaway) |Displays an analogue clock superimposed upon your teams club crest.|
 |[MMM-MyTeams-Fixtures](https://github.com/gitgitaway/MMM-MyTeams-Fixtures) |[gitgitaway](https://.github.com/gitgitaway) |Displays upcoming fixtures for all leagues that your team is participating in and allows you to have an automated cycling display of "All" or "Home" or "Away" fixtures. |
 |[MMM-MyTeams-Honours](https://github.com/gitgitaway/MMM-MyTeams-Honours) |[gitgitaway](https://.github.com/gitgitaway) |Displays a graphical depction of all the major trophys your team has won.|
@@ -1414,10 +1414,10 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DHT](https://github.com/ckoutavas/MMM-DHT) |ckoutavas |Reads the temperature and humidity from a DHT22 sensor and displays one or both with custom coloring based on a temperature/humidity range you specify. |
 |[MMM-DWD-Pollen](https://github.com/carstendirks/MMM-DWD-Pollen) |carstendirks |Displays Pollen data from DWD for Germany. |
 |[MMM-DWD-WarnWeather](https://github.com/LukeSkywalker92/MMM-DWD-WarnWeather) |LukeSkywalker92 |Displays weather warnings for Germany. |
-|[MMM-DWDWarnings](https://github.com/mazim-co/MMM-DWDWarnings) |mazim |Module shows official weather warnings from the German weather service (Deutscher Wetterdienst, DWD) for your region. |
-|[MMM-DynamicWeather](https://github.com/scottcl88/MMM-DynamicWeather) |scottcl88|A heavily configurable module to display different animations based on current weather and show customized event effects. |
+|[MMM-DWDWarnings](https://github.com/mazim-co/MMM-DWDWarnings) |mazim |Shows official weather warnings from the German weather service (Deutscher Wetterdienst, DWD) for your region. |
+|[MMM-DynamicWeather](https://github.com/scottcl88/MMM-DynamicWeather) |scottcl88 |A heavily configurable module to display different animations based on current weather and show customized event effects. |
 |[MMM-EnvCanada](https://github.com/CharlesMorris78/MMM-EnvCanada) |CharlesMorris78 |Display weather forecast information from Environment Canada. |
-|[MMM-evcc-SolarYield](https://github.com/Coernel82/MMM-evcc-SolarYield) |Coernel82 |Display the solar yield prognosis using the [evcc](https://evcc.io/)-Api |
+|[MMM-evcc-SolarYield](https://github.com/Coernel82/MMM-evcc-SolarYield) |Coernel82 |Display the solar yield prognosis using the [evcc](https://evcc.io/)-API. |
 |[MMM-Farevarsel](https://github.com/mabahj/MMM-Farevarsel) |mabahj |Shows the text based weather alerts from the Norwegian Meteorological Institute (the Yr weather providers). Norwegian language only. |
 |[MMM-FF-multigeiger](https://github.com/shin10/MMM-FF-multigeiger) |shin10 |Show radiation charts from [https://multigeiger.citysensor.de](https://multigeiger.citysensor.de). |
 |[MMM-FHEM](https://github.com/BenRoe/MMM-FHEM) |BenRoe |Display Readings/Values from your FHEM device like temperature or humidity. |
