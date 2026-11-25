@@ -120,7 +120,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AutoDimmer](https://github.com/Fifteen15Studios/MMM-AutoDimmer) |[Fifteen15Studios](https://github.com/Fifteen15Studios) |Set 1 or more schedules to dim and brighten your screen at specific times. |
 |[MMM-Bash](https://github.com/mathew-fleisch/MMM-Bash) |draxiom |A simple module to run a bash/terminal command on a loop, displaying stdout/stderr to screen. |
 |[MMM-BurnIn](https://github.com/werthdavid/MMM-BurnIn) |werthdavid |Flicker the whole screen to prevent a burn-in effect on your display. |
-|[MMM-Button](https://github.com/ptrbld/MMM-Button) |[PtrBld](https://github.com/ptrbld) |Use a button to hide or show different modules via a broadcast message. |
 |[MMM-Buttons](https://github.com/MagicMirrorModules/MMM-Buttons) |KristjanESPERANTO |Allows you to enhance your setup by integrating physical buttons via GPIO. This module supports multiple buttons, each of which can be individually configured to perform different actions based on short or long presses. With configurable notifications and versatile functionality, MMM-Buttons provides a powerful way to interact with your MagicMirror². |
 |[MMM-Carousel](https://github.com/shbatm/MMM-Carousel) |shbatm & KristjanESPERANTO |Create dynamic slideshows of your modules. Switch between different screens automatically or manually, organize modules by position, or build custom slide layouts. Great for small screens or information-rich setups. |
 |[MMM-ClickToNavigate](https://github.com/Aws505/MMM-ClickToNavigate) |Aws505 |Make clickable text to navigate to different pages. |
@@ -367,7 +366,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MealieMenu](https://github.com/zanix/MMM-MealieMenu) |[zanix](https://github.com/zanix) |Displays a weekly meal menu from the [Mealie](https://mealie.io) recipe management app. |
 |[MMM-MealieShoppingList](https://github.com/btoconnor/MMM-MealieShoppingList) |btoconnor |Displays your [Mealie](https://mealie.io) shopping list. |
 |[MMM-Meniny](https://github.com/andersarstrand/MMM-Meniny) |andersarstrand |Display Swedish name of day. |
-|[MMM-MinecraftStatus](https://github.com/ralberth/MMM-MinecraftStatus) |ralberth |Player status of Minecraft server. |
 |[MMM-MotionControl](https://github.com/nischi/MMM-MotionControl) |Nischi |Control HDMI TV if some movement are detected from 3rd Party modules. |
 |[MMM-MovieInfo](https://github.com/fewieden/MMM-MovieInfo) |fewieden |Display information about upcoming movies (title, cover, genre, rating, plot) or discover movies with custom filters. |
 |[MMM-MovieListings](https://github.com/Tueti/MMM-MovieListings) |Tueti |Displays the currently airing top movies in theaters around you. |
@@ -378,7 +376,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MusicAssistant](https://github.com/egeekial/MMM-MusicAssistant) |[egeekial](https://github.com/egeekial) |Now-playing display (artist, album, song, progress, album art) for a Music Assistant server. |
 |[MMM-MusicAssistant-Controller](https://github.com/bwente/MMM-MusicAssistant-Controller) |[bwente](https://github.com/bwente) |Displays the active queue, provides touch-enabled playback controls, switches between players, and launches configured playlists. |
 |[MMM-MusicButler](https://github.com/jrettsch/MMM-MusicButler) |jrettsch |Displays new music releases from tracked artists on musicbutler.io. |
-|[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft) |[framboise-pi](https://github.com/framboise-pi) |Displays Minecraft server(s) informations. |
 |[MMM-MyPlex](https://github.com/KunkmasterFlex/MMM-MyPlex) |KunkmasterFlex |A module that displays recently added and now streaming content straight from your Plex Media Server, beautifully formatted as rotating cards. |
 |[MMM-MyTraktSeries](https://github.com/TheVieiraAkA/MMM-MyTraktSeries) |TheVieiraAkA |Display your show's watch progress in a private list in your [trakt.tv](https://trakt.tv) account. |
 |[MMM-MyToyota](https://github.com/ottopaulsen/MMM-MyToyota) |ottopaulsen |Show status of your Toyota. |
@@ -1062,7 +1059,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Homematic](https://github.com/Sickboy78/MMM-Homematic) |[Sickboy78](https://github.com/Sickboy78) |Shows values and warnings from HomeMatic smart home components and system variables as text and/or icons. Highly flexible and customizable design. |
 |[MMM-Homematic-Rooms](https://github.com/JFWenisch/MMM-Homematic-Rooms) |[JFWenisch](https://github.com/JFWenisch) |Requests device information from the HomeMatic CCU and displays them grouped by the assigned room. |
 |[MMM-Home-Presence](https://github.com/tomgroenwoldt/MMM-home-presence) |[tomgroenwoldt](https://github.com/tomgroenwoldt) |Monitors reachability of local IP addresses. |
-|[MMM-Hover](https://github.com/dancj/MMM-Hover) |dancj |Connects to HoverLabs hover gesture detector and can raise notifications on swipes and taps. |
 |[MMM-Hoymiles-Wifi](https://github.com/schris88/MMM-Hoymiles-Wifi) |schris88 & evroom |Shows the current PV output of a Wifi enabled HMS Hoymiles inverter. |
 |[MMM-HRS-PickupPlan](https://github.com/maan75/MMM-HRS-PickupPlan) |[Martin Andreassen](https://github.com/maan75) |Display upcoming pickup dates for garbage in the Norwegian municipalities of Harstad, Narvik, Evenes, Gratangen, Ibestad, Kvæfjord, Lavangen and Tjeldsund. |
 |[mmm-hue-lights](https://github.com/michael5r/mmm-hue-lights) |[michael5r](https://github.com/michael5r) |Display the status of your Philips Hue lights and light groups. Supports multiple view types and modes. |
@@ -1138,7 +1134,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MotionDisplay](https://github.com/pjestico/MMM-MotionDisplay) |pjestico |Display motion detected by your security camera. |
 |[MMM-Motion-Camera](https://github.com/yusinv/MMM-Motion-Camera) |yusinv |Show video from motion camera feed. |
 |[MMM-MPlayer](https://github.com/evroom/MMM-MPlayer) |evroom |Uses MPlayer to display various video files and RTSP streams. |
-|[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons). |
 |[MMM-NowPlayingOnSpotify](https://github.com/raywo/MMM-NowPlayingOnSpotify) |raywo |Display the song you are currently listening to on Spotify. |
 |[MMM-NowPlayingOnVolumio](https://github.com/rkorell/MMM-NowPlayingOnVolumio) |[Dr. Ralf Korell](https://github.com/rkorell/) |Display the song you are currently Playing on your Volumio. |
 |[MMM-qnapDownloadStation](https://github.com/flick116/MMM-qnapDownloadStation) |flick116 |Displays downloads from Download Station running on a QNAP NAS. |
@@ -1156,7 +1151,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-MyHomeWizard](https://github.com/htilburgs/MMM-MyHomeWizard) |HTilburgs |Displays HomeWizard P1 Meter and/or Water Meter information. |
 |[MMM-MyTado](https://github.com/htilburgs/MMM-MyTado) |HTilburgs |Advanced Tado Thermostat module. |
 |[MMM-MySystem](https://github.com/htilburgs/MMM-MySystem) |HTilburgs |Show your System Information, like CPU Load, CPU Temp, free Memory, Uptime, IP Addresses and more.
-|[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more. |
 |[MMM-myStrom](https://github.com/ch1ledbe/MMM-myStrom) |Bernie |Monitoring [myStrom](https://mystrom.ch/) smart home devices (Switch, Bulb, PIR). |
 |[MMM-MysqlData](https://github.com/tabsl/MMM-MySQLData) |tabsl |Connect to a MySQL database, run a select query (one value) and display the result. |
 |[MMM-MysqlQuery](https://github.com/ralberth/MMM-MysqlQuery) |ralberth |Run a SQL SELECT against a MySQL database and display the results in an HTML table. |
@@ -1551,6 +1545,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) |jannekalliola |Displays information about your BMW from the BMW Connected Drive API. |Abandoned. No longer works. Successor is MMM-MyBMW. Repo has been archived at 2024-04-05. |
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position. |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-BMW-OW](https://github.com/mykle1/MMM-BMW-OW) |Mykle1 |Weather designed for bottom bar position, now using the OpenWeather API. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
+|[MMM-Button](https://github.com/ptrbld/MMM-Button) |[PtrBld](https://github.com/ptrbld) |Use a button to hide or show different modules via a broadcast message. |Abandoned. No updates since years. Doesn't work anymore. |
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly) |KirAsh4 |Display a compact monthly calendar view. |Abandoned. No updates since years. But may still work. |
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) |heskja |Display a weekly (n days) calendar view. |Abandoned. Developer is no longer active. Doesn't work anymore. |
 |[MMM-CARDS](https://github.com/mykle1/MMM-CARDS) |Mykle1 |Play 5 Card Stud Poker against your mirror. |Abandoned. Developer is no longer active. Missing instructions to install dependency 'request'. |
@@ -1601,6 +1596,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Hello-Mirror](https://github.com/Matzefication/MMM-Hello-Mirror) |Matzefication |Voice-Control module based on Google Speech Recognizer (annyang). Send a notification to all other modules on voice detection. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[mm-hide-all](https://github.com/masters1222/mm-hide-all) |masters1222 |Hide all modules on your screen. |Abandoned. No updates since years. But may still work. |
 |[MMM-Homematic-Thermostats](https://github.com/spitzlbergerj/MMM-Homematic-Thermostats) |spitzlbergerj |Shows values from HomeMatic smart home radiator and wall thermostats. |Abandoned. Repo has been archived at 2026-03-18. |
+|[MMM-Hover](https://github.com/dancj/MMM-Hover) |dancj |Connects to HoverLabs hover gesture detector and can raise notifications on swipes and taps. |Abandoned. No updates since years. But may still work. |
 |[MMM-HTTPRequestDisplay](https://github.com/Eunanibus/MMM-HTTPRequestDisplay) |Eunanibus |Display XML data from a HTTP response. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[iFrame](https://github.com/desertblade/iFrame) |desertblade |A simple way to add an iFrame of any web content. |Abandoned. Repo has been archived at 2019-03-08. |
 |[MMM-iFrame](https://github.com/alberttwong/MMM-iFrame) |alberttwong |A simple way to add an iFrame of any web content. Supports multiple URLs and will rotate between them. Works with static pages or streams like Nest Cam, D-Link Cameras, Twitch.tv, YouTube and more. |Abandoned. Repo has been archived at 2024-18-24. |
@@ -1615,11 +1611,15 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-Lunartic](https://github.com/mykle1/MMM-Lunartic) |Mykle1 |Up to the minute information about our Lunar partner, with a splash of EyeCandy, to boot! |Deprecated. Doesn't work anymore (API is down). |
 |[MMM-MARS](https://github.com/mykle1/MMM-MARS) |Mykle1 |Mars Exploration Rover missions. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-MercedesMe](https://github.com/ashishtank/MMM-MercedesMe) |ashishtank |Displays EV/Fuel status and Range of Mercedes cars. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
+|[MMM-MinecraftStatus](https://github.com/ralberth/MMM-MinecraftStatus) |ralberth |Player status of Minecraft server. |Abandoned. No reactions to issues since years. Seems not to work anymore. |
 |[mmm-moon-phases](https://github.com/spectroman/mmm-moon-phases) |spectroman |Show an image of the current moon phase. |Abandoned. Repo has been archived at 2023-10-16. |
-|[MMM-MPD](https://github.com/timjong93/MMM-MPD) |timjong93 |Uses MPD to show the state and playlist of your music player. |Abandoned. No reactions to issues since years. Seems not to work anymore. Use MMM-Mopidy-MPD instead. |
 |[motiondetector](https://github.com/alexyak/motiondetector) |alexyak |Camera based motion detector. |Abandoned. No reactions to issues since years. No installation instructions. |
+|[MMM-MPD](https://github.com/timjong93/MMM-MPD) |timjong93 |Uses MPD to show the state and playlist of your music player. |Abandoned. No reactions to issues since years. Seems not to work anymore. Use MMM-Mopidy-MPD instead. |
+|[MMM-MPR121](https://github.com/PatriceG/MMM-MPR121) |PatriceG |Connects multiple touch (capacitive) buttons via a MPR121 touch controller to send notifications to other modules (based on MMM-Buttons). |Abandoned. Maintainer no longer supports this module. Seems not to work anymore. Use MMM-Mopidy-MPD instead. |
 |[mm-music-player](https://github.com/AlexDespain01/mm-music-player) |AlexDespain01 |Simple player to play your music. |Abandoned. No reactions to issues since years. No installation instructions. It no longer seems to work. |
 |[MMM-mvgmunich](https://github.com/mrVragec/MMM-mvgmunich) |mrVragec |Displays the public transport information for Munich - Germany. |Abandoned. Doesnt' work anymore. No reactions to issues and PRs since years. |
+|[MMM-MyMinecraft](https://github.com/framboise-pi/MMM-MyMinecraft) |[framboise-pi](https://github.com/framboise-pi) |Displays Minecraft server(s) informations. |Abandoned. Doesnt' work anymore. No reactions to issues and PRs since years. |
+|[MMM-MySenseHat](https://github.com/framboise-pi/MMM-MySenseHat) |[framboise-pi](https://github.com/framboise-pi) |Raspberry Pi SenseHat Module. Show sensors values, display pixelart and more. |Abandoned. Seems not to work anymore. No reactions to issues and PRs since years. |
 |[MMM-nagios](https://github.com/qistoph/MMM-nagios) |qistoph |A MagicMirror² Module for Nagios. |Abandoned. Repo has been archived at 2023-03-09. |
 |[MMM-NASA](https://github.com/mykle1/MMM-NASA) |Mykle1 |Stunning imagery and information about your universe. Choose from a host of categories. Looks amazing on your mirror! |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
 |[MMM-Netatmo-Thermostat](https://github.com/overflOw11/MMM-Netatmo-Thermostat) |overflOw11 |Netatmo thermostat module. |Abandoned. No reactions to issues since years. API change and the author no longer has a Netatmo thermostat. |
