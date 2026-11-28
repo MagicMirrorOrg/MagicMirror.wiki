@@ -1509,6 +1509,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeatherOrNot](https://github.com/mykle1/MMM-WeatherOrNot) |Mykle1 |Squeeze or stretch it. Watch it respond by reformatting itself. Fully customizable. Contrary to the description in the README, the DarkSky API is not used.  |
 |[MMM-WeatherOutfit](https://github.com/Lavve/MMM-WeatherOutfit) |Lavve |Presents appropriate outfit depending on current outside temperature received from Otto Paulsen's outstanding [MQTT module](https://github.com/ottopaulsen/MMM-MQTT). |
 |[MMM-WetterOnline](https://github.com/bogenpirat/MMM-WetterOnline) |bogenpirat |Display weather data from WetterOnline. |
+|[MMM-WetterRadarSuedwest](https://github.com/IoT-Coder/MMM-WetterRadarSuedwest) |IoT-Coder | Showing rain-radar,lightning, stormcells & warnings in a map-area of interest |
 |[MMM-WH2600](https://github.com/st3v0rr/MMM-WH2600) |[st3v0rr](https://github.com/st3v0rr) |This module integrates a WH2600 System to display several statistics like temperature and humidity for all registered sensors, wind data, UV index and rain data. |
 |[MMM-WorldTides](https://github.com/yawnsde/MMM-WorldTides) |yawns |Displays low and high water time predictions for a given tide station, derived from worldtides.info. |
 |[MMM-YandexWeather](https://github.com/igor-semenov/MMM-YandexWeather) |[igor-semenov](https://github.com/igor-semenov) |Displays current weather and short forecast using [Yandex Weather API v3](https://yandex.ru/dev/weather/). |
