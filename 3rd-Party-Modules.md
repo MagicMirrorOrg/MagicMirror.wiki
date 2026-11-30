@@ -308,6 +308,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Globe](https://github.com/rkorell/MMM-Globe) |[Dr. Ralf Korell](https://github.com/rkorell/) |Displays live image of our planet. |
 |[MMM-GoogleDriveSlideShow](https://github.com/clegallic/MMM-GoogleDriveSlideShow) |clegallic |Slideshow of photos stored in Google Drive. |
 |[MMM-GooglePhotos](https://github.com/hermanho/MMM-GooglePhotos) |[hermanho](https://github.com/hermanho) |Image gallery or wallpaper with your Google Photos account. |
+|[MMM-GooglePhotosPicker](https://github.com/Justin-Shultz/MMM-GooglePhotosPicker) |Justin-Shultz | Full-screen slideshow of photos you pick in Google Photos, cached on the mirror. Uses Google's Picker API, so it still works after the 2025 Google Photos API changes. |
 |[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga |See what's playing in your Google Cast device. |
 |[MMM-Halloween](https://github.com/SLFaleiro/MMM-Halloween) |[SLFaleiro](https://github.com/SLFaleiro) |🎃 Adds a spooky Halloween theme to your display by animating ghosts across the screen. |
 |[MMM-HappyHours](https://github.com/aleckeller/MMM-HappyHours) |aleckeller |Find and display local happy hours. |
