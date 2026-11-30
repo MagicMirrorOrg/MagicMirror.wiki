@@ -306,10 +306,10 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GlassClock](https://github.com/hearter20176/MMM-GlassClock) |[hearter20176](https://github.com/hearter20176) |Displays a liquid glass clock. |
 |[MMM-Globe](https://github.com/Eunanibus/MMM-Globe) |Eunanibus |Displays a rotating globe constructed of Hexadecimal shapes specifically formatted to look great on a MagicMirror. |
 |[MMM-Globe](https://github.com/rkorell/MMM-Globe) |[Dr. Ralf Korell](https://github.com/rkorell/) |Displays live image of our planet. |
+|[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga |See what's playing in your Google Cast device. |
 |[MMM-GoogleDriveSlideShow](https://github.com/clegallic/MMM-GoogleDriveSlideShow) |clegallic |Slideshow of photos stored in Google Drive. |
 |[MMM-GooglePhotos](https://github.com/hermanho/MMM-GooglePhotos) |[hermanho](https://github.com/hermanho) |Image gallery or wallpaper with your Google Photos account. |
-|[MMM-GooglePhotosPicker](https://github.com/Justin-Shultz/MMM-GooglePhotosPicker) |Justin-Shultz | Full-screen slideshow of photos you pick in Google Photos, cached on the mirror. Uses Google's Picker API, so it still works after the 2025 Google Photos API changes. |
-|[MMM-GoogleCast](https://github.com/ferferga/MMM-GoogleCast) |ferferga |See what's playing in your Google Cast device. |
+|[MMM-GooglePhotosPicker](https://github.com/Justin-Shultz/MMM-GooglePhotosPicker) |Justin-Shultz |Full-screen slideshow of photos you pick in Google Photos, cached on the mirror. Uses Google's Picker API, so it still works after the 2025 Google Photos API changes. |
 |[MMM-Halloween](https://github.com/SLFaleiro/MMM-Halloween) |[SLFaleiro](https://github.com/SLFaleiro) |🎃 Adds a spooky Halloween theme to your display by animating ghosts across the screen. |
 |[MMM-HappyHours](https://github.com/aleckeller/MMM-HappyHours) |aleckeller |Find and display local happy hours. |
 |[MMM-HolidayLights](https://github.com/justjim1220/MMM-HolidayLights) |justjim1220 |Modified from cowboydude's MMM-Xmas for different holidays, events, et.al. |
@@ -1187,7 +1187,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ovos-wakeword](https://github.com/smartgic/MMM-ovos-wakeword) |[Smart'Gic](https://github.com/smartgic) |When a Mycroft AI wake word is detected, an image is displayed and when the recording is done the image disappears. |
 |[MMM-Packages](https://github.com/AliceNewsum/MMM-Packages) |AliceNewsum |Scans IMAP email accounts for shipping notifications from carriers like Amazon, UPS, FedEx, and USPS. Automatically detects carrier and delivery status (Shipped, Out for Delivery, Delivered) with item name extraction and deduplication. |
 |[MMM-PackageAlert](https://github.com/hearter20176/MMM-PackageAlert) |[hearter20176](https://github.com/hearter20176) |Front-door package banner with carrier icons, driven by Home Assistant (Nest via Google Home + carrier emails). |
-|[MMM-Packstation](https://github.com/barnosch/MMM-Packstation) |barnosch |Shows free German DHL Packstation compartments (S/M/L/XL) |
+|[MMM-Packstation](https://github.com/barnosch/MMM-Packstation) |barnosch |Shows free German DHL Packstation compartments (S/M/L/XL). |
 |[MMM-PageReader](https://github.com/dgburr/MMM-PageReader) |dgburr |Loads a website and highlights each sentence in turn (timer or event-driven). |
 |[MMM-Parcel](https://github.com/martinkooij/MMM-Parcel) |martinkooij |Glance over your parcel deliveries on your mirror, track your shipments. >700 couriers supported (Integrating via Tracktry.com (free) or AfterShip.com (paid & legacy free)). Various layout options depending on your need. With auto translate feature to your language. |
 |[MMM-ParticleStatus](https://github.com/NickEngmann/MMM-ParticleStatus) |[NickEngmann & yummypasta](https://github.com/NickEngmann) |Display Particle.io device data. |
@@ -1510,7 +1510,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeatherOrNot](https://github.com/mykle1/MMM-WeatherOrNot) |Mykle1 |Squeeze or stretch it. Watch it respond by reformatting itself. Fully customizable. Contrary to the description in the README, the DarkSky API is not used.  |
 |[MMM-WeatherOutfit](https://github.com/Lavve/MMM-WeatherOutfit) |Lavve |Presents appropriate outfit depending on current outside temperature received from Otto Paulsen's outstanding [MQTT module](https://github.com/ottopaulsen/MMM-MQTT). |
 |[MMM-WetterOnline](https://github.com/bogenpirat/MMM-WetterOnline) |bogenpirat |Display weather data from WetterOnline. |
-|[MMM-WetterRadarSuedwest](https://github.com/IoT-Coder/MMM-WetterRadarSuedwest) |IoT-Coder | Showing rain-radar,lightning, stormcells & warnings in a map-area of interest |
+|[MMM-WetterRadarSuedwest](https://github.com/IoT-Coder/MMM-WetterRadarSuedwest) |IoT-Coder |Showing rain-radar, lightning, stormcells and warnings in a map-area of interest. |
 |[MMM-WH2600](https://github.com/st3v0rr/MMM-WH2600) |[st3v0rr](https://github.com/st3v0rr) |This module integrates a WH2600 System to display several statistics like temperature and humidity for all registered sensors, wind data, UV index and rain data. |
 |[MMM-WorldTides](https://github.com/yawnsde/MMM-WorldTides) |yawns |Displays low and high water time predictions for a given tide station, derived from worldtides.info. |
 |[MMM-YandexWeather](https://github.com/igor-semenov/MMM-YandexWeather) |[igor-semenov](https://github.com/igor-semenov) |Displays current weather and short forecast using [Yandex Weather API v3](https://yandex.ru/dev/weather/). |
