@@ -624,6 +624,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-GoogleTasks](https://github.com/spydersoft-consulting/MMM-GoogleTasks) |Spydersoft Consulting |Display Google Tasks with Planned View. |
 |[MMM-HATodo](https://github.com/PeanutToes6/MMM-HATodo) |PeanutToes6 (https://github.com/PeanutToes6) |Displays a Home Assistant to-do list on your mirror and cycles through pages when the list is long. |
 |[MMM-iCal-ToDo](https://github.com/nixnuex/MMM-iCal-ToDo) |nixnuex |Display non-completed ToDos from an iCal source like CalDAV or the Task App in ownCloud or Nextcloud. |
+|[MMM-iCloudReminders](https://github.com/scottwalshnz/MMM-iCloudReminders) |scottwalshnz |Display Apple Reminders, including multi-list support. |
 |[MMM-Memo](https://github.com/schnibel/MMM-Memo) |schnibel |Add one to many memo notes ("post-it look & feel"). Content is manageable through HTTP get requests. |
 |[MMM-MicrosoftToDo](https://github.com/thobach/MMM-MicrosoftToDo) |thobach |Displays your Microsoft To Do tasks on your mirror. |
 |[MMM-MyTasklist](https://github.com/htilburgs/MMM-MyTasklist) |HTilburgs |Simple task list, adding tasks through webpage. |
