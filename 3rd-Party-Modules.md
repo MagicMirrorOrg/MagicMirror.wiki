@@ -240,7 +240,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
 |[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. |
-|[MMM-Birthdays](https://github.com/dennisklad/MMM-Birthdays) |dennisklad |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
+|[MMM-Birthdays](https://github.com/jms3700/MMM-Birthdays) |jms3700 |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
+|[MMM-birthdays](https://github.com/amitchone/MMM-birthdays) |[amitchone](https://github.com/amitchone) |A simple, lightweight birthday reminder - specified either via simple JSON file or in `config.js`. Supports multiple languages. |
 |[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Show french jokes from the BlaguesAPI <https://www.blagues-api.fr>. |
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex |Shows stats (level, trophies and victories) for players of mobile game Brawl Stars. |
 |[MMM-Brewdog](https://github.com/jsteel715/MMM-Brewdog) |jsteel715 |Displays information about beers available from Brewdog. |
@@ -947,7 +948,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-BambuLabNotify](https://github.com/LuckyDuckTx/MMM-BambuLabNotify) |[LuckyDuckTx](https://github.com/LuckyDuckTx) |Provides real-time notifications and status updates from your Bambu Lab printer. |
 |[MMM-Bambulink](https://github.com/TAGinside/MMM-Bambulink) |[TAGinside](https://github.com/TAGinside) |Provides real-time status updates from your Bambulab printer and AMS. |
 |[MMM-Birdfy](https://github.com/hearter20176/MMM-Birdfy) |[hearter20176](https://github.com/hearter20176) |A [MagicMirror²](https://magicmirror.builders/) module that displays bird-detection alerts from your Birdfy smart feeder camera — showing the recorded video clip, a thumbnail, or a live stream whenever a bird is spotted. |
-|[MMM-birthdays](https://github.com/amitchone/MMM-birthdays) |[amitchone](https://github.com/amitchone) |A simple, lightweight birthday reminder - specified either via simple JSON file or in `config.js`. Supports multiple languages. |
 |[MMM-Beestat](https://github.com/vincep5/MMM-Beestat) |vincep5 |Display Ecobee runtime data from beestat.io API. |
 |[MMM-Block](https://github.com/BKeyport/MMM-Block) |[BKeyport](https://github.com/BKeyport) |Quick Module to easily move modules up or down for blank space. |
 |[MMM-BluetoothDevices](https://github.com/timodejong95/MMM-BluetoothDevices) |[timodejong95](https://github.com/timodejong95) |Connecting Bluetooth devices, currently only Oral-B toothbrushes. |
