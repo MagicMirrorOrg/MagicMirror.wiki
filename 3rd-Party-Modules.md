@@ -984,6 +984,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DiscordWatch](https://github.com/Smiche/MMM-DiscordWatch) |smiche |Display messages from discord channels. |
 |[MMM-Discourse-notifications](https://github.com/jordy-u/MMM-Discourse-notifications) |jordy-u & OsinixXx |Show user notifications of a site that runs on [Discourse](https://www.discourse.org). |
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer) |aaron64 |See your docker swarm running in real time through docker-swarm-visualizer. |
+|[MMM-Domoticz-EnergyFlow](https://github.com/FritsdeGroot/MMM-Domoticz-EnergyFlow |FritsdeGroot|Animated energy flow (solar, grid, battery, house) configured automatically from the Domoticz Energy Dashboard. Optional MQTT source.|
 |[MMM-DoomsdayClock](https://github.com/crimsonclyde/MMM-DoomsdayClock) |CrimsonClyde |Sarcastic way to display the current Doomsday clock. |
 |[MMM-DriveImages](https://github.com/Dresch360/MMM-DriveImages) |Dresch360 |Displays images from a Google Drive folder as a slideshow. |
 |[MMM-DriveVideos](https://github.com/Dresch360/MMM-DriveVideos) |Dresch360 |Displays and plays videos from a Google Drive folder as a looping video slideshow. |
