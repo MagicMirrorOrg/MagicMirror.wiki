@@ -234,7 +234,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-AoC](https://github.com/JonasTriki/MMM-AoC) |[JonasTriki](https://github.com/JonasTriki) |Displays a private leaderboard in Advent of Code. |
 |[MMM-ApexLegends](https://github.com/retroflex/MMM-ApexLegends) |retroflex |Shows stats (level, kills and global rank) for players of Apex Legends. |
 |[MMM-APOD](https://github.com/grenagit/MMM-APOD) |Grena |Display the last Astronomy Picture Of the Day (APOD). This is an evolution of MMM-nasaastropic. Supports image and video and display title, description and copyright. |
-|[MMM-Astrology](https://github.com/cowboysdude/MMM-Astrology) |Cowboysdude |Displays daily, weekly or monthly horoscopes for MM2. |
+|[MMM-ArtReference](https://github.com/Hkattelu/MMM-ArtReference) |Hkattelu |Displays drawing reference images and lets you manage them from a phone. Supports batch uploads, thumbnail and swipe navigation, grayscale, flipping, a thirds grid, and adjustable posterization. |
+|[MMM-Astrology](https://github.com/cowboysdude/MMM-Astrology) |Cowboysdude |Displays daily, weekly or monthly horoscopes. |
 |[MMM-AvfallshentingOslo](https://github.com/blixhavn/MMM-AvfallshentingOslo) |Blixhavn |Show the next waste pickup dates for any address in Oslo, Norway. |
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
 |[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
@@ -984,7 +985,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DiscordWatch](https://github.com/Smiche/MMM-DiscordWatch) |smiche |Display messages from discord channels. |
 |[MMM-Discourse-notifications](https://github.com/jordy-u/MMM-Discourse-notifications) |jordy-u & OsinixXx |Show user notifications of a site that runs on [Discourse](https://www.discourse.org). |
 |[MMM-DockerVisualizer](https://github.com/aaron64/MMM-DockerVisualizer) |aaron64 |See your docker swarm running in real time through docker-swarm-visualizer. |
-|[MMM-Domoticz-EnergyFlow](https://github.com/FritsdeGroot/MMM-Domoticz-EnergyFlow) |FritsdeGroot|Animated energy flow (solar, grid, battery, house) configured automatically from the Domoticz Energy Dashboard. Optional MQTT source.|
+|[MMM-Domoticz-EnergyFlow](https://github.com/FritsdeGroot/MMM-Domoticz-EnergyFlow) |FritsdeGroot |Animated energy flow (solar, grid, battery, house) configured automatically from the Domoticz Energy Dashboard. Optional MQTT source. |
 |[MMM-DoomsdayClock](https://github.com/crimsonclyde/MMM-DoomsdayClock) |CrimsonClyde |Sarcastic way to display the current Doomsday clock. |
 |[MMM-DriveImages](https://github.com/Dresch360/MMM-DriveImages) |Dresch360 |Displays images from a Google Drive folder as a slideshow. |
 |[MMM-DriveVideos](https://github.com/Dresch360/MMM-DriveVideos) |Dresch360 |Displays and plays videos from a Google Drive folder as a looping video slideshow. |
