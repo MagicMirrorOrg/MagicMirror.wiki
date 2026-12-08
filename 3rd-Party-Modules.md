@@ -1,7 +1,7 @@
 - [Notes for Module Creators](#module-creators)
 - [Module List](#module-list) organized into categories
   - [Calendar](#calendar)
-  - [Development / Core MagicMirror²](#development--core-magicmirror)entertain
+  - [Development / Core MagicMirror²](#development--core-magicmirror)
   - [Education](#education)
   - [Entertainment / Misc](#entertainment--misc)
   - [Finance](#finance)
@@ -242,7 +242,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
 |[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
-|[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. ||[MMM-Birthdays](https://github.com/jms3700/MMM-Birthdays) |jms3700 |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
+|[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. |
+|[MMM-Birthdays](https://github.com/jms3700/MMM-Birthdays) |jms3700 |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
 |[MMM-birthdays](https://github.com/amitchone/MMM-birthdays) |[amitchone](https://github.com/amitchone) |A simple, lightweight birthday reminder - specified either via simple JSON file or in `config.js`. Supports multiple languages. |
 |[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Show french jokes from the BlaguesAPI <https://www.blagues-api.fr>. |
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex |Shows stats (level, trophies and victories) for players of mobile game Brawl Stars. |
@@ -849,7 +850,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PasadenaTransit](https://github.com/pbuabthong/MMM-PasadenaTransit) |[pbuabthong](https://github.com/pbuabthong) |Shows real-time departures for Pasadena Transit. |
 |[MMM-pathtime](https://github.com/Comf0rTS1997/MMM-pathtime) |comf0rts |An unofficial module to show Port Autority Trans-Hudson(PATH) Train schedules. |
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań. |
-|[MMM-PetrolPrices](https://github.com/TouaregWarrior/MMM-PetrolPrices) |[TouaregWarrior](https://github.com/TouaregWarrior) |Find the cheapest petrol and diesel near any UK postcode, directly on your MagicMirror² – no API key or subscription required. |
+|[MMM-PetrolPrices](https://github.com/TouaregWarrior/MMM-PetrolPrices) |[TouaregWarrior](https://github.com/TouaregWarrior) |Find the cheapest petrol and diesel near any UK postcode – no API key or subscription required. |
 |[MMM-PGHBus](https://github.com/yuhanx0728/smart-mirror-bus-info) |yuhanx0728 |Real Time Pittsburgh bus information from Port Authority. |
 |[MMM-PID](https://github.com/lucasbotka/MMM-PID) |lucasbotka |Displays real-time public transport departure boards from stops integrated into the PID (Prague Integrated Transport) system, using the free Golemio API. |
 |[MMM-Planefinder](https://github.com/kds54/MMM-Planefinder) |kds54 |Display of planes currently overhead. |
