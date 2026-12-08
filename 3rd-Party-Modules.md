@@ -1,7 +1,7 @@
 - [Notes for Module Creators](#module-creators)
 - [Module List](#module-list) organized into categories
   - [Calendar](#calendar)
-  - [Development / Core MagicMirror²](#development--core-magicmirror)
+  - [Development / Core MagicMirror²](#development--core-magicmirror)entertain
   - [Education](#education)
   - [Entertainment / Misc](#entertainment--misc)
   - [Finance](#finance)
@@ -242,8 +242,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
 |[MMM-bernwordclock](https://github.com/splattner/MMM-bernwordclock) |splattner |Displays a Word Clock written in the Swiss German dialect of Bern. |
 |[MMM-BinaryClock](https://github.com/nikobix/MMM-BinaryClock) |Nikobix |Simple Binary Clock. |
-|[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. |
-|[MMM-Birthdays](https://github.com/jms3700/MMM-Birthdays) |jms3700 |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
+|[MMM-BirdOfTheDay](https://github.com/cgillinger/MMM-BirdOfTheDay) |cgillinger |Displays a new bird every day with a photo, name, and interesting facts. Powered by the Nuthatch API by Last Elm Software, it's perfect for bird enthusiasts or anyone who wants to bring a touch of nature to their MagicMirror setup. ||[MMM-Birthdays](https://github.com/jms3700/MMM-Birthdays) |jms3700 |Show a table of upcoming birthdays for a list of people you provided. Nice not to forget birthdays. |
 |[MMM-birthdays](https://github.com/amitchone/MMM-birthdays) |[amitchone](https://github.com/amitchone) |A simple, lightweight birthday reminder - specified either via simple JSON file or in `config.js`. Supports multiple languages. |
 |[MMM-BlaguesAPI](https://github.com/pcurt/MMM-BlaguesAPI) |[pcurt](https://github.com/pcurt) |Show french jokes from the BlaguesAPI <https://www.blagues-api.fr>. |
 |[MMM-BrawlStars](https://github.com/retroflex/MMM-BrawlStars) |retroflex |Shows stats (level, trophies and victories) for players of mobile game Brawl Stars. |
@@ -278,6 +277,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-DailyPokemon](https://github.com/NolanKingdon/MMM-DailyPokemon) |NolanKingdon |Displays a random Pokemon, it's type, and stats daily. |
 |[DailyXKCD](https://github.com/Blastitt/DailyXKCD) |Blastitt |Displays the daily XKCD web comic. |
 |[MMM-DateOnly](https://github.com/grabenhenrich/MMM-DateOnly) |grabenhenrich |Shows the date without a clock (if you have one in another place). |
+|[MMM-DeepSpaceNetwork](https://github.com/TouaregWarrior/MMM-DeepSpaceNetwork/)|[TouaregWarrior](https://github.com/TouaregWarrior)|Monitor reported spacecraft communications across the Deep Space Network in near real time, from lunar orbiters to distant interstellar explorers. |
 |[MMM-DigClock](https://github.com/justjim1220/MMM-DigClock) |justjim1220 |modified defult clock showing only the digital part. |
 |[MMM-DigitalAlarmClock](https://github.com/justjim1220/MMM-DigitalAlarmClock) |justjim1220 |A vintage-style Digital Alarm Clock integrating MMM-DigClock and MMM-AlarmClock. |
 |[mmm-dropbox](https://github.com/michael5r/mmm-dropbox) |michael5r |Takes images from a Dropbox folder, scales & formats them nicely, and then displays them in organized rows. |
