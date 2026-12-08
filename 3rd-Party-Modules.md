@@ -849,8 +849,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-PasadenaTransit](https://github.com/pbuabthong/MMM-PasadenaTransit) |[pbuabthong](https://github.com/pbuabthong) |Shows real-time departures for Pasadena Transit. |
 |[MMM-pathtime](https://github.com/Comf0rTS1997/MMM-pathtime) |comf0rts |An unofficial module to show Port Autority Trans-Hudson(PATH) Train schedules. |
 |[MMM-pekavm](https://github.com/ytmytm/MMM-pekavm) |ytmytm |Station monitor for tram and bus system in Poznań. |
-|[MMM-PetrolPrices](https://github.com/TouaregWarrior/MMM-PetrolPrices) |TouaregWarrior |Find the cheapest petrol and diesel near any UK postcode, directly on your MagicMirror² – no API key or subscription required. |
-
+|[MMM-PetrolPrices](https://github.com/TouaregWarrior/MMM-PetrolPrices) |[TouaregWarrior](https://github.com/TouaregWarrior) |Find the cheapest petrol and diesel near any UK postcode, directly on your MagicMirror² – no API key or subscription required. |
 |[MMM-PGHBus](https://github.com/yuhanx0728/smart-mirror-bus-info) |yuhanx0728 |Real Time Pittsburgh bus information from Port Authority. |
 |[MMM-PID](https://github.com/lucasbotka/MMM-PID) |lucasbotka |Displays real-time public transport departure boards from stops integrated into the PID (Prague Integrated Transport) system, using the free Golemio API. |
 |[MMM-Planefinder](https://github.com/kds54/MMM-Planefinder) |kds54 |Display of planes currently overhead. |
