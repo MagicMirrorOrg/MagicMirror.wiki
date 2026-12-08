@@ -61,6 +61,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CalendarExtPlan](https://github.com/MagicMirrorModules/MMM-CalendarExtPlan) |klaernie |Display daily plan by criteria. This is a plugin module for `MMM-CalendarExt2`. |
 |[MMM-CalendarExtTimeline](https://github.com/MagicMirrorModules/MMM-CalendarExtTimeline) |klaernie |Display current timeline schedules. Works with the default `calendar` module or `MMM-CalendarExt2`. |
 |[MMM-CalendarExtWeekly](https://github.com/xtnh/MMM-CalendarExtWeekly) |xtnh |Shows your calendar events in week columns (the current week and the following ones, side by side). Works with the default `calendar` module. |
+|[MMM-CalendarforSignage](https://github.com/Ryuto-dev/MMM-CalendarforSignage) |Ryuto-dev |Shows shared iCal (.ics) calendars as a full-screen month wall calendar for digital signage. |
 |[MMM-CalendarLegend](https://github.com/ex247/MMM-CalendarLegend) |ex247 |Displays a clean legend/key for your configured calendar feeds. |
 |[MMM-CalendarTodayTomorrow](https://github.com/qunu/MMM-CalendarTodayTomorrow) |qunu |This calendar module functions the same as the default calendar app, but it only displays Today and Tomorrows events. |
 |[MMM-CardDavBirthdaysProvider](https://github.com/ulrichwisser/MMM-CardDavBirthdaysProvider) |Ulrich Wisser |Birthday calendar from your CardDav contacts. |
@@ -152,6 +153,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Navigate](https://github.com/Ax-LED/MMM-Navigate) |AxLED |Connect a rotary encoder to MagicMirror² and use it for navigation inside of MagicMirror². |
 |[MMM-NetworkConnection](https://github.com/slametps/MMM-NetworkConnection) |[Slamet PS](https://github.com/slametps) |Display network connection status (ping, download speed, upload speed). |
 |[MMM-network-signal](https://github.com/PoOwAa/MMM-network-signal) |PoOwAa |Display a solid wifi logo as network signal based on ping speed. |
+|[MMM-NetworkStatus](https://github.com/Ryuto-dev/MMM-NetworkStatus) |Ryuto-dev |Shows internet connectivity, ping and download/upload speeds using text and icons only, no npm dependencies; successor of the unmaintained MMM-NetworkConnection. |
 |[MMM-NotificationSender](https://github.com/ChrisF1976/MMM-NotificationSender) |[ChrisF1976](https://github.com/ChrisF1976) |Provides a simple UI with buttons to send customizable notifications to other modules. |
 |[MMM-NotificationTrigger](https://github.com/MMRIZE/MMM-NotificationTrigger) |MMRIZE |MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION. |
 |[MMM-OnScreenMenu](https://github.com/shbatm/MMM-OnScreenMenu) |shbatm |Simple On-Screen Menu for controlling the MagicMirror². |
@@ -795,6 +797,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-HK-Transport-ETA](https://github.com/winstonma/MMM-HK-Transport-ETA) |[winstonma](https://github.com/winstonma) |Display Estimated Time of Arrival (ETA) of Hong Kong public transport. |
 |[mm-hsl-timetable](https://github.com/ZakarFin/mm-hsl-timetable) |ZakarFin |Display departures for public transport in Helsinki region - Finland. |
 |[MMM-iAmGoingThere](https://github.com/gitgitaway/MMM-iAmGoingThere) |gitgitaway |Designed for travelers and flight enthusiasts to track upcoming trips and visualize their past travel history, uses amChart5. |
+|[MMM-ibako_busvision](https://github.com/Ryuto-dev/MMM-ibako_busvision) |Ryuto-dev |Shows upcoming bus departures for selected stops in the Mito area of Japan from the Ibaraki Kotsu Bus-Vision service. |
 |[MMM-IDF-LOCALTRANSPORT](https://github.com/djey47/MMM-IDF-LOCALTRANSPORT) |[djey47](https://github.com/djey47) |Local transport in IDF (STIF) module based on [MMM-Paris-RATP-PG](https://github.com/da4throux/MMM-Paris-RATP-PG). |
 |[MMM-IdF-Transport](https://github.com/FalseIlyu/MMM-IdF-Transport) |[FalseIlyu](https://github.com/FalseIlyu) |Display next bus/tramway/metro/train in the Paris/Ile-de-France region in France using IDFM API. |
 |[MMM-idos](https://github.com/soyrubio/MMM-idos) |[soyrubio](https://github.com/soyrubio) |Display estimated departures for public transport stops in the Czech Republic. |
@@ -1062,6 +1065,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-HomeConnect2](https://github.com/HeikoGr/MMM-HomeConnect2) |[HeikoGr](https://github.com/HeikoGr) |Shows status such as remaining program time of your Home Connect appliances. Based on djeriks module MMM-HomeConnect, but with headless auth workflow. |
 |[MMM-Homematic](https://github.com/Sickboy78/MMM-Homematic) |[Sickboy78](https://github.com/Sickboy78) |Shows values and warnings from HomeMatic smart home components and system variables as text and/or icons. Highly flexible and customizable design. |
 |[MMM-Homematic-Rooms](https://github.com/JFWenisch/MMM-Homematic-Rooms) |[JFWenisch](https://github.com/JFWenisch) |Requests device information from the HomeMatic CCU and displays them grouped by the assigned room. |
+|[MMM-HomePowerMonitor_forPanasonic](https://github.com/Ryuto-dev/MMM-HomePowerMonitor_forPanasonic) |Ryuto-dev |Displays live solar, grid and home power flow, self-sufficiency ratio and totals from Panasonic energy monitors such as the VBPX274. |
 |[MMM-Home-Presence](https://github.com/tomgroenwoldt/MMM-home-presence) |[tomgroenwoldt](https://github.com/tomgroenwoldt) |Monitors reachability of local IP addresses. |
 |[MMM-Hoymiles-Wifi](https://github.com/schris88/MMM-Hoymiles-Wifi) |schris88 & evroom |Shows the current PV output of a Wifi enabled HMS Hoymiles inverter. |
 |[MMM-HRS-PickupPlan](https://github.com/maan75/MMM-HRS-PickupPlan) |[Martin Andreassen](https://github.com/maan75) |Display upcoming pickup dates for garbage in the Norwegian municipalities of Harstad, Narvik, Evenes, Gratangen, Ibestad, Kvæfjord, Lavangen and Tjeldsund. |
