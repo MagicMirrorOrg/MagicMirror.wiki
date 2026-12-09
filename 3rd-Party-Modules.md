@@ -237,6 +237,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-ApexLegends](https://github.com/retroflex/MMM-ApexLegends) |retroflex |Shows stats (level, kills and global rank) for players of Apex Legends. |
 |[MMM-APOD](https://github.com/grenagit/MMM-APOD) |Grena |Display the last Astronomy Picture Of the Day (APOD). This is an evolution of MMM-nasaastropic. Supports image and video and display title, description and copyright. |
 |[MMM-ArtReference](https://github.com/Hkattelu/MMM-ArtReference) |Hkattelu |Displays drawing reference images and lets you manage them from a phone. Supports batch uploads, thumbnail and swipe navigation, grayscale, flipping, a thirds grid, and adjustable posterization. |
+|[MMM-AsteroidWatch](https://github.com/TouaregWarrior/MMM-AsteroidWatch/)|[TouaregWarrior](https://github.com/TouaregWarrior)|A MagicMirror² module displaying upcoming near-Earth asteroid encounters using NASA/JPL close-approach data. No API key or external npm dependencies required.|
 |[MMM-Astrology](https://github.com/cowboysdude/MMM-Astrology) |Cowboysdude |Displays daily, weekly or monthly horoscopes. |
 |[MMM-AvfallshentingOslo](https://github.com/blixhavn/MMM-AvfallshentingOslo) |Blixhavn |Show the next waste pickup dates for any address in Oslo, Norway. |
 |[MMM-BackgroundSlideshow](https://github.com/darickc/MMM-BackgroundSlideshow) |darickc |Show fullscreen slideshow in background from images in a local folder. Great for a photo frame. |
