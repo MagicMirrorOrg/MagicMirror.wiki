@@ -1229,7 +1229,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Profilepicture](https://github.com/Snille/MMM-Profilepicture) |[Snille](https://github.com/Snille) |Adding a background picture to the current profile. |
 |[MMM-Puck](https://github.com/themox/MMM-Puck)|themox |Basic [Puck.js](https://www.puck-js.com/) bluetooth button integration with your mirror.|
 |[MMM-PushBulletNotifications](https://github.com/basknol/MMM-PushBulletNotifications) |basknol |Display notifications from phone and PC and control your mirror using Pushbullet (API). |
-| [MMM-PVForecast](https://github.com/ChrisF1976/MMM-PVForecast) | [ChrisF1976](https://github.com/ChrisF1976) |Displays PV forecasts, actual production, battery state and forecast comparison using Solcast, Forecast.Solar and Fronius GEN24 data. |
+|[MMM-PVForecast](https://github.com/ChrisF1976/MMM-PVForecast) |[ChrisF1976](https://github.com/ChrisF1976) |Displays PV forecasts, actual production, battery state and forecast comparison using Solcast, Forecast.Solar and Fronius GEN24 data. |
 |[MMM-PVoutput](https://github.com/mw46d/MMM-PVoutput) |mw46d |Display Solar PV generation and consumption data based on pvoutput.org API.|
 |[MMM-QBittorrent](https://github.com/th3pajay/MMM-QBittorrent) |th3pajay |Display QBittorrent overall and per torrent progress and transfer details. |
 |[MMM-QRCode](https://github.com/uxigene/MMM-QRCode) |uxigene |Show QR code of encoded text. |
