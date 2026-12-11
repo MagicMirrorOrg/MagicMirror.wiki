@@ -874,7 +874,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SNCF](https://github.com/tsoonav/MMM-SNCF) |tsoonav |Display upcoming trains between 2 SNCF stations (France). |
 |[MMM-SNCF-Station-Board](https://github.com/Kamasoutra/MMM-SNCF-Station-Board) | [Kamasoutra](https://github.com/Kamasoutra) |Displays upcoming SNCF departures and arrivals for a station. No API token required — scrapes ter.sncf.com via FlareSolverr. |
 |[MMM-socialbicycles](https://github.com/0lek/MMM-socialbicycles) |0lek |Station monitor for bicycle networks based on the Socialbicycles API/Infrastructure, e.g. Wavelo in Kraków, Poland. |
-|[MMM-SpaceMissionTracker](https://github.com/TouaregWarrior/MMM-SpaceMissionTracker/) |[TouaregWarrior](https://github.com/TouaregWarrior) |A MagicMirror² module displaying selected spacecraft, elapsed mission time, Earth distance and mission milestones. Distance is calculated from NASA/JPL Horizons Earth-centred geometric position vectors. |
+|[MMM-SpaceMissionTracker](https://github.com/TouaregWarrior/MMM-SpaceMissionTracker/) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays selected spacecraft, elapsed mission time, Earth distance and mission milestones. Distance is calculated from NASA/JPL Horizons Earth-centred geometric position vectors. |
 |[MMM-Star-Metro](https://github.com/alexandreLavenant/MMM-Star-Metro) |alexandreLavenant |Display upcoming metros in Rennes (France). |
 |[MMM-stib2](https://github.com/bendardenne/MMM-stib2) |bendardenne |STIB waiting times. Re-write of danito's MMM-stib, using the official STIB API and no XML parsing. |
 |[MMM-SwissCommute](https://github.com/nixnuex/MMM-SwissCommute) |nixnuex |Display the next departures for your favorite (train) connection in Switzerland (SBB). |
@@ -1232,7 +1232,7 @@ The following modules are maintained by their respective authors. If you have a 
 | [MMM-PVForecast](https://github.com/ChrisF1976/MMM-PVForecast) | [ChrisF1976](https://github.com/ChrisF1976) |Displays PV forecasts, actual production, battery state and forecast comparison using Solcast, Forecast.Solar and Fronius GEN24 data. |
 |[MMM-PVoutput](https://github.com/mw46d/MMM-PVoutput) |mw46d |Display Solar PV generation and consumption data based on pvoutput.org API.|
 |[MMM-QBittorrent](https://github.com/th3pajay/MMM-QBittorrent) |th3pajay |Display QBittorrent overall and per torrent progress and transfer details. |
-|[MMM-QRCode](https://github.com/uxigene/MMM-QRCode) |uxigene |Show QRCode image of encoded text. |
+|[MMM-QRCode](https://github.com/uxigene/MMM-QRCode) |uxigene |Show QR code of encoded text. |
 |[MMM-QR-Remote-Link](https://github.com/JasonVonKrueger/MMM-QR-Remote-Link) |Roger Poore |Display a QR code with a link to a local module. |
 |[MMM-Radarr](https://github.com/gravitykillseverything/MMM-Radarr) |gravitykillseverything |Displays recent downloads and upcoming monitored movies from Radarr. |
 |[MMM-RadarPresence](https://github.com/Harishcchadichal/MMM-RadarPresence) |[Harish](https://github.com/Harishcchadichal) & Nikhil |Uses a radar sensor to detect presence and control your MagicMirror's display accordingly. |
@@ -1335,11 +1335,11 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-TRV-WastePlan](https://github.com/reidarw/MMM-TRV-WastePlan) |[reidarw](https://github.com/reidarw) |Display the waste plan for your destination in Trondheim, Norway. |
 |[MMM-TuyaSL](https://github.com/slametps/MMM-TuyaSL) |[Slamet PS](https://github.com/slametps) |Display the status of smarthome devices based on Tuya IoT-Platform (managed by SmartLife app). |
 |[MMM-Transmission](https://github.com/nikxif/MMM-Transmission) |[nikxif](https://github.com/nikxif) |Connect to the Transmission BitTorrent client and display current torrent list information. |
-|[MMM-UKPowerGrid](https://github.com/TouaregWarrior/MMM-UKPowerGrid/) |[TouaregWarrior](https://github.com/TouaregWarrior) |A compact overview of Great Britain's electricity network for MagicMirror². No API key or additional npm dependencies required. |
+|[MMM-UKPowerGrid](https://github.com/TouaregWarrior/MMM-UKPowerGrid/) |[TouaregWarrior](https://github.com/TouaregWarrior) |A compact overview of Great Britain's electricity network. No API key required. |
 |[MMM-UniFi-Voucher](https://github.com/bacherd/MMM-UniFi-Voucher) |bacherd |Displays UniFi hotspot vouchers. |
 |[MMM-UniFiHotspotVouchers](https://github.com/rroach3753/MMM-UniFiHotspotVouchers) |[Rickey Roach](https://github.com/rroach3753) |Display UniFi Hotspot Vouchers for UniFi Hotspot Portal Access. |
 |[MMM-GoveeSmartHomeStatus](https://github.com/rroach3753/MMM-GoveeSmartHomeStatus) |[Rickey Roach](https://github.com/rroach3753) |Displays your Govee Smart Devices. |
-|[MMM-UniFiGuestWiFi](https://github.com/rroach3753/MMM-UniFiGuestWiFi) |[Rickey Roach](https://github.com/rroach3753) |Displays a qr code to scan to connect along with voucher code or portal password to a UniFi Guest WiFi network making use of the Hotspot Portal Feature. |
+|[MMM-UniFiGuestWiFi](https://github.com/rroach3753/MMM-UniFiGuestWiFi) |[Rickey Roach](https://github.com/rroach3753) |Displays a QR code to scan to connect along with voucher code or portal password to a UniFi Guest WiFi network making use of the Hotspot Portal Feature. |
 |[MMM-AnkerDeviceStatus](https://github.com/rroach3753/MMM-AnkerDeviceStatus) |[Rickey Roach](https://github.com/rroach3753) |Displays Anker SOLIX and supported Wi-Fi power device status. |
 |[MMM-Universal-Pir](https://gitlab.com/khassel/MMM-Universal-Pir) |[karsten13](https://gitlab.com/karsten13) |A simple PIR motion sensor module where you can specify your own commands for controlling gpio and screen. |
 |[MMM-UniFiProtect](https://github.com/awestley/MMM-UniFiProtect) |awestley |UniFi Protect: live camera video (fMP4/MSE), motion and doorbell alerts, smart (AI) detection events. Auth, WebSockets, and streaming run in node_helper.js on the mirror; the browser gets video segments, snapshots, and notifications. |
@@ -1362,7 +1362,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Whoshome](https://github.com/yedidiaklein/MMM-whoshome) |YedidiaKlein |Get info about who is home, based on ping to cell phone. Like Mrs. Weasley clock. |
 |[MMM-Widget](https://github.com/ulrichwisser/MMM-Widget) |ulrichwisser |Inserting, evaluating, excuting external web widgets on MM. |
 |[MMM-WifiLink](https://github.com/ago1776/MMM-WifiLink) |ago1776 |iOS-style Wi-Fi signal bars coloured by link quality, read from iw (real dBm). Linux only, no API key. |
-|[MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) |TeraTech |Displays WiFi password and QRCode. |
+|[MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) |TeraTech |Displays WiFi password and QR code. |
 |[MMM-WootDeals](https://github.com/AdamKogut/MMM-WootDeals) |AdamKogut |Displays Woot! featured daily deals in a carousel like grid. |
 |[MMM-WS281X-Server](https://github.com/coderpussy/MMM-WS281X-Server) |c0d3rpu55y |Have ws2812 LEDs on your mirror with [RPI-WS2812-Server](https://github.com/tom-2015/rpi-ws2812-server). |
 |[MMM-Xdg-Open](https://github.com/cybex-dev/MMM-XDG-OPEN) |[cybex-dev](https://github.com/cybex-dev) |Opens a file, URL, etc using default applications for a particular MIME, all done by using the [Notification Mechanism](https://github.com/MagicMirrorOrg/MagicMirror/wiki/notifications). |
