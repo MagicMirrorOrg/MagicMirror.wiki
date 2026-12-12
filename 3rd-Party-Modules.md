@@ -1517,6 +1517,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeatherBackground](https://github.com/BrianHepler/MMM-WeatherBackground) |[Brian Hepler](https://github.com/BrianHepler) |Dynamically loaded weather image background from Unsplash. This is a plugin of other weather modules. |
 |[MMM-WeatherChart](https://github.com/mtatsuma/MMM-WeatherChart) |[mtatsuma](https://github.com/mtatsuma) |Display a weather forecast chart using [OpenWeather](https://openweathermap.org) API and [Chart.js](https://www.chartjs.org), an open-source library to plot data on charts. |
 |[mmm-weatherchart](https://github.com/paphko/mmm-weatherchart) |paphko |Display a weather diagram provided by yr.no. |
+|[MMM-WeatherClock](https://github.com/TouaregWarrior/MMM-WeatherClock/) |[TouaregWarrior](https://github.com/TouaregWarrior) |A compact clock and current temperature display for MagicMirror² by TouaregWarrior. |
 |[MMM-WeatherDependentClothes](https://github.com/fruestueck/MMM-WeatherDependentClothes) |[fruestueck](https://github.com/fruestueck) |Display clothing depending on the weather forecast and your personal preferences. |
 |[MMM-WeatherEffects](https://github.com/cgillinger/MMM-WeatherEffects) |cgillinger |Adds dynamic weather-based effects to your mirror. |
 |[MMM-WeatherGraph](https://github.com/FlatPepsi17/MMM-WeatherGraph) |FlatPepsi |Weather forecast with rain & temp graphs. Lots of options to turn on & off. Data from OpenWeatherMap API. |
