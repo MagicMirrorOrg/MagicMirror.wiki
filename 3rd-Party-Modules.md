@@ -906,6 +906,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Tronity](https://github.com/robotfishe/MMM-Tronity) |robotfishe |Pull charging and range data from your EV via Tronity Platform. |
 |[MMM-Tube-Status](https://github.com/nigel-daniels/MMM-Tube-Status) |nigel-daniels |Simple at-a-glance display of the London Underground system status. See [MMM-TFL-Status](https://github.com/emanuele-albini/MMM-TFL-Status) for more modes (e.g., Elizabeth line, DLR, Buses, Tram, etc.). |
 |[MMM-TUZSAZaragoza](https://github.com/hxreborn/MMM-TUZSAZaragoza) |hxreborn |Get estimations for bus stops in the city of Zaragoza (Spain). |
+|[MMM-TWMetro](https://github.com/owensy/MMM-TWMetro) |Owensy |Live Tyne and Wear Metro departures for your station, for both platforms, with Nexus service alerts. Uses the public Nexus live map, no API key. Based on MMM-NexusMetroRTI. |
 |[MMM-uber](https://github.com/kyle-kelly/MMM-uber) |kyle-kelly |Estimated arrival times for UBER. |
 |[MMM-UKLiveBusStopInfo](https://github.com/nwootton/MMM-UKLiveBusStopInfo) |nwootton |Displays LIVE UK information about a specific bus stop and the routes that serve it. |
 |[MMM-UKLiveTrainDepartures](https://github.com/XBCreepinJesus/MMM-UKLiveTrainDepartures) |XBCreepinJesus |Show live train departure/arrival times for the UK's National Rail network. |
