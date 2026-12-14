@@ -1341,6 +1341,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-UKPowerGrid](https://github.com/TouaregWarrior/MMM-UKPowerGrid/) |[TouaregWarrior](https://github.com/TouaregWarrior) |A compact overview of Great Britain's electricity network. No API key required. |
 |[MMM-UniFi-Voucher](https://github.com/bacherd/MMM-UniFi-Voucher) |bacherd |Displays UniFi hotspot vouchers. |
 |[MMM-UniFiHotspotVouchers](https://github.com/rroach3753/MMM-UniFiHotspotVouchers) |[Rickey Roach](https://github.com/rroach3753) |Display UniFi Hotspot Vouchers for UniFi Hotspot Portal Access. |
+|[MMM-UPSBattery](https://github.com/miniboathead/MMM-UPSBattery) |[Souperman](https://github.com/miniboathead) |Display the stats for your Waveshare UPS HAT (E) Battery with various metrics. |
 |[MMM-GoveeSmartHomeStatus](https://github.com/rroach3753/MMM-GoveeSmartHomeStatus) |[Rickey Roach](https://github.com/rroach3753) |Displays your Govee Smart Devices. |
 |[MMM-UniFiGuestWiFi](https://github.com/rroach3753/MMM-UniFiGuestWiFi) |[Rickey Roach](https://github.com/rroach3753) |Displays a QR code to scan to connect along with voucher code or portal password to a UniFi Guest WiFi network making use of the Hotspot Portal Feature. |
 |[MMM-AnkerDeviceStatus](https://github.com/rroach3753/MMM-AnkerDeviceStatus) |[Rickey Roach](https://github.com/rroach3753) |Displays Anker SOLIX and supported Wi-Fi power device status. |
