@@ -618,6 +618,7 @@ The following modules are maintained by their respective authors. If you have a 
 
 |Title |Maintainer |Description |
 |:-|:-:|:-|
+|[MMM-AHBoodschappen](https://github.com/nduijvelshoff/MMM-AHBoodschappen) |nduijvelshoff |Shows your open [Albert Heijn](https://www.ah.nl) (Dutch supermarket) order with its delivery day, or your shopping list when no order is open. Read-only; uses the unofficial API of the AH app. |
 |[MMM-Airtable](https://github.com/yashatgit/MMM-Airtable) |Yash |Display tables from Airtable. |
 |[MMM-AnyList](https://github.com/codetheweb/MMM-AnyList) |codetheweb |Display a list from the AnyList app. |
 |[MMM-Bring](https://github.com/rkorell/MMM-Bring) |[Dr. Ralf Korell](https://github.com/rkorell/) |Display a Bring! shopping list in a flexible view and touch support. |
