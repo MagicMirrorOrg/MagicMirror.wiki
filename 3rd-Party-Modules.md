@@ -154,7 +154,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-NetworkConnection](https://github.com/slametps/MMM-NetworkConnection) |[Slamet PS](https://github.com/slametps) |Display network connection status (ping, download speed, upload speed). |
 |[MMM-network-signal](https://github.com/PoOwAa/MMM-network-signal) |PoOwAa |Display a solid wifi logo as network signal based on ping speed. |
 |[MMM-NetworkStatus](https://github.com/Ryuto-dev/MMM-NetworkStatus) |Ryuto-dev |Shows internet connectivity, ping and download/upload speeds using text and icons only, no npm dependencies; successor of the unmaintained MMM-NetworkConnection. |
-|[MMM-NetworkWatch](https://github.com/TouaregWarrior/MMM-NetworkWatch/) |[TouaregWarrior](https://github.com/TouaregWarrior) |A compact network monitor for MagicMirror². Checks run on the mirror server. No account or device agent is needed. |
+|[MMM-NetworkWatch](https://github.com/TouaregWarrior/MMM-NetworkWatch/) |[TouaregWarrior](https://github.com/TouaregWarrior) |A compact network monitor. Checks run on the mirror server. |
 |[MMM-NotificationSender](https://github.com/ChrisF1976/MMM-NotificationSender) |[ChrisF1976](https://github.com/ChrisF1976) |Provides a simple UI with buttons to send customizable notifications to other modules. |
 |[MMM-NotificationTrigger](https://github.com/MMRIZE/MMM-NotificationTrigger) |MMRIZE |MMM-NotificationTrigger is a simple notification relay which can convert notifications from TRIGGER_NOTIFICATION to FIRE_NOTIFICATION. |
 |[MMM-OnScreenMenu](https://github.com/shbatm/MMM-OnScreenMenu) |shbatm |Simple On-Screen Menu for controlling the MagicMirror². |
@@ -557,7 +557,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976) |Helps you visualize your progress after quitting smoking. |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie |Displays last reading from your Dexcom G6 via the share API. |
 |[MMM-TickRisk](https://github.com/Fleker/MMM-TickRisk) |fleker |Fetches and displays the Fordham Tri-State Tick Risk. |
-|[MMM-UKSafetyAlerts](https://github.com/TouaregWarrior/UKSafetyAlerts) |[TouaregWarrior](https://github.com/TouaregWarrior) |A MagicMirror² module by TouaregWarrior displaying recent official food recalls, allergy alerts and consumer product safety notices. |
+|[MMM-UKSafetyAlerts](https://github.com/TouaregWarrior/MMM-UKSafetyAlerts) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays recent official food recalls, allergy alerts and consumer product safety notices. |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides |A simple Water Reminder Module. |
 
 ### News / Information
@@ -1309,7 +1309,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Strava-Last-Activity-Map](https://github.com/tylerstambaugh/MMM-Strava-Last-Activity-Map) |[tylerstambaugh](https://github.com/tylerstambaugh) |Shows the map of your last public activity uploaded to [Strava](https://www.strava.com) along with the title, date, distance and time. |
 |[MMM-StreamerStatus](https://github.com/brandaorafael/MMM-StreamerStatus) |[brandaorafael](https://github.com/brandaorafael) |Show which streamers from your list are currently live on Twitch, Kick, and YouTube. Displays name, platform, current game/category, and live viewer count. List and card display styles. |
 |[MMM-SunnyPortal](https://github.com/linuxtuxie/MMM-SunnyPortal) |linuxtuxie |Display the current, monthly and yearly power output of your SunnyPortal Solar Panels.(<https://www.sunnyportal.com>). |
-|[MMM-Sunsynk](https://github.com/TouaregWarrior/MMM-Sunsynk/) |[TouaregWarrior](https://github.com/TouaregWarrior) |Display Sunsynk solar, battery and household energy flow on MagicMirror². |
+|[MMM-Sunsynk](https://github.com/TouaregWarrior/MMM-Sunsynk/) |[TouaregWarrior](https://github.com/TouaregWarrior) |Display Sunsynk solar, battery and household energy flow. |
 |[MMM-SweepClock](https://github.com/mumblebaj/MMM-SweepClock) |[mumblebaj](https://github.com/mumblebaj) |Display a classic railway clock. |
 |[MMM-Swipe](https://github.com/Simon089/MMM-Swipe) |Simon089 |Uses 2 HC-SR04 ultrasonic sensors to determing hand position to produce a "Swipe Left", "Swipe Right", or "Press". |
 |[MMM-Synology-Download_Station](https://github.com/TAGinside/MMM-Synology-Download_Station) |TAGinside |Display Synology Download Station tasks. Auto-hide when no tasks. |
@@ -1495,7 +1495,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-RecentRainfall](https://github.com/vincep5/MMM-RecentRainfall) |vincep5 |Display recent US rainfall with a small map of your state. |
 |[MMM-Regenradar](https://github.com/Linas1234/MMM-Regenradar) |Linas1234 |Rain radar for locations in Germany. The weather dates were provided by [Morgenwirdes](https://morgenwirdes.de). |
 |[MMM-RemoteTemperature](https://github.com/balassy/MMM-RemoteTemperature) |[balassy](https://github.com/balassy) |Displays the temperature from a remote sensor that is capable to POST the measured value through HTTP protocol in JSON. |
-|[MMM-RiverWatch](https://github.com/TouaregWarrior/MMM-RiverWatch) |[TouaregWarrior](https://github.com/TouaregWarrior) |A MagicMirror² module by TouaregWarrior showing nearby river levels and flood warnings in England. |
+|[MMM-RiverWatch](https://github.com/TouaregWarrior/MMM-RiverWatch) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays nearby river levels and flood warnings in England. |
 |[MMM-RunningForecast](https://github.com/supermem613/MMM-RunningForecast) |supermem613 |Displays running forecasts from weather.com. |
 |[MMM-SevereWeatherAlerts](https://github.com/syntosys-101/MMM-SevereWeatherAlerts) |syntosys-101 |Displays forecast for today and 3 days with added severe weather warnings. |
 |[MMM-SnowDay](https://github.com/matthew-burley/MMM-SnowDay) |mat |Displays the percentage chance of getting a snow day tomorrow for a provided postal code. |
@@ -1521,7 +1521,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-WeatherBackground](https://github.com/BrianHepler/MMM-WeatherBackground) |[Brian Hepler](https://github.com/BrianHepler) |Dynamically loaded weather image background from Unsplash. This is a plugin of other weather modules. |
 |[MMM-WeatherChart](https://github.com/mtatsuma/MMM-WeatherChart) |[mtatsuma](https://github.com/mtatsuma) |Display a weather forecast chart using [OpenWeather](https://openweathermap.org) API and [Chart.js](https://www.chartjs.org), an open-source library to plot data on charts. |
 |[mmm-weatherchart](https://github.com/paphko/mmm-weatherchart) |paphko |Display a weather diagram provided by yr.no. |
-|[MMM-WeatherClock](https://github.com/TouaregWarrior/MMM-WeatherClock/) |[TouaregWarrior](https://github.com/TouaregWarrior) |A compact clock and current temperature display for MagicMirror² by TouaregWarrior. |
+|[MMM-WeatherClock](https://github.com/TouaregWarrior/MMM-WeatherClock/) |[TouaregWarrior](https://github.com/TouaregWarrior) |A compact clock and current temperature display. |
 |[MMM-WeatherDependentClothes](https://github.com/fruestueck/MMM-WeatherDependentClothes) |[fruestueck](https://github.com/fruestueck) |Display clothing depending on the weather forecast and your personal preferences. |
 |[MMM-WeatherEffects](https://github.com/cgillinger/MMM-WeatherEffects) |cgillinger |Adds dynamic weather-based effects to your mirror. |
 |[MMM-WeatherGraph](https://github.com/FlatPepsi17/MMM-WeatherGraph) |FlatPepsi |Weather forecast with rain & temp graphs. Lots of options to turn on & off. Data from OpenWeatherMap API. |
