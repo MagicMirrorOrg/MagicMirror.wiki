@@ -557,6 +557,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SmokeFree](https://github.com/ChrisF1976/MMM-SmokeFree) |[ChrisF1976](https://github.com/ChrisF1976) |Helps you visualize your progress after quitting smoking. |
 |[MMM-SugarValue](https://github.com/balharrie/MMM-SugarValue) |balharrie |Displays last reading from your Dexcom G6 via the share API. |
 |[MMM-TickRisk](https://github.com/Fleker/MMM-TickRisk) |fleker |Fetches and displays the Fordham Tri-State Tick Risk. |
+|[MMM-UKSafetyAlerts](https://github.com/TouaregWarrior/UKSafetyAlerts) |[TouaregWarrior](https://github.com/TouaregWarrior) |A MagicMirror² module by TouaregWarrior displaying recent official food recalls, allergy alerts and consumer product safety notices. |
 |[MMM-WaterReminder](https://github.com/thiagomides/MMM-WaterReminder) |thiagomides |A simple Water Reminder Module. |
 
 ### News / Information
