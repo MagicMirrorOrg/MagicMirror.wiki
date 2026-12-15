@@ -401,7 +401,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-OneDrive](https://github.com/hermanho/MMM-OneDrive) |[hermanho](https://github.com/hermanho) |Display your photos from Microsoft OneDrive. |
 |[MMM-OnlineImagesViewer](https://github.com/NicholasRasi/MMM-OnlineImagesViewer) |[NicholasRasi](https://github.com/NicholasRasi) |Displays images from online URLs, useful for showing images from webcams. |
 |[MMM-OnSpotifyDude](https://github.com/mezderman/MMM-OnSpotifyDude) |[mezderman](https://github.com/mezderman) |The Dude from The Big Lebowski providing some laid-back commentary on the currently playing song on Spotify. Using OpenAI LLM. |
-|[MMM-OrbitalReentry](https://github.com/TouaregWarrior/MMM-OrbitalReentry) |[TouaregWarrior](https://github.com/TouaregWarrior) |A MagicMirror² module by TouaregWarrior that shows when satellites, spent rocket bodies and space debris are expected to re-enter Earth’s atmosphere. |
+|[MMM-OrbitalReentry](https://github.com/TouaregWarrior/MMM-OrbitalReentry) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays when satellites, spent rocket bodies and space debris are expected to re-enter Earth’s atmosphere. |
 |[MM-orrery](https://github.com/hoyski/MM-orrery) |[hoyski](https://github.com/hoyski) |Display all of the planets and their current positions relative to the sun. |
 |[MMM-OverlayEffects](https://github.com/bl8demast3r/MMM-OverlayEffects) |[bl8demast3r](https://github.com/bl8demast3r) |It adds a seasonal overlay. |
 |[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex |Shows stats for Overwatch players. |
