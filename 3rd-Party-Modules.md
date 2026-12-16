@@ -535,6 +535,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker. |
 |[mmm-uah-currency](https://github.com/wzooff/mmm-uah-currency) |wzooff |Display UAH currency from bank.gov.ua. |
 |[MMM-YNAB](https://github.com/thesoftwarejedi/MMM-YNAB) |thesoftwarejedi |Displays categories of your choosing from your YNAB budget. |
+|[MMM-Markets](https://github.com/KristijanS99/MMM-Markets) |KristijanS99 |Display stocks and currency pairs with line charts in three layouts (rows, tiles, featured). Exchange rates from the European Central Bank need no key; stocks use your own free Tiingo or Alpha Vantage key. |
 
 ### Health
 
