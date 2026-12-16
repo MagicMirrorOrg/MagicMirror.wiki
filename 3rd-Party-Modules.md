@@ -601,6 +601,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module). |
 |[MMM-NINA](https://github.com/jalibu/MMM-NINA) |jalibu & KristjanESPERANTO |Client implementation for German NINA Warn API. Supports alerts of KatWarn, Biwapp and Mowas. |
 |[MMM-NOKElectricityForecast](https://github.com/AndreasHagman/MMM-NOKElectricityForecast) |Andreas Hagman |Norwegian electricity prices forecast. |
+|[MMM-NuclearPower](https://github.com/TouaregWarrior/MMM-NuclearPower) |[TouaregWarrior](https://github.com/TouaregWarrior) |A MagicMirror² module by TouaregWarrior showing how much electricity each British nuclear station is supplying and when offline units are expected back. |
 |[MMM-Oelpreise](https://github.com/eckonator/MMM-Oelpreise) |[Eckonator](https://github.com/eckonator) |The module displays oil prices for the current year based on Chart.js and the API of heizoel24.de. |
 |[MMM-OpeningHours](https://github.com/mumblebaj/MMM-OpeningHours) |[mumblebaj](https://github.com/mumblebaj) |Display places opening hours. |
 |[MMM-OnThisDay](https://github.com/nkl-kst/MMM-OnThisDay) |[nkl-kst](https://github.com/nkl-kst) |Display historical events from Wikipedia based on the current date. |
