@@ -522,6 +522,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FlyBy](https://github.com/Thomas-Mildner/MMM-FlyBy) |Thomas-Mildner |Animates custom images flying across your screen. |
 |[MMM-Helium-Wallet](https://github.com/hayseedbyte/MMM-Helium-Wallet) |hayseedbyte |Display your helium wallet balance and value (in your chosen currency). |
 |[MMM-Jast](https://github.com/jalibu/MMM-Jast) |jalibu & KristjanESPERANTO |A simple but powerful vertical, horizontal or static stock ticker based on Yahoo's finance API. Supports international stocks, crypto currencies and index symbols. No API key required. |
+|[MMM-Markets](https://github.com/KristijanS99/MMM-Markets) |KristijanS99 |Display stocks and currency pairs with line charts in three layouts (rows, tiles, featured). Exchange rates from the European Central Bank need no key; stocks use your own free Tiingo or Alpha Vantage key. |
 |[MMM-MCHF-Tide](https://github.com/FoggEyez/MMM-MCHF-Tide) |[FoggEyez](https://github.com/FoggEyez) |US economic releases via FRED with clear reporting periods; requires Python 3. Public preview. |
 |[MMM-MktIndex](https://github.com/thess/MMM-MktIndex) |thess |Display market indices using (free) Yahoo Finance API. |
 |[MMM-NFTcollections](https://github.com/TemianMihai/MMM-NFTcollections) |TemianMihai |Display details about a NFT collection. |
@@ -535,7 +536,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker. |
 |[mmm-uah-currency](https://github.com/wzooff/mmm-uah-currency) |wzooff |Display UAH currency from bank.gov.ua. |
 |[MMM-YNAB](https://github.com/thesoftwarejedi/MMM-YNAB) |thesoftwarejedi |Displays categories of your choosing from your YNAB budget. |
-|[MMM-Markets](https://github.com/KristijanS99/MMM-Markets) |KristijanS99 |Display stocks and currency pairs with line charts in three layouts (rows, tiles, featured). Exchange rates from the European Central Bank need no key; stocks use your own free Tiingo or Alpha Vantage key. |
 
 ### Health
 
@@ -601,7 +601,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-News-QR](https://github.com/nischi/MMM-News-QR) |Nischi |Add a QR Code with the link to the showing Newsfeed (Default Newsfeed Module). |
 |[MMM-NINA](https://github.com/jalibu/MMM-NINA) |jalibu & KristjanESPERANTO |Client implementation for German NINA Warn API. Supports alerts of KatWarn, Biwapp and Mowas. |
 |[MMM-NOKElectricityForecast](https://github.com/AndreasHagman/MMM-NOKElectricityForecast) |Andreas Hagman |Norwegian electricity prices forecast. |
-|[MMM-NuclearPower](https://github.com/TouaregWarrior/MMM-NuclearPower) |[TouaregWarrior](https://github.com/TouaregWarrior) |A MagicMirror² module by TouaregWarrior showing how much electricity each British nuclear station is supplying and when offline units are expected back. |
+|[MMM-NuclearPower](https://github.com/TouaregWarrior/MMM-NuclearPower) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays how much electricity each British nuclear station is supplying and when offline units are expected back. |
 |[MMM-Oelpreise](https://github.com/eckonator/MMM-Oelpreise) |[Eckonator](https://github.com/eckonator) |The module displays oil prices for the current year based on Chart.js and the API of heizoel24.de. |
 |[MMM-OpeningHours](https://github.com/mumblebaj/MMM-OpeningHours) |[mumblebaj](https://github.com/mumblebaj) |Display places opening hours. |
 |[MMM-OnThisDay](https://github.com/nkl-kst/MMM-OnThisDay) |[nkl-kst](https://github.com/nkl-kst) |Display historical events from Wikipedia based on the current date. |
@@ -612,7 +612,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Reddit-News-Ticker](https://github.com/hayseedbyte/MMM-Reddit-News-Ticker) |[hayseedbyte](https://github.com/hayseedbyte) |Horizontal scrolling news ticker using reddit r/news titles to avoid clickbait. |
 |[MMM-Russianwarship](https://github.com/uncleLem/MMM-Russianwarship) |[uncleLem](https://github.com/uncleLem) |The total losses of the russian occupier since the full-scale invasion in Ukraine, per General Staff of the Armed Forces of Ukraine. |
 |[MMM-Ticknews](https://github.com/cowboysdude/MMM-Ticknews) |Cowboysdude |A news ticker. It shows one headline at a time from any news feeds you like, with how long ago it was posted and where it came from. On a touch mirror, tap a headline to read its summary. |
-|[MMM-UKReservoirs](https://github.com/TouaregWarrior/MMM-UKReservoirs) |[TouaregWarrior](https://github.com/TouaregWarrior) |A [MagicMirror² module by TouaregWarrior showing how full selected UK reservoirs are and how they compare with last year. |
+|[MMM-UKReservoirs](https://github.com/TouaregWarrior/MMM-UKReservoirs) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays how full selected UK reservoirs are and how they compare with last year. |
 |[MMM-WebKnox](https://github.com/webknox/MMM-WebKnox) |[webknox](https://github.com/webknox) |Shows WebKnox answer cards: the week's weather, sunrise and the moon, on this day in history, a joke, or the answer to an everyday question, in English, German, French, Spanish, Portuguese and Italian. Needs a free WebKnox API key (50 answers a day). |
 |[MMM-WeeklySchedule](https://github.com/pinsdorf/MMM-WeeklySchedule) |pinsdorf |Display weekly recurring timetables such as class schedules. |
 |[MMM-wiki](https://github.com/mihairinzis/MMM-wiki) |mrinzis |Displays random Wikipedia snippets. |
