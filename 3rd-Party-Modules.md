@@ -296,6 +296,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-FF-tenor-gif](https://github.com/shin10/MMM-FF-tenor-gif) |shin10 |Display random gifs by topic from [tenor](https://tenor.com). API key required. |
 |[MMM-FF-XKCD](https://github.com/shin10/MMM-FF-XKCD) |shin10 |Show latest, random or your favourite [XKCD](https://xkcd.com) comic. Navigate by events and read on where you left yesterday. |
 |[MMM-Fireworks](https://github.com/ChrisF1976/MMM-Fireworks) |ChrisF1976 |Shows a firework animation on your Mirror. |
+|[MMM-Face-Gesture](https://github.com/Michdo93/MMM-Face-Gesture) |[Michdo93](https://github.com/Michdo93) |Face recognition and hand gestures (swipe, open hand, fist, thumbs up) with one camera – OpenCV only (YuNet, SFace, MediaPipe hand models), no dlib, no cloud, Pi or USB camera; profiles via classes or MMM-ProfileSwitcher. Modernized successor of MMM-Face-Reco-DNN. |
 |[MMM-Face-Reco-DNN](https://github.com/nischi/MMM-Face-Reco-DNN) |Nischi |All new version of Face Recognition with Open CV 4.1 and Deep Neural Network. |
 |[MMM-Faces](https://github.com/njwilliams/MMM-Faces) |njwilliams |Yet Another Facial Recognition system, with admin tooling to make all the AI/ML easy to maintain and supporting hardware acceleration. |
 |[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI) |[EbenKouao](https://github.com/EbenKouao) |This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, or lights based on an individual's face profile being recognized. |
@@ -1403,6 +1404,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Voice-Control](https://github.com/dr4ke616/MMM-Voice-Control) |dr4ke616 |Voice control based on annyang. |
 |[MMM-WhisperGPT](https://github.com/Nikro/MMM-WhisperGPT) |Nikro |Adds a personal ChatGPT (3.5) voice-controlled (through PicoVoice, Whisper, Mimic3) assistant. |
 |[MMM-WebSpeechTTS](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS) |KristjanESPERANTO |A text-to-speech module that uses the browser's Web Speech API.<br><br>Let a voice greet you when your MagicMirror starts up — have the time read aloud at the touch of a button — etc.<br>Other modules can send notifications to this module so that they will be read aloud. |
+|[MMM-Voice-Offline](https://github.com/Michdo93/MMM-Voice-Offline) |[Michdo93](https://github.com/Michdo93) |Offline voice control with wake word ("Hallo Spiegel", "Magic Mirror") using Whisper and Silero VAD via sherpa-onnx – no cloud, no Python, German and English; profiles, pages, own commands, MMM-voice compatible protocol. Modernized successor of MMM-voice. |
 
 ### Weather
 
