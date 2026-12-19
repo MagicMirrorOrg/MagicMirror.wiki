@@ -572,6 +572,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-affluences](https://github.com/kahllenny/MMM-affluences) |kahllenny |Shows the occupancy rate of a place using affluences. |
 |[MMM-AINews](https://github.com/supermem613/MMM-AINews)|supermem613 |Fetches RSS feeds and displays AI-generated summaries using the GitHub Copilot API. |
 |[MMM-air-raid-monitor-ua](https://github.com/PavlenkoM/MagicMirror-air-raid-monitor-ua) |PavlenkoM |Shows the current status of air raid sirens in Ukraine. |
+|[MMM-AntarcticIcebergTracker](https://github.com/TouaregWarrior/MMM-AntarcticIcebergTracker) |[TouaregWarrior](https://github.com/TouaregWarrior) |A [MagicMirror²](https://magicmirror.builders/) module by TouaregWarrior that tracks Antarctica’s largest monitored icebergs using US National Ice Center data. Features rotating iceberg profiles, a polar map, dimensions, surface area, geographical coordinates, drift direction, estimated speed, historical area changes and size comparisons with familiar geographical locations. |
 |[MMM-anotherNewsFeed](https://github.com/MMRIZE/MMM-anotherNewsFeed) |MMRIZE |Modified version of the default newsfeed module. |
 |[MMM-APSystemsEZ1](https://github.com/yourdawi/MMM-APSystemsEZ1) |Dawi |Local monitoring of your APsystems EZ1 microinverter. |
 |[MMM-Blitzer](https://github.com/yourdawi/MMM-Blitzer) |[Dawi](https://github.com/yourdawi) |Show radar traps around based on blitzer.de. |
