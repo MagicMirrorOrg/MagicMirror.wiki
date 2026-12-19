@@ -580,6 +580,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CyberSecurityNews](https://github.com/gueguet/MMM-CyberSecurityNews) |[gueguet](https://github.com/gueguet) |This module allows you to display the last news about Cyber Security. |
 |[MMM-DailyStoic](https://github.com/SmolinskiP/MMM-DailyStoic) |MrRoot |Your everyday stoic quote. |
 |[MMM-DogBrew](https://github.com/phpwun/MMM-Dogbrew) |phpwun |Rewrite of MMM-Brewdog, using new API and more info. |
+|[MMM-Earthquake](https://github.com/TouaregWarrior/MMM-Earthquake) |[TouaregWarrior](https://github.com/TouaregWarrior) |A worldwide earthquake list for MagicMirror² by TouaregWarrior. Displays the latest earthquakes worldwide using USGS data, with colour-coded magnitudes, locations, depths and event times. Features configurable magnitude thresholds, geographic filtering, significant earthquake alerts, new event highlighting and rolling 24-hour statistics. No API key required.
 |[MMM-EarthquakeAlerts](https://github.com/dathbe/MMM-EarthquakeAlerts) |dathbe |This module allows you to display alerts for earthquakes near a chosen location. |
 |[MMM-EarthquakeMonitor](https://github.com/rcollie/MMM-EarthquakeMonitor) |rcollie |This module allows you to display global earthquake data from the USGS. |
 |[MMM-Ecosia-Tree-Counter](https://github.com/rehne/MMM-Ecosia-Tree-Counter) |rehne |Displays the tree counter from [Ecosia](https://ecosia.org). |
