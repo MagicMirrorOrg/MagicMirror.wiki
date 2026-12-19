@@ -290,17 +290,17 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-EveryNews](https://github.com/themox/MMM-EveryNews) |[themox](https://github.com/themox) |Over 30,000 News sources! Up to 10 at once. Simplified addition to your config entry. |
 |[MMM-EventSearch](https://github.com/ChrisF1976/MMM-EventSearch) |ChrisF1976 |Fetches and displays event information using the SerpAPI to search for events based on a given query. |
 |[MMM-EyeCandy](https://github.com/mykle1/MMM-EyeCandy) |Mykle1 |Add some EyeCandy to your mirror. You can even choose your own local images or internet images. |
+|[MMM-Face-Gesture](https://github.com/Michdo93/MMM-Face-Gesture) |[Michdo93](https://github.com/Michdo93) |Face recognition and hand gestures (swipe, open hand, fist, thumbs up) with one camera – OpenCV only (YuNet, SFace, MediaPipe hand models), no dlib, no cloud, Pi or USB camera; profiles via classes or MMM-ProfileSwitcher. Modernized successor of MMM-Face-Reco-DNN. |
+|[MMM-Face-Reco-DNN](https://github.com/nischi/MMM-Face-Reco-DNN) |Nischi |All new version of Face Recognition with Open CV 4.1 and Deep Neural Network. |
+|[MMM-Faces](https://github.com/njwilliams/MMM-Faces) |njwilliams |Yet Another Facial Recognition system, with admin tooling to make all the AI/ML easy to maintain and supporting hardware acceleration. |
+|[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI) |[EbenKouao](https://github.com/EbenKouao) |This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, or lights based on an individual's face profile being recognized. |
+|[MMM-Facial-Recognition](https://github.com/JonasGoebel/MMM-Facial-Recognition) |PaViRo |Facial recognition and module swapping based on the current user. |
 |[MMM-FF-digital-rain](https://github.com/shin10/MMM-FF-digital-rain) |shin10 |Wake up, $USER... A module giving you the cyberpunk feeling in the morning that you deserve. The Matrix has you... |
 |[MMM-FF-Evan-Roth-Red-Lines](https://github.com/shin10/MMM-FF-Evan-Roth-Red-Lines) |shin10 |Display Evan Roth's artwork "Red Lines" (2018) and participate in it's p2p ring. If you wonder what it is or why it's important, head to [www.redlines.network](https://www.redlines.network) or check out installations and talks on [youtube](https://www.youtube.com/results?search_query=evan+roth+red+lines). |
 |[MMM-FF-Genius-Lyrics](https://github.com/shin10/MMM-FF-Genius-Lyrics) |shin10 |This module complements the [MMM-Spotify module](https://github.com/skuethe/MMM-Spotify) and listens for it's song info notifications to automatically fetch the lyrics for the currently playing song. API key required. |
 |[MMM-FF-tenor-gif](https://github.com/shin10/MMM-FF-tenor-gif) |shin10 |Display random gifs by topic from [tenor](https://tenor.com). API key required. |
 |[MMM-FF-XKCD](https://github.com/shin10/MMM-FF-XKCD) |shin10 |Show latest, random or your favourite [XKCD](https://xkcd.com) comic. Navigate by events and read on where you left yesterday. |
 |[MMM-Fireworks](https://github.com/ChrisF1976/MMM-Fireworks) |ChrisF1976 |Shows a firework animation on your Mirror. |
-|[MMM-Face-Gesture](https://github.com/Michdo93/MMM-Face-Gesture) |[Michdo93](https://github.com/Michdo93) |Face recognition and hand gestures (swipe, open hand, fist, thumbs up) with one camera – OpenCV only (YuNet, SFace, MediaPipe hand models), no dlib, no cloud, Pi or USB camera; profiles via classes or MMM-ProfileSwitcher. Modernized successor of MMM-Face-Reco-DNN. |
-|[MMM-Face-Reco-DNN](https://github.com/nischi/MMM-Face-Reco-DNN) |Nischi |All new version of Face Recognition with Open CV 4.1 and Deep Neural Network. |
-|[MMM-Faces](https://github.com/njwilliams/MMM-Faces) |njwilliams |Yet Another Facial Recognition system, with admin tooling to make all the AI/ML easy to maintain and supporting hardware acceleration. |
-|[MMM-Face-Recognition-SMAI](https://github.com/EbenKouao/MMM-Face-Recognition-SMAI) |[EbenKouao](https://github.com/EbenKouao) |This module allows you to access profiles using face recognition. This works on the back of OpenCV face recognition module. Program this script to control applicances e.g. Smart Plugs, or lights based on an individual's face profile being recognized. |
-|[MMM-Facial-Recognition](https://github.com/JonasGoebel/MMM-Facial-Recognition) |PaViRo |Facial recognition and module swapping based on the current user. |
 |[MMM-Fish](https://github.com/nigel-daniels/MMM-Fish) |[nigel-daniels](https://github.com/nigel-daniels) |Shows a fish every day, fish is good for you :) |
 |[MMM-Flickr](https://github.com/kapsolas/MMM-Flickr) |kapsolas |Load last 20 images posted to user's Flickr photostream to mirror and animate them. API key required. |
 |[MMM-FlipClock](https://github.com/MarcLandis/MMM-FlipClock) |MarcLandis |A classic flip clock that is powered by the awesome [flip plugin](https://pqina.nl/flip). |
@@ -404,6 +404,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-OnSpotifyDude](https://github.com/mezderman/MMM-OnSpotifyDude) |[mezderman](https://github.com/mezderman) |The Dude from The Big Lebowski providing some laid-back commentary on the currently playing song on Spotify. Using OpenAI LLM. |
 |[MMM-OrbitalReentry](https://github.com/TouaregWarrior/MMM-OrbitalReentry) |[TouaregWarrior](https://github.com/TouaregWarrior) |Displays when satellites, spent rocket bodies and space debris are expected to re-enter Earth’s atmosphere. |
 |[MM-orrery](https://github.com/hoyski/MM-orrery) |[hoyski](https://github.com/hoyski) |Display all of the planets and their current positions relative to the sun. |
+|[MMM-OutfitCoach](https://github.com/guffisk7/MMM-OutfitCoach) |guffisk7 |Personal AI stylist: the mirror's camera takes a photo and a vision AI compliments your outfit and answers follow-up questions by voice or tap. Runs fully locally with Ollama and Whisper, no cloud and no API key. |
 |[MMM-OverlayEffects](https://github.com/bl8demast3r/MMM-OverlayEffects) |[bl8demast3r](https://github.com/bl8demast3r) |It adds a seasonal overlay. |
 |[MMM-Overwatch](https://github.com/retroflex/MMM-Overwatch) |retroflex |Shows stats for Overwatch players. |
 |[MMM-PandorasMirror](https://github.com/spelinski/MMM-PandorasMirror) |spelinski |Streaming Pandora music. |
@@ -1403,8 +1404,8 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Voice-Commands](https://github.com/Veldrovive/MMM-Voice-Commands) |Veldrovive |Highly configurable voice control based on annyang. |
 |[MMM-Voice-Control](https://github.com/dr4ke616/MMM-Voice-Control) |dr4ke616 |Voice control based on annyang. |
 |[MMM-WhisperGPT](https://github.com/Nikro/MMM-WhisperGPT) |Nikro |Adds a personal ChatGPT (3.5) voice-controlled (through PicoVoice, Whisper, Mimic3) assistant. |
-|[MMM-WebSpeechTTS](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS) |KristjanESPERANTO |A text-to-speech module that uses the browser's Web Speech API.<br><br>Let a voice greet you when your MagicMirror starts up — have the time read aloud at the touch of a button — etc.<br>Other modules can send notifications to this module so that they will be read aloud. |
 |[MMM-Voice-Offline](https://github.com/Michdo93/MMM-Voice-Offline) |[Michdo93](https://github.com/Michdo93) |Offline voice control with wake word ("Hallo Spiegel", "Magic Mirror") using Whisper and Silero VAD via sherpa-onnx – no cloud, no Python, German and English; profiles, pages, own commands, MMM-voice compatible protocol. Modernized successor of MMM-voice. |
+|[MMM-WebSpeechTTS](https://github.com/KristjanESPERANTO/MMM-WebSpeechTTS) |KristjanESPERANTO |A text-to-speech module that uses the browser's Web Speech API.<br><br>Let a voice greet you when your MagicMirror starts up — have the time read aloud at the touch of a button — etc.<br>Other modules can send notifications to this module so that they will be read aloud. |
 
 ### Weather
 
