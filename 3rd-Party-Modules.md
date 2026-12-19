@@ -453,6 +453,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SolarPicture](https://github.com/grenagit/MMM-SolarPicture) |Grena |Display the last Solar Dynamics Observatory (SDO) picture. |
 |[MMM-Solarwatt](https://github.com/wiiare/MMM-Solarwatt) |wiiare |Displays live data, battery status and cumulative daily values for Solarwatt PV systems. |
 |[MMM-Space](https://github.com/grabenhenrich/MMM-Space) |grabenhenrich |Adds vertical space (as HTML div) between modules. |
+|[MMM-SpacePopulation](https://github.com/TouaregWarrior/MMM-SpacePopulation) |[TouaregWarrior](https://github.com/TouaregWarrior) |A [MagicMirror² module by TouaregWarrior showing the number of people currently in space, with a breakdown by space station and a rotating crew list showing country flags, space agencies, spacecraft and days since launch. Fully configurable with automatic updates and no API key required. |
 |[MMM-SpaceX](https://github.com/koxm/MMM-SpaceX) |koxm |Show the previous and upcoming launches of SpaceX rockets. |
 | [MMM-SpinTheWheel](https://github.com/dentrass/MMM-SpinTheWheel) |[dentrass](https://github.com/dentrass) |Spin a random record from your Discogs collection with a realistic vinyl wheel and mobile remote interface. |
 |[MMM-Spotify](https://github.com/skuethe/MMM-Spotify) |skuethe |Spotify Controller - with device and account switch buttons, easy volume change via touch and much more. |
