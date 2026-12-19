@@ -971,7 +971,6 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-BluetoothDevices](https://github.com/timodejong95/MMM-BluetoothDevices) |[timodejong95](https://github.com/timodejong95) |Connecting Bluetooth devices, currently only Oral-B toothbrushes. |
 |[MMM-Blynk](https://github.com/kritch83/MMM-Blynk) |[kritch83](https://github.com/kritch83) |Displays Blynk values (datastreams). Supports multiple devices/pins but only receives data to display... for now. |
 |[MMM-BornBeforeDate](https://github.com/justjim1220/MMM-BornBeforeDate) |justjim1220 |Show the date you must be born before to enter premises. |
-|[MMM-BoschSmartHome](https://github.com/jalibu/MMM-BoschSmartHome) |jalibu |A client interface for the Bosch Smart Home System. Supports rooms, Window/Door contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge. |
 |[MMM-Bose-Soundtouch](https://github.com/spoturdeal/MMM-Bose-Soundtouch) |Carl |Shows the music that plays on your Soundtouch. |
 |[MMM-Buller](https://github.com/da4throux/MMM-Buller) |da4throux |Dynamic compliments leveraging Google Tasks. |
 |[MMM-BME280](https://github.com/awitwicki/MMM-BME280) |[awitwicki](https://github.com/awitwicki) |Display temperature, humidity, and pressure readings from BME280 I2C sensor. |
@@ -1579,6 +1578,7 @@ List of modules that are abandoned, deprecated, not working, or that are obsolet
 |[MMM-BMWConnected](https://github.com/jannekalliola/MMM-BMWConnected) |jannekalliola |Displays information about your BMW from the BMW Connected Drive API. |Abandoned. No longer works. Successor is MMM-MyBMW. Repo has been archived at 2024-04-05. |
 |[MMM-BMW-DS](https://github.com/mykle1/MMM-BMW-DS) |Mykle1 |Weather designed for bottom bar position. |Deprecated. DarkSky API no longer works since 2023-03-31. |
 |[MMM-BMW-OW](https://github.com/mykle1/MMM-BMW-OW) |Mykle1 |Weather designed for bottom bar position, now using the OpenWeather API. |Abandoned. No reactions to issues since years. Missing instructions to install dependency 'request'. |
+|[MMM-BoschSmartHome](https://github.com/jalibu/MMM-BoschSmartHome) |jalibu |A client interface for the Bosch Smart Home System. Supports rooms, Window/Door contacts, Room Climate Controls, Thermostats, Twinguards, Visualization of Temperature, Humidity and Purity, Bosch Home Connect Dishwashers, Philips Hue Bridge. |Unmaintained. Developer is no longer active. |
 |[MMM-Button](https://github.com/ptrbld/MMM-Button) |[PtrBld](https://github.com/ptrbld) |Use a button to hide or show different modules via a broadcast message. |Abandoned. No updates since years. Doesn't work anymore. |
 |[calendar_monthly](https://github.com/KirAsh4/calendar_monthly) |KirAsh4 |Display a compact monthly calendar view. |Abandoned. No updates since years. But may still work. |
 |[MMM-CalendarWeek](https://github.com/heskja/MMM-CalendarWeek) |heskja |Display a weekly (n days) calendar view. |Abandoned. Developer is no longer active. Doesn't work anymore. |
