@@ -275,6 +275,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-CulversFOTD](https://github.com/dcwestra/MMM-CulversFOTD) |[dcwestra](https://github.com/dcwestra) |Displays the current Flavor of the Day from your local Culver's restaurant. |
 |[MMM-CyanideHappiness](https://github.com/werthdavid/MMM-CyanideHappiness) |werthdavid |Displays the daily Cyanide&Happiness Comic. |
 |[MMM-Dad-Jokes](https://github.com/brucetony/MMM-Dad-Jokes) |brucetony |Simple display of dad jokes from icanhazdadjoke.com. |
+|[MMM-DadJoke](https://github.com/bderickson/MMM-DadJoke) | bderickson | Shows a dad joke from GroanDeck every hour. Optional max length keeps it on one line. No API key needed. |
 |[MMM-DailyACVillager](https://github.com/Nickiroo/MMM-DailyACVillager) |[Nickiroo](https://github.com/Nickiroo) |Displays a random AC villager with a picture and some traits. Inspired by MMM-DailyPokemon. |
 |[MMM-DailyDilbert](https://github.com/andrecarlucci/MMM-DailyDilbert) |andrecarlucci |Displays the daily Dilbert strip. |
 |[MMM-DailyPokemon](https://github.com/NolanKingdon/MMM-DailyPokemon) |NolanKingdon |Displays a random Pokemon, it's type, and stats daily. |
