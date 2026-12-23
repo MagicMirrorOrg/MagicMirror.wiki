@@ -445,6 +445,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Screencast](https://github.com/kevinatown/MMM-Screencast) |kevinatown |Cast a video from your phone to your mirror (currently can only cast YouTube). |
 |[MMM-ScriptScheduler](https://github.com/ralberth/MMM-ScriptScheduler) |ralberth |Run a set of command-line scripts on a cron schedule and display an icon to differentiate. |
 |[MMM-Scrobbler](https://github.com/PtrBld/MMM-Scrobbler) |PtrBld |Display the current playing song from Spotify, ITunes and Co. |
+|[MMM-SeasonalBorders](https://github.com/elentophanes/MMM-SeasonalBorders) |[elentophanes](https://github.com/elentophanes) |Animated border around the whole screen that follows the seasons: Christmas lights, growing frost, cherry blossom, spiderwebs, aurora, a train and more. No API key or dependencies. |
 |[MMM-SimpleText](https://github.com/SaltyRiver/MMM-SimpleText) |SaltyRiver |Simple and plain text module with some minor formatting options. Can also display content from text files with multiple lines. |
 |[MMM-slamfm-playing-now](https://github.com/ngnijland/MMM-slamfm-playing-now) |[ngnijland](https://github.com/ngnijland) |Show what's currently playing now on the dutch radio station Slam!. |
 |[MMM-Snake](https://github.com/superuserx/MMM-Snake) |superuserx |Play the retro game Snake on your mirror using your smartphone. |
