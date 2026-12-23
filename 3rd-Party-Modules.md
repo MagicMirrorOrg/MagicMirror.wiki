@@ -793,6 +793,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-Entur-tavle](https://github.com/Arve/MMM-Entur-tavle) |Arve |Display public transport information/departure boards for any public transport in Norway. |
 |[MMM-Flights](https://gitlab.com/khassel/MMM-Flights) |[karsten13](https://gitlab.com/karsten13) |Displays current flights in a defined area with a map containing the plane positions. |
 |[MMM-FlightsAbove](https://github.com/E3V3A/MMM-FlightsAbove) |[E:V:A](https://github.com/E3V3A) |A flight radar that display airplane/flight details of what is currently flying in the airspace above some location. |
+|[MMM-FlightDeals](https://github.com/TouaregWarrior/MMM-FlightDeals) |[TouaregWarrior](https://github.com/TouaregWarrior) |A MagicMirror² module by TouaregWarrior that discovers affordable flights to destinations you might not have considered. Set your budget, departure airports and preferred dates, then let the mirror find your next adventure - The inspiration was an annual challenge with workmates: where can we fly for £100 return for a short break?|
 |[MMM-FlightTracker](https://github.com/tbouron/MMM-FlightTracker) |[tbouron](https://github.com/tbouron) |Use ADS-B systems to track and display nearby planes. |
 |[MMM-FlightsOverhead](https://github.com/Jcurrie314/MMM-FlightsOverhead) |[Jcurrie314](https://github.com/Jcurrie314) |Shows flights overhead using OpenSky API. |
 |[MMM-Fuel](https://github.com/fewieden/MMM-Fuel) |fewieden |Display gas station prices. |
