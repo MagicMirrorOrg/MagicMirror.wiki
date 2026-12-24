@@ -537,6 +537,7 @@ The following modules are maintained by their respective authors. If you have a 
 |[MMM-SingleStock](https://github.com/balassy/MMM-SingleStock) |balassy |Displays the stock price of a single company without any fancy animation. |
 |[MMM-Stock](https://github.com/hakanmhmd/MMM-Stock) |hakanmhmd |Displays current stock prices of companies using YAHOO FINANCE API. |
 |[MMM-stocks](https://github.com/elaniobro/mmm-stocks) |elaniobro |Display a scrolling stocks ticker. |
+|[MMM-Trading212](https://github.com/KristijanS99/MMM-Trading212) |KristijanS99 |Display your Trading 212 portfolio in three layouts (summary, holdings, featured): total, all-time return, today's change and price lines. Uses your own API key; read-only. Unofficial, not affiliated with Trading 212. |
 |[mmm-uah-currency](https://github.com/wzooff/mmm-uah-currency) |wzooff |Display UAH currency from bank.gov.ua. |
 |[MMM-YNAB](https://github.com/thesoftwarejedi/MMM-YNAB) |thesoftwarejedi |Displays categories of your choosing from your YNAB budget. |
 
